@@ -76,6 +76,30 @@ test('July 2026 agenda: superscript ordinal in the date, section headings', () =
   assert.equal(agenda.cases[0].neighborhoodAssociations.at(-1), 'Armory Gardens Civic Association');
 });
 
+test('a superscript ordinal in an address joins its number ("3215 N 40" / "th" / "St")', () => {
+  const c = parseVrbAgenda(fixture('vrb-agenda-january-2026-178206')).cases.find((x) => x.caseNumber === 'VRB-26-14');
+  assert.equal(c.location, '3215 N 40th St');
+});
+
+test('only a lone lowercase suffix after a number is joined; a street name on the next line is not', () => {
+  const block = (location) => [
+    'ITEMS TO BE REVIEWED',
+    '1. VRB-26-99',
+    'Owner/Applicant: Pat Example',
+    `Location: ${location}`,
+    'Folio: 123456.0000',
+    'Zoning: RS-50',
+    'Request: Reduce front yard setback.',
+    'Code Section: 27-156',
+    'Neighborhood Associations: Example Civic Association',
+    'VII. Adjournment',
+  ].join('\n');
+  const location = (loc) => parseVrbAgenda(block(loc)).cases[0].location;
+  assert.equal(location('5407 S First (1\nst\n)'), '5407 S First (1st )');
+  assert.equal(location('1234\nSt. Louis Street'), '1234 St. Louis Street');
+  assert.equal(location('North Boulevard\nth'), 'North Boulevard th', 'no number before it, so not an ordinal');
+});
+
 test('September 2026 "revised tables" agenda parses like the others', () => {
   const agenda = parseVrbAgenda(fixture('vrb-agenda-sept-2026-194736'));
   assert.equal(agenda.hearingDate, '2026-09-15');

@@ -57,6 +57,11 @@ const PAGE_NUMBER_LINE = /^\d{1,2}$/;
 // not be swallowed into the last case's association list.
 const END_OF_CASES = /^(?:[IVX]{1,4}\.\s+\S|In accordance with the Americans)/;
 
+// A line that is only a lowercase ordinal suffix: pdf-parse's rendering of a
+// superscript. Lowercase and alone, so "St. Louis" on the next line is never
+// glued to a house number.
+const ORDINAL_SUFFIX_LINE = /^(?:st|nd|rd|th)$/;
+
 // "Bayshore Beautiful Neighborhood Association, Inc." is one name, not two.
 const NAME_SUFFIX = /^(?:Inc|LLC|Incorporated)\.?$/i;
 
@@ -217,9 +222,13 @@ function parseVrbAgenda(text) {
     }
 
     if (field) {
-      // Numbered sub-requests ("2. Reduce vehicular entrance setback…") keep
-      // their own line; everything else is a wrapped line.
-      const glue = field === 'request' && /^\d+\.\s/.test(line) ? '\n' : ' ';
+      // A superscript ordinal comes out on its own line ("North 24" / "th" /
+      // "Street") and belongs to the number before it: "24 th" would never
+      // match a "24th Street" keyword. Numbered sub-requests ("2. Reduce
+      // vehicular entrance setback…") keep their own line; everything else
+      // is a wrapped line.
+      const glue = ORDINAL_SUFFIX_LINE.test(line) && /\d$/.test(current[field] || '') ? ''
+        : field === 'request' && /^\d+\.\s/.test(line) ? '\n' : ' ';
       current[field] = current[field] ? `${current[field]}${glue}${line}` : line;
     }
   }
