@@ -8,35 +8,13 @@
  *   --agenda-url=<url> (AGENDA_URL)        the tampamonitor.com post for the council meetings
  *
  * A hearing links to its own page on the meetings site, never to AGENDA_URL.
+ * The payload is built by scripts/lib/notify-payload.js, the same builder the
+ * preview uses.
  */
 
 const fs = require('fs');
 const path = require('path');
-// ESM; Node >= 22.12 can require() it. A hearing reaches the payload only
-// through this module's allowlist: no owner, applicant or folio.
-const { notificationMeeting } = require('../site/lib/board-hearings.js');
-const { departmentOf } = require('../site/lib/keyword-matcher.js');
-
-/**
- * A council agenda item as /api/notify receives it. Every field the matcher
- * reads must be here: preview-dispatch.js matches the raw item, and notify.js
- * holds the server's count to the preview's.
- */
-function payloadItem(item) {
-  return {
-    number: item.number,
-    agendaItemId: item.agendaItemId,
-    title: item.title,
-    fileNumber: item.fileNumber,
-    background: item.background || '',
-    department: departmentOf(item),
-    staffReport: item.staffReport || null,
-    supportingDocuments: (item.supportingDocuments || []).map(doc => ({
-      title: doc.title,
-      url: doc.mirroredUrl || doc.url
-    }))
-  };
-}
+const { loadDispatchMeetings } = require('./lib/notify-payload');
 
 async function main() {
   const apiUrl = process.env.NOTIFICATIONS_API_URL || 'https://meetings.tampamonitor.com/api/notify';
@@ -87,65 +65,15 @@ async function main() {
     process.exit(1);
   }
 
-  const allFiles = fs.readdirSync(dataDir);
-  const meetings = [];
-
-  for (const id of meetingIds) {
-    const matchingFiles = allFiles.filter(f => new RegExp(`^meeting_${id}_.*\\.json$`).test(f));
-
-    if (matchingFiles.length === 0) {
-      console.error(`Error: No meeting JSON file found for ID ${id} in ${dataDir}`);
-      process.exit(1);
-    }
-
-    if (matchingFiles.length > 1) {
-      console.warn(`Warning: Multiple files found for meeting ID ${id}; using ${matchingFiles[0]}`);
-    }
-
-    const filePath = path.join(dataDir, matchingFiles[0]);
-    console.log(`Reading: ${matchingFiles[0]}`);
-
-    let data;
-    try {
-      data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-    } catch (err) {
-      console.error(`Error reading/parsing ${filePath}: ${err.message}`);
-      process.exit(1);
-    }
-
-    // notify.js titles each digest section from meetingType ("Special
-    // Meeting — <date>"), which hides what was specially called. When the
-    // scrape carried the clerk's name, send it as meetingTitle for 'special'
-    // meetings — same rule as json-to-markdown.js / build-db.js.
-    let meetingTitle;
-    if ((data.meetingType || '') === 'special' && data.meetingName && data.formattedDate) {
-      const d = new Date(`${data.formattedDate}T12:00:00`);
-      const longDate = isNaN(d.getTime()) ? null :
-        d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-      meetingTitle = longDate ? `${data.meetingName} — ${longDate}` : data.meetingName;
-      console.log(`Meeting title: ${meetingTitle}`);
-    }
-
-    meetings.push({
-      meetingId: data.meetingId,
-      meetingType: data.meetingType || 'regular',
-      ...(meetingTitle ? { meetingTitle } : {}),
-      meetingDate: data.meetingDate,
-      agendaUrl: agendaUrl || null,
-      agendaItems: (data.agendaItems || []).map(payloadItem)
-    });
+  let meetings;
+  try {
+    meetings = loadDispatchMeetings({ dataDir, meetingIds, vrbDates, agendaUrl });
+  } catch (err) {
+    console.error(`Error: ${err.message}`);
+    process.exit(1);
   }
-
-  for (const date of vrbDates) {
-    const file = path.join(dataDir, 'vrb', `vrb_${date}.json`);
-    if (!fs.existsSync(file)) {
-      console.error(`Error: No VRB hearing file for ${date}: ${file}`);
-      process.exit(1);
-    }
-    console.log(`Reading: vrb/vrb_${date}.json`);
-    const meeting = notificationMeeting(JSON.parse(fs.readFileSync(file, 'utf8')));
-    console.log(`Hearing page: ${meeting.agendaUrl}`);
-    meetings.push(meeting);
+  for (const m of meetings) {
+    console.log(`Meeting ${m.meetingId}: ${m.agendaItems.length} items${m.meetingTitle ? ` (${m.meetingTitle})` : ''}${m.agendaUrl ? ` → ${m.agendaUrl}` : ''}`);
   }
 
   const payload = { meetings };
@@ -176,8 +104,4 @@ async function main() {
   }
 }
 
-module.exports = { payloadItem };
-
-if (require.main === module) {
-  main();
-}
+main();

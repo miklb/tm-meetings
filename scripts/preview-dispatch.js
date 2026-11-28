@@ -17,7 +17,9 @@
  *
  * Registration mode is read from site/wrangler.toml (the deployed config).
  * Eligibility and matching come from site/lib/keyword-matcher.js — the same
- * module notify.js runs — so this preview cannot drift from the dispatch.
+ * module notify.js runs — and the items matched are the payload
+ * scripts/lib/notify-payload.js builds for the dispatch, so this preview
+ * cannot drift from the send.
  */
 
 const fs = require('fs');
@@ -27,7 +29,7 @@ const { execFileSync } = require('child_process');
 const {
   buildMatchers, matchItem, searchableText, splitMatchKey, itemKey, eligibilityFromRow,
 } = require('../site/lib/keyword-matcher.js');
-const { notificationMeeting } = require('../site/lib/board-hearings.js');
+const { loadDispatchMeetings } = require('./lib/notify-payload');
 
 const DB_NAME = 'tampa-meetings-notifications';
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -70,24 +72,14 @@ function main() {
     process.exit(1);
   }
 
-  // Load the same meetings dispatch-notifications.js would send.
-  const dataDir = path.join(REPO_ROOT, 'agenda-scraper/data');
-  const allFiles = fs.readdirSync(dataDir);
-  const meetings = meetingIds.map(id => {
-    const match = allFiles.find(f => new RegExp(`^meeting_${id}_.*\\.json$`).test(f));
-    if (!match) {
-      console.error(`Error: no meeting JSON found for ID ${id} in ${dataDir}`);
-      process.exit(1);
-    }
-    return JSON.parse(fs.readFileSync(path.join(dataDir, match), 'utf8'));
-  });
-  for (const date of vrbDates) {
-    const file = path.join(dataDir, 'vrb', `vrb_${date}.json`);
-    if (!fs.existsSync(file)) {
-      console.error(`Error: no VRB hearing file for ${date}: ${file}`);
-      process.exit(1);
-    }
-    meetings.push(notificationMeeting(JSON.parse(fs.readFileSync(file, 'utf8'))));
+  // The payload dispatch-notifications.js would send, from the same builder,
+  // so this matches exactly what the server will.
+  let meetings;
+  try {
+    meetings = loadDispatchMeetings({ dataDir: path.join(REPO_ROOT, 'agenda-scraper/data'), meetingIds, vrbDates });
+  } catch (err) {
+    console.error(`Error: ${err.message}`);
+    process.exit(1);
   }
 
   console.log('Reading remote D1 (read-only)...\n');
