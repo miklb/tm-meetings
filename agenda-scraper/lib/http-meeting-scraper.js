@@ -8,7 +8,7 @@ const { CookieJar } = require('tough-cookie');
 const fs = require('fs');
 const path = require('path');
 const { extractTextFromBuffer } = require('./pdf-text-extractor');
-const { extractBackgroundSection } = require('./summary-sheet-parser');
+const { extractBackgroundSection, extractDepartment } = require('./summary-sheet-parser');
 const { parseFiscalSections } = require('./projected-costs-parser');
 const { withRetry } = require('./retry');
 
@@ -142,6 +142,7 @@ async function extractSummarySheetDetails(client, docs, formatBackgroundText) {
   const result = {
     backgroundText: '',
     summaryText: '',
+    department: '',
     projectedCosts: null,
     summaryDoc: null
   };
@@ -168,6 +169,7 @@ async function extractSummarySheetDetails(client, docs, formatBackgroundText) {
     const { text } = await extractTextFromBuffer(Buffer.from(response.data));
 
     result.summaryText = text;
+    result.department = extractDepartment(text);
     result.summaryDoc = summaryDoc;
 
     // Authoritative parser: extract structured rows from the
@@ -508,6 +510,7 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
       rawTitle: title, // Raw text for WordPress cleaning
       fileNumber: fileNum,
       background: backgroundText,
+      department: summaryDetails.department || '', // "Department:" line of the Summary Sheet
       supportingDocuments,
       folioNumbers: folioData.folioNumbers || [], // Array of folio numbers
       location: folioData.address || '', // First address from Location section

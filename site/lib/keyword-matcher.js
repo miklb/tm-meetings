@@ -78,20 +78,11 @@ export function containsPattern(keyword) {
 export const FIELD_SEP = ' · ';
 
 /**
- * The submitting department ("Neighborhood Enhancement", "Parks and
- * Recreation"), from the "Department:" line of the clerk's request form in
- * summaryText. Most items never name it in their title: 36 of 37 Neighborhood
- * Enhancement items in 2026 did not, so a department keyword missed them.
- * Only this line is taken; the rest of the form carries staff contact names
- * and phone numbers. The dispatch payload sends it as `department`, which wins.
+ * The exact lowercased text an agenda item is matched against: every field of
+ * a payload item, as scripts/lib/notify-payload.js builds it (what the agenda
+ * post shows, plus the department). Each field and each financial line is its
+ * own segment, so a phrase cannot match across two of them.
  */
-export function departmentOf(item) {
-  if (typeof item.department === 'string') return item.department.trim();
-  const m = String(item.summaryText || '').match(/Department:[ \t]*([^\n]*)/);
-  return m ? m[1].trim() : '';
-}
-
-/** The exact lowercased text an agenda item is matched against. */
 export function searchableText(item) {
   const sr = item.staffReport;
   const staffReportText = sr
@@ -110,7 +101,9 @@ export function searchableText(item) {
     item.title || '',
     item.background || '',
     item.fileNumber || '',
-    departmentOf(item),
+    item.location || '',
+    item.department || '',
+    ...(item.financial || []),
     ...(item.supportingDocuments || []).map(d => d.title || ''),
     staffReportText,
   ].join(FIELD_SEP).toLowerCase();

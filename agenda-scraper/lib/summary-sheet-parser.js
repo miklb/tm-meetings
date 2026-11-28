@@ -78,7 +78,23 @@ function extractBackgroundSection(text) {
   return body;
 }
 
+/**
+ * The submitting department from the sheet's header block
+ * ("Department: Neighborhood Enhancement"). Most items never name it in their
+ * title, so it is stored on the item for filtering and keyword alerts.
+ * Only this line is read; the header also carries the staff contact's name
+ * and phone number.
+ *
+ * @param {string} text - Plain-text PDF output
+ * @returns {string} - The department name, or '' if the line is missing or blank
+ */
+function extractDepartment(text) {
+  const m = String(text || '').match(/(?:^|\n)[ \t]*Department:[ \t]*([^\n]*)/);
+  return m ? m[1].trim() : '';
+}
+
 module.exports = {
   extractBackgroundSection,
+  extractDepartment,
   NEXT_SECTION_RE,
 };
