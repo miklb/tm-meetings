@@ -314,7 +314,7 @@ export async function onRequestPost(context) {
   <tr>
     <td style="border-bottom: 2px solid #e5e7eb; padding-bottom: 16px; margin-bottom: 0;">
       <span style="color: #1d4ed8; font-size: 22px; font-weight: 800; letter-spacing: -0.025em;">Tampa Monitor</span>
-      <span style="color: #6b7280; font-size: 13px; display: block; margin-top: 2px;">Tampa City Council Agenda Alerts</span>
+      <span style="color: #6b7280; font-size: 13px; display: block; margin-top: 2px;">Tampa City Council and Variance Review Board Agenda Alerts</span>
     </td>
   </tr>
 
@@ -329,7 +329,7 @@ export async function onRequestPost(context) {
   </tr>
 `;
 
-    let text = `Tampa Monitor — Tampa City Council Agenda Alerts\n`;
+    let text = `Tampa Monitor — Tampa City Council and Variance Review Board Agenda Alerts\n`;
     if (hasSponsor) text += `\n${sponsorText}`;
     text += `\nNew agenda items match your tracked keywords.\n`;
 
