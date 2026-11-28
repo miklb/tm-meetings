@@ -2,7 +2,8 @@
 // Run: npm test (root) or node --test site/test/board-hearings.test.js
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { publicHearing, caseItemId } from '../lib/board-hearings.js';
+import { publicHearing, caseItemId, notificationMeeting, MEETINGS_ORIGIN } from '../lib/board-hearings.js';
+import { buildMatchers, matchItem } from '../lib/keyword-matcher.js';
 
 const GEO = {
   recordId: 'VRB-26-0000024', lat: 27.942144, lng: -82.528493, address: '5102 W Platt St',
@@ -110,4 +111,58 @@ test('map attributes: explicit coordinates for located cases only, keyed by the 
 test('a hearing with nothing located has no map', () => {
   const none = { ...RAW, cases: RAW.cases.map((c) => ({ ...c, geo: null })) };
   assert.equal(publicHearing(none).map, null);
+});
+
+// ── Keyword alerts: a hearing as an /api/notify meeting ──
+
+test('alert payload: one meeting per hearing, linked to its page, item ids equal to the case anchors', () => {
+  const m = notificationMeeting(RAW, 'https://meetings.example');
+  assert.equal(m.meetingId, 'vrb-2026-07-14');
+  assert.equal(m.meetingType, 'vrb');
+  assert.equal(m.meetingTitle, 'Variance Review Board — July 14, 2026');
+  assert.equal(m.meetingDate, '2026-07-14');
+  assert.equal(m.agendaUrl, 'https://meetings.example/boards/vrb/2026-07-14/');
+  assert.deepEqual(m.agendaItems.map((i) => i.agendaItemId), publicHearing(RAW).cases.map((c) => c.id));
+  assert.deepEqual(m.agendaItems.map((i) => [i.number, i.fileNumber]), [['1', 'VRB-26-24'], ['2', 'VRB-26-69']]);
+  assert.equal(notificationMeeting(RAW).agendaUrl, `${MEETINGS_ORIGIN}/boards/vrb/2026-07-14/`);
+});
+
+test('alert payload: an item is its address and request; a withheld case has no address', () => {
+  const [located, withheld] = notificationMeeting(RAW).agendaItems;
+  assert.equal(located.title, '5102 W Platt St — Reduce side yard setback from 7 feet to 3 feet; Reduce rear yard setback from 20 feet to 3 feet.');
+  assert.equal(withheld.title, 'Address withheld by the City — Reduce front yard setback from 25’ to 6’');
+  assert.deepEqual(located.staffReport, {
+    currentZoning: 'Residential Single-Family (RS-75)',
+    neighborhoodAssociations: ['Beach Park Homeowners Association, Inc.'],
+  });
+  assert.equal(located.background, 'Beach Park · 27-156');
+  // The raw withheld case carries a location (and its neighborhood); none of it is matchable.
+  assert.equal(withheld.background, '27-156');
+  assert.ok(!JSON.stringify(withheld).includes('Secret St'));
+});
+
+test('alert payload: no names and no folio, so no keyword can be set on a person', () => {
+  const m = notificationMeeting(RAW);
+  const flat = JSON.stringify(m);
+  for (const secret of ['Pat Example', 'Sam Example', 'Example Permits', 'Example Aluminum', '113358', '999999']) {
+    assert.ok(!flat.includes(secret), `payload leaks "${secret}"`);
+  }
+  const keywords = [
+    { keyword: 'pat example', matchType: 'contains' },
+    { keyword: 'example permits', matchType: 'exact_phrase' },
+    { keyword: '113358', matchType: 'contains' },
+  ];
+  const matchers = buildMatchers(keywords);
+  for (const item of m.agendaItems) assert.equal(matchItem(item, matchers).size, 0, `${item.fileNumber} matched a name or folio`);
+});
+
+test('alert payload: neighbors\' keywords hit: street with suffix variant, neighborhood, association, zoning, case number', () => {
+  const [located] = notificationMeeting(RAW).agendaItems;
+  const hits = (keyword, matchType = 'contains') => matchItem(located, buildMatchers([{ keyword, matchType }])).size;
+  assert.equal(hits('platt street'), 1);
+  assert.equal(hits('beach park'), 1);
+  assert.equal(hits('homeowners association'), 1);
+  assert.equal(hits('rs-75'), 1);
+  assert.equal(hits('vrb-26-24', 'file_number'), 1);
+  assert.equal(hits('forest hills'), 0, 'the other case\'s association');
 });

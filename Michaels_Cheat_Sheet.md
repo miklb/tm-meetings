@@ -107,8 +107,9 @@ needs a look; the page still builds. `node --test site/test/board-hearings.test.
 after the build is the names/folio scan. "Updated" agendas arrive as a second
 document; re-running `--mirror` picks them up.
 
-No VRB notifications yet: the `--vrb=<date>` dispatch adapter is still to be
-built (`docs/plans/VRB-NEXT-STEPS-2026-09-20.md`).
+Keyword alerts include VRB hearings automatically (see "Send notifications"),
+so deploy the meetings site after a new hearing is collected and before that
+week's send.
 
 ## Takedown request — withdraw one mirrored document
 
@@ -153,6 +154,13 @@ One command finds the meeting IDs for the date, reads the post URL from
 item's anchor, previews, sends, and checks the server's `sentCount` against the
 preview. It stops without sending if any of that fails or nothing is new. If the
 post's slug was set by hand, pass `--agenda-url=<url>`.
+
+Every Variance Review Board hearing that hasn't happened yet rides along in the
+same email, linked to its page on the meetings site (`/boards/vrb/<date>/`).
+That page must be deployed with every case on it, or the run stops and says so;
+`--no-vrb` sends council items only. A hearing rides along each week until its
+date, but dedup sends each case once per hearing; a continued case alerts again
+for its new date.
 
 ### By hand
 

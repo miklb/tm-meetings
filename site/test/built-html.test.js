@@ -176,6 +176,31 @@ if (!fs.existsSync(DB)) {
     }
   });
 
+  test('VRB alerts: every collected hearing\'s payload carries no name or folio, and each case links to an anchor on its page', { skip: !rawHearings.length && 'no VRB data' }, async () => {
+    const { notificationMeeting } = await import('../lib/board-hearings.js');
+    const secrets = new Set();
+    for (const h of rawHearings) {
+      for (const c of h.cases) {
+        for (const name of [c.owner, c.applicant, c.ownerApplicant]) {
+          // The City as owner is not a person, and its name is in the site chrome.
+          if (name && !/^(confidential|city of tampa)$/i.test(name)) secrets.add(name);
+        }
+        if (c.folio) secrets.add(c.folio);
+      }
+    }
+    assert.ok(secrets.size > 100, `only ${secrets.size} names/folios to check against`);
+    for (const h of rawHearings) {
+      const meeting = notificationMeeting(h);
+      const flat = JSON.stringify(meeting);
+      for (const secret of secrets) assert.ok(!flat.includes(secret), `${h.hearingDate} alert payload carries "${secret}"`);
+      const p = boardPages.find((x) => new URL(meeting.agendaUrl).pathname === x.url);
+      assert.ok(p, `${h.hearingDate}: alert links to ${meeting.agendaUrl}, which was not built`);
+      for (const item of meeting.agendaItems) {
+        assert.ok(p.html.includes(`id="item-${item.agendaItemId}"`), `${p.url}: no anchor for alert item ${item.agendaItemId}`);
+      }
+    }
+  });
+
   test('board pages: a withheld case has no map or permit link; case anchors are unique', { skip: !rawHearings.length && 'no VRB data' }, () => {
     let withheld = 0;
     for (const p of boardPages.filter((x) => x.url !== '/boards/')) {

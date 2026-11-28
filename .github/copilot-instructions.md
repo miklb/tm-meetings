@@ -206,6 +206,8 @@ Keyword notifications are **manually triggered from your machine** — they are 
 
 `npm run notify -- <YYYY-MM-DD>` is the whole run: it resolves the meeting IDs and the agenda post URL, checks the post is live with every item anchor, previews, asks before sending (`--yes` skips the prompt; without a terminal and without `--yes` it only previews), and checks the server's `sentCount` against the preview. The two scripts below are what it wraps.
 
+Variance Review Board hearings ride along: `notify` adds every hearing in `agenda-scraper/data/vrb/` dated today or later, checks its page on the meetings site (`/boards/vrb/<date>/`) is live with an anchor per case, and passes `--vrb=<date>` / `VRB_DATES` to both scripts (`--no-vrb` leaves them out). A hearing enters the payload only through `notificationMeeting()` in `site/lib/board-hearings.js`, built on the same allowlist as the board pages, so no owner, applicant or folio is matchable. Its item id is the page's case anchor, `<case number>-<hearing date>`, so dedup sends a case once per hearing. `site/functions/api/notify.js` needs no change for it.
+
 ### Preview first, then dispatch
 
 `dispatch-notifications.js` has **no dry-run** — it emails every matching verified subscriber. Always preview (read-only against remote D1; mirrors the matching engine and the deployed `REGISTRATION_MODE`):

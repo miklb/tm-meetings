@@ -1,7 +1,20 @@
 #!/usr/bin/env node
+/**
+ * POST one dispatch to /api/notify. There is no dry run: run
+ * preview-dispatch.js first, or `npm run notify -- <date>`, which runs both.
+ *
+ *   --meeting-ids=2884,2960 (MEETING_IDS)  council meetings, agenda-scraper/data/
+ *   --vrb=2026-12-08 (VRB_DATES)           Variance Review Board hearings, agenda-scraper/data/vrb/
+ *   --agenda-url=<url> (AGENDA_URL)        the tampamonitor.com post for the council meetings
+ *
+ * A hearing links to its own page on the meetings site, never to AGENDA_URL.
+ */
 
 const fs = require('fs');
 const path = require('path');
+// ESM; Node >= 22.12 can require() it. A hearing reaches the payload only
+// through this module's allowlist: no owner, applicant or folio.
+const { notificationMeeting } = require('../site/lib/board-hearings.js');
 
 async function main() {
   const apiUrl = process.env.NOTIFICATIONS_API_URL || 'https://meetings.tampamonitor.com/api/notify';
@@ -18,8 +31,11 @@ async function main() {
   const meetingIdsRaw = meetingIdsArg || process.env.MEETING_IDS || '';
   const meetingIds = meetingIdsRaw.split(',').map(id => id.trim()).filter(Boolean);
 
-  if (meetingIds.length === 0) {
-    console.error('Error: Specify meeting IDs via MEETING_IDS env var or --meeting-ids=<id1,id2> flag.');
+  const vrbArg = (args.find(a => a.startsWith('--vrb=')) || '').slice('--vrb='.length);
+  const vrbDates = (vrbArg || process.env.VRB_DATES || '').split(',').map(d => d.trim()).filter(Boolean);
+
+  if (meetingIds.length === 0 && vrbDates.length === 0) {
+    console.error('Error: Specify meeting IDs (MEETING_IDS or --meeting-ids=<id1,id2>) and/or VRB hearing dates (VRB_DATES or --vrb=<YYYY-MM-DD>).');
     process.exit(1);
   }
 
@@ -32,11 +48,12 @@ async function main() {
   const agendaUrlArg = (args.find(a => a.startsWith('--agenda-url=')) || '').slice('--agenda-url='.length);
   const agendaUrl = agendaUrlArg || process.env.AGENDA_URL || '';
 
-  if (!agendaUrl) {
+  if (!agendaUrl && meetingIds.length > 0) {
     console.warn('Warning: No agenda post URL provided (AGENDA_URL or --agenda-url). Email links will fall back to the meeting page on the meetings site.');
   }
 
-  console.log(`Meeting IDs: ${meetingIds.join(', ')}`);
+  if (meetingIds.length > 0) console.log(`Meeting IDs: ${meetingIds.join(', ')}`);
+  if (vrbDates.length > 0) console.log(`VRB hearings: ${vrbDates.join(', ')}`);
   if (agendaUrl) {
     console.log(`Agenda URL: ${agendaUrl}`);
   }
@@ -106,6 +123,18 @@ async function main() {
         }))
       }))
     });
+  }
+
+  for (const date of vrbDates) {
+    const file = path.join(dataDir, 'vrb', `vrb_${date}.json`);
+    if (!fs.existsSync(file)) {
+      console.error(`Error: No VRB hearing file for ${date}: ${file}`);
+      process.exit(1);
+    }
+    console.log(`Reading: vrb/vrb_${date}.json`);
+    const meeting = notificationMeeting(JSON.parse(fs.readFileSync(file, 'utf8')));
+    console.log(`Hearing page: ${meeting.agendaUrl}`);
+    meetings.push(meeting);
   }
 
   const payload = { meetings };

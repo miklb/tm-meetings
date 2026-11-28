@@ -4,7 +4,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
-  meetingIdsForDate, agendaUrlFromRecord, missingAnchors,
+  meetingIdsForDate, upcomingHearingDates, localToday, agendaUrlFromRecord, missingAnchors,
   parsePreviewCount, parseSentCount, readSecret,
 } = require('../notify.js');
 
@@ -55,4 +55,17 @@ test('readSecret takes the value as written, minus wrapping quotes', () => {
   assert.equal(readSecret('A=1\nWEBHOOK_SECRET=abc=def\nB=2\n'), 'abc=def');
   assert.equal(readSecret('WEBHOOK_SECRET="abc"\n'), 'abc');
   assert.equal(readSecret('OTHER=1\n'), null);
+});
+
+test('upcomingHearingDates keeps VRB hearings from today on, earliest first', () => {
+  const files = ['vrb_2026-12-08.json', 'vrb_2026-11-10.json', 'vrb_2027-01-12.json', 'text', 'vrb_2026-11-27.json.bak'];
+  assert.deepEqual(upcomingHearingDates(files, '2026-11-27'), ['2026-12-08', '2027-01-12']);
+  assert.deepEqual(upcomingHearingDates(files, '2026-12-08'), ['2026-12-08', '2027-01-12'], 'the hearing day itself counts');
+  assert.deepEqual(upcomingHearingDates(files, '2027-01-13'), []);
+});
+
+test('localToday is the local calendar date, not the UTC one', () => {
+  const evening = new Date(2026, 10, 27, 23, 30); // 11:30 pm local, already Nov 28 in UTC west of Greenwich
+  assert.equal(localToday(evening), '2026-11-27');
+  assert.equal(localToday(new Date(2026, 0, 5, 9)), '2026-01-05');
 });

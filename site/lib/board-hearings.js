@@ -1,10 +1,11 @@
 /**
  * Land use board hearings: collected JSON → what a page may show.
  *
- * This module is the privacy boundary for board pages. The collector's files
- * (agenda-scraper/data/vrb/) keep the agenda as the City typed it, including
- * owner and applicant names. Pages are built only from what publicHearing()
- * returns, and it is an allowlist: a case is its address and its variance
+ * This module is the privacy boundary for board pages and keyword alerts. The
+ * collector's files (agenda-scraper/data/vrb/) keep the agenda as the City
+ * typed it, including owner and applicant names. Pages and alert payloads are
+ * built only from what publicHearing() returns, and it is an allowlist: a case
+ * is its address and its variance
  * request, plus the zoning context and the associations the City notified.
  * No person's name, no folio. An indexed web page that pairs a homeowner's
  * name with their address and a map link is a different thing from the same
@@ -106,5 +107,53 @@ export function publicHearing(raw) {
     minutes: raw.documents.filter((d) => d.kind === 'minutes').map(publicDocument),
     cases,
     map: mapAttributes(cases),
+  };
+}
+
+/** Where the hearing pages live; alert links point here. */
+export const MEETINGS_ORIGIN = 'https://meetings.tampamonitor.com';
+
+function longDate(isoDate) {
+  const d = new Date(`${isoDate}T12:00:00`);
+  return isNaN(d.getTime())
+    ? isoDate
+    : d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+}
+
+/** What an alert shows for a case: its address (or that it is withheld) and its request. */
+function caseTitle(c) {
+  const where = c.withheld ? 'Address withheld by the City' : c.address;
+  return `${where} — ${c.requests.join('; ')}`;
+}
+
+/**
+ * One hearing as a meeting in the /api/notify payload, the same shape
+ * scripts/dispatch-notifications.js builds for a council meeting. Built from
+ * publicHearing(), never from the raw file, so a keyword can only ever match
+ * what the hearing page prints: a subscriber cannot set an alert on a
+ * person's name or a folio. The item id is the page's case anchor, so the
+ * email links straight to the case.
+ *
+ * @param {object} raw - one agenda-scraper/data/vrb/vrb_<date>.json
+ * @param {string} [origin] - the meetings site the links point to
+ */
+export function notificationMeeting(raw, origin = MEETINGS_ORIGIN) {
+  const hearing = publicHearing(raw);
+  return {
+    meetingId: `${hearing.board}-${hearing.date}`,
+    meetingType: hearing.board,
+    meetingTitle: `${hearing.boardName} — ${longDate(hearing.date)}`,
+    meetingDate: hearing.date,
+    agendaUrl: `${origin}${hearing.url}`,
+    agendaItems: hearing.cases.map((c) => ({
+      number: String(c.itemNumber),
+      agendaItemId: c.id,
+      fileNumber: c.caseNumber,
+      title: caseTitle(c),
+      // Matched, not shown in the email.
+      background: [c.neighborhood, c.codeSection, c.note].filter(Boolean).join(' · '),
+      staffReport: { currentZoning: c.zoning, neighborhoodAssociations: c.associations },
+      supportingDocuments: [],
+    })),
   };
 }

@@ -13,6 +13,7 @@
  * Usage:
  *   node scripts/preview-dispatch.js --meeting-ids=2815
  *   MEETING_IDS=2815 node scripts/preview-dispatch.js
+ *   node scripts/preview-dispatch.js --meeting-ids=2815 --vrb=2026-12-08
  *
  * Registration mode is read from site/wrangler.toml (the deployed config).
  * Eligibility and matching come from site/lib/keyword-matcher.js — the same
@@ -26,6 +27,7 @@ const { execFileSync } = require('child_process');
 const {
   buildMatchers, matchItem, searchableText, splitMatchKey, itemKey, eligibilityFromRow,
 } = require('../site/lib/keyword-matcher.js');
+const { notificationMeeting } = require('../site/lib/board-hearings.js');
 
 const DB_NAME = 'tampa-meetings-notifications';
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -60,12 +62,15 @@ function main() {
   const meetingIds = (idsArg || process.env.MEETING_IDS || '')
     .split(',').map(s => s.trim()).filter(Boolean);
 
-  if (meetingIds.length === 0) {
-    console.error('Error: specify meeting IDs via --meeting-ids=<id1,id2> or MEETING_IDS.');
+  const vrbArg = (args.find(a => a.startsWith('--vrb=')) || '').slice('--vrb='.length);
+  const vrbDates = (vrbArg || process.env.VRB_DATES || '').split(',').map(d => d.trim()).filter(Boolean);
+
+  if (meetingIds.length === 0 && vrbDates.length === 0) {
+    console.error('Error: specify meeting IDs (--meeting-ids=<id1,id2> or MEETING_IDS) and/or VRB hearing dates (--vrb=<YYYY-MM-DD> or VRB_DATES).');
     process.exit(1);
   }
 
-  // Load the same meeting JSON that dispatch-notifications.js would send.
+  // Load the same meetings dispatch-notifications.js would send.
   const dataDir = path.join(REPO_ROOT, 'agenda-scraper/data');
   const allFiles = fs.readdirSync(dataDir);
   const meetings = meetingIds.map(id => {
@@ -76,6 +81,14 @@ function main() {
     }
     return JSON.parse(fs.readFileSync(path.join(dataDir, match), 'utf8'));
   });
+  for (const date of vrbDates) {
+    const file = path.join(dataDir, 'vrb', `vrb_${date}.json`);
+    if (!fs.existsSync(file)) {
+      console.error(`Error: no VRB hearing file for ${date}: ${file}`);
+      process.exit(1);
+    }
+    meetings.push(notificationMeeting(JSON.parse(fs.readFileSync(file, 'utf8'))));
+  }
 
   console.log('Reading remote D1 (read-only)...\n');
 
@@ -138,7 +151,13 @@ function main() {
         const hits = [...matchItem(item, matchers, text)].map(key => splitMatchKey(key).keyword);
         for (const kw of hits) {
           perKeyword.get(kw)?.push(item.number);
-          const rec = { number: item.number, fileNumber: item.fileNumber, kw };
+          // Keyed by meeting and item id: item numbers repeat across the
+          // meetings in one dispatch (council item 1, CRA item 1, VRB case 1).
+          const rec = {
+            key: `${meeting.meetingId}:${itemKey(item)}`,
+            label: `item ${item.number} [${item.fileNumber}]`,
+            kw,
+          };
           if (sent.has(`${sub.sub_id}:${itemKey(item)}:${kw}`)) dedup.push(rec);
           else fresh.push(rec);
         }
@@ -146,7 +165,7 @@ function main() {
     }
 
     // notify.js only emails a subscriber who has at least one un-sent match.
-    const freshItems = [...new Set(fresh.map(f => f.number))];
+    const freshItems = [...new Set(fresh.map(f => f.key))];
     if (freshItems.length > 0) wouldEmail += 1;
 
     console.log(`=== ${sub.email} ===`);
@@ -156,14 +175,14 @@ function main() {
         : '  no matches — would receive NO email');
     } else {
       console.log(`  WOULD EMAIL — ${freshItems.length} item(s):`);
-      for (const n of freshItems) {
-        const kws = [...new Set(fresh.filter(f => f.number === n).map(f => f.kw))];
-        const fn = fresh.find(f => f.number === n).fileNumber;
-        console.log(`    item ${n} [${fn}] via: ${kws.join(', ')}`);
+      for (const key of freshItems) {
+        const recs = fresh.filter(f => f.key === key);
+        const kws = [...new Set(recs.map(f => f.kw))];
+        console.log(`    ${recs[0].label} via: ${kws.join(', ')}`);
       }
       if (dedup.length) {
-        const dn = [...new Set(dedup.map(d => d.number))];
-        console.log(`  (already sent, suppressed: item ${dn.join(', ')})`);
+        const labels = [...new Map(dedup.map(d => [d.key, d.label])).values()];
+        console.log(`  (already sent, suppressed: ${labels.join(', ')})`);
       }
     }
 
