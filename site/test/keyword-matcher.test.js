@@ -44,6 +44,24 @@ test('searchableText includes documents and staff report fields but not across f
   assert.deepEqual([...m.matchItem(it, matchers)], ['contains:hyde park'], 'multi-word keyword must not span title and document title');
 });
 
+// Shaped like the clerk's request form in summaryText; the contact is invented.
+const FORM = 'City of Tampa\nAgenda Item Request\nDepartment: Neighborhood Enhancement\nCouncil Regular\nSubmittal Date: 11/09/2026\nContactPat Example 555-0100\nSubjectResolution assessing the costs';
+
+test('the submitting department is matched, read from the request form; nothing else on the form is', () => {
+  const lien = item('Resolution assessing the costs of mowing', { summaryText: FORM });
+  assert.equal(m.departmentOf(lien), 'Neighborhood Enhancement');
+  const matchers = m.buildMatchers([kw('neighborhood enhancement'), kw('pat example'), kw('555-0100'), kw('council regular')]);
+  assert.deepEqual([...m.matchItem(lien, matchers)], ['contains:neighborhood enhancement']);
+});
+
+test('departmentOf: the payload field wins; no form or no line is empty', () => {
+  assert.equal(m.departmentOf({ department: ' Parks and Recreation ', summaryText: FORM }), 'Parks and Recreation');
+  assert.equal(m.departmentOf({ department: '', summaryText: FORM }), '', 'an empty payload field means none, not a re-parse');
+  assert.equal(m.departmentOf({ summaryText: 'City of Tampa\nNo such line' }), '');
+  assert.equal(m.departmentOf({ title: 'x' }), '');
+  assert.equal(m.departmentOf({ summaryText: 'Department:\nCouncil Regular' }), '', 'a blank line does not swallow the next one');
+});
+
 test('splitMatchKey splits on the first colon only', () => {
   assert.deepEqual(m.splitMatchKey('contains:re: budget'), { matchType: 'contains', keyword: 're: budget' });
 });

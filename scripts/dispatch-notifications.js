@@ -15,6 +15,28 @@ const path = require('path');
 // ESM; Node >= 22.12 can require() it. A hearing reaches the payload only
 // through this module's allowlist: no owner, applicant or folio.
 const { notificationMeeting } = require('../site/lib/board-hearings.js');
+const { departmentOf } = require('../site/lib/keyword-matcher.js');
+
+/**
+ * A council agenda item as /api/notify receives it. Every field the matcher
+ * reads must be here: preview-dispatch.js matches the raw item, and notify.js
+ * holds the server's count to the preview's.
+ */
+function payloadItem(item) {
+  return {
+    number: item.number,
+    agendaItemId: item.agendaItemId,
+    title: item.title,
+    fileNumber: item.fileNumber,
+    background: item.background || '',
+    department: departmentOf(item),
+    staffReport: item.staffReport || null,
+    supportingDocuments: (item.supportingDocuments || []).map(doc => ({
+      title: doc.title,
+      url: doc.mirroredUrl || doc.url
+    }))
+  };
+}
 
 async function main() {
   const apiUrl = process.env.NOTIFICATIONS_API_URL || 'https://meetings.tampamonitor.com/api/notify';
@@ -110,18 +132,7 @@ async function main() {
       ...(meetingTitle ? { meetingTitle } : {}),
       meetingDate: data.meetingDate,
       agendaUrl: agendaUrl || null,
-      agendaItems: (data.agendaItems || []).map(item => ({
-        number: item.number,
-        agendaItemId: item.agendaItemId,
-        title: item.title,
-        fileNumber: item.fileNumber,
-        background: item.background || '',
-        staffReport: item.staffReport || null,
-        supportingDocuments: (item.supportingDocuments || []).map(doc => ({
-          title: doc.title,
-          url: doc.mirroredUrl || doc.url
-        }))
-      }))
+      agendaItems: (data.agendaItems || []).map(payloadItem)
     });
   }
 
@@ -165,4 +176,8 @@ async function main() {
   }
 }
 
-main();
+module.exports = { payloadItem };
+
+if (require.main === module) {
+  main();
+}
