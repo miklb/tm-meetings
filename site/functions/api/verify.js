@@ -85,7 +85,7 @@ export async function onRequestGet(context) {
 </head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 480px; margin: 60px auto; padding: 0 20px; color: #1f2937;">
   <h1 style="font-size: 20px;">Confirm your keyword alerts</h1>
-  <p>One more click activates Tampa City Council agenda alerts for this email address.</p>
+  <p>One more click activates Tampa City Council and Variance Review Board agenda alerts for this email address.</p>
   <form method="POST" action="/api/verify">
     <input type="hidden" name="token" value="${safeToken}">
     <button type="submit" style="background-color: #1d4ed8; color: white; border: 0; padding: 10px 16px; border-radius: 4px; font-size: 15px; cursor: pointer;">Yes, activate my alerts</button>
