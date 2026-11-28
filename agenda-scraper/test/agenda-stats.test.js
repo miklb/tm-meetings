@@ -23,13 +23,23 @@ test('statedAmounts reads figures and scales', () => {
   assert.deepEqual(statedAmounts('no money here'), []);
 });
 
-test('votes: ceremony, written reports and closed sessions are out; staff reports only if legislative', () => {
+test('votes: ceremony, written reports and closed sessions are out; staff reports only with dollars attached', () => {
   const title = (t, section) => ({ title: t, section });
+  const STAFF = 'STAFF REPORTS AND UNFINISHED BUSINESS - (Items 50 through 53)';
   assert.equal(requiresVote(title('Presentation of Commendation to the Police Officer of the Month.', 'COMMENDATIONS AND\\OR PRESENTATIONS:')), false);
   assert.equal(requiresVote(title('Staff to provide a written report', 'WRITTEN STAFF REPORTS - (TO BE RECEIVED AND FILED)')), false);
   assert.equal(requiresVote(title('Closed session', '11:00 a.m. - CLOSED SESSION MEETING')), false);
-  assert.equal(requiresVote(title('Staff to appear and report on sidewalks', 'STAFF REPORTS AND UNFINISHED BUSINESS - (Items 1 through 2)')), false);
-  assert.equal(requiresVote(title('Resolution approving a contract', 'STAFF REPORTS AND UNFINISHED BUSINESS - (Items 1 through 2)')), true);
+  assert.equal(requiresVote(title('Staff to appear and report on sidewalks', STAFF)), false);
+  // 12/3/26 items 51 and 52: requests for a resolution are reports, not votes
+  assert.equal(requiresVote(title('File No. CM26-27676\nLegal Department to work with Chair Clendenin to return with a proposed resolution regarding City Council Compensation.', STAFF)), false);
+  assert.equal(requiresVote(title('File No. CM26-27684\nMartin Shelby, City Council Attorney, to prepare a resolution for Council’s ratification of the Veterans Committee appointments', STAFF)), false);
+  assert.equal(requiresVote(title('Resolution approving a contract', STAFF)), false);
+  // 6/4/26 item 55: a consent item moved under Staff Reports, dollars in the title
+  assert.equal(requiresVote(title('File No. PS26-24137 (Placed under Staff Reports and Unfinished Business pursuant to a motion made by Council.)\nResolution approving additional expenditures within an existing award between the City of Tampa and Dana Safety Supply, Inc. in the estimated amount of $1,500,000 for a cumulative total of $5,900,000', STAFF)), true);
+  // 2/5/26 item 51: moved from consent with no dollar figure still counts
+  assert.equal(requiresVote(title('File No. DEO25-19569 (Placed under Staff Reports and Unfinished Business pursuant to a motion made by Council.)\nResolution approving the execution by the Mayor and attestation by the City Clerk of a First Amendment to Commercial Lease Agreement between City of Tampa and Hillsborough County', STAFF)), true);
+  // dollars on the sheet only
+  assert.equal(requiresVote(item(54, 'Resolution approving a contract', '01100.215100.531001 $77,456 FY2027 (Expenditure)\n', { section: STAFF })), true);
   assert.equal(requiresVote(title('Special Event Permit: Hot Chocolate Run', 'Neighborhood and Community Affairs Committee')), true);
   assert.equal(requiresVote(title('Review hearing on petition for review', '1:30 P.M. - PUBLIC HEARINGS ON MATTERS FOR REVIEW -')), true);
   // Older scrapes have no sections

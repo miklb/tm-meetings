@@ -36,7 +36,10 @@ test('12/4/25: "58 require a vote ... ranging from a $37,816.08 amendment ... to
 test('2/5/26: "a 62 item agenda; 50 requiring a vote"', () => {
   const s = load(2672, '2026-02-05');
   assert.equal(s.itemCount, 62);
-  assert.equal(s.voteCount, 50);
+  // Published as 50, before the Staff Reports rule (2026-11-28): item 60, "Staff
+  // to come back with a draft ordinance", is a report, not a vote. Item 51, moved
+  // from consent with no dollar figure, still counts.
+  assert.equal(s.voteCount, 49);
 });
 
 test('5/21/26: "funding that range from $5,000 to $30 million"', () => {

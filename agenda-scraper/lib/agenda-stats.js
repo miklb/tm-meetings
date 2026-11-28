@@ -50,6 +50,11 @@ const LEGISLATIVE_RE = /\b(?:resolution|ordinance)\b/i;
 const CEREMONIAL_SECTION_RE = /COMMENDATION|CEREMONIAL|PRESENTATION/i;
 const NO_VOTE_SECTION_RE = /WRITTEN STAFF REPORTS|CLOSED SESSION/i;
 const STAFF_REPORT_SECTION_RE = /STAFF REPORTS/i;
+// A consent item moved to Staff Reports under council rules. The agenda says
+// "(Placed under Staff Reports and Unfinished Business pursuant to a motion made
+// by Council.)"; a memo can ask for it to be "pulled from Consent" (11/6/25
+// item 25) or "removed from the CRA consent agenda" (2/12/26 CRA item 13).
+const MOVED_FROM_CONSENT_RE = /placed under staff reports|pulled from consent|removed from the (?:CRA )?consent agenda/i;
 
 const BUDGET_AMENDMENT_RE = /making certain changes in the budget|transfer, reallocation,? and\/or appropriation/i;
 const ANNUAL_BUDGET_RE = /\badopt\w*\b[^.]*\bbudget\b/i;
@@ -101,21 +106,32 @@ function _titleFigures(title) {
 
 /**
  * Whether an item takes a vote. Commendations, written reports and closed
- * sessions don't. Under Staff Reports only resolutions and ordinances do; the
- * rest are "staff to appear and report". Older scrapes have no section, so the
- * title is all there is to go on.
+ * sessions don't. Under Staff Reports an item does only if it was moved there
+ * from consent: by council motion (MOVED_FROM_CONSENT_RE), or by the Rules of
+ * Procedure, under which "items exceeding three (3) million dollars ... are
+ * required to be placed under Staff Reports rather than the Consent Agenda", so
+ * dollars attached count too. The rest are reports, including "staff to prepare
+ * a resolution" and "return with an ordinance" requests, whatever the title
+ * says (Michael's rule, 2026-11-28).
+ * Older scrapes have no section, so the title is all there is to go on.
  *
  * Checked against 7 agendas where Michael counted by hand: exact on 2, within 3
  * on the other 5. The misses go both ways and the excluded items are listed in
  * the report, so an agenda-specific call is easy to make.
  */
-function requiresVote(item) {
+function requiresVote(item, summary = null) {
   const section = String(item.section || '');
-  const legislative = LEGISLATIVE_RE.test(item.title || '');
-  if (!section) return legislative;
+  if (!section) return LEGISLATIVE_RE.test(item.title || '');
   if (CEREMONIAL_SECTION_RE.test(section) || NO_VOTE_SECTION_RE.test(section)) return false;
-  if (STAFF_REPORT_SECTION_RE.test(section)) return legislative;
+  if (STAFF_REPORT_SECTION_RE.test(section)) {
+    return MOVED_FROM_CONSENT_RE.test(item.title || '') || hasDollars(item, summary || summarizeItem(item));
+  }
   return true;
+}
+
+/** A dollar figure on the sheet or in the title. */
+function hasDollars(item, summary) {
+  return (summary.amount || 0) > 0 || statedAmounts(item.title).length > 0;
 }
 
 // Inter-fund transfers: 591xxx out of the sending fund, 381xxx into the receiving
@@ -321,8 +337,8 @@ function computeAgendaStats(meeting) {
   const summaries = items.map(summarizeItem);
   const linked = _dedupeLinked(summaries, linkedGroups(items));
 
-  const votes = items.filter(requiresVote);
-  const noVote = items.filter((i) => !requiresVote(i));
+  const votes = items.filter((i, n) => requiresVote(i, summaries[n]));
+  const noVote = items.filter((i, n) => !requiresVote(i, summaries[n]));
 
   const review = summaries.filter((s) => s.check === 'review' && s.countedWith === undefined);
   // What could still change the spending total: flagged spending, and a vendor
