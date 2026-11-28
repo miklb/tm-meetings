@@ -12,7 +12,10 @@
  * names the OpenGov manifest resolves), the land-use facts and the document
  * titles. Not dollar amounts or account codes, which would make a house
  * number fire on a budget line, and nothing else from the Summary Sheet
- * header, which carries staff names and phone numbers.
+ * header, which carries staff names and phone numbers. Not the section or
+ * committee heading an item sits under either (decided 2026-11-28): "Parks,
+ * Recreation and Culture Committee" would make every item in it match
+ * "parks".
  *
  * Board hearings come from site/lib/board-hearings.js, the privacy boundary
  * for land use boards.
