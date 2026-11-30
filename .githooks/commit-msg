@@ -1,0 +1,5 @@
+#!/bin/sh
+# Versioned commit-msg hook: the message follows Conventional Commits
+# (.githooks/conventional-commit). Activated by: git config core.hooksPath .githooks
+# Bypass once: git commit --no-verify
+exec "$(dirname "$0")/conventional-commit" "$1"

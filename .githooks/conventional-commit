@@ -1,0 +1,39 @@
+#!/bin/sh
+# Checks that a commit message follows Conventional Commits 1.0.0
+# (https://www.conventionalcommits.org/en/v1.0.0/) with this project's types:
+#   type(scope)!: subject      scope and ! optional; scope lowercase
+#   (blank line, then an optional body and trailers)
+# Called by .githooks/commit-msg with the message file as $1.
+# Git's own merge, revert, fixup!, squash! and amend! subjects pass as they are.
+# The same file sits in each Tampa Monitor repo; keep the copies identical.
+# Bypass once: git commit --no-verify
+
+TYPES='feat|fix|content|data|docs|refactor|perf|test|build|ci|chore|revert|style'
+
+# The message as git keeps it: no comment lines, nothing below the scissors line.
+msg=$(sed -e '/^# ------------------------ >8 ------------------------$/,$d' -e '/^#/d' "$1")
+subject=$(printf '%s\n' "$msg" | awk 'NF { print; exit }')
+
+case "$subject" in
+  'Merge '*|'Revert "'*|'fixup! '*|'squash! '*|'amend! '*) exit 0 ;;
+esac
+
+fail() {
+  {
+    echo "commit-msg: $1"
+    echo "  got:   $subject"
+    echo "  form:  type(scope): subject   e.g. fix(notifications): match the submitting department"
+    echo "  types: $(echo "$TYPES" | tr '|' ' ')"
+    echo "Your text is saved in $2; re-run: git commit --edit --file=$2   (bypass once: git commit --no-verify)"
+  } >&2
+  exit 1
+}
+
+printf '%s\n' "$subject" | grep -Eq "^($TYPES)(\([a-z0-9][a-z0-9,./_-]*\))?!?: [^[:space:]]" ||
+  fail "the subject is not a Conventional Commits subject." "$1"
+
+# The line right after the subject must be blank (or the message ends there).
+printf '%s\n' "$msg" | awk 'NF && !s { s = 1; next } s { exit (NF ? 1 : 0) }' ||
+  fail "leave a blank line between the subject and the body." "$1"
+
+exit 0
