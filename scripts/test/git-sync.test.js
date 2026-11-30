@@ -162,7 +162,7 @@ test('finish_agenda: commits only that date\'s files, with the convention messag
     const r = runSync(work, 'git_sync_finish_agenda 2026-10-01');
     assert.equal(r.status, 0, r.out);
     assert.match(r.out, /Pushed to origin\/main/);
-    assert.equal(git(work, 'log', '-1', '--format=%s'), 'update 10/1/26 agenda');
+    assert.equal(git(work, 'log', '-1', '--format=%s'), 'data(agenda): update 10/1/26 agenda');
     assert.deepEqual(committedFiles(work), [
         'agenda-scraper/agendas/agenda_2026-10-01.md',
         'agenda-scraper/data/changes/meeting_1_2026-10-01.json',
@@ -204,7 +204,7 @@ test('finish: nothing to commit and nothing to push is a clean no-op', () => {
 test('finish: an earlier unpushed commit is pushed even when this run wrote nothing', () => {
     const { work, origin } = makeRepos();
     writeFile(work, 'agenda-scraper/agendas/agenda_2026-09-24.md', '# earlier\n');
-    commitAll(work, 'archive 9/24/26');
+    commitAll(work, 'data(archive): 9/24/26 meeting');
     const r = runSync(work, 'git_sync_finish_agenda 2026-10-01');
     assert.equal(r.status, 0, r.out);
     assert.match(r.out, /Pushed/);
@@ -219,7 +219,7 @@ test('finish: SYNC=false and DRY_RUN=true commit nothing', () => {
     assert.equal(off.status, 0, off.out);
     const dry = runSync(work, 'git_sync_finish_agenda 2026-10-01', { DRY_RUN: 'true' });
     assert.equal(dry.status, 0, dry.out);
-    assert.match(dry.out, /\[dry-run\] would commit "update 10\/1\/26 agenda" \(2 pathspec/);
+    assert.match(dry.out, /\[dry-run\] would commit "data\(agenda\): update 10\/1\/26 agenda" \(2 pathspec/);
     assert.equal(git(work, 'rev-parse', 'HEAD'), before);
     assert.equal(untracked(work).length, 4);
 });
@@ -243,7 +243,7 @@ test('finish: a failed push leaves the commit in place and exits 1', () => {
     const r = runSync(work, 'git_sync_finish_agenda 2026-10-01');
     assert.equal(r.status, 1);
     assert.match(r.out, /push failed/);
-    assert.equal(git(work, 'log', '-1', '--format=%s'), 'update 10/1/26 agenda');
+    assert.equal(git(work, 'log', '-1', '--format=%s'), 'data(agenda): update 10/1/26 agenda');
 });
 
 test('finish_archive: agenda files, both transcripts and only the named pkeys\' mappings', () => {
@@ -260,7 +260,7 @@ test('finish_archive: agenda files, both transcripts and only the named pkeys\' 
     writeFile(work, 'transcript-cleaner/processor/data/video_mapping_9999.json', '{"seed":false}\n');
     const r = runSync(work, `git_sync_finish_archive ${date} 2706 2707`);
     assert.equal(r.status, 0, r.out);
-    assert.equal(git(work, 'log', '-1', '--format=%s'), 'archive 9/24/26');
+    assert.equal(git(work, 'log', '-1', '--format=%s'), 'data(archive): 9/24/26 meeting');
     assert.deepEqual(committedFiles(work), [
         `agenda-scraper/agendas/agenda_${date}.md`,
         `transcript-cleaner/processor/data/processed/processed_transcript_2706_${date}.json`,

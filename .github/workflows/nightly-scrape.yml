@@ -85,7 +85,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git commit -m "📋 Agenda data update $(date +%Y-%m-%d)"
+          git commit -m "data(agenda): nightly scrape $(date +%Y-%m-%d)"
           # A push from Michael's machine during the run used to reject ours
           # outright; rebase the data commit onto whatever landed meanwhile.
           git pull --rebase origin "$GITHUB_REF_NAME"

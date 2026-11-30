@@ -31,7 +31,7 @@
 #   # Dry run — show what would be done without executing
 #   npm run archive -- 2025-11-13 --dry-run
 #
-#   # Skip the git sync (fast-forward from origin first; commit "archive M/D/YY"
+#   # Skip the git sync (fast-forward from origin first; commit "data(archive): M/D/YY meeting"
 #   # + push at the end — see pipeline/git-sync.sh)
 #   npm run archive -- 2025-11-13 --no-sync
 #

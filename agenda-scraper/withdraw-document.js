@@ -177,8 +177,8 @@ async function main() {
 Next, from the repo root:
   (cd agenda-scraper && node json-to-markdown.js --date ${date} --force)   # tm-static post now links the City's copy
   npm run build-db && npm run build-site && npm run deploy          # meetings site
-  git add agenda-scraper/data && git commit -m "withdraw ${path.basename(key)} (${options.reason})" && git push
-  cd ~/tampa-monitor/tm-static && git add src/posts && git commit -m "agenda ${date}: withdrawn document" && git push
+  git add agenda-scraper/data && git commit -m "data(agenda): withdraw ${path.basename(key)} (${options.reason})" && git push
+  cd ~/tampa-monitor/tm-static && git add src/posts && git commit -m "content(agenda): ${date} withdrawn document" && git push
 
 The City's copy stays at the OnBase URL above; that is what to send the requester.
 `);

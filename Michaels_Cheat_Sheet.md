@@ -21,7 +21,7 @@ npm run agenda -- YYYY-MM-DD --no-sync        # no git fast-forward first / comm
 
 Always re-scrapes (no `--force` needed since 2026-08-20): date runs only touch meetings on that date — other meetings' JSONs and their `mirroredUrl` stamps are left alone — and the mirror step re-stamps right after.
 
-No `git pull` first: the run fast-forwards from origin itself and refuses to start if local and origin have diverged (then `git pull` to merge — never rebase — and re-run). When it finishes it commits what it wrote as `update M/D/YY agenda` and pushes, so the nightly scrape never lands on top of an unpushed local run (that was the 9/29/26 conflict). It will not commit over a dirty index. Details: `pipeline/git-sync.sh`.
+No `git pull` first: the run fast-forwards from origin itself and refuses to start if local and origin have diverged (then `git pull` to merge — never rebase — and re-run). When it finishes it commits what it wrote as `data(agenda): update M/D/YY agenda` and pushes, so the nightly scrape never lands on top of an unpushed local run (that was the 9/29/26 conflict). It will not commit over a dirty index. Details: `pipeline/git-sync.sh`.
 
 Output: mirrored PDFs on R2, `agenda-scraper/agendas/agenda_YYYY-MM-DD.md` (record copy), and the tm-static post written/updated in `~/tampa-monitor/tm-static/src/posts/<year>/` — commit + push tm-static to publish.
 
@@ -48,7 +48,7 @@ npm run archive -- YYYY-MM-DD --dry-run             # show what would run
 npm run archive -- YYYY-MM-DD --no-sync             # no git fast-forward first / commit + push after
 ```
 
-Same git sync as the agenda run: fast-forwards first, then commits the transcripts, video mappings and Step 0 agenda files as `archive M/D/YY` and pushes. A failed run leaves its output uncommitted.
+Same git sync as the agenda run: fast-forwards first, then commits the transcripts, video mappings and Step 0 agenda files as `data(archive): M/D/YY meeting` and pushes. A failed run leaves its output uncommitted.
 
 **"No meetings found" for a date the meeting definitely happened:** the City
 filed the transcript under the wrong date (9/17/26 was listed as 9/16). Find
@@ -92,7 +92,7 @@ do from the runner: mirror the PDF to R2 and publish the hearing page.
 git pull                                                      # the VRB collector has no git-sync; pull the nightly commit by hand
 jq '{cases: (.cases|length), located: ([.cases[]|select(.geo!=null)]|length), warnings, geoWarnings}' agenda-scraper/data/vrb/vrb_YYYY-MM-DD.json
 cd agenda-scraper && node vrb-scraper.js --mirror && cd ..    # copies the new PDF to R2 and stamps mirroredUrl; idempotent
-git add agenda-scraper/data/vrb && git commit -m "mirror VRB M/D/YY agenda" && git push
+git add agenda-scraper/data/vrb && git commit -m "data(vrb): mirror M/D/YY agenda" && git push
 npm run build-db && npm run build-site && npm run deploy      # publishes /boards/vrb/YYYY-MM-DD/
 curl -s https://meetings.tampamonitor.com/notifications/ | grep -c data-sitekey   # expect 2
 ```
@@ -125,7 +125,7 @@ node withdraw-document.js "<the docs.meetings.tampamonitor.com URL>" --reason pr
 node json-to-markdown.js --date YYYY-MM-DD --force   # tm-static post now links the City's copy (--force: past meetings' posts are otherwise left alone)
 cd ..
 npm run build-db && npm run build-site && npm run deploy
-git add agenda-scraper/data && git commit -m "withdraw <file> (privacy-request)" && git push
+git add agenda-scraper/data && git commit -m "data(agenda): withdraw <file> (privacy-request)" && git push
 # then commit + push tm-static (src/posts/<year>/...) to publish the post
 ```
 

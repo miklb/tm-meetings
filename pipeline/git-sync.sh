@@ -11,9 +11,9 @@
 # Source this file (bash 3.2 is enough), then:
 #   git_sync_start                       fetch; fast-forward if behind; refuse
 #                                        to run if local and origin diverged
-#   git_sync_finish_agenda <date>        commit "update M/D/YY agenda", push
+#   git_sync_finish_agenda <date>        commit "data(agenda): update M/D/YY agenda", push
 #   git_sync_finish_archive <date> <pkey>...
-#                                        commit "archive M/D/YY", push
+#                                        commit "data(archive): M/D/YY meeting", push
 #   git_sync_finish <message> <pathspec>...   the general form
 #
 # Honours: SYNC=false   (from --no-sync)  both calls are no-ops
@@ -126,7 +126,7 @@ git_sync_finish() {
 # data/changes/ and data/locations/ (a git pathspec '*' crosses '/').
 git_sync_finish_agenda() {
     local date="$1"
-    git_sync_finish "update $(short_date "$date") agenda" \
+    git_sync_finish "data(agenda): update $(short_date "$date") agenda" \
         "agenda-scraper/data/*${date}*" \
         "agenda-scraper/agendas/agenda_${date}.md"
 }
@@ -144,5 +144,5 @@ git_sync_finish_archive() {
     for pkey in "$@"; do
         specs[n]="transcript-cleaner/processor/data/video_mapping_${pkey}.json"; n=$((n + 1))
     done
-    git_sync_finish "archive $(short_date "$date")" "${specs[@]}"
+    git_sync_finish "data(archive): $(short_date "$date") meeting" "${specs[@]}"
 }
