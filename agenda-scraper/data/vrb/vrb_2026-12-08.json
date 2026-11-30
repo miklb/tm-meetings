@@ -12,17 +12,25 @@
       "nodeId": 198161,
       "title": "VRB Agenda - December 2026",
       "documentUrl": "https://www.tampa.gov/document/vrb-agenda-december-2026-198161",
-      "postedDate": "2026-11-19",
-      "updatedTime": "2026-11-19T13:27:05-05:00",
-      "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/december-8-2026-agenda_ada.pdf",
-      "pdfSha256": "2d49d27b9d254a981e5201e57835a5bf59027a845ede6c75b6292df5c8c0595c",
-      "pdfBytes": 211553,
+      "postedDate": "2026-11-30",
+      "updatedTime": "2026-11-30T13:13:17-05:00",
+      "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/december-8-2026-agenda.pdf",
+      "pdfSha256": "51a5bfe95883cc33dad1dfe1079b69a7292587dcb59068a9e8dcee4baa44ef6e",
+      "pdfBytes": 206630,
       "pages": 6,
       "textFile": "text/vrb-agenda-december-2026-198161.txt",
       "firstSeen": "2026-11-19",
-      "mirroredUrl": "https://docs.meetings.tampamonitor.com/boards/vrb/2026-12-08/2d49d27b-december-8-2026-agenda_ada.pdf",
+      "mirroredUrl": null,
       "warnings": [],
-      "previousVersions": []
+      "previousVersions": [
+        {
+          "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/december-8-2026-agenda_ada.pdf",
+          "pdfSha256": "2d49d27b9d254a981e5201e57835a5bf59027a845ede6c75b6292df5c8c0595c",
+          "updatedTime": "2026-11-19T13:27:05-05:00",
+          "mirroredUrl": "https://docs.meetings.tampamonitor.com/boards/vrb/2026-12-08/2d49d27b-december-8-2026-agenda_ada.pdf",
+          "replacedOn": "2026-11-30"
+        }
+      ]
     }
   ],
   "cases": [
@@ -60,7 +68,7 @@
       "caseNumber": "VRB-26-109",
       "note": null,
       "section": null,
-      "ownerApplicant": "Juan Pimentel/ Ricky Peterika",
+      "ownerApplicant": "Hillsborough County ROW/ Ricky Peterika",
       "location": "2307 West Barclay Road",
       "folio": "97236.0000",
       "zoning": "Residential Single-Family (RS-50)",
@@ -68,7 +76,7 @@
       "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review.",
       "neighborhoodAssociationsRaw": "N/A",
       "locationWithheld": false,
-      "owner": "Juan Pimentel",
+      "owner": "Hillsborough County ROW",
       "applicant": "Ricky Peterika",
       "neighborhoodAssociations": [
         "N/A"
@@ -213,7 +221,7 @@
       "ownerApplicant": "Nhan Bui/ Luisa Alonso",
       "location": "3812 Lakeshore Drive",
       "folio": "148812.0000",
-      "zoning": "Residential Single-family (RS-60)",
+      "zoning": "Residential Single-Family (RS-60)",
       "request": "Reduce front setback from 25 feet to 18’.4”, East side setback from 7 feet to 5’.6” and west side from 7 feet to 0.6”.",
       "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
       "neighborhoodAssociationsRaw": "Temple Crest Civic Association, Inc.",
@@ -241,7 +249,7 @@
       "ownerApplicant": "Candido Lira Melo/ Christopher J. Lozano",
       "location": "8506 North 9th Street",
       "folio": "146251.0000",
-      "zoning": "Residential Single-Family (RM-24)",
+      "zoning": "Residential Multi-Family (RM-24)",
       "request": "Reduce front yard setback from 25 feet to 11 feet.",
       "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
       "neighborhoodAssociationsRaw": "Sulphur Springs Action League, Inc. Hyde Park Spanishtown Creek Civic Association",
@@ -272,7 +280,7 @@
       "folio": "32901.0906",
       "zoning": "PD-A",
       "request": "Allow a wall sign on three separate elevations not facing a public street.",
-      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "codeSection": "Sec. 27-289.3 Allowable Signs (b)(6) Building Signs",
       "neighborhoodAssociationsRaw": "N/A",
       "locationWithheld": false,
       "owner": "WMG Acquisitions LLC",
