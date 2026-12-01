@@ -2,5 +2,63 @@
   "meetingId": "2973",
   "meetingDate": "2026-12-03",
   "firstSeenAt": "2026-11-25T23:01:23.995Z",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-01",
+      "scrapedAt": "2026-12-01T23:01:16.271Z",
+      "agendaTypePromoted": {
+        "from": "DRAFT",
+        "to": "FINAL"
+      },
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 1,
+          "itemFileNumber": "TA/CPA26-06",
+          "filename": "ORDINANCE - TACPA 26-06.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "AB2-26-27",
+          "filename": "ORDINANCE - REPEALING - AB2 26-27.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "AB2-26-27",
+          "filename": "BUSINESS IMPACT ESTIMATE - AB2-26-27.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "REZ-26-30",
+          "filename": "FINAL ORDINANCE - REZ 26-30.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "REZ-26-30",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-30.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "REZ-26-79",
+          "filename": "FINAL ORDINANCE - REZ 26-79.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "REZ-26-79",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-79.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "REZ-26-109",
+          "filename": "FINAL ORDINANCE - REZ 26-109.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "REZ-26-109",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-109.PDF"
+        }
+      ]
+    }
+  ]
 }

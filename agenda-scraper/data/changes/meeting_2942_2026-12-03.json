@@ -4,6 +4,16 @@
   "firstSeenAt": "2026-11-25T23:02:42.629Z",
   "entries": [
     {
+      "date": "2026-12-01",
+      "scrapedAt": "2026-12-01T23:02:39.616Z",
+      "agendaTypePromoted": {
+        "from": "DRAFT",
+        "to": "FINAL"
+      },
+      "itemsAdded": [],
+      "itemsRemoved": []
+    },
+    {
       "date": "2026-11-30",
       "scrapedAt": "2026-11-30T23:02:48.538Z",
       "itemsAdded": [],
