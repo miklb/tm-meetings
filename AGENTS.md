@@ -10,7 +10,7 @@ Tampa City Council archive: agenda scraper, document mirror, transcripts, video 
 2. Two venvs, never mixed: `source pipeline/activate.sh` for pipeline, transcript and video work; `source .venv/bin/activate` then `python3 -m opengov.<module>` for OpenGov.
 3. No inline runtime code; write a script file. A one-liner grep, jq or awk is fine.
 4. Never `youtube-transcript-api` (IP bans). Offsets come from Whisper (`transcript-cleaner/processor/scripts/build/match_whisper_to_transcript.py`); a change there is replayed and verified against audio with `scripts/verify-offset.py` before it stays.
-5. Plans and scratch docs go in gitignored `docs/plans/`. Minutes-parsing files stay uncommitted (gitignored and in `.git/info/exclude`); never `git add` them.
+5. Plans and scratch docs go in gitignored `docs/plans/`.
 6. WCAG 2.2 AA for `site/`: semantic HTML, keyboard, works without JS. Board pages and alerts show address and request, never owner, applicant or folio.
 7. Pipeline and data fixes get fixture tests (`npm test`, `scripts/test/`), not hard-coded override lists.
 8. Deploy from the repo root in one line: `npm run build-db && npm run build-site && npm run deploy`. Never `cd site` to deploy.
