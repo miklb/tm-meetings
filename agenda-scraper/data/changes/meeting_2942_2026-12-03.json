@@ -2,5 +2,54 @@
   "meetingId": "2942",
   "meetingDate": "2026-12-03",
   "firstSeenAt": "2026-11-25T23:02:42.629Z",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-11-30",
+      "scrapedAt": "2026-11-30T23:02:48.538Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 27,
+          "itemFileNumber": "DEO26-28697",
+          "filename": "MEMO.FEELEY - 120326 REGULAR COUNCIL SESSION - DEO26-28697.PDF"
+        },
+        {
+          "itemNumber": 47,
+          "itemFileNumber": "VRB-26-93-C",
+          "filename": "VRB-26-93-C AFFIDAVIT OF COMPLIANCE.PDF"
+        },
+        {
+          "itemNumber": 47,
+          "itemFileNumber": "VRB-26-93-C",
+          "filename": "VRB-26-93 PACKET.PDF"
+        },
+        {
+          "itemNumber": 47,
+          "itemFileNumber": "VRB-26-93-C",
+          "filename": "VRB-26-93 STAFF REPORT.PDF"
+        },
+        {
+          "itemNumber": 47,
+          "itemFileNumber": "VRB-26-93-C",
+          "filename": "VRB-26-93.PPTX"
+        },
+        {
+          "itemNumber": 48,
+          "itemFileNumber": "SU1-26-69-C",
+          "filename": "SU1-26-69-C AFFIDAVIT OF COMPLIANCE.PDF"
+        },
+        {
+          "itemNumber": 48,
+          "itemFileNumber": "SU1-26-69-C",
+          "filename": "SU1-26-69 (1).DOCX"
+        },
+        {
+          "itemNumber": 53,
+          "itemFileNumber": "CM26-20484",
+          "filename": "MEMO.WYNN - 120326 REGULAR COUNCIL SESSION - FILE NO. CM26-20484.PDF"
+        }
+      ]
+    }
+  ]
 }
