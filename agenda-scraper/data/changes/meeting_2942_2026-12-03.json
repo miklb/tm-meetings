@@ -4,6 +4,24 @@
   "firstSeenAt": "2026-11-25T23:02:42.629Z",
   "entries": [
     {
+      "date": "2026-12-02",
+      "scrapedAt": "2026-12-02T23:02:54.470Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 34,
+          "itemFileNumber": "DA26-28882",
+          "filename": "MEMO - SUBSTITUTE RESOLUTION SETTING PUBLIC HEARING 3RD AMENDMENT TO USF DA - DECEMBER 3, 2026  - ITEM NO. 34 (FILE NO. DA26-28882).PDF"
+        },
+        {
+          "itemNumber": 35,
+          "itemFileNumber": "VAC-26-17",
+          "filename": "MEMO RE  SUBSTITUTION OF ORDINANCE  VAC 26-17 - DECEMBER 3 2026 REGULAR COUNCIL SESSION.PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "scrapedAt": "2026-12-01T23:02:39.616Z",
       "agendaTypePromoted": {

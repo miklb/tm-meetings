@@ -1,0 +1,47 @@
+{
+  "meetingId": "3013",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "December 3, 2026",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=3013&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 34,
+      "agendaItemId": "28882",
+      "title": "File No. DA26-28882\nMemorandum from Rebecca Johns, Senior Assistant City Attorney, transmitting a substitute resolution for said agenda item. (To be R/F)(Title of said substitute ordinance listed below)\n \nResolution setting public hearings on December 17, 2026 at 10:30 a.m., or soon thereafter, and January 7, 2027 at 10:30 a.m., or soon thereafter, in City Council Chambers, 315 E. Kennedy Blvd., 3rd Floor, Tampa, FL 33602, relating to the third amendment to the Campus Development Agreement between the University of South Florida Board of Trustees and the City of Tampa, relating to the campus of the University of South Florida, Tampa, Florida, bounded approximately by Fowler Avenue to the South, Fletcher Avenue to the North, 30th Street to the West, and 50th Street to the East, including lands located Easterly of 46th Street and North of Fletcher Avenue, including the USF golf course site; providing for two notices of intent to consider said agreement; providing for an effective date.",
+      "rawTitle": "File No. DA26-28882\nMemorandum from Rebecca Johns, Senior Assistant City Attorney, transmitting a substitute resolution for said agenda item. (To be R/F)(Title of said substitute ordinance listed below)\n \nResolution setting public hearings on December 17, 2026 at 10:30 a.m., or soon thereafter, and January 7, 2027 at 10:30 a.m., or soon thereafter, in City Council Chambers, 315 E. Kennedy Blvd., 3rd Floor, Tampa, FL 33602, relating to the third amendment to the Campus Development Agreement between the University of South Florida Board of Trustees and the City of Tampa, relating to the campus of the University of South Florida, Tampa, Florida, bounded approximately by Fowler Avenue to the South, Fletcher Avenue to the North, 30th Street to the West, and 50th Street to the East, including lands located Easterly of 46th Street and North of Fletcher Avenue, including the USF golf course site; providing for two notices of intent to consider said agreement; providing for an effective date.",
+      "fileNumber": "DA26-28882",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 35,
+      "agendaItemId": "29064",
+      "title": "File No. VAC-26-17\nMemorandum from Ron Wigginton, Assistant City Attorney, transmitting a substitute ordinance for said agenda item. (To be R/F)(Title of said substitute ordinance listed below)\n \n(Substitute ordinance being presented for second reading and adoption) - An ordinance of the City of Tampa, Florida, vacating, closing, discontinuing and abandoning that alleyway described in Section 2 hereof which is located North of Bayshore Boulevard, South of Maryland Avenue, East of Palm Avenue, and West of Carolina Avenue, as dedicated by the Plats of Revised Map of Boulvard Park and a resubdivision of Block 24 of Holden's Subdivision, both in Tampa, Hillsborough County, Florida, subject to certain covenants, conditions and restrictions as more particularly set forth herein; providing for enforcement and penalties for violations; providing for definitions, interpretations and repealing conflicts; providing for severability; providing an effective date.",
+      "rawTitle": "File No. VAC-26-17\nMemorandum from Ron Wigginton, Assistant City Attorney, transmitting a substitute ordinance for said agenda item. (To be R/F)(Title of said substitute ordinance listed below)\n \n(Substitute ordinance being presented for second reading and adoption) - An ordinance of the City of Tampa, Florida, vacating, closing, discontinuing and abandoning that alleyway described in Section 2 hereof which is located North of Bayshore Boulevard, South of Maryland Avenue, East of Palm Avenue, and West of Carolina Avenue, as dedicated by the Plats of Revised Map of Boulvard Park and a resubdivision of Block 24 of Holden's Subdivision, both in Tampa, Hillsborough County, Florida, subject to certain covenants, conditions and restrictions as more particularly set forth herein; providing for enforcement and penalties for violations; providing for definitions, interpretations and repealing conflicts; providing for severability; providing an effective date.",
+      "fileNumber": "VAC-26-17",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2026-12-03"
+}
