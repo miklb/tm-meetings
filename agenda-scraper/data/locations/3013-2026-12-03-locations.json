@@ -1,0 +1,15 @@
+{
+  "meetingId": "3013",
+  "date": "2026-12-03",
+  "records": {
+    "VAC-26-0000017": {
+      "lat": 27.923956,
+      "lng": -82.487117,
+      "address": "2512 W Palm Dr",
+      "neighborhood": "Bayshore Gardens",
+      "councilDistrict": "4",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01V3C&agencyCode=TAMPA",
+      "locatedOn": "2026-12-03"
+    }
+  }
+}
