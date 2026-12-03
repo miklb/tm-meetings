@@ -4,6 +4,19 @@
   "firstSeenAt": "2026-11-25T23:01:23.995Z",
   "entries": [
     {
+      "date": "2026-12-03",
+      "scrapedAt": "2026-12-03T23:01:44.311Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "REZ-26-109",
+          "filename": "1-WRITTEN COMMENT - REZ-26-109.PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "scrapedAt": "2026-12-01T23:01:16.271Z",
       "agendaTypePromoted": {

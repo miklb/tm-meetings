@@ -23,6 +23,24 @@
       "mirroredUrl": "https://docs.meetings.tampamonitor.com/boards/vrb/2026-09-15/167c3704-vrb-agenda-sept-2026-revised-tables.pdf",
       "previousVersions": [],
       "warnings": []
+    },
+    {
+      "kind": "minutes",
+      "slug": "vrb-minutes-september-15-2026-198896",
+      "nodeId": 198896,
+      "title": "VRB Minutes - September 15, 2026",
+      "documentUrl": "https://www.tampa.gov/document/vrb-minutes-september-15-2026-198896",
+      "postedDate": "2026-12-03",
+      "updatedTime": "2026-12-03T07:24:24-05:00",
+      "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/september-15-2026-vrb-minutes.pdf",
+      "pdfSha256": "5a64c2d6d498da782fd0596bf22a09ba04ecd7e2957d95b64dbb93309686d96a",
+      "pdfBytes": 230232,
+      "pages": 10,
+      "textFile": "text/vrb-minutes-september-15-2026-198896.txt",
+      "firstSeen": "2026-12-03",
+      "mirroredUrl": null,
+      "warnings": [],
+      "previousVersions": []
     }
   ],
   "cases": [
