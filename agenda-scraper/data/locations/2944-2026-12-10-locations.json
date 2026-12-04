@@ -1,0 +1,87 @@
+{
+  "meetingId": "2944",
+  "date": "2026-12-10",
+  "records": {
+    "REZ-25-0000119": {
+      "lat": 27.971896,
+      "lng": -82.450862,
+      "address": "915 E 23rd Ave",
+      "neighborhood": "VM Ybor",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02ASI&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000031": {
+      "lat": 27.944796,
+      "lng": -82.480988,
+      "address": "2101 W Kennedy Blvd",
+      "neighborhood": "North Hyde Park",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02YNI&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000068": {
+      "lat": 27.980058,
+      "lng": -82.46121,
+      "address": "107 W Virginia Ave",
+      "neighborhood": "Tampa Heights",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00LPF&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000084": {
+      "lat": 27.947801,
+      "lng": -82.484999,
+      "address": "405 N Armenia Ave",
+      "neighborhood": "North Hyde Park",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00S48&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000101": {
+      "lat": 27.96695,
+      "lng": -82.447107,
+      "address": "2706 N 12th St",
+      "neighborhood": "VM Ybor",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01V3F&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000105": {
+      "lat": 28.168422,
+      "lng": -82.353841,
+      "address": "20610 Bruce B Downs Blvd",
+      "neighborhood": null,
+      "councilDistrict": null,
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XQ8&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000110": {
+      "lat": 27.958545,
+      "lng": -82.460989,
+      "address": "1710 N Tampa St",
+      "neighborhood": "Tampa Heights",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01YWQ&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000121": {
+      "lat": 27.94863,
+      "lng": -82.520336,
+      "address": "4509 W Gray St",
+      "neighborhood": "Westshore Palms",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02F9I&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    },
+    "REZ-26-0000122": {
+      "lat": 27.979738,
+      "lng": -82.467765,
+      "address": "702 W Virginia Ave",
+      "neighborhood": "Riverside Heights",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02FF8&agencyCode=TAMPA",
+      "locatedOn": "2026-12-04"
+    }
+  }
+}
