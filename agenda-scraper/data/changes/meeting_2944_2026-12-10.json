@@ -2,5 +2,19 @@
   "meetingId": "2944",
   "meetingDate": "2026-12-10",
   "firstSeenAt": "2026-12-04T23:01:39.796Z",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "scrapedAt": "2026-12-07T23:01:25.397Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 8,
+          "itemFileNumber": "REZ-26-110",
+          "filename": "RESOLUTION WITH UNSIGNED BPA.PDF.PDF"
+        }
+      ]
+    }
+  ]
 }

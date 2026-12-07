@@ -2,5 +2,19 @@
   "meetingId": "2943",
   "meetingDate": "2026-12-10",
   "firstSeenAt": "2026-12-04T23:01:51.451Z",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "scrapedAt": "2026-12-07T23:01:35.600Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 13,
+          "itemFileNumber": "CRA26-29194",
+          "filename": "TCRA - STANDARDS-PERFORMANCE-REPORT-2026V2 UPDATED"
+        }
+      ]
+    }
+  ]
 }
