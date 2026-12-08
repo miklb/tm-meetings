@@ -13,8 +13,8 @@
  *   $TM_STATIC_POSTS_DIR/<pubdate>-<slug>.md     — when the env var or --dest
  *                                                  is set; re-runs overwrite
  *                                                  the existing post for the
- *                                                  same slug and keep its
- *                                                  original filename + date.
+ *                                                  same meeting date and keep
+ *                                                  its filename, slug + date.
  *
  * Usage:
  *   node json-to-markdown.js --date 2026-07-23
@@ -970,14 +970,28 @@ function generateMarkdownPost(meetings, options = {}) {
 
 /**
  * Write the post. Always writes the pipeline record copy; when destDir is
- * set, writes/updates the tm-static post — an existing post with the same
- * slug keeps its filename and original front-matter date.
+ * set, writes/updates the tm-static post — the existing post for the meeting
+ * date keeps its filename, slug and original front-matter date.
  */
 function writePost(post, destDir, { force = false, today = isoLocal().slice(0, 10), recordDir = RECORD_DIR } = {}) {
     const dateIso = isoLocal();
-    let frontMatter = buildFrontMatter({ ...post, dateIso });
-
     const recordPath = path.join(recordDir, `agenda_${post.meetingDate}.md`);
+
+    // The record keeps the slug it was first written with. The clerk can
+    // rename a meeting after the agenda is posted (12/3/26: "City Council
+    // Evening, December 3, 2026" became "City Council Evening" four days
+    // after the meeting), which changes the computed slug but not the
+    // published URL. notify.js links alerts to the record's permalink, and the
+    // nightly CI run has no tm-static checkout to find the post in.
+    const recordedSlug = fs.existsSync(recordPath)
+        ? frontMatterValue(fs.readFileSync(recordPath, 'utf8'), 'slug')
+        : null;
+    if (recordedSlug && recordedSlug !== post.slug) {
+        console.log(`   Keeping recorded slug "${recordedSlug}" (computed: "${post.slug}")`);
+        post = { ...post, slug: recordedSlug, computedSlug: post.slug };
+    }
+
+    let frontMatter = buildFrontMatter({ ...post, dateIso });
     fs.writeFileSync(recordPath, `${frontMatter}\n\n${post.body}\n`);
     console.log(`📝 Markdown record: ${recordPath}`);
 
@@ -1008,7 +1022,8 @@ function writePost(post, destDir, { force = false, today = isoLocal().slice(0, 1
     if (destPath) {
         // Keep the original publish date and slug/permalink on re-runs — the
         // URL may already be live (and may have been set with --slug). Delete
-        // the file first if you really want a fresh slug.
+        // the file and its agendas/ record first if you really want a fresh
+        // slug.
         const prev = fs.readFileSync(destPath, 'utf8');
         const prevDate = prev.match(/^date:\s*(.+)$/m);
         const prevSlug = prev.match(/^slug:\s*"?([^"\n]+)"?\s*$/m);
@@ -1032,14 +1047,34 @@ function postIsFrozen(meetingDate, today) {
     return Boolean(meetingDate) && meetingDate < today;
 }
 
-/** Path of the tm-static post this meeting already has (slug-matched), or null. */
+/**
+ * Path of the tm-static post this meeting already has, or null: matched by
+ * slug first, then by the agenda post carrying the same meetingDate, so a
+ * renamed meeting finds its published post instead of getting a second one.
+ */
 function findExistingPost(destDir, post) {
     const yearDir = path.join(destDir, post.meetingDate.slice(0, 4));
     if (!fs.existsSync(yearDir)) return null;
-    const slugs = [post.slug, post.legacySlug].filter(Boolean);
-    const existing = fs.readdirSync(yearDir).find(f =>
+    const files = fs.readdirSync(yearDir).filter(f => f.endsWith('.md'));
+    const slugs = [post.slug, post.computedSlug, post.legacySlug].filter(Boolean);
+    const bySlug = files.find(f =>
         f === `${post.fileStem}.md` || slugs.some(s => f === `${s}.md` || f.endsWith(`-${s}.md`)));
-    return existing ? path.join(yearDir, existing) : null;
+    if (bySlug) return path.join(yearDir, bySlug);
+    // Previews carry meetingDate too; only an agendas permalink counts.
+    const byDate = files.find(f => {
+        const src = fs.readFileSync(path.join(yearDir, f), 'utf8');
+        return frontMatterValue(src, 'meetingDate') === post.meetingDate &&
+            (frontMatterValue(src, 'permalink') || '').startsWith('/tampa-city-council/agendas/');
+    });
+    return byDate ? path.join(yearDir, byDate) : null;
+}
+
+/** One scalar value from a markdown file's front matter (`key: "value"`), or null. */
+function frontMatterValue(src, key) {
+    const block = src.match(/^---\n([\s\S]*?)\n---/);
+    if (!block) return null;
+    const m = block[1].match(new RegExp(`^${key}:\\s*"?([^"\\n]*?)"?\\s*$`, 'm'));
+    return m ? m[1].trim() || null : null;
 }
 
 /** `featuredItems: ["80", "evening:1"]` from an existing post's front matter. */
