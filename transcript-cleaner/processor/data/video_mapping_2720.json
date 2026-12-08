@@ -1,0 +1,166 @@
+{
+  "meeting_id": 2720,
+  "meeting_date": "2026-12-03",
+  "meeting_type": "City Council",
+  "videos": [
+    {
+      "video_id": "ToqvR52RiyI",
+      "title": "Tampa City Council - 12/03/26",
+      "part": 1,
+      "session": null,
+      "published_at": "2026-12-04T05:13:40Z",
+      "duration": "PT2H28M11S",
+      "chapters": [
+        {
+          "title": "Start",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: E2026-15 - Police Officer of the Month",
+          "timestamp": "00:23:06",
+          "seconds": 1386
+        },
+        {
+          "title": "Item 2: E2026-15 - Firefighter of the Quarter",
+          "timestamp": "00:26:58",
+          "seconds": 1618
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:46:20",
+          "seconds": 2780
+        },
+        {
+          "title": "Item 3: BA26-28699 - Missy Pitcher Reappointment",
+          "timestamp": "00:56:14",
+          "seconds": 3374
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "00:56:31",
+          "seconds": 3391
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:59:45",
+          "seconds": 3585
+        },
+        {
+          "title": "Item 35: VAC-26-17 - Bayshore Blvd / Maryland Ave / Palm Ave / Carolina Ave",
+          "timestamp": "01:20:23",
+          "seconds": 4823
+        },
+        {
+          "title": "Item 36: VAC-26-11 - Banyan Ave",
+          "timestamp": "01:24:18",
+          "seconds": 5058
+        },
+        {
+          "title": "Item 37: ANX26-27315 - 1860 E Fowler Ave",
+          "timestamp": "02:05:44",
+          "seconds": 7544
+        },
+        {
+          "title": "Item 38: ANX26-27317 - 11516 N Armenia Ave",
+          "timestamp": "02:07:35",
+          "seconds": 7655
+        },
+        {
+          "title": "Item 39: REZ-26-83 - 2423 E Ida St",
+          "timestamp": "02:09:15",
+          "seconds": 7755
+        },
+        {
+          "title": "Item 40: REZ-26-89 - 6307 N Nebraska Ave",
+          "timestamp": "02:12:30",
+          "seconds": 7950
+        },
+        {
+          "title": "Item 41: REZ-26-93 - 3108 W Empedrado St",
+          "timestamp": "02:14:45",
+          "seconds": 8085
+        },
+        {
+          "title": "Item 42: REZ-26-94 - 2916 W Angeles St",
+          "timestamp": "02:16:45",
+          "seconds": 8205
+        },
+        {
+          "title": "Item 43: REZ-26-95 - 3610 Temple St",
+          "timestamp": "02:18:15",
+          "seconds": 8295
+        },
+        {
+          "title": "Item 44: REZ-26-76 - 109 and 109\u00bd W Amelia Ave",
+          "timestamp": "02:19:30",
+          "seconds": 8370
+        },
+        {
+          "title": "Item 45: DA26-28230 - 3812 and 3816 Temple St",
+          "timestamp": "02:21:08",
+          "seconds": 8468
+        }
+      ],
+      "offset_seconds": 966
+    },
+    {
+      "video_id": "3nwQVZ6cZi4",
+      "title": "Tampa City Council - 12/03/26 PT 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2026-12-04T08:44:20Z",
+      "duration": "PT2H1M5S",
+      "chapters": [
+        {
+          "title": "Start",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 45: DA26-28230 - 3812 and 3816 Temple St",
+          "timestamp": "00:10:50",
+          "seconds": 650
+        },
+        {
+          "title": "Item 46: VAC-26-18 - Broadway Ave / Columbus Dr / 59th St / 60th St",
+          "timestamp": "00:17:48",
+          "seconds": 1068
+        },
+        {
+          "title": "Item 47: VRB-26-93-C - 3028 W Palmetto St",
+          "timestamp": "00:22:53",
+          "seconds": 1373
+        },
+        {
+          "title": "Item 48: SU1-26-69-C - 3610 N 31st St",
+          "timestamp": "00:45:57",
+          "seconds": 2757
+        },
+        {
+          "title": "Item 49: E2026-8 CH 14 - School Zone Speed Camera Funds",
+          "timestamp": "01:05:14",
+          "seconds": 3914
+        },
+        {
+          "title": "Item 51: CM26-27676 - City Council Compensation",
+          "timestamp": "01:16:09",
+          "seconds": 4569
+        },
+        {
+          "title": "New Business",
+          "timestamp": "01:52:54",
+          "seconds": 6774
+        }
+      ],
+      "transcript_start_time": "1:36:53PM",
+      "offset_seconds": 624
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-08T20:16:24Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}

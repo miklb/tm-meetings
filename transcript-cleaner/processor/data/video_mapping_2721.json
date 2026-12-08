@@ -1,0 +1,59 @@
+{
+  "meeting_id": 2721,
+  "meeting_date": "2026-12-03",
+  "meeting_type": "Evening",
+  "videos": [
+    {
+      "video_id": "kySwuwTAEyQ",
+      "title": "Tampa City Council PM - 12/03/26",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2026-12-04T11:41:13Z",
+      "duration": "PT1H29M16S",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: TA/CPA 26-06 - Fowler Avenue Comprehensive Plan Amendment",
+          "timestamp": "00:13:10",
+          "seconds": 790
+        },
+        {
+          "title": "Item 2: AB2-26-27 - Boy Scout Boulevard Alcoholic Beverage Sales",
+          "timestamp": "00:22:15",
+          "seconds": 1335
+        },
+        {
+          "title": "Item 4: REZ-26-79 - 1206 Holmes Avenue Rezoning",
+          "timestamp": "00:28:22",
+          "seconds": 1702
+        },
+        {
+          "title": "Item 5: REZ-26-109 - 4507 West Gray Street Rezoning",
+          "timestamp": "00:35:47",
+          "seconds": 2147
+        },
+        {
+          "title": "Item 3: REZ-26-30 - Scott Street and Nebraska Avenue Rezoning",
+          "timestamp": "00:41:09",
+          "seconds": 2469
+        },
+        {
+          "title": "New Business",
+          "timestamp": "01:22:54",
+          "seconds": 4974
+        }
+      ],
+      "offset_seconds": 695
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-08T20:03:53Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}
