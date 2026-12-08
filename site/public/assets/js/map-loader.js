@@ -26,9 +26,9 @@
   );
   if (!mounts.length) return;
 
-  const CSS = "https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css";
+  const CSS = "https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css";
   const STACK = [
-    "https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js",
+    "https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js",
     "https://unpkg.com/pmtiles@4.4.1/dist/pmtiles.js",
     "https://unpkg.com/@protomaps/basemaps@5/dist/basemaps.js",
   ];
