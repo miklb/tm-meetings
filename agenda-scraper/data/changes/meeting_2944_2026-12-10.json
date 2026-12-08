@@ -4,6 +4,108 @@
   "firstSeenAt": "2026-12-04T23:01:39.796Z",
   "entries": [
     {
+      "date": "2026-12-08",
+      "scrapedAt": "2026-12-08T23:01:30.612Z",
+      "agendaTypePromoted": {
+        "from": "DRAFT",
+        "to": "FINAL"
+      },
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "PH26-27662",
+          "filename": "[DATA CENTER MORATORIUM ORDINAN] (8).DOCX"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "TA/CPA",
+          "filename": "[EXTERNAL] CONTINUANCE REQUEST_ TA_CPA 26-11A, TA_CPA 26-11B, AND TA_CPA 26-11C.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "TA/CPA",
+          "filename": "ORDINANCE - TACPA 26-11A.PDF.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "TA/CPA",
+          "filename": "[EXTERNAL] CONTINUANCE REQUEST_ TA_CPA 26-11A, TA_CPA 26-11B, AND TA_CPA 26-11C.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "TA/CPA",
+          "filename": "ORDINANCE - TACPA 26-11B.PDF.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "TA/CPA",
+          "filename": "[EXTERNAL] CONTINUANCE REQUEST_ TA_CPA 26-11A, TA_CPA 26-11B, AND TA_CPA 26-11C.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "TA/CPA",
+          "filename": "ORDINANCE - TACPA 26-11C.PDF.PDF"
+        },
+        {
+          "itemNumber": 6,
+          "itemFileNumber": "REZ-26-84",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-84.PDF"
+        },
+        {
+          "itemNumber": 6,
+          "itemFileNumber": "REZ-26-84",
+          "filename": "FINAL ORDINANCE - REZ 26-84.PDF"
+        },
+        {
+          "itemNumber": 7,
+          "itemFileNumber": "REZ-26-101",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-101.PDF"
+        },
+        {
+          "itemNumber": 7,
+          "itemFileNumber": "REZ-26-101",
+          "filename": "FINAL ORDINANCE - REZ 26-101.PDF"
+        },
+        {
+          "itemNumber": 8,
+          "itemFileNumber": "REZ-26-110",
+          "filename": "1-WRITTEN COMMENTS  - REZ-26-110.PDF"
+        },
+        {
+          "itemNumber": 8,
+          "itemFileNumber": "REZ-26-110",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-110.PDF"
+        },
+        {
+          "itemNumber": 8,
+          "itemFileNumber": "REZ-26-110",
+          "filename": "FINAL ORDINANCE - REZ 26-110.PDF"
+        },
+        {
+          "itemNumber": 9,
+          "itemFileNumber": "REZ-26-121",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-121.PDF"
+        },
+        {
+          "itemNumber": 9,
+          "itemFileNumber": "REZ-26-121",
+          "filename": "FINAL ORDINANCE - REZ 26-121.PDF"
+        },
+        {
+          "itemNumber": 10,
+          "itemFileNumber": "REZ-26-122",
+          "filename": "BUSINESS IMPACT ESTIMATE - REZ 26-122.PDF"
+        },
+        {
+          "itemNumber": 10,
+          "itemFileNumber": "REZ-26-122",
+          "filename": "FINAL ORDINANCE - REZ 26-122.PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "scrapedAt": "2026-12-07T23:01:25.397Z",
       "itemsAdded": [],

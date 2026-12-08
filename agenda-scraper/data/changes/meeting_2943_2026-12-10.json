@@ -4,6 +4,23 @@
   "firstSeenAt": "2026-12-04T23:01:51.451Z",
   "entries": [
     {
+      "date": "2026-12-08",
+      "scrapedAt": "2026-12-08T23:01:42.703Z",
+      "agendaTypePromoted": {
+        "from": "DRAFT",
+        "to": "FINAL"
+      },
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 13,
+          "itemFileNumber": "CRA26-29194",
+          "filename": "TCRA-STANDARDS-PERFORMANCE-REPORT-2026V2-ADA.PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "scrapedAt": "2026-12-07T23:01:35.600Z",
       "itemsAdded": [],
