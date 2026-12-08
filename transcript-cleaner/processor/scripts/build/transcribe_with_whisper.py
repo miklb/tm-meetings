@@ -53,11 +53,50 @@ def _find_ytdlp() -> str:
     )
 
 
+# A section download can come back short without yt-dlp failing. On
+# 2026-12-08 two "first 20 minutes" grabs held 76s and 86s of silence, Whisper
+# found no speech, and the empty result was cached, so a re-run reused it; the
+# same commands minutes later returned the full window. Cuts land on keyframes,
+# so a few seconds either way is normal.
+SHORT_DOWNLOAD_RATIO = 0.9
+
+
+def expected_audio_seconds(duration, start=0, video_seconds=None):
+    """Seconds a section download should hold: the window, or what's left of the video."""
+    if video_seconds is None:
+        return duration
+    return max(0, min(duration, video_seconds - start))
+
+
+def is_short_download(actual_seconds, duration, start=0, video_seconds=None):
+    """True when a downloaded section holds well under the audio it should."""
+    return actual_seconds < SHORT_DOWNLOAD_RATIO * expected_audio_seconds(duration, start, video_seconds)
+
+
+def audio_seconds(path):
+    """Length of an audio file in seconds (ffprobe ships with the ffmpeg yt-dlp needs)."""
+    out = subprocess.run(
+        ['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+        check=True, capture_output=True, text=True,
+    )
+    return float(out.stdout.strip())
+
+
+def _printed_seconds(stdout):
+    """The video length yt-dlp printed (`--print after_move:duration`), or None."""
+    lines = stdout.decode(errors='replace').strip().splitlines() if stdout else []
+    try:
+        return float(lines[-1])
+    except (IndexError, ValueError):
+        return None
+
+
 def download_audio_sample(video_id, duration=300, start=0):
     """Download N seconds of YouTube video audio starting at a given offset.
 
     Uses yt-dlp's --download-sections to only fetch the relevant portion
     of the video, avoiding a full 3-hour download for a 5-minute clip.
+    A download that comes back short is retried like a failed one.
     """
     audio_path = tempfile.mktemp(suffix='.mp3')
     url = f"https://www.youtube.com/watch?v={video_id}"
@@ -76,17 +115,19 @@ def download_audio_sample(video_id, duration=300, start=0):
         # requested start, so the extracted audio leads the requested time by
         # up to ~10s and every shifted timestamp inherits that error.
         cmd.append('--force-keyframes-at-cuts')
-    cmd += ['-o', audio_path, url]
+    # The full video length, printed once the file is in place (a later stage
+    # than the default, so it doesn't turn the run into a simulation): a short
+    # video legitimately ends before the window does.
+    cmd += ['--print', 'after_move:duration', '-o', audio_path, url]
 
     # YouTube 403s the client yt-dlp falls back to on an intermittent,
     # per-URL basis; a fresh attempt re-resolves the download URL and
     # usually lands (observed 2026-08-17: same command failing and
-    # succeeding minutes apart).
+    # succeeding minutes apart). A short download gets the same treatment.
     attempts = 3
     for attempt in range(1, attempts + 1):
         try:
-            subprocess.run(cmd, check=True, capture_output=True)
-            return audio_path
+            done = subprocess.run(cmd, check=True, capture_output=True)
         except subprocess.CalledProcessError as e:
             stderr_tail = '\n'.join(
                 e.stderr.decode(errors='replace').strip().splitlines()[-4:]
@@ -96,6 +137,20 @@ def download_audio_sample(video_id, duration=300, start=0):
                 raise
             print(f"yt-dlp attempt {attempt}/{attempts} failed (retrying in 30s):\n{stderr_tail}")
             time.sleep(30)
+            continue
+
+        video_seconds = _printed_seconds(done.stdout)
+        got = audio_seconds(audio_path)
+        if not is_short_download(got, duration, start, video_seconds):
+            return audio_path
+        want = expected_audio_seconds(duration, start, video_seconds)
+        short = f"download held {got:.0f}s of the {want:.0f}s requested"
+        # yt-dlp skips a file that's already there, so clear it before retrying.
+        os.remove(audio_path)
+        if attempt == attempts:
+            raise RuntimeError(f"yt-dlp {short} after {attempts} attempts ({video_id})")
+        print(f"yt-dlp attempt {attempt}/{attempts}: {short} (retrying in 30s)")
+        time.sleep(30)
 
 
 def transcribe_video(video_id, duration=300, model_name='base', start=0):
@@ -208,6 +263,12 @@ def main():
 
     # Transcribe
     segments = transcribe_video(video_id, duration, model_name, start)
+
+    # The output is process_video.py's cache: an empty one would be reused on
+    # every re-run instead of transcribing again.
+    if not segments:
+        logger.error("No speech in the Whisper output for %s; not saving %s", video_id, output_file)
+        sys.exit(1)
 
     # Save to JSON
     output_data = {

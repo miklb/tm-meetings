@@ -66,6 +66,14 @@ _SUBPROCESS_ENV = {
 }
 
 
+def cached_whisper_has_segments(cache_file: Path) -> bool:
+    """True when a cached Whisper result holds at least one segment."""
+    try:
+        return bool(json.loads(cache_file.read_text()).get("segments"))
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
 def find_transcript(meeting_id: int, meeting_date: str, data_dir: Path = DATA_DIR) -> Path | None:
     """
     Locate the processed transcript file, falling back to the raw transcript.
@@ -211,6 +219,13 @@ def process_single_video(
     # 3b: Transcribe with Whisper (cached)
     cache_file = whisper_cache_path(video_id, model, audio_start, duration)
     cache_file.parent.mkdir(parents=True, exist_ok=True)
+
+    if cache_file.exists() and not cached_whisper_has_segments(cache_file):
+        # Written before transcribe_with_whisper.py stopped saving empty
+        # results (a short download on 2026-12-08); transcribe again.
+        logger.info("  ↻ Part %d: cached Whisper output (%s) is empty; transcribing again",
+                    part, cache_file.name)
+        cache_file.unlink()
 
     if cache_file.exists():
         logger.info("  ✓ Part %d: using cached Whisper output (%s)", part, cache_file.name)
