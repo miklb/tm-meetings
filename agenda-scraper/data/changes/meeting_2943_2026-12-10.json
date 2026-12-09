@@ -4,6 +4,19 @@
   "firstSeenAt": "2026-12-04T23:01:51.451Z",
   "entries": [
     {
+      "date": "2026-12-09",
+      "scrapedAt": "2026-12-09T23:02:01.770Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 7,
+          "itemFileNumber": "CRA26-26856",
+          "filename": "CRAMEMO_CRAPROJECTTIMELINESREPORTING(FILENO.CRA26-26856ONBASENO.26856).PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "scrapedAt": "2026-12-08T23:01:42.703Z",
       "agendaTypePromoted": {
