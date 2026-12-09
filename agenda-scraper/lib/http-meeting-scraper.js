@@ -30,9 +30,9 @@ const {
 
 const {
   extractFolioNumbers,
-  findTccPacketUrl,
-  geocodeAddress
+  findTccPacketUrl
 } = require('./pdf-folio-parser');
+const { geocodeAddress } = require('./geocode');
 
 /**
  * Create an HTTP session with cookie jar

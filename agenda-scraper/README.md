@@ -68,19 +68,19 @@ npm install
 
 ### Environment Setup
 
-Create a `.env` file in the project root with your Mapbox API token:
+Create a `.env` file in the project root:
 
 ```bash
 cp .env.example .env
 ```
 
-Then edit `.env` and add your Mapbox API token:
+Then edit `.env` and add a Geocodio API key:
 
 ```
-MAPBOX_API_TOKEN=your_mapbox_api_token_here
+GEOCODIO_API_KEY=your_geocodio_api_key_here
 ```
 
-**Note**: The Mapbox API token is required for geocoding TA/CPA parcel locations. Get your token from [Mapbox Account](https://account.mapbox.com/access-tokens/).
+**Note**: The key geocodes the TA/CPA, SU1 and VAC addresses the City's feed doesn't locate (`lib/geocode.js`, Geocodio API v2.2). Without it nothing is geocoded and stored coordinates are kept. Get a key from [Geocodio](https://dash.geocod.io/apikey); the free tier is 2,500 lookups a day.
 
 ### Basic Usage
 
@@ -273,7 +273,7 @@ reconciles the fresh scrape with the stored one:
   (title + ordinal for repeats), so re-scrapes never drop R2 links or
   re-link a withdrawn document; and `coordinates`, `location` and
   `folioNumbers` when the fresh scrape has them empty, so the nightly (which
-  has no `MAPBOX_API_TOKEN`) cannot blank a geocode a local run made. A
+  has no `GEOCODIO_API_KEY`) cannot blank a geocode a local run made. A
   fresh non-empty value always wins.
 
 ## Withdrawing a document (takedown requests)

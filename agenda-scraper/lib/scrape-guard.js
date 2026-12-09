@@ -7,7 +7,7 @@
  *    overwrote a good file, and the nightly committed it;
  *  - mirroredUrl stamps were carried forward by document title, so two
  *    same-titled documents in one item shared one stamp;
- *  - the nightly (no MAPBOX_API_TOKEN in CI) re-scraped items the local run
+ *  - the nightly (no geocoding key in CI) re-scraped items the local run
  *    had geocoded and wrote coordinates: null over them, so map pins came
  *    and went with whichever run was last;
  *  - a page the city was republishing item by item came back with most
@@ -42,7 +42,7 @@ const docCount = (item) => (item.supportingDocuments || []).length;
 
 /**
  * Per-item fields the scraper derives from a geocoder or a PDF fetch, which
- * a run without those (CI has no Mapbox token) leaves empty. An empty fresh
+ * a run without those (CI has no Geocodio key) leaves empty. An empty fresh
  * value never overwrites a stored one; a fresh non-empty value always wins.
  */
 const DERIVED_FIELDS = ['coordinates', 'location', 'folioNumbers'];
