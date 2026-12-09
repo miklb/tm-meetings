@@ -6,7 +6,7 @@
  * Markup contract: docs/plans/AGENDA-MARKUP.md (meetings repo) — new BEM
  * vocabulary (agenda__section / agenda-item / agenda-item__* / agenda__changes),
  * item numbers as text, items as <h3> headings under real <h2> section
- * headings, What's-Changed entries as digests with is-new document chips.
+ * headings, What's-Changed entries as digests with dated is-new document chips.
  *
  * Output:
  *   agendas/agenda_<date>.md                     — always (pipeline record)
@@ -43,6 +43,7 @@ const {
     leadingFileNumber,
     formatStaffReportSection,
     formatChangeLogDate,
+    formatShortDate,
 } = require('./lib/agenda-content');
 const { applyWithdrawals } = require('./lib/withdrawn-documents');
 
@@ -296,7 +297,7 @@ function formatBackgroundHtml(backgroundText) {
  * markup contract.
  *
  * @param {object} item        Agenda item from meeting JSON
- * @param {object} ctx         { fundingByItemId, newDocKeys, continuedItems,
+ * @param {object} ctx         { fundingByItemId, newDocDates, continuedItems,
  *                               updatedItemNums, addendumAnchor }
  * @returns {string}
  */
@@ -341,11 +342,18 @@ function renderItem(item, ctx) {
     // --- Supporting documents (sibling of the drawer — links stay visible) ---
     const docs = item.supportingDocuments || [];
     if (docs.length) {
-        const newFlags = newDocumentFlags(item, ctx.newDocKeys);
+        const addedDates = newDocumentDates(item, ctx.newDocDates);
         const lis = docs.map((doc, i) => {
             const title = doc.title || doc.originalText || 'Document';
-            const cls = newFlags[i] ? ' class="is-new"' : '';
-            return `<li${cls}><a href="${escapeHtml(docHref(doc))}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a></li>`;
+            const link = `<a href="${escapeHtml(docHref(doc))}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>`;
+            const added = addedDates[i];
+            if (added === null) return `<li>${link}</li>`;
+            // The chip is real text, not CSS content, so feeds, copy-paste
+            // and screen readers keep it; the date matches the digest entry.
+            const when = added
+                ? `added <time datetime="${added}">${formatShortDate(added)}</time>`
+                : 'new';
+            return `<li class="is-new">${link} <span class="agenda-item__added">${when}</span></li>`;
         }).join('\n');
         parts.push(`<div class="agenda-item__docs">\n<p class="agenda-item__label">Supporting documents</p>\n<ul>\n${lis}\n</ul>\n</div>`);
     }
@@ -416,34 +424,40 @@ function collectMapData(items, locations = {}) {
 // ------------------------------------------------------------------
 
 /**
- * Collect "<itemNumber>::<NORMALIZED FILENAME>" keys for every document the
- * change log recorded as newly mirrored — these get the is-new chip in the
- * item's supporting-docs list. An entry with `copy` (2, 3 …) is a later copy
- * under a title the item already had, and gets "#<copy>" so only that link
- * is flagged; without it the title was new and every link under it is.
+ * Map "<itemNumber>::<NORMALIZED FILENAME>" to the date key of the change-log
+ * entry that recorded the document as newly mirrored — these get the dated
+ * is-new chip in the item's supporting-docs list. An entry with `copy`
+ * (2, 3 …) is a later copy under a title the item already had, and gets
+ * "#<copy>" so only that link is flagged; without it the title was new and
+ * every link under it is. If a key appears under two dates the earlier wins.
  */
-function collectNewDocKeys(changeLog) {
-    const keys = new Set();
+function collectNewDocDates(changeLog) {
+    const dates = new Map();
     for (const entry of (changeLog && changeLog.entries) || []) {
+        const date = entry.date || '';
         for (const doc of entry.newDocuments || []) {
-            keys.add(`${doc.itemNumber}::${norm(doc.filename)}${doc.copy > 1 ? `#${doc.copy}` : ''}`);
+            const key = `${doc.itemNumber}::${norm(doc.filename)}${doc.copy > 1 ? `#${doc.copy}` : ''}`;
+            if (!dates.has(key) || (date && date < dates.get(key))) dates.set(key, date);
         }
     }
-    return keys;
+    return dates;
 }
 
 /**
- * One boolean per supporting document of `item`: does it get the is-new chip?
+ * One value per supporting document of `item`: null if it gets no is-new
+ * chip, otherwise the date key it was added ('' for an undated log entry).
  * Same-titled documents are numbered in page order, as lib/diff-meeting.js
  * numbers them, so "#2" lands on the second link of that name.
  */
-function newDocumentFlags(item, newDocKeys) {
+function newDocumentDates(item, newDocDates) {
     const seen = new Map();
     return (item.supportingDocuments || []).map(doc => {
         const key = `${item.number}::${norm(doc.title || doc.originalText || 'Document')}`;
         const copy = (seen.get(key) || 0) + 1;
         seen.set(key, copy);
-        return newDocKeys.has(key) || newDocKeys.has(`${key}#${copy}`);
+        if (newDocDates.has(key)) return newDocDates.get(key);
+        if (newDocDates.has(`${key}#${copy}`)) return newDocDates.get(`${key}#${copy}`);
+        return null;
     });
 }
 
@@ -668,7 +682,7 @@ function renderMeeting(meeting, addenda, opts) {
     const ctx = {
         meetingId: meeting.meetingId,
         fundingByItemId: buildFundingByItemId(fundingManifest),
-        newDocKeys: collectNewDocKeys(changeLog),
+        newDocDates: collectNewDocDates(changeLog),
         continuedItems,
         updatedItemNums,
         addendumAnchor,
@@ -1192,6 +1206,6 @@ module.exports = {
     groupConsentSections,
     renderChangesSection,
     collectMapData,
-    collectNewDocKeys,
-    newDocumentFlags,
+    collectNewDocDates,
+    newDocumentDates,
 };

@@ -12,7 +12,8 @@ const assert = require('node:assert/strict');
 
 const { computeMeetingDiff, diffIsEmpty, pairDocumentsByTitle } = require('../lib/diff-meeting');
 const { appendOrMergeEntry } = require('../lib/change-log');
-const { collectNewDocKeys, newDocumentFlags } = require('../json-to-markdown');
+const { collectNewDocDates, newDocumentDates } = require('../json-to-markdown');
+const { formatShortDate } = require('../lib/agenda-content');
 
 const doc = (title, publishId) => ({ title, url: `https://example.test/${title}?publishId=${publishId}` });
 const item = (agendaItemId, supportingDocuments) => ({
@@ -41,7 +42,7 @@ test('the second copy is logged and badged alone', () => {
   const log = { meetingId: '2989', meetingDate: '2026-10-29', firstSeenAt: null, entries: [] };
   appendOrMergeEntry(log, { newDocuments: computeMeetingDiff(before, after).documentsAdded }, '2026-10-26');
   assert.equal(log.entries[0].newDocuments.length, 1);
-  assert.deepEqual(newDocumentFlags(after.agendaItems[0], collectNewDocKeys(log)), [false, true]);
+  assert.deepEqual(newDocumentDates(after.agendaItems[0], collectNewDocDates(log)), [null, '2026-10-26']);
 });
 
 test('a logged first copy does not swallow a later second copy', () => {
@@ -54,7 +55,34 @@ test('a logged first copy does not swallow a later second copy', () => {
 test('an entry without a copy number badges every link under its title, as before', () => {
   const it = item('10', [doc('A', 1), doc('A', 2), doc('B', 3)]);
   const log = { entries: [{ newDocuments: [{ itemNumber: 1, filename: 'A' }] }] };
-  assert.deepEqual(newDocumentFlags(it, collectNewDocKeys(log)), [true, true, false]);
+  assert.deepEqual(newDocumentDates(it, collectNewDocDates(log)), ['', '', null]);
+});
+
+// 12/10/26 evening, REZ-26-110: one document landed Monday, three Tuesday.
+// The digest counts them per day; each chip has to say which day.
+test('each new document carries the date its log entry recorded', () => {
+  const it = item('29462', [doc('STAFF REPORT.PDF', 1), doc('RESOLUTION.PDF', 2), doc('WRITTEN COMMENTS.PDF', 3), doc('FINAL ORDINANCE.PDF', 4)]);
+  const log = { entries: [] };
+  appendOrMergeEntry(log, { newDocuments: [{ itemNumber: 1, itemFileNumber: 'REZ-26-110', filename: 'RESOLUTION.PDF' }] }, '2026-12-07');
+  appendOrMergeEntry(log, { newDocuments: [
+    { itemNumber: 1, itemFileNumber: 'REZ-26-110', filename: 'WRITTEN COMMENTS.PDF' },
+    { itemNumber: 1, itemFileNumber: 'REZ-26-110', filename: 'FINAL ORDINANCE.PDF' },
+  ] }, '2026-12-08');
+  assert.deepEqual(newDocumentDates(it, collectNewDocDates(log)), [null, '2026-12-07', '2026-12-08', '2026-12-08']);
+});
+
+test('the earlier date wins when a document is logged twice', () => {
+  const log = { entries: [
+    { date: '2026-12-08', newDocuments: [{ itemNumber: 1, filename: 'A' }] },
+    { date: '2026-12-07', newDocuments: [{ itemNumber: 1, filename: 'A' }] },
+  ] };
+  assert.equal(collectNewDocDates(log).get('1::A'), '2026-12-07');
+});
+
+test('chip dates use AP month style', () => {
+  assert.equal(formatShortDate('2026-12-07'), 'Dec. 7');
+  assert.equal(formatShortDate('2026-09-30'), 'Sept. 30');
+  assert.equal(formatShortDate('2026-03-05'), 'March 5');
 });
 
 test('rotated URLs alone add nothing', () => {

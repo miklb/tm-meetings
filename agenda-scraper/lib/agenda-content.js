@@ -339,6 +339,21 @@ function formatChangeLogDate(dateKey) {
     });
 }
 
+// AP month style: five spelled out, the rest abbreviated.
+const AP_MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June',
+    'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+
+/**
+ * Format a UTC date key (YYYY-MM-DD) as a short AP-style date, "Dec. 7",
+ * for the date a document was added to an agenda item.
+ * @param {string} dateKey
+ * @returns {string}
+ */
+function formatShortDate(dateKey) {
+    const [, month, day] = dateKey.split('-').map(Number);
+    return `${AP_MONTHS[month - 1]} ${day}`;
+}
+
 module.exports = {
     cleanAgendaContent,
     extractTransmittalNotes,
@@ -346,4 +361,5 @@ module.exports = {
     splitNumberedWaivers,
     formatStaffReportSection,
     formatChangeLogDate,
+    formatShortDate,
 };
