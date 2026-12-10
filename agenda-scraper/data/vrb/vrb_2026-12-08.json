@@ -31,6 +31,26 @@
           "replacedOn": "2026-11-30"
         }
       ]
+    },
+    {
+      "kind": "minutes",
+      "slug": "vrb-minutes-december-8-2026-199316",
+      "nodeId": 199316,
+      "title": "VRB Minutes - December 8, 2026",
+      "documentUrl": "https://www.tampa.gov/document/vrb-minutes-december-8-2026-199316",
+      "postedDate": "2026-12-10",
+      "updatedTime": "2026-12-10T08:19:55-05:00",
+      "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/december-8-2026-vrb-minutes.pdf",
+      "pdfSha256": "bb8a43fa6d7995b105c2dedec55137721a0f10b239b0a3f5728a048ae4e93659",
+      "pdfBytes": 193170,
+      "pages": 3,
+      "textFile": "text/vrb-minutes-december-8-2026-199316.txt",
+      "firstSeen": "2026-12-10",
+      "mirroredUrl": null,
+      "warnings": [
+        "No hearing date in the PDF header"
+      ],
+      "previousVersions": []
     }
   ],
   "cases": [
