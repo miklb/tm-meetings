@@ -1,14 +1,14 @@
 // The keyword-alert email for one subscriber: subject, HTML and plain text.
 //
 // Styled after the tampamonitor.com newsletter so the two read as one
-// publication: the site masthead, paper on the base colour, serif body, the
-// brand palette, and a light-only colour scheme so mail apps that honour it
-// (Apple Mail) don't repaint the message dark.
+// publication: the site masthead, paper on the base colour, serif body and
+// the brand palette, with the newsletter's dark mode (email-dark.js).
 //
 // Pure: notify.js passes in the grouped matches. Tests in
 // site/test/alert-email.test.js.
 
 import { escapeHtml } from './api-utils.js';
+import { darkHead, logoHtml, tagDark } from './email-dark.js';
 
 // The brand palette from tampamonitor.com's design tokens, as the newsletter
 // uses it. Muted text is the AA-safe pair, not the newsletter's light gray.
@@ -26,7 +26,10 @@ const C = {
 const SERIF = "Georgia, 'Times New Roman', serif";
 const SANS = 'Helvetica, Arial, sans-serif';
 const SITE = 'https://tampamonitor.com';
-const LOGO = `${SITE}/assets/images/city-hall-outline-email.png`;
+// Served by this site (site/public/), so the alert doesn't wait on a
+// tampamonitor.com deploy. Same files as the newsletter's.
+const LOGO_LIGHT = '/assets/images/city-hall-outline-email-light.png';
+const LOGO_DARK = '/assets/images/city-hall-outline-email-dark.png';
 const SUPPORT = `${SITE}/support/`;
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july',
@@ -164,8 +167,7 @@ function htmlFor({ meetings, origin, unsubscribeUrl, sponsor, subject }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="supported-color-schemes" content="light">
+  ${darkHead()}
   <title>${escapeHtml(subject)}</title>
 </head>
 <body style="margin:0; padding:0; background-color:${C.base};">
@@ -177,7 +179,7 @@ function htmlFor({ meetings, origin, unsubscribeUrl, sponsor, subject }) {
           <table cellpadding="0" cellspacing="0" border="0">
             <tr>
               <td valign="middle" style="padding:0 14px 0 0;">
-                <a href="${SITE}"><img src="${LOGO}" alt="" width="44" height="54" style="display:block; border:0;"></a>
+                ${logoHtml({ href: SITE, lightSrc: `${escapeHtml(origin)}${LOGO_LIGHT}`, darkSrc: `${escapeHtml(origin)}${LOGO_DARK}` })}
               </td>
               <td valign="middle">
                 <a href="${SITE}" style="display:block; font-size:26px; font-weight:bold; letter-spacing:-0.01em; line-height:1; color:${C.ink}; text-decoration:none;">The Tampa Monitor</a>
@@ -260,7 +262,7 @@ export function renderAlertEmail({ meetings, origin, unsubscribeUrl, sponsor = n
   const subject = subjectFor(meetings);
   return {
     subject,
-    html: htmlFor({ meetings, origin, unsubscribeUrl, sponsor, subject }),
+    html: tagDark(htmlFor({ meetings, origin, unsubscribeUrl, sponsor, subject })),
     text: textFor({ meetings, origin, unsubscribeUrl, sponsor }),
   };
 }

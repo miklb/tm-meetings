@@ -5,6 +5,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 
 const { renderAlertEmail, meetingDateParts, meetingName } = require('../lib/alert-email.js');
+const { tagDark } = require('../lib/email-dark.js');
 
 const ORIGIN = 'https://meetings.tampamonitor.com';
 const UNSUB = `${ORIGIN}/api/unsubscribe?token=abc123`;
@@ -40,14 +41,29 @@ test('meetingName drops the trailing date only when the chip shows it', () => {
   assert.equal(meetingName('City Council — December 17, 2026', null), 'City Council — December 17, 2026');
 });
 
-test('the HTML declares light only and carries the brand masthead', () => {
+test('the HTML opts in to dark mode and carries the brand masthead', () => {
   const { html } = renderAlertEmail({ meetings: [meeting()], origin: ORIGIN, unsubscribeUrl: UNSUB });
   assert.match(html, /^<!doctype html>/);
-  assert.match(html, /<meta name="color-scheme" content="light">/);
-  assert.match(html, /<body style="[^"]*background-color:#F1F1E6/);
-  assert.match(html, /city-hall-outline-email\.png/);
+  assert.match(html, /<meta name="color-scheme" content="light dark">/);
+  assert.match(html, /@media \(prefers-color-scheme: dark\)/);
+  assert.match(html, /<body class="dm-outer" style="[^"]*background-color:#F1F1E6/);
+  assert.match(html, /src="https:\/\/meetings\.tampamonitor\.com\/assets\/images\/city-hall-outline-email-light\.png"/);
+  assert.match(html, /class="dm-logo-dark" style="display:none;[^"]*">.*city-hall-outline-email-dark\.png/);
   assert.match(html, />The Tampa Monitor</);
   assert.match(html, /href="https:\/\/tampamonitor\.com\/support\/"[^>]*>Support the Monitor</);
+});
+
+test('tagDark tags inline colours by role and leaves fixed ones alone', () => {
+  const tag = (s) => tagDark(s);
+  assert.equal(tag('<p style="color:#314A59;">x</p>'), '<p class="dm-ink" style="color:#314A59;">x</p>');
+  assert.equal(tag('<td style="background-color:#e0e6dc; color: #566B78">'), '<td class="dm-band dm-muted" style="background-color:#e0e6dc; color: #566B78">');
+  assert.equal(tag('<a class="x" style="background-color:#314A59; color:#F8F8F2;">'), '<a class="x dm-chrome dm-btn" style="background-color:#314A59; color:#F8F8F2;">');
+  // ink text on gold passes in both modes, so the gold button keeps it
+  assert.equal(tag('<a style="background-color:#E6B45E; color:#314A59;">'), '<a style="background-color:#E6B45E; color:#314A59;">');
+  // white on the teal chip stays white
+  assert.equal(tag('<td style="background-color:#1D636B; color:#FFFFFF;">'), '<td style="background-color:#1D636B; color:#FFFFFF;">');
+  assert.equal(tag('<td style="padding:0; border-bottom:3px solid #314A59;">'), '<td class="dm-rule" style="padding:0; border-bottom:3px solid #314A59;">');
+  assert.equal(tag(tag('<p style="color:#1D636B">')), '<p class="dm-brand" style="color:#1D636B">');
 });
 
 test('titles and keywords are escaped; links anchor on agendaItemId', () => {
