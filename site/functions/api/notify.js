@@ -1,9 +1,10 @@
-import { isDev, escapeHtml, isHttpUrl, secretsMatch, jsonResponse } from '../../lib/api-utils.js';
+import { isDev, isHttpUrl, secretsMatch, jsonResponse } from '../../lib/api-utils.js';
 import {
   buildMatchers, matchItem, searchableText, splitMatchKey, itemKey,
   eligibilityFromRow, chunk, D1_MAX_BINDS,
 } from '../../lib/keyword-matcher.js';
 import { dispatchDigests } from '../../lib/notify-dispatch.js';
+import { renderAlertEmail } from '../../lib/alert-email.js';
 
 function buildTitle(type, dateStr) {
   const TYPE_LABELS = {
@@ -283,139 +284,19 @@ export async function onRequestPost(context) {
   // Sponsor slot — rendered when both image and link env vars are set and are valid http(s) URLs
   const sponsorImageUrl = isHttpUrl(env.SPONSOR_IMAGE_URL) ? env.SPONSOR_IMAGE_URL : '';
   const sponsorLinkUrl = isHttpUrl(env.SPONSOR_LINK_URL) ? env.SPONSOR_LINK_URL : '';
-  const sponsorAltText = env.SPONSOR_ALT_TEXT || 'Our Sponsor';
-  const hasSponsor = sponsorImageUrl && sponsorLinkUrl;
-
-  const sponsorHtml = hasSponsor ? `
-    <tr>
-      <td style="padding: 0 0 28px 0; text-align: center;">
-        <a href="${escapeHtml(sponsorLinkUrl)}" target="_blank" rel="noopener sponsored" style="display: block;">
-          <img src="${escapeHtml(sponsorImageUrl)}" alt="${escapeHtml(sponsorAltText)}" width="560" style="display: block; width: 100%; max-width: 560px; height: auto; border: 0; margin: 0 auto;" />
-        </a>
-      </td>
-    </tr>` : '';
-
-  const sponsorText = hasSponsor ? `${sponsorAltText}: ${sponsorLinkUrl}\n\n` : '';
+  const sponsor = sponsorImageUrl && sponsorLinkUrl
+    ? { imageUrl: sponsorImageUrl, linkUrl: sponsorLinkUrl, altText: env.SPONSOR_ALT_TEXT || 'Our Sponsor' }
+    : null;
 
   for (const [email, digest] of Object.entries(subscriberDigests)) {
     const { subInfo, meetings } = digest;
     const unsubscribeUrl = `${origin}/api/unsubscribe?token=${subInfo.unsubscribeToken}`;
-
-    // Use first meeting's date in the subject line
-    const firstMeet = Object.values(meetings)[0];
-    const subjectDate = firstMeet?.meetingDate || '';
-    const subject = subjectDate
-      ? `Tampa Monitor: New agenda matches — ${subjectDate}`
-      : `Tampa Monitor: New agenda matches`;
-
-    let html = `<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; color: #1f2937;">
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width: 600px; margin: 0 auto;">
-
-  <tr>
-    <td style="border-bottom: 2px solid #e5e7eb; padding-bottom: 16px; margin-bottom: 0;">
-      <span style="color: #1d4ed8; font-size: 22px; font-weight: 800; letter-spacing: -0.025em;">Tampa Monitor</span>
-      <span style="color: #6b7280; font-size: 13px; display: block; margin-top: 2px;">Tampa City Council and Variance Review Board Agenda Alerts</span>
-    </td>
-  </tr>
-
-  ${sponsorHtml}
-
-  <tr>
-    <td style="padding: 24px 0 8px 0;">
-      <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #374151;">
-        New agenda items match your tracked keywords.
-      </p>
-    </td>
-  </tr>
-`;
-
-    let text = `Tampa Monitor — Tampa City Council and Variance Review Board Agenda Alerts\n`;
-    if (hasSponsor) text += `\n${sponsorText}`;
-    text += `\nNew agenda items match your tracked keywords.\n`;
-
-    for (const meet of Object.values(meetings)) {
-      const agendaLink = meet.agendaUrl || `${origin}/meetings/${meet.meetingId}/`;
-
-      html += `
-  <tr>
-    <td style="padding: 20px 0 0 0;">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px;">
-        <tr>
-          <td style="padding: 16px 16px 0 16px;">
-            <p style="margin: 0 0 12px 0; font-size: 17px; font-weight: 700; color: #111827; border-bottom: 1px solid #e5e7eb; padding-bottom: 10px;">
-              ${escapeHtml(meet.meetingTitle)}
-            </p>
-          </td>
-        </tr>`;
-
-      text += `\n=== ${meet.meetingTitle} ===\n\n`;
-
-      const itemList = Object.values(meet.items);
-      itemList.forEach((item, idx) => {
-        const isLast = idx === itemList.length - 1;
-        // Anchor by agendaItemId — both the wp.html generator and the static
-        // meeting pages emit id="item-<agendaItemId>" (never the File No.)
-        const itemUrl = meet.agendaUrl
-          ? `${meet.agendaUrl}#item-${item.agendaItemId}`
-          : `${origin}/meetings/${meet.meetingId}/#item-${item.agendaItemId}`;
-        const kwList = Array.from(item.matchedKeywords).join(', ');
-        const itemBorder = isLast ? '' : 'border-bottom: 1px dashed #e5e7eb;';
-
-        html += `
-        <tr>
-          <td style="padding: 12px 16px; ${itemBorder}">
-            <p style="margin: 0 0 3px 0; font-size: 13px; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em;">
-              Item ${escapeHtml(item.itemNumber)}${item.fileNumber ? ` &middot; ${escapeHtml(item.fileNumber)}` : ''}
-            </p>
-            <p style="margin: 0 0 8px 0; font-size: 15px; line-height: 1.4; color: #111827; font-weight: 500;">${escapeHtml(item.title)}</p>
-            <p style="margin: 0 0 8px 0;">
-              <span style="background-color: #dbeafe; color: #1e40af; font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 9999px; display: inline-block;">
-                Matched: ${escapeHtml(kwList)}
-              </span>
-            </p>
-            <a href="${escapeHtml(itemUrl)}" style="color: #1d4ed8; font-size: 13px; font-weight: 600; text-decoration: none;">View item &rarr;</a>
-          </td>
-        </tr>`;
-
-        text += `Item ${item.itemNumber}${item.fileNumber ? ` (${item.fileNumber})` : ''}\n`;
-        text += `${item.title}\n`;
-        text += `Matched: ${kwList}\n`;
-        text += `Link: ${itemUrl}\n\n`;
-      });
-
-      html += `
-        <tr>
-          <td style="padding: 12px 16px 14px 16px; border-top: 1px solid #e5e7eb;">
-            <a href="${escapeHtml(agendaLink)}" style="color: #1d4ed8; font-size: 13px; font-weight: 600; text-decoration: none;">View full agenda &rarr;</a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>`;
-
-      text += `Full agenda: ${agendaLink}\n`;
-    }
-
-    html += `
-  <tr>
-    <td style="padding: 32px 0 0 0; border-top: 1px solid #e5e7eb; font-size: 12px; color: #9ca3af; line-height: 1.6;">
-      <p style="margin: 0 0 6px 0;">You subscribed to keyword alerts on <a href="${origin}" style="color: #9ca3af;">Tampa Monitor</a>.</p>
-      <p style="margin: 0 0 6px 0;">Please do not forward this email — the unsubscribe link below is unique to your inbox.</p>
-      <p style="margin: 0;">
-        <a href="${origin}/notifications/" style="color: #6b7280; text-decoration: underline;">Manage keywords</a>
-        &nbsp;&middot;&nbsp;
-        <a href="${unsubscribeUrl}" style="color: #6b7280; text-decoration: underline;">Unsubscribe</a>
-      </p>
-    </td>
-  </tr>
-
-</table>
-</div>`;
-
-    text += `\n---\nYou subscribed to keyword alerts on Tampa Monitor.\n`;
-    text += `Please do not forward this email — the unsubscribe link is unique to your inbox.\n`;
-    text += `Manage keywords: ${origin}/notifications/\n`;
-    text += `Unsubscribe: ${unsubscribeUrl}\n`;
+    const { subject, html, text } = renderAlertEmail({
+      meetings: Object.values(meetings),
+      origin,
+      unsubscribeUrl,
+      sponsor,
+    });
 
     emailsToSend.push({
       from: "Tampa Monitor <notifications@tampamonitor.com>",
