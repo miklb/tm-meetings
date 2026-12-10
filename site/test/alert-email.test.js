@@ -47,6 +47,7 @@ test('the HTML declares light only and carries the brand masthead', () => {
   assert.match(html, /<body style="[^"]*background-color:#F1F1E6/);
   assert.match(html, /city-hall-outline-email\.png/);
   assert.match(html, />The Tampa Monitor</);
+  assert.match(html, /href="https:\/\/tampamonitor\.com\/support\/"[^>]*>Support the Monitor</);
 });
 
 test('titles and keywords are escaped; links anchor on agendaItemId', () => {

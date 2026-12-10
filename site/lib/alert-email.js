@@ -27,6 +27,7 @@ const SERIF = "Georgia, 'Times New Roman', serif";
 const SANS = 'Helvetica, Arial, sans-serif';
 const SITE = 'https://tampamonitor.com';
 const LOGO = `${SITE}/assets/images/city-hall-outline-email.png`;
+const SUPPORT = `${SITE}/support/`;
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july',
   'august', 'september', 'october', 'november', 'december'];
@@ -196,7 +197,14 @@ ${sponsorHtml(sponsor)}
 ${meetings.map(meet => meetingHtml(meet, origin)).join('')}
 
       <tr>
-        <td style="padding:32px 0 0;">
+        <td align="center" style="padding:32px 0;">
+          <p style="margin:0 0 14px; font-size:17px;">Tampa Monitor is free to read and supported entirely by readers.</p>
+          <a href="${SUPPORT}" style="display:inline-block; background-color:${C.gold}; color:${C.ink}; font-family:${SANS}; font-size:15px; font-weight:bold; padding:12px 28px; border-radius:4px; text-decoration:none;">Support the Monitor</a>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:0;">
           <p style="margin:0; padding:16px 0 0; border-top:1px solid ${C.muted}; font-size:14px; line-height:1.6; color:${C.muted};">
             You subscribed to keyword alerts on <a href="${escapeHtml(origin)}" style="color:${C.teal};">Tampa Monitor</a>.
             Please do not forward this email &mdash; the unsubscribe link below is unique to your inbox.
@@ -229,6 +237,8 @@ function textFor({ meetings, origin, unsubscribeUrl, sponsor }) {
     }
     text += `Full agenda: ${meet.agendaUrl || `${origin}/meetings/${meet.meetingId}/`}\n`;
   }
+  text += `\nTampa Monitor is free to read and supported entirely by readers.\n`;
+  text += `Support the Monitor: ${SUPPORT}\n`;
   text += `\n---\nYou subscribed to keyword alerts on Tampa Monitor.\n`;
   text += `Please do not forward this email — the unsubscribe link is unique to your inbox.\n`;
   text += `Manage keywords: ${origin}/notifications/\n`;
