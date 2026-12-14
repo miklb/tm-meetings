@@ -1,7 +1,9 @@
 const path = require('path');
 const Database = require('better-sqlite3');
+const { fileDates, bySource, meetingLastChanged } = require('../../lib/last-changed.js');
 
-const DB_PATH = path.resolve(__dirname, '..', '..', '..', 'data', 'meetings.db');
+const ROOT = path.resolve(__dirname, '..', '..', '..');
+const DB_PATH = path.join(ROOT, 'data', 'meetings.db');
 
 module.exports = function () {
   const db = new Database(DB_PATH, { readonly: true });
@@ -33,6 +35,12 @@ module.exports = function () {
   }
 
   // ------------------------------------------------------------------
+  // Last change to each meeting's source files, for sitemap.xml
+  // ------------------------------------------------------------------
+  const sources = bySource(fileDates(ROOT, ['agenda-scraper/data', 'transcript-cleaner/processor/data']));
+  for (const m of all) m.last_changed = meetingLastChanged(sources, m);
+
+  // ------------------------------------------------------------------
   // Group by date for homepage
   // ------------------------------------------------------------------
   const byDate = {};
@@ -51,6 +59,7 @@ module.exports = function () {
   // Pre-2025 transcript-only imports are hidden until re-processed.
   // ------------------------------------------------------------------
   const ARCHIVE_CUTOFF = '2025-01-01';
+  for (const m of all) m.listed = m.date >= ARCHIVE_CUTOFF;
   const archiveYears = [];
   const archiveByYear = {};
   for (const d of dates.slice(1).filter((d) => d >= ARCHIVE_CUTOFF)) {

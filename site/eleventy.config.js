@@ -1,4 +1,5 @@
 const { seekPosition } = require('./lib/seek-math.js');
+const { newest } = require('./lib/last-changed.js');
 
 module.exports = function (eleventyConfig) {
   // Passthrough copy for static assets
@@ -48,6 +49,9 @@ module.exports = function (eleventyConfig) {
     if (!videoId) return null;
     return `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
   });
+
+  /** Newest last_changed in a list of meetings or hearings (sitemap.xml) */
+  eleventyConfig.addFilter('newestChange', (list) => newest(list.map((x) => x.last_changed)));
 
   /** Strip "File No. XX-XXXX\n" prefix from item titles */
   eleventyConfig.addFilter('cleanTitle', (title) => {

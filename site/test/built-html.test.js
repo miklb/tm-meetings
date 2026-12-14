@@ -112,6 +112,41 @@ if (!fs.existsSync(DB)) {
     }
   });
 
+  // ── Search engines ──
+  const ORIGIN = 'https://meetings.tampamonitor.com';
+
+  test('every page but the 404 names its own address as canonical', () => {
+    for (const p of pages) {
+      const links = [...p.html.matchAll(/<link rel="canonical" href="([^"]*)">/g)].map((m) => m[1]);
+      assert.deepEqual(links, p.url === '/404.html' ? [] : [ORIGIN + p.url], p.url);
+    }
+  });
+
+  test('sitemap lists every page the homepage links to, and only real pages', () => {
+    const xml = fs.readFileSync(path.join(OUT, 'sitemap.xml'), 'utf8');
+    assert.ok(xml.startsWith('<?xml'), 'text before the XML declaration');
+    const locs = [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1].replace(ORIGIN, ''));
+    assert.equal(new Set(locs).size, locs.length, 'duplicate entries');
+    const built = new Set(pages.map((p) => p.url));
+    for (const loc of locs) assert.ok(built.has(loc), `${loc} is not a built page`);
+    const home = pages.find((p) => p.url === '/').html;
+    const linked = new Set([...home.matchAll(/href="(\/meetings\/\d+\/)"/g)].map((m) => m[1]));
+    const listed = new Set(locs.filter((l) => l.startsWith('/meetings/')));
+    assert.deepEqual([...listed].sort(), [...linked].sort());
+    for (const p of pages.filter((x) => x.url.startsWith('/boards/'))) assert.ok(locs.includes(p.url), p.url);
+  });
+
+  test('sitemap dates are valid, not in the future, and not all the build date', () => {
+    const xml = fs.readFileSync(path.join(OUT, 'sitemap.xml'), 'utf8');
+    const dates = [...xml.matchAll(/<lastmod>([^<]*)<\/lastmod>/g)].map((m) => m[1]);
+    for (const d of dates) assert.ok(new Date(d) <= new Date(), `bad lastmod ${d}`);
+    if (dates.length) assert.ok(new Set(dates.map((d) => d.slice(0, 10))).size > 5, 'lastmod looks like a build date');
+  });
+
+  test('robots.txt points to the sitemap', () => {
+    assert.match(fs.readFileSync(path.join(OUT, 'robots.txt'), 'utf8'), /^Sitemap: https:\/\/meetings\.tampamonitor\.com\/sitemap\.xml$/m);
+  });
+
   test('no unconditional view-transition rule in the legacy stylesheet', () => {
     const css = fs.readFileSync(path.join(OUT, 'css', 'style.css'), 'utf8');
     assert.doesNotMatch(css, /@view-transition/);

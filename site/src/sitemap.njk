@@ -1,0 +1,26 @@
+---
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{#
+  Built from the data, not collections.all, which holds only the first page of a
+  paginated template. <lastmod> is the last change to a page's own source files
+  (lib/last-changed.js), and is left out when unknown. Meetings the homepage
+  hides (meetings.js ARCHIVE_CUTOFF) are left out as well.
+#}
+{%- macro entry(url, changed) %}
+  <url>
+    <loc>{{ site.url }}{{ url }}</loc>
+    {%- if changed %}
+    <lastmod>{{ changed }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endmacro -%}
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- entry("/", meetings.all | newestChange) }}
+{{- entry("/boards/", boards.vrb.hearings | newestChange) }}
+{%- for p in staticPages %}{{ entry(p.url, p.last_changed) }}{% endfor %}
+{%- for m in meetings.all %}{% if m.listed %}{{ entry("/meetings/" ~ m.id ~ "/", m.last_changed) }}{% endif %}{% endfor %}
+{%- for h in boards.vrb.hearings %}{{ entry(h.url, h.last_changed) }}{% endfor %}
+</urlset>
