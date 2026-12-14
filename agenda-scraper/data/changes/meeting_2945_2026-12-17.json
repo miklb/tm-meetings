@@ -2,5 +2,44 @@
   "meetingId": "2945",
   "meetingDate": "2026-12-17",
   "firstSeenAt": "2026-12-11T23:02:09.375Z",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-14",
+      "scrapedAt": "2026-12-14T23:01:49.923Z",
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 50,
+          "itemFileNumber": "PH26-28523",
+          "filename": "MEMO.BAIRD - 110526 REGULAR COUNCIL SESSION - ONBASE AGENDA ITEM NO. 28233 - 28235 - 28240.PDF"
+        },
+        {
+          "itemNumber": 50,
+          "itemFileNumber": "PH26-28523",
+          "filename": "WATER AND WASTEWATER EXTRATERRITORIAL SURCHARGE COUNCIL MEETING.PPTX"
+        },
+        {
+          "itemNumber": 51,
+          "itemFileNumber": "PH26-28525",
+          "filename": "MEMO.BAIRD - 110526 REGULAR COUNCIL SESSION - ONBASE AGENDA ITEM NO. 28233 - 28235 - 28240.PDF"
+        },
+        {
+          "itemNumber": 51,
+          "itemFileNumber": "PH26-28525",
+          "filename": "WATER AND WASTEWATER EXTRATERRITORIAL SURCHARGE COUNCIL MEETING.PPTX"
+        },
+        {
+          "itemNumber": 52,
+          "itemFileNumber": "PH26-28526",
+          "filename": "MEMO.BAIRD - 110526 REGULAR COUNCIL SESSION - ONBASE AGENDA ITEM NO. 28233 - 28235 - 28240.PDF"
+        },
+        {
+          "itemNumber": 52,
+          "itemFileNumber": "PH26-28526",
+          "filename": "WATER AND WASTEWATER EXTRATERRITORIAL SURCHARGE COUNCIL MEETING.PPTX"
+        }
+      ]
+    }
+  ]
 }
