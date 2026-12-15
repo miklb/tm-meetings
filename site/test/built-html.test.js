@@ -171,6 +171,32 @@ if (!fs.existsSync(DB)) {
     }
   });
 
+  // ── Markdown copies ──
+  test('every meeting page has a Markdown copy it links to', () => {
+    for (const p of meetingPages) {
+      const md = path.join(OUT, p.url, 'index.md');
+      assert.ok(fs.existsSync(md), `${p.url}: no index.md`);
+      assert.ok(p.html.includes(`<link rel="alternate" type="text/markdown" href="${p.url}index.md">`), `${p.url}: no alternate link`);
+      const text = fs.readFileSync(md, 'utf8');
+      assert.ok(text.startsWith(`---\ntitle: `), `${p.url}: no front matter`);
+      assert.ok(text.includes(`url: "${ORIGIN}${p.url}"`), `${p.url}: wrong url`);
+      assert.match(text, /\*The Tampa Monitor is reader-funded\. Support it at https:\/\/tampamonitor\.com\/donate\/\.\*\n$/, `${p.url}: no supporter line`);
+      assert.doesNotMatch(text, /<[a-z]+[\s>]/, `${p.url}: HTML left in the copy`);
+    }
+  });
+
+  test('a withdrawn document is in no Markdown copy', { skip: !withdrawnKeys.length && 'no withdrawn documents' }, () => {
+    for (const p of meetingPages) {
+      const text = fs.readFileSync(path.join(OUT, p.url, 'index.md'), 'utf8');
+      for (const key of withdrawnKeys) assert.ok(!text.includes(key), `${p.url}index.md links withdrawn document ${key}`);
+    }
+  });
+
+  test('_headers serves the copies as Markdown with the page as canonical', () => {
+    const headers = fs.readFileSync(path.join(OUT, '_headers'), 'utf8');
+    assert.match(headers, /\/meetings\/:id\/index\.md\n\s+Content-Type: text\/markdown; charset=utf-8\n\s+Link: <https:\/\/meetings\.tampamonitor\.com\/meetings\/:id\/>; rel="canonical"/);
+  });
+
   // ── Land use board pages ──
   const VRB_DATA = path.join(SITE, '..', 'agenda-scraper', 'data', 'vrb');
   const rawHearings = fs.existsSync(VRB_DATA)

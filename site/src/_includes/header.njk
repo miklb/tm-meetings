@@ -9,6 +9,7 @@
         {# No query string: /notifications/ carries a session token in its URL. The
            404 page is served at every bad address, so it names no canonical. #}
         {% if page.url != "/404.html" %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
+        {% if meeting %}<link rel="alternate" type="text/markdown" href="{{ page.url }}index.md">{% endif %}
         <meta property="og:type" content="website">
         <meta property="og:site_name" content="Tampa City Council Meetings">
         <meta property="og:title" content="{{ title or 'Tampa City Council Meetings' }}">

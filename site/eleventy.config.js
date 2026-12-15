@@ -1,5 +1,6 @@
 const { seekPosition } = require('./lib/seek-math.js');
 const { newest } = require('./lib/last-changed.js');
+const { cleanTitle, meetingMarkdown } = require('./lib/meeting-markdown.js');
 
 module.exports = function (eleventyConfig) {
   // Passthrough copy for static assets
@@ -54,10 +55,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('newestChange', (list) => newest(list.map((x) => x.last_changed)));
 
   /** Strip "File No. XX-XXXX\n" prefix from item titles */
-  eleventyConfig.addFilter('cleanTitle', (title) => {
-    if (!title) return '';
-    return title.replace(/^File No\.\s*[A-Z0-9-]+\s*\n?/i, '').trim();
-  });
+  eleventyConfig.addFilter('cleanTitle', cleanTitle);
+
+  /** A meeting's details → its Markdown copy (src/meetings/markdown.njk) */
+  eleventyConfig.addFilter('meetingMarkdown', meetingMarkdown);
 
   /** Check if a string is non-empty after trimming */
   eleventyConfig.addFilter('hasContent', (str) => {

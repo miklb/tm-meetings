@@ -8,3 +8,10 @@
   X-Frame-Options: DENY
   Content-Security-Policy: frame-ancestors 'none'
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# Markdown copy of each meeting page (src/meetings/markdown.njk, trial since
+# December 2026). Served as Markdown, naming the HTML page as canonical so
+# search engines index the page and not its copy.
+/meetings/:id/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://meetings.tampamonitor.com/meetings/:id/>; rel="canonical"

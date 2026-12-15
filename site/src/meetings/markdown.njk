@@ -1,0 +1,11 @@
+---
+# Markdown copy of every meeting page, beside it as index.md (trial, December
+# 2026). site/lib/meeting-markdown.js writes it from the page's own data.
+pagination:
+  data: meetings.all
+  size: 1
+  alias: meeting
+permalink: "meetings/{{ meeting.id }}/index.md"
+eleventyExcludeFromCollections: true
+---
+{{ meetings.details[meeting.id] | meetingMarkdown(site) | safe -}}
