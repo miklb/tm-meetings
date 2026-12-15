@@ -4,6 +4,138 @@
   "firstSeenAt": "2026-12-11T23:02:09.375Z",
   "entries": [
     {
+      "date": "2026-12-15",
+      "scrapedAt": "2026-12-15T23:01:42.953Z",
+      "agendaTypePromoted": {
+        "from": "DRAFT",
+        "to": "FINAL"
+      },
+      "itemsAdded": [],
+      "itemsRemoved": [],
+      "newDocuments": [
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "MEMO RE RESPONSE TO CHAIRS REQ. FOR SUPPLEMENTAL LEGAL OPINION.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "TAMPA CITY COUNCIL MEMORANDUM_12-15-2026.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "1. MAYORS LETTER TO COUNCIL RE GOVERNANCE IMPACT AND GAP ANALYSIS 10-14-2026.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "2. MAYOR CASTOR’S LETTER TO COUNCIL RE PROPOSED AMENDMENTS TO THE CHARTER AMENDMENT ORDINANCES  11-19-2026.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "3. MEMORANDUM TAMPA CITY COUNCIL - VETOES OF ORDINANCES (2026-120; 2026121; 2026-132; 2026-139)  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 2,
+          "itemFileNumber": "E2026-8",
+          "filename": "4. MEMO RE CITY ATTORNEYS RESPONSE TO MAYORS REQUEST RELATED TO THE PROPOSED CHARTER AMENDMENTS  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "MEMO RE RESPONSE TO CHAIRS REQ. FOR SUPPLEMENTAL LEGAL OPINION.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "TAMPA CITY COUNCIL MEMORANDUM_12-15-2026.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "1. MAYORS LETTER TO COUNCIL RE GOVERNANCE IMPACT AND GAP ANALYSIS 10-14-2026.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "2. MAYOR CASTOR’S LETTER TO COUNCIL RE PROPOSED AMENDMENTS TO THE CHARTER AMENDMENT ORDINANCES  11-19-2026.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "3. MEMORANDUM TAMPA CITY COUNCIL - VETOES OF ORDINANCES (2026-120; 2026121; 2026-132; 2026-139)  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 3,
+          "itemFileNumber": "E2026-8",
+          "filename": "4. MEMO RE CITY ATTORNEYS RESPONSE TO MAYORS REQUEST RELATED TO THE PROPOSED CHARTER AMENDMENTS  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "MEMO RE RESPONSE TO CHAIRS REQ. FOR SUPPLEMENTAL LEGAL OPINION.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "TAMPA CITY COUNCIL MEMORANDUM_12-15-2026.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "1. MAYORS LETTER TO COUNCIL RE GOVERNANCE IMPACT AND GAP ANALYSIS 10-14-2026.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "2. MAYOR CASTOR’S LETTER TO COUNCIL RE PROPOSED AMENDMENTS TO THE CHARTER AMENDMENT ORDINANCES  11-19-2026.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "3. MEMORANDUM TAMPA CITY COUNCIL - VETOES OF ORDINANCES (2026-120; 2026121; 2026-132; 2026-139)  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 4,
+          "itemFileNumber": "E2026-8",
+          "filename": "4. MEMO RE CITY ATTORNEYS RESPONSE TO MAYORS REQUEST RELATED TO THE PROPOSED CHARTER AMENDMENTS  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "MEMO RE RESPONSE TO CHAIRS REQ. FOR SUPPLEMENTAL LEGAL OPINION.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "TAMPA CITY COUNCIL MEMORANDUM_12-15-2026.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "1. MAYORS LETTER TO COUNCIL RE GOVERNANCE IMPACT AND GAP ANALYSIS 10-14-2026.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "2. MAYOR CASTOR’S LETTER TO COUNCIL RE PROPOSED AMENDMENTS TO THE CHARTER AMENDMENT ORDINANCES  11-19-2026.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "3. MEMORANDUM TAMPA CITY COUNCIL - VETOES OF ORDINANCES (2026-120; 2026121; 2026-132; 2026-139)  12-3-2026.PDF"
+        },
+        {
+          "itemNumber": 5,
+          "itemFileNumber": "E2026-8",
+          "filename": "4. MEMO RE CITY ATTORNEYS RESPONSE TO MAYORS REQUEST RELATED TO THE PROPOSED CHARTER AMENDMENTS  12-3-2026.PDF"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "scrapedAt": "2026-12-14T23:01:49.923Z",
       "itemsAdded": [],
