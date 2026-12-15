@@ -1,0 +1,79 @@
+{
+  "meeting_id": 2723,
+  "meeting_date": "2026-12-10",
+  "meeting_type": "CRA",
+  "videos": [
+    {
+      "video_id": "KCuTJIwkIJI",
+      "title": "Community Redevelopment Agency - 12/10/26",
+      "part": 1,
+      "session": null,
+      "published_at": "2026-12-11T04:09:51Z",
+      "duration": "PT1H54M20S",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CRA Vice-Chairman Election",
+          "timestamp": "00:14:52",
+          "seconds": 892
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:18:27",
+          "seconds": 1107
+        },
+        {
+          "title": "Item 3: CRA24-2241 - CRA Director's Monthly Report",
+          "timestamp": "00:51:05",
+          "seconds": 3065
+        },
+        {
+          "title": "Item 4: CRA26-29115 - Fremont Linear Park Program Change",
+          "timestamp": "01:28:59",
+          "seconds": 5339
+        },
+        {
+          "title": "Item 5: CRA25-19842 - Tampa Union Station Monthly Update",
+          "timestamp": "01:31:27",
+          "seconds": 5487
+        },
+        {
+          "title": "Item 6: CRA26-27950 - Jackson House Monthly Update",
+          "timestamp": "01:35:17",
+          "seconds": 5717
+        },
+        {
+          "title": "Item 7: CRA26-26856 - CRA Project Completion Timeline Strategies",
+          "timestamp": "01:42:22",
+          "seconds": 6142
+        },
+        {
+          "title": "Item 9: CRA26-29114 - Ybor CAC Appointment for David Bailey",
+          "timestamp": "01:45:40",
+          "seconds": 6340
+        },
+        {
+          "title": "Item 10: CRA26-29116 - Sanchez Y Haya Building Plaque",
+          "timestamp": "01:46:15",
+          "seconds": 6375
+        },
+        {
+          "title": "New Business",
+          "timestamp": "01:49:30",
+          "seconds": 6570
+        }
+      ],
+      "offset_seconds": 568
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-15T18:19:54Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}

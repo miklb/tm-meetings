@@ -1,0 +1,64 @@
+{
+  "meeting_id": 2722,
+  "meeting_date": "2026-12-10",
+  "meeting_type": "Evening",
+  "videos": [
+    {
+      "video_id": "MzPlrFM4tZU",
+      "title": "Tampa City Council PM - 12/10/26",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2026-12-11T12:03:43Z",
+      "duration": "PT1H53M31S",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: BG26-28475 - HUD Annual Performance and Evaluation Report",
+          "timestamp": "00:18:56",
+          "seconds": 1136
+        },
+        {
+          "title": "Item 6: REZ-26-84 - 405 N Armenia & 2322 W Gray",
+          "timestamp": "00:27:06",
+          "seconds": 1626
+        },
+        {
+          "title": "Item 8: REZ-26-110 - 1610 & 1710 N Tampa St",
+          "timestamp": "00:45:20",
+          "seconds": 2720
+        },
+        {
+          "title": "Item 9: REZ-26-121 - 4509 W Gray St Rezoning",
+          "timestamp": "01:16:56",
+          "seconds": 4616
+        },
+        {
+          "title": "Item 10: REZ-26-122 - 702 W Virginia Ave Rezoning",
+          "timestamp": "01:24:56",
+          "seconds": 5096
+        },
+        {
+          "title": "Item 11: REZ-25-119 - 915 E 23rd Ave Rezoning",
+          "timestamp": "01:31:16",
+          "seconds": 5476
+        },
+        {
+          "title": "New Business",
+          "timestamp": "01:46:58",
+          "seconds": 6418
+        }
+      ],
+      "offset_seconds": 563
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-15T18:30:38Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}

@@ -1,0 +1,986 @@
+{
+  "meeting_id": "2723",
+  "url": "https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=2723",
+  "meeting_title": null,
+  "meeting_date_time": "THURSDAY, DECEMBER 10, 2026, 9:00 A.M.",
+  "disclaimer": "THIS FILE REPRESENTS AN UNEDITED VERSION OF REALTIME CAPTIONING WHICH SHOULD NEITHER BE RELIED UPON FOR COMPLETE ACCURACY NOR USED AS A VERBATIM TRANSCRIPT. ANY PERSON WHO NEEDS A VERBATIM TRANSCRIPT OF THE PROCEEDINGS MAY NEED TO HIRE A COURT REPORTER. [ SOUNDING GAVEL ]",
+  "segments": [
+    {
+      "timestamp": "9:05:34AM",
+      "speaker": "Naya Young",
+      "text": "Good morning, good morning. This meeting is being called to order. We have our invocation and our pledge of allegiance. Who has the invocation today?"
+    },
+    {
+      "timestamp": "9:05:54AM",
+      "speaker": "Naya Young",
+      "text": "Good morning. Go ahead, robin, and do our invocation."
+    },
+    {
+      "timestamp": "9:06:01AM",
+      "speaker": "Robin Lockett",
+      "text": "Good morning. I would like to introduce pastor carolyn riggins from bethany tabernacle. She is a senior pastor, president of pastors on patrol. I'm going to ask if you would bow your heads with me. Father, we come this morning humbly, graciously, and thankfully, asking god in the name of Jesus that all that is said and done will be acceptable in thy sight. We pray, god, for any infirmities, any disappointments, any devastations that may be going on in the lives of any of these people, we lift up this city, this City of Tampa asking, god, that you would show your mercy, show your kindness, show your divine intervention for all the things that need to take place. We ask, god, that we would be pure, that we would be honest, and more than anything, we would be sincere about the things that we're saying and doing. We ask the blessing upon every person here. Lift up those who are not well, god. We know that you are still able to heal. So we give you thanks. We give you praise. We give you honor. We thank you for allowing us to reach our destinations this morning safely. And now we pray that all that we do will be pleasing in thy sight. In the mighty matchless name of Jesus the Christ we pray, amen. [Pledge of allegiance]"
+    },
+    {
+      "timestamp": "9:07:42AM",
+      "speaker": "Naya Young",
+      "text": "Thank you for that wonderful prayer. May we have roll call, please?"
+    },
+    {
+      "timestamp": "9:07:48AM",
+      "speaker": "Charlie Miranda",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:49AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:51AM",
+      "speaker": "Alan Clendenin",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:51AM",
+      "speaker": "Robin Lockett",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:54AM",
+      "speaker": "Bill Carlson",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:55AM",
+      "speaker": "Naya Young",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:07:56AM",
+      "speaker": "The clerk",
+      "text": "We have a physical quorum."
+    },
+    {
+      "timestamp": "9:08:05AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:08:06AM",
+      "speaker": "The clerk",
+      "text": "We have a physical quorum."
+    },
+    {
+      "timestamp": "9:08:09AM",
+      "speaker": "Naya Young",
+      "text": "Can I have a motion to approve the minutes from November 12, 2026. I have a motion from board member Clendenin and a second by Maniscalco, all in favor? Any opposed? All righty. We'll go ahead and do our agenda review. Director McCray."
+    },
+    {
+      "timestamp": "9:08:25AM",
+      "speaker": "Cedric McCray",
+      "text": "Good morning. Cedric McCray, Tampa CRA director. I believe item 8, the request was for it to be continued to February. But we would like to make an adjustment to the January 14 CRA Board meeting."
+    },
+    {
+      "timestamp": "9:08:48AM",
+      "speaker": "Naya Young",
+      "text": "I have a motion from board member Clendenin and a second from board member Miranda for a continuance to January 14. All in favor? Any opposed?"
+    },
+    {
+      "timestamp": "9:09:00AM",
+      "speaker": "Bill Carlson",
+      "text": "May I make a statement about this?"
+    },
+    {
+      "timestamp": "9:09:04AM",
+      "speaker": "Naya Young",
+      "text": "30 seconds."
+    },
+    {
+      "timestamp": "9:09:07AM",
+      "speaker": "Bill Carlson",
+      "text": "This should have been done three or four months ago. It's obvious from many sources that the administration is dragging their feet on this. It appears by where they were trying to put it that they are trying to make a political issue out of the remaining votes. If the mayor doesn't want baseball, she needs to come out and say it, but if she's trying to sabotage it for political reasons, then she should stop. What happened on Sunday and Monday with the riverwalk issue was unacceptable. We'll talk about that later. Thank you."
+    },
+    {
+      "timestamp": "9:09:34AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. All right. Board member Hurtak."
+    },
+    {
+      "timestamp": "9:09:41AM",
+      "speaker": "Lynn Hurtak",
+      "text": "We have to continue item 2 to January 14."
+    },
+    {
+      "timestamp": "9:09:46AM",
+      "speaker": "Cedric McCray",
+      "text": "Actually, that CAC will not be reporting out, so we will move on to the next one."
+    },
+    {
+      "timestamp": "9:09:56AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Second."
+    },
+    {
+      "timestamp": "9:09:57AM",
+      "speaker": "Naya Young",
+      "text": "Motion from board member Clendenin. A second from board member Hurtak. All in favor?"
+    },
+    {
+      "timestamp": "9:10:03AM",
+      "speaker": "Naya Young",
+      "text": "Opposed?"
+    },
+    {
+      "timestamp": "9:10:05AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I make a motion to allow board member Lockett to appear virtually."
+    },
+    {
+      "timestamp": "9:10:10AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Second."
+    },
+    {
+      "timestamp": "9:10:10AM",
+      "speaker": "Naya Young",
+      "text": "Motion from board member Hurtak, second from board member Maniscalco. Thank you. All in favor? Any opposed? All righty."
+    },
+    {
+      "timestamp": "9:10:20AM",
+      "speaker": "Alan Clendenin",
+      "text": "Now can I do a motion to approve the agenda?"
+    },
+    {
+      "timestamp": "9:10:22AM",
+      "speaker": "Naya Young",
+      "text": "Motion by board member Clendenin to approve the agenda. Second from board member Maniscalco. All in favor? Any opposed? All righty. We want to do the agenda review before the election. Now we will have -- is that all for agenda review? We'll have our city clerk, Ms. Shirley Foxx-Knowles to move forward with the election of the CRA vice-chairman."
+    },
+    {
+      "timestamp": "9:10:48AM",
+      "speaker": "Alan Clendenin",
+      "text": "She is all christmassy."
+    },
+    {
+      "timestamp": "9:10:49AM",
+      "speaker": "Shirley Foxx-Knowles",
+      "text": "Good morning. Happy holidays. Shirley Foxx-Knowles, city clerk. I'm here to conduct the CRA election for the vice-chair. Here are the election guidelines. We are just doing the vice-chair. Nominations do not require second. Please wait to be recognized before nominating a candidate. I will open the nominations and close them after all nominations have been made. The vote will be taken in the order of the nomination beginning with the first name nominated. The vote will cease as soon as there is a majority which requires four votes. Having said that, nominations are now in order for vice-chair. Yes, sir."
+    },
+    {
+      "timestamp": "9:11:48AM",
+      "speaker": "Shirley Foxx-Knowles",
+      "text": "Robin Lockett has been nominated. Is there another nomination? Is there another nomination?"
+    },
+    {
+      "timestamp": "9:11:59AM",
+      "speaker": "Robin Lockett",
+      "text": "I nominate Alan Clendenin."
+    },
+    {
+      "timestamp": "9:12:06AM",
+      "speaker": "Alan Clendenin",
+      "text": "Robin, you don't want to do it?"
+    },
+    {
+      "timestamp": "9:12:12AM",
+      "speaker": "Robin Lockett",
+      "text": "No. love you, but no."
+    },
+    {
+      "timestamp": "9:12:19AM",
+      "speaker": "Alan Clendenin",
+      "text": "I will if nobody else wants it. It's just for the duration of the term. I'll fill the seat. If anybody else wants to do it -- [ laughter ]"
+    },
+    {
+      "timestamp": "9:12:31AM",
+      "speaker": "Alan Clendenin",
+      "text": "Naya never shows up to work. [ laughter ]"
+    },
+    {
+      "timestamp": "9:12:35AM",
+      "speaker": "Shirley Foxx-Knowles",
+      "text": "CRA member Clendenin has been nominated. Is there another nomination? I will close the nominations on Robin Lockett and Alan Clendenin."
+    },
+    {
+      "timestamp": "9:12:51AM",
+      "speaker": "Bill Carlson",
+      "text": "Did you withdraw?"
+    },
+    {
+      "timestamp": "9:12:53AM",
+      "speaker": "Naya Young",
+      "text": "She withdrew."
+    },
+    {
+      "timestamp": "9:12:57AM",
+      "speaker": "Alan Clendenin",
+      "text": "Robin declined."
+    },
+    {
+      "timestamp": "9:13:00AM",
+      "speaker": "Naya Young",
+      "text": "She's virtual. She said she didn't want to."
+    },
+    {
+      "timestamp": "9:13:05AM",
+      "speaker": "Shirley Foxx-Knowles",
+      "text": "All right. Is there another nomination? Mr. Clendenin. All in favor?"
+    },
+    {
+      "timestamp": "9:13:15AM",
+      "speaker": "Alan Clendenin",
+      "text": "Can I channel my Luis Viera acceptance speech?"
+    },
+    {
+      "timestamp": "9:13:19AM",
+      "speaker": "Naya Young",
+      "text": "Yeah, go ahead."
+    },
+    {
+      "timestamp": "9:13:21AM",
+      "speaker": "Alan Clendenin",
+      "text": "The competition was great. I appreciate all those that threw their hat into the ring, and I know this is really, really an important position, and I look forward to rising to the challenge. The good thing is I get to sit next to Naya."
+    },
+    {
+      "timestamp": "9:13:38AM",
+      "speaker": "Naya Young",
+      "text": "You are appreciated. Thank you."
+    },
+    {
+      "timestamp": "9:13:40AM",
+      "speaker": "Shirley Foxx-Knowles",
+      "text": "Thank you, and congratulations, sir."
+    },
+    {
+      "timestamp": "9:13:52AM",
+      "speaker": "Naya Young",
+      "text": "All righty. Thank you, board members. Now we will proceed with our public comment. Attorney Shepard, can you please state the rules of decorum before public comment?"
+    },
+    {
+      "timestamp": "9:14:03AM",
+      "speaker": "Cliff Shepard",
+      "text": "Yes, madam chair. Members of the public are allowed a reasonable opportunity at the beginning of the CRA meeting to address any item on the agenda before the CRA takes official action on an item. However, a three-minute time limit applies to all speakers providing public comment unless such time frame is modified by a vote of the CRA Board. Speakers and members of the public are also reminded that they are to refrain from disruptive behavior, including making vulgar or threatening remarks or making or causing disruptive noises or sounds or displaying signs or graphics. Speakers are also reminded to refrain from launching personal attacks. The Chair Will rule out of order any person who speaks without being recognized or attempts to address the CRA from outside the speaker area at the podium. Persons failing to comply with the CRA's rules may also be ruled out of order and at the discretion of the chair may be removed from the chambers for the remainder of that day's CRA meeting. Finally, CRA members are reminded that they should refrain from engaging a speaker under public comment. The City Council rules as revised June 6, 2024 are now in effect for the CRA Board unless otherwise exempted or overridden by the CRA Board bylaws."
+    },
+    {
+      "timestamp": "9:15:15AM",
+      "speaker": "Naya Young",
+      "text": "Thank you very much. We will start with our online public comment. We have one online speaker, Mr. Michael Randolph. Mr. Michael Randolph, can you hear us?"
+    },
+    {
+      "timestamp": "9:15:32AM",
+      "speaker": "Naya Young",
+      "text": "Yes, we can hear you. Please start with your name. You have three minutes. My name is Michael randolph. This week, I presented a potential -- this week I present a potential technology on why investment in our initiatives is important. I started with we are standing here at this turning moment. Artificial intelligence and technology are transforming our economy. For West Tampa residents, the economy or benefit from the wealth it produce, or will it be another generational opportunity pass by us. Cannot allow this to happen. The proposed West Tampa technology and job creation center will create a pathway to supporting a.i. And technology related jobs, including opportunities beginning with residents with 8th grade education and above. Our youth will learn to create software, mobile applications, games, websites, and a.i. Solutions. Students struggling academically can receive a.i. Power, personalized educational support to help close the learning gap. Training is not enough. We want residents earning higher wages, creating businesses, and -- and building wealth. We also explore financial technology that connect residents and entrepreneurs underserved by traditional financial institutions to new -- this is more than a technology program. It's an economic development strategy designed to create business, increase household income, increase household income, expand the tax base and demonstrate targeted 20% return on investment for government investments. Our model is simple. Access, learn, create, earn, and honor. Thank you."
+    },
+    {
+      "timestamp": "9:17:59AM",
+      "speaker": "Naya Young",
+      "text": "Thank you very much, Mr. Michael Randolph. If you are here and wish to speak for public comment, please line up against the wall, if you are able. And then come to the podium. Start with your name. You'll have three minutes. Stephanie poynor. I want to talk about the disappearing documents. The documents that go nowhere. I'm going to talk about this project --"
+    },
+    {
+      "timestamp": "9:18:29AM",
+      "speaker": "Naya Young",
+      "text": "CCTV -- I'm not talking about that project in particular, because after thinking about it I realize there's been times before that stuff has been on City Council agenda that was CRA driven, CRA had paid for, but there was no documentation in the city's documents that said that there was anything to do with the CRA. I would like to understand why the development agreement was processed but there's nothing in accela. None of the CRA documents are following into the city's system. So let's say, for example, our illustrious wonderful legislature in tallahassee next year closes down every CRA. Sounds crazy, doesn't it? But it could happen because they do crazy stuff all the time. So, where do the CRA documents go? How is a normal person supposed to find the documentation that this particular project received almost $2 million from the CRA? I'm not saying that it shouldn't fund it. I'm just saying that there was no communication both City Council attorney and the city attorney who wrote the development agreement had no idea that there was a CRA agreement. Let me say that again. City Council attorney and the city attorney who wrote the agreement, neither one of them knew that there was a CRA agreement until the second reading. Why are documents for CRA grants and whatnot, not going into accela in one database? I mean, everything else is in here. Complaints, credits, whatever. I don't understand. See, the CRA document actually refers to the City of Tampa, which I thought was kind of interesting because the city document doesn't refer to the CRA. One hand doesn't know what the other hand is doing. But on page 11, it says, hey, if the applicant, the person who is building this project has questions, call Scott Steady which I find interesting because he's not the CRA attorney. He is the city attorney. Why does the left hand not know what the right hand is doing? Why are these documents not being archived along with the other documents? It's all the same pot of money in the beginning. It all comes from our tax dollars. It all comes from the community tax dollars. It should be available through accela and it should be documented. And people should know that this is happening. I had no one on council at first reading say, hey, this was CRA money. That is the CRA contract that you're going to, that you're talking about the 30, 50, 80. Nobody up there said anything about it. Nobody even came back to me and said anything about it. It wasn't until second reading. Don't forget about this stuff. It needs to go together and be carried together. Thank you."
+    },
+    {
+      "timestamp": "9:21:23AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. That would be nice."
+    },
+    {
+      "timestamp": "9:21:27AM",
+      "speaker": "Naya Young",
+      "text": "Next speaker. Slot."
+    },
+    {
+      "timestamp": "9:21:33AM",
+      "speaker": "Naya Young",
+      "text": "This is CRA. Please start with your name. You have three minutes. I have several concerns. We'll start with the City Council needs to be more diligent when approving ab license, especially those within the neighborhoods. And if they are asking for waivers. Waivers are a red flag that they are not entitled and are inconsistent with the laws governing these applicants. Enforce Tampa code chapter 27, section 27-133 and Florida state 562.45. It's called distance separation guidelines. For residential areas, for schools, churches, parks, and day cares and other alcohol selling establishments. We need these buffers to promote public health, safety, and welfare of the community. As governed by the state and local zoning ordinance. No more waivers. And for no more waivers for parking. City of Tampa has many ab establishments that are not in compliance with their license and other city codes. I see zoning, Code Enforcement, and TPD having difficulty enforcing these violations. In the meantime, these establishments are still open. Not in compliance, disruptive and a danger to the public and the neighborhoods. Setting a bad example to our youth. Compromising their safety and future. No waivers for parking for development or new businesses. These applicants that have waivers are only entitled to be heard, not approved. No parking initiates problems that can't be fixed. And we know that because we are having that problem today. Another concern, I have been seeing on City Council agenda stormwater service assessment funding for projects and contractors not related to cleaning and maintenance and does not fall under stormwater service assessment funding. Please include golf CARTs on public streets when you address bike safety and stronger rules and regulations and adding bike lanes is not a solution. These kids don't use those bike lanes. And I want to end by saying, I have a concern about this council chamber because it is a limited public forum. When an individual repeats the exact same points at consecutive City Council public meetings, it ceases to be constructive public input of city business concerns, but can be construed as a personal grievance, attacking one individual's reputation, which can be interpreted as defamation of character, and that is not protected by the first amendment. Thank you very much."
+    },
+    {
+      "timestamp": "9:24:35AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Next speaker, please start with your nail. You have three minutes. My name is ashley morrow. I'll be sharing Tampa's black history. About a month ago I came up here and spoke about some records in a book in the City of Tampa hundred years ago, 1925 book in relation to gilchrist affiliated with the ame church. Nothing has been done since then. I don't think just because I'm saying something, something should be done. I'm just saying in the interest of the youth and the kids that are reading this literature that is online and doing research papers that it should be corrected as soon as possible, especially when I'm giving you primary sources, not you. Hillsborough county schools. I have to go to the Hillsborough County School meeting. So I'm a bit frustrated. When I went to the personal archives, explained to me they are getting it from Hillsborough county schools book that states during its early years, the school was directly connected to gilchrist institute, originally a private school affiliated with African American episcopal church. It was not a private school and not affiliated with African American episcopal church. Gilchrist was a racist man who ran for governor and became the 20th governor of Florida, as I shared with you all before. This is the book that the city has that information cited in it that's incorrect. That's Albert gilchrist. He ran on suppressing the black vote and restricting the power of black voters. He donated a thousand dollars in land to Tampa, and that's where they put gilchrist school which is now currently lomax school. When black people moved into the area, they no longer wanted to go to that school because it had become a negro colony. Because it was a negro colony, closed down the school, give the school to Hillsborough county schools and they make sure that nobody knows -- sorry that everybody knows that that is a negro school, because even in the directory, they made sure to put it in the colored section. Alongside lomax school. Gilchrist and lomax, put in the colored section so that way people know when you pull up to the school, there's going to be black people. Prior to 1924, every black person, every black business, every black restaurant, every black institution had an asterisk next to its name. The school went in the colored section. Don't get confused if somebody says why do they have gilchrist listed there? They wanted people to know it is no longer a white school, it's a colored school. We'll get to longshoremen. I'll probably only be coming to CRA from now on because of parking. Please tell City Council to validate parking. Thank you."
+    },
+    {
+      "timestamp": "9:27:51AM",
+      "speaker": "Naya Young",
+      "text": "Thank you, ashley. Next speaker, please start with your name. You have three minutes. Connie burton. I love your book. Every time I hear that speaker, sister ashley, I'm always just waiting for the pause of you all saying, you know what? We gonna correct what was done wrong. She does a wonderful presentation, but it's not just -- I don't believe for your listening ears is how do we correct injustices. And you've had a number of ways to do it, but we are still there. That's why when we hear these stories, it catch all of us off because we know, you haven't acted. So when I look at the agenda today, 7, 8, 10, and I see a lot of things that is talking about East Tampa, it is almost like a sprinkle of dust because the things that the community has wanted to be top priority do not become top priority. So what we get is now imageries of progress. Small images of things happen in East Tampa that will make East Tampa be better. East Tampa cannot become better until we have an economic engine inside of our community that would generate wealth in our community, give young people an opportunity in our community. When I see what was once central park village, when I see now how all of downtown has been redeveloped, even when I look at Ybor City, the central ybor, when I know a lot of fraud of resources was occurring in that area that supposed to have benefited the most blighted part of our community, it is still moving in a slow pace. But what I really come down here to tell the Mayor This morning, because I know she's listening, hands off of black youth. As you go about talking about how you're going to create safety lanes, bike lanes, connect your services now with the county, I remember a time when black young people was riding -- I talk about black people because that's what I'm concerned about. All people, but my people come first. It was don't ride in the street. Get on the sidewalk. Now the sidewalk becomes the thing to do. Then if you don't want young people on the sidewalk, then it's your responsibility to create those type of revenues or avenues that would give them the opportunity to be youth. Our children have a right. And if anybody thinks that we are going back to biking while black, walking while black, now you're going to attack black youth, you are sadly mistaken. You are sadly mistaken. Hands off of black youth. Use your mind to be creative to create something for them."
+    },
+    {
+      "timestamp": "9:31:02AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Next speaker, please start with your name. You have three minutes. I'm elvis pigott. I come today I want to echo a bit of the previous speaker that spoke. I was very appalled. We understand. We saw what took place, curtis hixon on the riverwalk. We understand that things happen. It was a mistake. We know that the wheelies and that thing should not be on the riverwalk. What happened to that young man that was hit by the bike, most definitely unacceptable, not nice and perhaps as we know was a mistake. But the main part about that is that the City Council and all of you that represent this entire city sat back quiet, especially ones running for mayor, and allowed the mayor to directly put that statement that was put was disgusting. Disgraceful, inappropriate, and not just her statement, but she put the child -- the video and removed it later. But not only that, when she put it there, this was not a racial motivated situation that happened on the riverwalk. It was a young guy making a bad decision. Did a wheelie and ran into a kid, and I have a four-year-old. I can only imagine if it was my kid. I would be outraged, angry, upset. Kudos to that father that talked to that young man, told him he appreciates him for stopping. But the mayor that has been the Chief of Police, that has been the police at the law enforcement, been the mayor for eight years, looking at the comments, I just came to read a couple of them because you guys perhaps thought this is not race motivated. Everything was wonderful. Nobody on council opened their mouth and said nothing to call the mayor out for even posting something in anger of that nature. Let's read. What is that monkey doing down there? Race motivated. Let's talk about, gosh, we need to bring back segregation because do they belong down here? It's not race motivated. Let's talk about, man, we was there, we could have hung him. This is on the mayor's page. Hang him. Find him. I talked to the young man on the phone. His mom, his uncle, this young man sell waters in the community. He didn't want to go because he said his face was plastered everywhere and he was afraid. This young man, talk to Tampa Police to try to make sure he would be okay. Oh, you can expect that from that culture. Their iq is very low. The next one says reading this, man, those indians are out of control. When are you going to stop them. It's not race motivated. You all running for office sat there and said nothing. Disgusting and despicable. The comments necessarily and always race motivated. Not this time."
+    },
+    {
+      "timestamp": "9:34:15AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Next speaker, please start with your name. You have three minutes. My name is Todd randolph. I would like to make a comment on off agenda item, but one that is being discussed by City Council coming up is about data centers. I'm with the sierra club and their state Florida chapter has a large campaign against data centers. Also, just yesterday, 1,000 friends of Florida had a great webinar on data centers in Florida. They had subject matter experts there talking about the current state of them and Florida is one of the larger areas for data centers currently. They discussed how they are getting larger over time, and they are not as focused on the urban area. So passing a moratorium on data centers should be not too controversial given the headwinds that are facing the data center industry in Planning the data center in an urban area. It's just not as likely to happen anymore with the increased size and the trending to other areas. They also discussed data centers do not have much of an economic impact. They don't create a lot of permanent jobs. Most of the capital investing is on hardware and things that are nonlocal. They do have a large tax revenue. However, that's not guaranteed. That can always change. Data centers can redo things to make the tax revenues not as lucrative for cities or counties. Some of the key takeaways were, there isn't that much impact for the economy, and the local economy will see tax revenues if they remain in place and that it's just very energy and water intensive resources, definitely a concern of communities. Some other key points were what local counties are doing. 50% of counties do have a moratorium or a ban. They also discussed having technical advisory committees, consultants for studies and code writing or using county staff. Those were some of the things being discussed in a different group other than sierra club. A lot of environmental organizations would be very happy to see you pass a moratorium on data centers. Thanks."
+    },
+    {
+      "timestamp": "9:37:14AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Next speaker, please start with your name. You have three minutes. My name is Valerie bullock from ponce de leon and college hill. I'll piggyback on what he was talking about. We don't want data centers in East Tampa. We do not want it. Usually when the city get ready to put something that will have a negative impact on people they put it in East Tampa. We don't want it. Put it somewhere else or put a moratorium on it. I want to talk about the riverwalk. I want to put the pictures up there about the bicycling. When I was going to Ybor City Tuesday I think at 4:00, it was a grown man. He was on one of those motorized bikes and he was riding on the side of me and swerved in front of me and then started swerving in and out of cars. And I didn't say anything because I was going to a meeting. But what the mayor is asking, I don't think we need to put new laws on the book. I think we need to enforce the laws already there. To me this appears to be a knee-jerk reaction. We had an accident on i-4. Nobody said close i-4 down. We had one on 275, nobody said close 275 down. The riverwalk was piss poor Planning by bob buckhorn. Everybody in Tampa should be afforded the opportunity to enjoy the riverwalk if they want to. And now you want to target bikers because the one accident. I think that is a knee-jerk reaction, and I've been to a lot of places in Tampa. I've been to Culbreath Isles, Harbour Island, channelside, and sometimes I met with this dame. We have racial underlying tension in Tampa that have never been addressed, and the people they say derogatory things to me, and I keep on walking. But I'm here to tell you all it do exist, and every citizen in Tampa should be afforded the opportunity to go where they want to go without having to listen to racial insults or racial tension. Riverwalk is for all. If you want to get serious about riverwalk, the park they are doing now, stop the construction. Stop the construction and make them make dedicated bike lanes, and then we don't have the problem. I understand the young man, he is a teenager. How many people in here that was a teenager and have never done nothing foolish and they say it's from the parents, poor parents. My parents told me not to do something, as soon as I got around them, I did whatever I wanted to do. And if you all have never been a teenager and never did that, you all need to experience the opportunity as an adult. That hate that that young man got, it was uncalled for. But it's always like that in Tampa. We are not wanted in some of the spaces that the City of Tampa have created. And creating a law that's unacceptable."
+    },
+    {
+      "timestamp": "9:40:32AM",
+      "speaker": "Naya Young",
+      "text": "Next speaker, please start with your name. You have three minutes. My name is betsy braden. I'm a resident of Tampa. I'm here to give you an update about what's going on at Hillsborough College. It has changed since atwater was here a few months ago. The rays are expected to demolish seven college buildings in the spring. I have been to several student government meetings. The students have been given three different plans for a temporary campus. According to the President, This could change several more times. There may be limited parking on campus and students are put on shuttle buses between the campus and an office park. They are worried because they don't know where their classes will be. They don't want to be in portables where the air-conditioning and plumbing fail easily. Students don't understand why the trustees gave away their campus to a billionaire. One professor held a crying session for her students due to the uncertainties. The president sent an e-mail to the professors to feather the nest. Give their own money to decorate and landscape the trailer park. I feel this is a real slap in the face. The professors conducted a survey with 1,000 students. One-third of these students said they will leave the college. If students leave the college, this will lead to layoffs of professors and administration. Once these layoffs hit, this will affect all five campuses. There is only $50 million guaranteed to rebuild the campus. That's not enough. The campus will be a shell of itself. These students bring back billions to the community. They stay in Tampa and build their lives and build jobs here. This should not be ignored. If the campus is demolished, students will drop out, choose other colleges or just move away. But it's not too late to save Hillsborough College. The rays are not following the law. Please join us at facebook at save Hillsborough College hcc and tennis courts. We'll be going to the Planning Commission meeting at the county commission building on Monday, this Monday, 1214 at 5:30. Also have a sign waving tomorrow at the college on dale mabry. I hope everybody here can attend. And you at City Council still have the power to stop the hcc demolition. Please vote no on changing the zoning from public to mixed use and save the college. In addition, amendment 3 will devastate city finances. Giving the rays an $80 million with an estimated 60 million in interest is a bad idea. Please be good stewards with our money and cancel this deal. Thank you."
+    },
+    {
+      "timestamp": "9:43:19AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Next speaker, please start with your name. You have three minutes. My name is Cynthia shellabarger appearing individually as a City of Tampa resident and taxpayer and as co-chair of the save Hillsborough College coalition. During general public comment today, I want to address public trust, transparency, and the fair rules on the dais as this body prepares to vote on taking over 80% of Hillsborough College's dale mabry campus for a private Tampa Bay Rays' stadium and commercial development. Tampa City Council recently tightened its public comment and decorum rules for ordinary residents, restricting signs, slogans, and messaging on clothing in these chambers. So proceedings remain neutral and unbiased. Yet the chair of this body -- the chair of this body has repeatedly worn a Tampa Bay Rays' jersey right up on the dais during official business while active land use, CRA, and subsidy votes involving the rays are still pending and after accepting $10,000 in campaign contributions tied to rays' interests. When ordinary Tampa taxpayers, students, and neighborhood residents are told to follow strict neutrality and dress code rules in this room, the chair wears -- wearing the rays' team jersey on the dais while already acting as a guaranteed yes vote before public hearings have even concluded sends an unmistakable message to the public, that the outcome is prejudged. Tampa voters are paying close attention ahead of this year's municipal elections. Every member on this dais owes the public impartiality, adherence to the exact same dress code and standards expected of citizens and a commitment to protecting Tampa taxpayers and Hillsborough College's 15,000 annual students, faculty and staff rather than wearing a developer's brand on the dais. I would like to submit this on the record."
+    },
+    {
+      "timestamp": "9:45:47AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Is there anybody else that wishes to speak for public comment? Thank you all. Public comment is closed. We will now move on -- oh, we have one quick update from our vice-chair. Vice-chair Clendenin, you are recognized."
+    },
+    {
+      "timestamp": "9:46:08AM",
+      "speaker": "Alan Clendenin",
+      "text": "Just so you all know, and this will be news for the folks up here, too. Tonight we had an item on the agenda for the data centers. I'm going to be proposing to continue that item till January. Just fyi. I spoke outside to the gentleman from the sierra club as well to let him know. This council has already instituted a moratorium. So we are not accepting applications in the City of Tampa today on data centers. What we're asking for is to have staff come back in January with a more detailed study. So we really truly know what we're approving and what we're not approving. Roomful of regular computers versus one of the megacenters they are talking about. We want to make sure we do it right instead of do it quick. The moratorium will remain in effect. We will not have any data centers applications accepted in the City of Tampa until we do the right thing. Just so that you know that is the plan for tonight. Thank you."
+    },
+    {
+      "timestamp": "9:47:05AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Director McCray, are you ready?"
+    },
+    {
+      "timestamp": "9:47:12AM",
+      "speaker": "Cedric McCray",
+      "text": "Cedric McCray, Tampa CRA director. We'll start off with calling up the executive director for the Hillsborough county Planning Commission, Ms. Melissa Zornitta. As the board may be aware, on October 29, we were awarded or presented with two awards at the annual Planning Commission and executive Director Zornitta is here to present the awards to the board."
+    },
+    {
+      "timestamp": "9:47:36AM",
+      "speaker": "Melissa Zornitta",
+      "text": "Thank you so much for having me here this morning. Melissa Zornitta, executive director of the Hillsborough County City-County Planning Commission. As mentioned, at the end of October, we had our annual Planning and design awards. I'm glad a few of you were able to join us there. And the CRA was in receipt of two awards. The first was an award of merit to the West Tampa CRA Alley Way action plan, which is a strategic plan that establishes a long-term vision preserving, improving, and activating the alley way network within the West Tampa CRA. It establishes a framework to transform alley ways from underutilized service corridors into valuable public assets that support redevelopment, mobility, safety, and economic vitality. The judges who are all from outside of Hillsborough county identified that this project did a really great job in balancing West Tampa's historic urban development pattern with contemporary redevelopment needs and that the plan provides a practical road map for revitalizing alley ways while preserving the neighborhood's unique character. So congratulations to that project. The second award of merit went to the herman Massey park renovation that transformed an underutilized 21,000 square foot downtown park into a vibrant, accessible public space through approximately $2 million in CRA funded improvements. Those included new landscaping, lighting, paving, furnishings, redesigned dog park and signature public art. In this case, the jury recognized that these historic preservation efforts also integrated culturally significant public art and the result was really a model for revitalizing urban public spaces. So congratulations to both projects and to you all for your support of them."
+    },
+    {
+      "timestamp": "9:49:44AM",
+      "speaker": "Naya Young",
+      "text": "Thank you very much. Congrats to us. Any comments of any board members? Board member Clendenin."
+    },
+    {
+      "timestamp": "9:49:52AM",
+      "speaker": "Alan Clendenin",
+      "text": "Yeah, I think it's, one, on the alley study itself, it was such an important move on behalf of the board and, of course, the CRA and staff that we're piggybacking on that. It's something that we're looking at the study as a model to expand beyond the current scope because it's going to help make Tampa better and help us make better decisions about where we're going to allocate resources, what we're going to protect and what is important to the neighborhoods. Kudos again. A great reason why it's such a good product is we'll actually use that as a foundation as we expand. Thank you."
+    },
+    {
+      "timestamp": "9:50:31AM",
+      "speaker": "Naya Young",
+      "text": "Thank you, Melissa. [ applause ]"
+    },
+    {
+      "timestamp": "9:50:46AM",
+      "speaker": "Alan Clendenin",
+      "text": "We do clapping for awards."
+    },
+    {
+      "timestamp": "9:50:48AM",
+      "speaker": "Naya Young",
+      "text": "We do clap for awards. Thank you. Would you all like to take a photo? Let's take a photo."
+    },
+    {
+      "timestamp": "9:50:55AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Director McCray, back to you."
+    },
+    {
+      "timestamp": "9:52:38AM",
+      "speaker": "Cedric McCray",
+      "text": "The next item on the agenda is, as you're aware, every December we normally recognize members of our community advisory committee members that are going to be rolling off for the coming year. I'm going to call up each one of the development managers to share the representatives from their respective CRAs and CACs that are going to be here to be honored and recognized for their contribution and volunteerism to community advisory committees. In Ybor City, we have two folks that are rolling off. Olivia aye, who represented an ex officio seat, and larissa baia, who is the hcc president, who was an ex officio seat. Unfortunately, neither one of those could be here today, but they are so appreciative of the award, and we'll be mailing those to them. In West Tampa, I have one person who is rolling off. It's Michael braccia. Unfortunately he's traveling and could not be here today. We'll be getting the awards to those folks. Thank you. Downtown that are rolling off and have served four years. Sean baraoidan. Dustin pasteur. I will miss Them. Central park, we have tate grant, ersula odom, and travis malloy. Those are my members that have served. Last but not least, we have two CAC members from the East Tampa CRA who rolled off this year. We have Ms. Juawana Colbert and Ms. Frankie Jones. Neither one of them are here right now. We'll be mailing it out to them. We thank them for their time."
+    },
+    {
+      "timestamp": "9:54:51AM",
+      "speaker": "Naya Young",
+      "text": "If you all are watching, we appreciate your service and thank you for all that you have contributed to the communities and to the CAC."
+    },
+    {
+      "timestamp": "9:55:02AM",
+      "speaker": "Cedric McCray",
+      "text": "Thank you. The next item we have, there was a reclaiming vacant properties conference that took place in pittsburgh, Pennsylvania. I know Ms. Hurtak was unable to attend. But Ms. Parks on our team did. And we just wanted to invite her to come provide a brief recap. If we could pull up the powerpoint and I'll call Ms. Parks up at this time."
+    },
+    {
+      "timestamp": "9:55:34AM",
+      "speaker": "Belix Parks",
+      "text": "Good morning. B parks, community development coordinator for the Tampa CRA. I would say in the past over 15 years that I've been doing affordable housing, this has been the most impactful and useful conference I have been sent to. So I appreciate that, and also -- so reclaiming vacant properties happens every two years. It takes place in different areas, but this year it took place in pittsburgh, and let me tell you, they had a ton of examples of projects and initiatives and also confirmation that some initiatives that have already been created are going to work out. I attended their pittsburgh from September 22 to the 25. Again, rethinking vacant property strategies, turning deteriorated properties around and home repair as a national housing preservation strategy. So actually, being that the land is even more scarce in the northern regions, they are now looking at how to create and preserve existing units and then in areas that have very deteriorated land, they are looking out for the CRA over that local municipality to actually purchase those houses and then put it back as almost a pilot in the program for individual developers through -- we're creating here actually unit creation and conversion, providing them levels of subsidy, but also helping them build from the ground up. Again, it's something that caught my eye there. Some innovative strategies that came up, land banking and policy tools. So a policy is very important around vacant property and how it could be redeveloped, but it's something that I guess -- I know you all spoke about it in the past, land banking, whatever is available, in order for the CRA to have control, and then they could push out that land with the purchase price that's very affordable, under market affordable, which is what currently Tampa in a way needs because a lot of individuals are struggling to do that 375 purchase price and up. So, again, with land banking, you get the control that you do with the land. They have Block by Block neighborhood initiatives. This is something that caught my eye because again these are individuals from their community that they own the land or they get to get a loan from that municipality or a grant from that municipality to purchase lots. And then that local municipality teams up with a local nonprofit who teaches workforce and construction development and now they have that piece of land for themselves. They own it outright, and they also get to get construction experience by rehabbing the houses. So it's not tearing down. It's actually rehabbing the houses. So, again, those initiatives are important. So under those initiatives is the jump-start program. You could google this, even the audience whenever they get a chance to google jump start. It was made in philadelphia. Again, it is that program that helps local residents invest in their community by priming them up, giving them a loan to purchase a piece of land, and then having those resources available to go ahead and redevelop that house. Again, jump starting and supporting under-resourced developers and who else could be a developer but someone, they team up with someone in their own community to build in their community. Innovative funding and community land trust. That's something that I know the city has been discussing for a while. Land trust in my opinion is just another tool. It's not the end-all, be-all tool, but another tool of affordability. It is another avenue for someone who cannot afford the tradition path of home ownership to get in through a land trust and then work their way up to buy fee simple property, regular home fee simple purchase. Again, it's just a tool. Opportunities for Tampa CRA, again, this is what I believe is our hrp program. Been working tirelessly to make sure that we could get these homes repaired under a certain amount that's budgeted because we also have to be fiscally responsible but at the same time have these hard conversations whether we can rehab the houses or not. But we are rehabbing them and we are helping individuals stay in their home, again, preserving units. So the natural trend of this conference was preservation of units. So supporting emerging local developers. We are currently going to do that through our unit creation and conversion program that will go in front of the board. And then exploring land banking. This is done already through our strategic acquisitions. So when we go out and speak with whoever in the community wishes to sell their property, we then engage that individual, and it's all for affordable housing. Again, one who owns the land can tell what can be built on the land. So if we build that land, we can control what's built there. And then leveraging funding for long-term neighborhood stability. Again, stabilizing communities. That is pretty much all wrapped up. I am going to send off a link because there's so much information. If I tell you, like, all of the pickets and powerpoints, the information, but the take-back was that program to help the local developers and also a conversation about housing preservation. We have to ensure -- you know, everyone talks about 30, 20, 50 year affordability periods that we have on the projects. If we do not put it for those long-term years, anyone can come in, get assistance, and within five years flip the house. And then all of a sudden it's not affordable anymore. Or go sell off that 20-unit property that they just built with CRA funding and then now it's not affordable anymore. There are reasons why these declaration covenants are placed on these properties for that long term, again, to preserve it being affordable. Because if not, it could flip, flip, flip and coming from being friends with flippers, I know this is bread and butter. What I'm just trying to say, that's how you can preserve that, and that is a national trend being in discussion right now. Preservation and rehab of current units. Any questions?"
+    },
+    {
+      "timestamp": "10:02:49AM",
+      "speaker": "Naya Young",
+      "text": "Board member questions? Board member Hurtak."
+    },
+    {
+      "timestamp": "10:02:52AM",
+      "speaker": "Lynn Hurtak",
+      "text": "We actually have a follow-up meeting on this because I'm so bummed that I had to Miss This conference. I'm really glad to hear it was really, really good. I have a question. What are their recommendations for some of our housing that's empty that aren't owner occupied, that are basically creating the slum and blight that we have trouble with in the city?"
+    },
+    {
+      "timestamp": "10:03:17AM",
+      "speaker": "Belix Parks",
+      "text": "So their main recommendation is, of course, if they are vacant, then you look -- a big initiative is container and modular housing, so coincidentally. Again, these are northern states. So they move to something that they can build off-site for cheaper and then drop in those locations. But for current housing stock, that's already currently being done here. If you have a home we look at it. We look at how we could replace, of course, upgrade your major systems but also look at your structure. And in areas such as East Tampa, the structure of the houses are very bad. They are still wood frame. The area as ybor who is coming in with applications now, wood frame structure is very bad. So the cost of maybe doing an off-site modular, that type of container type of building and drop it into the locations will help. That's what they are doing in the northern states. But their focus is converting a lot of these neighborhood-facing property, commercial properties, and then having residential on top. Also, a lot of rehabbing current homes. They are more cement built out there, so it's easier to rehab than wood frame without having to tear them down. So their big initiative is rehab. But a lot of off-site modular. I went on a couple of tours of the modular product."
+    },
+    {
+      "timestamp": "10:04:48AM",
+      "speaker": "Naya Young",
+      "text": "Board member Miranda."
+    },
+    {
+      "timestamp": "10:04:49AM",
+      "speaker": "Charlie Miranda",
+      "text": "Thank you, madam chair. Thank you so much for your report. You mentioned a lot of things that I agree with. When I have a saying within myself. What happened yesterday, is it today, is it going to be tomorrow, will it last forever? What you're talking about is land will last forever. The building will not, no matter who you are or how much you spend for it. The problem we have is yesterday we didn't buy enough land to land bank it when it was very much more affordable. So you have to look at it today and what's going to happen tomorrow. If you don't do it today, tomorrow will be twice the price that you're paying today. Why do I say this? The profitability of land available in the City of Tampa for development is about 4%. My advice is start looking for land to buy, that way you have something to build for tomorrow. Because if you don't buy today, you will never have affordable housing tomorrow. What's happening here, and not your fault or my fault or anyone's fault, during all that period of time, the yesterdays were bought by somebody else. The land was bought by somebody else. So, therefore, you have an equal price between the cost of a house and the cost of the land just about being the same price. I'm not saying it is, but the land price has gone up so high that the construction cost has superseded it. However, if you don't buy land today, it will catch up to the cost of building a house. And now the square footage of a house is unbelievable what they want. So what you're looking at is, what you're talking about, you have to have an alternative way of solving your problem. And you're right on track. Because you have to either do it that way or do something that's built out of concrete or styrofoam or something out there that's new. And realize what you're doing because we cannot continue at the same ol', same ol' and say we're going to be successful. You're not going to be successful if you don't buy the land. If not, you'll pay more -- affordability is gone. That stuff about we'll get you a house that's affordable, in my mind, I really don't have affordable housing. Because the price of the land and house supersedes the cost of a couple making $25 an hour each. Cannot afford a house, because don't include the taxes and insurance on the far end. And there are other things going on that makes your job much more difficult. So I'm not here to run the CRA. I'm just telling you, if I was in your shoes, I'd buy land first and the rest comes later. Because if you don't do that, you don't buy the land, you'll be paying for it forever and never own it."
+    },
+    {
+      "timestamp": "10:07:34AM",
+      "speaker": "Belix Parks",
+      "text": "Thank you for that. Yeah, through our initiative, strategic acquisition, we work with the Real Estate Department to always look at what's out there. And then we always involve the community when it's time for us to build on our land. For example, Mr. McCray will tell you, soon, we'll release an RFP that is our land. So, again, we control what happens on our land, and we're looking now drastically for land. But while we look for land, we have to pay attention to what's existing there and also make sure we preserve what's existing there because -- so it's -- it's just a continual partnership to figure it out."
+    },
+    {
+      "timestamp": "10:08:17AM",
+      "speaker": "Naya Young",
+      "text": "Board member Clendenin."
+    },
+    {
+      "timestamp": "10:08:18AM",
+      "speaker": "Alan Clendenin",
+      "text": "This won't come off as new to Ms. Parks or Mr. McCray how strongly I come in to bat for the owner rehab. Rehabilitating homes is really one of our most truly ability to keep folks in their homes, in their neighborhoods, and stop gentrification. If it's all about new construction, what is going to end up happening is it truly will make neighborhoods unaffordable. We have areas in East Tampa, Sulphur Springs, West Tampa, and some areas -- where we have housing stock, the ability to be able to assist those owners in bringing it up to standards, bringing it up with new roofs or new electrical or HVAC systems. It's a relatively small amount of investment for a great return and really could keep folks in their own homes for decades, especially talking about senior citizens and aging in place. To me, that is a really critically important program, as far as a dollar invested and that amount of return on the investment. The issue we've had -- I've been in a lot of conversations with Ms. Feeley about this, and that is the land acquisition issue. Part of the problem is the government, as you all know really well, we are at a disadvantage because of government process, how long it takes. If there is a parcel available, property available, the bureaucracy of government, the wheels run really, really slow. Explored opportunities, full disclosure, I'm a real big fan of habitat for humanity and their unit creation program. What they need is they need to be able to have a funding source to front and jump in the projects early on. The two of us up here running for mayor, successful and become mayor, if you are able to create a streamlined version or basically a city bank where we can front money and get repaid like quick turn around money because they can always go back and get it. If they can jump on the deals and secure the property and have the instant liquidity, it will really assist them in being able to get in. Otherwise, they end up getting outbid by developers or outbid by somebody and lose the property. Quick turnaround on property acquisition will help with our partners helping us in this agenda of creating affordable housing in the city. I would take that and run with it and explore it further. I've been talking with Abbye about that quite a bit. Thank you."
+    },
+    {
+      "timestamp": "10:10:51AM",
+      "speaker": "Naya Young",
+      "text": "Board member Carlson."
+    },
+    {
+      "timestamp": "10:10:53AM",
+      "speaker": "Bill Carlson",
+      "text": "Just about I think every idea up there has been presented at least a couple of times since I've been on council. The one that you just mentioned, neighborhood lending services. I suggested to City staff and CRA Staff meet with them two or three years ago. Also, I agree with you about habitat. I also talked to the CDC --"
+    },
+    {
+      "timestamp": "10:11:17AM",
+      "speaker": "Belix Parks",
+      "text": "We have partnerships."
+    },
+    {
+      "timestamp": "10:11:19AM",
+      "speaker": "Bill Carlson",
+      "text": "-- about creating an interest-free second mortgage so that folks could afford to buy a home. The bottom line is it's about the priorities. The priorities, we on CRA Board created a clear strategy of what we want to do to help the community. Unfortunately then the mayor ran all the staff off and the mayor has been manipulating the process behind the scenes. Her office had a goal of 10,000 units, which is not a good goal. They didn't actually hit it. They fudged and used our numbers, among other things. But if your goal is 10,000 units, then you fund big developers and you give them big subsidies. If your goal is to actually help people and go Block by Block, like was described, what you described in going Block by Block, when Nicole and alis and erica were here, we had that plan. It was ready to go and the mayor ran them all off. We were light years ahead of anyone else on what we could do with this. We need to come back to that. We won't be able to do that under this administration because they don't have the foresight to understand how to help people and help a community. They only understand how to give subsidies to developers. So thank you."
+    },
+    {
+      "timestamp": "10:12:37AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:12:40AM",
+      "speaker": "Belix Parks",
+      "text": "Just to respond to that we have forged partnerships, continued partnerships. We, me and my staff. Myself and my two staff. Under the Tampa CRA. I want to put that out there. Done the research, the legwork, form partnerships to not only maximize dollars on the rehab side because we are running low on those funds, and there are neighborhood partners who do rehab for a living. So we're partnering with the rebuild together Tampa Bay. We're looking to partner with the habitat to do roofs so we can cover the rest of the money. Because, again, you can't spend up to 250 to completely rehab a house and then you're only going to be doing three or four homes a year. You have to think outside this box, and that's what my staff and I have been doing. So the framework of the Tampa CRA started when I got into this position to put that framework together from a past experience of housing. With that being said, we put together the partnerships for the rehab side. The dpa side is maximizing all the economic factors when it comes to the nonprofits that are partnered. That's before. And with the unit creation, that's that product to help those property owners. It's not only the larger developer subsidies to the rental community, it's actually helping individuals like a habitat come into Drew Park to now build in Drew Park, which we're in conversations about. It's like other individuals coming in ybor, trying to build in ybor even though that's another conversation. And then also making sure that we could have individuals stay here in downtown through the unit creation and conversion program, that is Tampa CRA led. So we did the research. Went out and created that program along with our partners. We do have partners here in the community, also on the housing side and in the community. I love to speak with anyone about our unit creation and conversion program. It's going in front of the board so we could start kicking off the funding cycles and getting more projects underway. Last thought, CRA is community first. So we are looking at that middle developer. We're not only looking at larger developers, but we do need some more income to come in because that's economic development coming in with different levels of income. But we are helping that middle person who, for example, a couple of projects in East Tampa, but one specifically of a man that owns a commercial location and is looking to build residential on top. Again, converting commercial building into residential. And the mom and pops that might own a piece of land and now through that program is able to build and do home ownership on that land and put whatever. Before board member Hurtak and I were in conversations about looking at container product and stuff on land that we own, which is still down the pathway. I just wish I had more people to do that with."
+    },
+    {
+      "timestamp": "10:15:55AM",
+      "speaker": "Naya Young",
+      "text": "We have one more comment. Board member Lockett, you wanted to make a comment."
+    },
+    {
+      "timestamp": "10:16:03AM",
+      "speaker": "Robin Lockett",
+      "text": "I just wanted to say that I am very, very excited about this. I can't wait to have a briefing with you guys to find out more, because we have to think outside the box and not only just think about it, really move towards that. So I love what I'm hearing. I look forward to briefing with you guys."
+    },
+    {
+      "timestamp": "10:16:25AM",
+      "speaker": "Naya Young",
+      "text": "Thank you, b. That was really, really good. I know we've had many conversations. I'm always very willing just to listen to you because you have a lot of knowledge and expertise. So thank you for bringing this to us."
+    },
+    {
+      "timestamp": "10:16:40AM",
+      "speaker": "Belix Parks",
+      "text": "Thank you so much. Thank you."
+    },
+    {
+      "timestamp": "10:16:44AM",
+      "speaker": "Cedric McCray",
+      "text": "Thank you, Ms. Parks. The next items under the director report are the customary trackers. You may have noticed a little bit different product on the project tracker, special project tracker. That will dovetail into item 7 later in the agenda. But I'll pause for any questions or comments."
+    },
+    {
+      "timestamp": "10:17:03AM",
+      "speaker": "Naya Young",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "10:17:04AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Thank you. I love the new trackers. I think they are great. One of my first questions, for folks who don't know, it's basically a timeline of the different projects that are already underway so that people can know where we are, especially we can know where we are on each project. It is a hefty report. And it's not that many projects. Meaning, this is something that I wish we could do for all projects through the city but that's simply not possible with the amount of paper work. My question to you, is this now going to be part of what you send to the CAC as part of their packets so they can know exactly where they are?"
+    },
+    {
+      "timestamp": "10:17:46AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. That is the plan. I think initially what we brought before the board and to a couple of CACs, specifically East Tampa and Drew Park, based on requests, so staff have built that out across all the CRAs."
+    },
+    {
+      "timestamp": "10:17:59AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Okay. How has the reaction been with East Tampa and Drew Park where we started?"
+    },
+    {
+      "timestamp": "10:18:05AM",
+      "speaker": "Cedric McCray",
+      "text": "To my knowledge it's been positive. I know that we did have a presentation I believe it was at the September or October meeting in Drew Park, and it was very pleasantly received by the members of the CAC."
+    },
+    {
+      "timestamp": "10:18:16AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Wonderful. I'm really thrilled about this going forward. This kind of goes to item 7 a little bit. So I really just am excited about this and hoping that this can kind of keep us on our toes."
+    },
+    {
+      "timestamp": "10:18:27AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. Thank you. Any other questions?"
+    },
+    {
+      "timestamp": "10:18:32AM",
+      "speaker": "Naya Young",
+      "text": "I think this is great. I love it, too, especially as someone that is a lot visual. Being able to see where we are in the process I think is really good. Thank you all for doing this."
+    },
+    {
+      "timestamp": "10:18:43AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes, I have to acknowledge Ms. Newson and our other project staff that have been working very diligently to put this together so that it would be as transparent as possible to meet the board's expectation and the community advisory committees. So thank you. The next item is 12th and osborne. I want to say for the record and I know that Chair Young has received some correspondence in recent months related to the 12th and osborne property that we purchased back in 2023. So I just wanted to publicly say that the release date for the RFP is December 14. There will be a pre-proposal conference that is scheduled for December 21st at 2 p.m. in hanna city center. And all responses will need to be submitted no later than February 15 of 2027 by 3 p.m. and that's the old church site, Southeast Seminole Heights that we demolished, so we're moving forward with that. I want to say thank you to purchasing and Ms. Parks for bringing that into fruition."
+    },
+    {
+      "timestamp": "10:19:49AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:19:50AM",
+      "speaker": "Cedric McCray",
+      "text": "The next item, and you may have seen some information on this. Quarterly, we're looking to do some type of engagement in outreach. We did hear the board again. There were some comments a couple of months ago --"
+    },
+    {
+      "timestamp": "10:20:04AM",
+      "speaker": "Naya Young",
+      "text": "Do you have a copy you can put on the wolf?"
+    },
+    {
+      "timestamp": "10:20:08AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:20:24AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:20:25AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. Thank you. Here we have, so we will have a q & a that's taking place on Monday, December 14 at the fair oaks recreation facility. And this will be for any residents, business owners and the like to just inquire, ask questions. We will have a panel. Attorney Shepard will also be available if there are any legal questions that may come up during the q & a session. But that will be from 4 to 7 on December 14th."
+    },
+    {
+      "timestamp": "10:20:52AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:20:56AM",
+      "speaker": "Cedric McCray",
+      "text": "The last item I have is we were just informed late last week, and this was after our internal deadline for uploading onbase, but we were also recognized by the public relations society of Tampa, Tampa Bay chapter. And I'm going to invite Mr. Robert Allen. As you know, we do have a vendor that we partner with for communications and hcp. So I want to ask him to come up. He's going to talk about it a little bit. Robert Allen, vice president of hcp associates. First off, we want to say thank you to you guys for your continued support on this. We're extremely proud to be working with the Tampa CRA. We've had over ten-year history starting with the Ybor City development corporation, now into the Tampa CRA. We just completed the standards and performance report. I know that's later on the agenda for discussion, but I really want to specifically thank jack smith on our team who has been working with you guys in all manner of capacity to get these reports at a very high and professional level. We're extremely glad that this report, all of the work that the CRA Staff has put together has come together and been recognized for its professionalism and its design and layout. I think you will find the upcoming annual report will be held to the same standard. It is a little bit of a preview with the standards and performance report that I believe you guys have on your agenda for today. Are there any questions I can answer?"
+    },
+    {
+      "timestamp": "10:22:25AM",
+      "speaker": "Naya Young",
+      "text": "Any questions. Board member Carlson."
+    },
+    {
+      "timestamp": "10:22:28AM",
+      "speaker": "Bill Carlson",
+      "text": "No, I said this to jack, but I'll say it to you also. I think you guys do a great job. The CRA needs to be separately communicated because it is a separate organization. We need more of you guys, not less. Especially around announcements related to CRA projects. Where there is an intersection of the CRA and the city, the CRA gets left out. Maybe the next CRA Board Will have to resolve that, but the public deserves to know what is a CRA project and what is a city project. And when the city doesn't communicate, the CRA doesn't allow the CRA to communicate, then it confuses the public about where the money is coming from. And we get e-mails saying why are you funding such and such with city dollars when it's actually CRA dollars and had we communicated more effectively, we would have avoided that. Thank you. We've seen that with several CRAs we've worked with. It is important to let people know how the funding source works."
+    },
+    {
+      "timestamp": "10:23:37AM",
+      "speaker": "Bill Carlson",
+      "text": "You guys do a great job."
+    },
+    {
+      "timestamp": "10:23:39AM",
+      "speaker": "Naya Young",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "10:23:40AM",
+      "speaker": "Lynn Hurtak",
+      "text": "So what is the award for?"
+    },
+    {
+      "timestamp": "10:23:47AM",
+      "speaker": "Cedric McCray",
+      "text": "I'll read it. The Tampa CRA's 2025 annual report received recognition from the public relations society of america Tampa Bay chapter and the event was on December 1st. This award was won through collaboration with our communications firm, hcp, and the tactics annual report category. That's what we won. But the 2025 annual report that we customarily have to submit per state statute by March 31 was submitted by hcp and they informed us late last week that it was selected and we received an award."
+    },
+    {
+      "timestamp": "10:24:22AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Congratulations. That's wonderful. I am not surprised. It's a lovely report."
+    },
+    {
+      "timestamp": "10:24:29AM",
+      "speaker": "Cedric McCray",
+      "text": "Thank you very much."
+    },
+    {
+      "timestamp": "10:24:31AM",
+      "speaker": "Naya Young",
+      "text": "Also, thank you all for putting the notice in spanish as well. Thank you. And thank you all. Brenda Thrower, West Tampa CRA manager in Ybor City. Today I'm here to present item number 4, which is a West Tampa program change for fremont linear park. And it is on your agenda as a staff report because it exceeds the $1 million threshold. If I could use the wolf, you received a memo kind of explaining this project. And this project has been going on for several years. As a matter of fact, we already have it in our budget as two line items. One for the opening of the cross streets along Fremont Avenue which include on the elmo palmetto, cherry, pine, and walnut. Fremont is the street that goes down the middle here. So today is a request to reprogram money so that we can have one cohesive project because we have not only the opening of the cross streets, we also have a park that's in the middle of this. So as we started engaging a consultant to work on the cross streets, we realized quickly that it makes more cost sense and more efficiency if we just include this as one project called fremont linear park improvements. Today that is the request. There is already, as I mentioned, two line items. One for park design, and then another one called grid reestablishment. One has $150,000 in it. The other has $300,000 in it. Today, we are going to combine those items. That's the goal, and to reprogram with your approval, $2 million out of the neighborhood improvement line item to make this project whole. So that is the request today, the reason for, of course, opening the cross streets is to restore the historic grid. And just to mention, we did do a survey in 2024 out to the community to ask their opinion on this. And it came back favorable to go forward with this project."
+    },
+    {
+      "timestamp": "10:26:50AM",
+      "speaker": "Naya Young",
+      "text": "Board member Hurtak and Clendenin."
+    },
+    {
+      "timestamp": "10:26:52AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I wanted to go ahead and move it."
+    },
+    {
+      "timestamp": "10:26:57AM",
+      "speaker": "Alan Clendenin",
+      "text": "I was going to say that I've been in support of the project since day one. Great move for the neighborhood and I think it will be transformational."
+    },
+    {
+      "timestamp": "10:27:07AM",
+      "speaker": "Naya Young",
+      "text": "We have a motion from board member Hurtak and a second from board member Maniscalco. All in favor?"
+    },
+    {
+      "timestamp": "10:27:13AM",
+      "speaker": "Naya Young",
+      "text": "Any opposed?"
+    },
+    {
+      "timestamp": "10:27:17AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:27:26AM",
+      "speaker": "Cedric McCray",
+      "text": "Thank you, Ms. Thrower. The next item is the monthly union station report."
+    },
+    {
+      "timestamp": "10:27:36AM",
+      "speaker": "Naya Young",
+      "text": "Any comments, questions? Okay. Board member Carlson?"
+    },
+    {
+      "timestamp": "10:27:47AM",
+      "speaker": "Bill Carlson",
+      "text": "But just considering at the straz center, straz center, Tampa theatre, Tampa Museum of Art, aquarium, Jackson house, Tampa union station, those are all big projects of the CRA initiated by the CRA. But at the straz center event, there were no shovels for CRA Board members and Chair Henderson spoke, but there was really no role for the CRA. Again, the public wants to know why you are spending money when you could have spent it on roads. That's because it's in a CRA. Same thing with Tampa theatre. They had not included CRA on their agenda until I called and complained. As you know, because I talked to you and cliff, they had not included the CRA logo anywhere except a banner on the back, even though that was hundred percent a CRA project. This is hundred percent CRA project. So the same thing obviously is going to happen because the communication department wants to promote the mayor and her dog instead of the CRA. I would just encourage everyone with the Tampa union station that this is a CRA project, not a city project. Just because the city owns it, doesn't mean that the mayor for political purposes can just change the narrative on things because the public has a right to know it is a CRA project. The public, we get a lot of complaints. Maybe the mayor doesn't get complaints and she likes the political upstaging, but the reality is we have to give accurate information to the public, and if the communication department doesn't want to do it, we need to tell them to stop and we need to manage these projects ourselves. Thank you."
+    },
+    {
+      "timestamp": "10:29:26AM",
+      "speaker": "Cedric McCray",
+      "text": "Point taken, Mr. Carlson. I will tell you that we are working --"
+    },
+    {
+      "timestamp": "10:29:31AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:29:33AM",
+      "speaker": "Cedric McCray",
+      "text": "We are working with the communications department related to that. I know that you all received the save the date for some time in December, January. That timeline as we provided pictures in the report as well, that have been provided by Logistics and Asset Management and Director Colina. The save the date probably is going to be pushed back. I believe probably fall sometime in the February, march time frame. But we have encouraged and we will continue, I believe, Chair Young was actually -- had done an interview in recent weeks related to the progress of Tampa union station if, and, or when that comes to pass and we have a set date and time we will ensure that all of the board members are --"
+    },
+    {
+      "timestamp": "10:30:14AM",
+      "speaker": "Bill Carlson",
+      "text": "The interview with Chairman Young only happened after I complained about it because I don't think -- I complained to you, cliff, and the communication department. Communication department should not be leading on it. The only thing that the city should be doing is say thank you to the CRA for giving the money, but this is a CRA project. And the public deserves to know that. I think we just have to -- obviously, from what happened on Monday, that was discussed earlier, the mayor and her political cronies publicized a terrible event that happened on -- and took political advantage of a terrible event that happened over the weekend. They're going to do the same thing over and over again. They are going to try to deal with every issue that comes up, and they are going to try to change things for political purposes. We need to make sure that we give the public accurate information and that we don't let the mayor and her communication department, her political people politicize things. We need it not to be political at all. It has to be about giving accurate information to the public. Thank you."
+    },
+    {
+      "timestamp": "10:31:12AM",
+      "speaker": "Naya Young",
+      "text": "Any other comments? All right. Moving right along."
+    },
+    {
+      "timestamp": "10:31:17AM",
+      "speaker": "Cedric McCray",
+      "text": "Next item on the agenda is related to the jacques house update. We have representatives, Dr. Collins and Dr. Scott that are here to answer any questions that you all may have."
+    },
+    {
+      "timestamp": "10:31:32AM",
+      "speaker": "Naya Young",
+      "text": "What is that noise? What is that? Dr. Collins -- it sounds like bats or something. Dr. Collins or Dr. Scott. I'm just asking if they have anything they would like to add."
+    },
+    {
+      "timestamp": "10:32:05AM",
+      "speaker": "Naya Young",
+      "text": "Good morning. I know it's a written report, but do you have anything pertinent that you would like to add? Report. I think the report is extremely thorough and probably present all the updated information. I want to ask a different type of question for the reports that we're doing monthly. If we can present the report to you and not overwhelm the staff, the CRA Staff have been great with us. We don't have any problems with them. The City Council has been great with us as well. We don't have a problem. We are beginning to have a problem now because when we leave here today, our report for the progress that we've had for next month meeting is due tomorrow. It's unconscionable. What I'd like to do is we present the report. The report is to come to you. We'll present a monthly report. And if we can present the report to you monthly and not have the staff have to be engaged to tell us when the deadline to get the report to them, we have no problem whatsoever being here, and we don't need to talk if you don't want us to. But we want to make sure we present you a thorough report. The report that was presented the day after last month's meeting, we got a call that it wasn't enough, and it needed to be changed. Did we have additional information? Certainly, but we were going to present it here today anyway. So we're asking that that be modified because what we're being asked to do as one of the entities that are presenting to you as one of your 501(c)(3) nonprofit organizations, we simply ask if we can present the report to you, you receive it, we can get it to you before, but it's kind of impossible for us to tell you our progress tomorrow by the end of the work day. I understand the staff. This is not a staff related problem. It's just that for time purposes, we can't project that forth."
+    },
+    {
+      "timestamp": "10:34:11AM",
+      "speaker": "Naya Young",
+      "text": "Board member Clendenin, and then I see, Director McCray, you had a comment."
+    },
+    {
+      "timestamp": "10:34:16AM",
+      "speaker": "Alan Clendenin",
+      "text": "Yeah, and I can speak before Mr. McCray because maybe he can respond. In light of the holidays and everything else going on, like you said, with the timelines, if it's okay with the board, I would say let's defer the next report until the February 11 CRA meeting."
+    },
+    {
+      "timestamp": "10:34:34AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Second."
+    },
+    {
+      "timestamp": "10:34:35AM",
+      "speaker": "Naya Young",
+      "text": "We have a motion from board member Clendenin, a second from board member Hurtak, to continue the next report for the February --"
+    },
+    {
+      "timestamp": "10:34:47AM",
+      "speaker": "Alan Clendenin",
+      "text": "February 11, 2027."
+    },
+    {
+      "timestamp": "10:34:49AM",
+      "speaker": "Naya Young",
+      "text": "February 11, 2027, CRA meeting. Did you want to make a comment before we vote? That way we are not required to address tomorrow's meeting for January. This way, when we give you the February 11 meeting, to you, if there's any update we have that's pertinent, we're going to make sure that, whether Dr. Scott, myself or another board member present, we will make sure we bring that information and update it to you as soon as possible because something may happen. But we just cannot present a report to you even after this. It is impossible to give you a report the next day, and you get to see our progress. You will not see it because there is none."
+    },
+    {
+      "timestamp": "10:35:39AM",
+      "speaker": "Cedric McCray",
+      "text": "Cedric McCray, Tampa CRA director. I just want to let the board Know we will still have a level of flexibility with the Jackson House Foundation as we receive those reports."
+    },
+    {
+      "timestamp": "10:35:49AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. We had a motion and we had a second. All in favor? Any opposed? All right. Thank you both. Board member Carlson."
+    },
+    {
+      "timestamp": "10:35:58AM",
+      "speaker": "Bill Carlson",
+      "text": "Dr. Collins, the purpose of this is just to get an update of information for us and for the public. But our intention is not to be burdensome to make you all spend hours and hours and hours writing something. So if you have feedback on how we can simplify it or reduce the amount, we need you all working on saving the building, not writing the reports. If there is a shorter way to do it or simpler way, let us know, let a Chair Know, and we'll change that. Thank you. Because we knew we would have the budget. We knew we would have the timeline. Happy to present it to you, but we didn't have it then. Then we get a call asking us to change the report. Wasn't enough information. It will never be enough information 24 hours later. That's what I wanted the board to understand. We're not trying to dismantle what you have requested of us. We're willing to provide it. We just can't give it to you 24 hours after because there's no time for progress. The time is not there."
+    },
+    {
+      "timestamp": "10:37:01AM",
+      "speaker": "Naya Young",
+      "text": "Thank you, both. Following what their standards are so they can do what they need to do. We need to get some relief for them as well as for us. February, that give us enough time. We'll get the report in and every other month may not be bad because we have a month in between to get it on time to them and give substantial information that has some grounds."
+    },
+    {
+      "timestamp": "10:37:28AM",
+      "speaker": "Naya Young",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:37:29AM",
+      "speaker": "Lynn Hurtak",
+      "text": "What I'm hearing her say is it would be better to do an every other month report. Them."
+    },
+    {
+      "timestamp": "10:37:38AM",
+      "speaker": "Lynn Hurtak",
+      "text": "That would actually be a separate motion. Mr. Clendenin, do you want to make that motion? Do you want to update the motion that you made? I guess we have to redo it anyway. I'll go ahead and make a motion for the Jackson House Foundation starting on the February 11 meeting, to only report every other month."
+    },
+    {
+      "timestamp": "10:37:59AM",
+      "speaker": "Naya Young",
+      "text": "We have a motion from board member Hurtak. A second from board member Miranda. All in favor? Any opposed? All righty. Thank you both. Thank you. Have a great day."
+    },
+    {
+      "timestamp": "10:38:10AM",
+      "speaker": "Naya Young",
+      "text": "You too. Item number 7."
+    },
+    {
+      "timestamp": "10:38:22AM",
+      "speaker": "Cedric McCray",
+      "text": "Good morning again, board. Item 7 is related to a motion and request to discuss project status review timelines on projects, delay strategies and improving the reporting. As we shared during the director's report, we have made some augmentation and adjustments and additions to the monthly report related to the CRA ongoing projects and timelines to add a level of transparency. I just wanted to kind of have the conversation and then field any questions that you all may have after having an opportunity to review the document."
+    },
+    {
+      "timestamp": "10:38:58AM",
+      "speaker": "Naya Young",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "10:38:59AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I think it was a great document. Again, I love the new timeline, but what are we doing with the timeline to then make sure we're going as fast as we can with these projects?"
+    },
+    {
+      "timestamp": "10:39:12AM",
+      "speaker": "Cedric McCray",
+      "text": "I would remind the board that because of some of the commitments that have been made, some of the applicants that have come in or been awarded funds for reimbursement are private owned entities. The projects that we facilitate or you all approve internally that are CRA led and driven, we work with the various departments. I can use West Tampa for an example. We have probably two or three parks projects, and we work very closely with Director Fowler and his team to kind of build that out. We move at a certain cadence. We have monthly meetings with those staff, the projects, the consultants, the contractors that are on those. So we're pushing to get things rolling. There are some other projects that we, quite frankly, we're not in control. If you all have awarded funding for a specific project privately owned they may say, hey, we're using those funds and we have that commitment from the CRA Board and/or the City of Tampa and we're going to use that to leverage additional funds. They then go out and seek those funds so that they can build out and add on to the funding that they need for their respective projects or they may have a fund-raising goal that they still need to meet. So it varies depending on what specific project it is."
+    },
+    {
+      "timestamp": "10:40:33AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Okay. Again, I'm just going to hope that it starts to be a conversation within the different CACs as they see the timelines so that they can talk about them every month and figure out, like, what's going on. And expect from me similarly questions I had a couple of CRAs ago to pretty much the same thing, too."
+    },
+    {
+      "timestamp": "10:40:54AM",
+      "speaker": "Cedric McCray",
+      "text": "The one standpoint I would say, and this is discussion between staff and our attorney as well as the board, some of the funding agreements and the structure. We want to hold people to a certain standard and process and maybe setting timelines, hey, you need to be turning dirt within 24 months or 36 months. But as I stated, each situation is different."
+    },
+    {
+      "timestamp": "10:41:20AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. Any other questions? Thank you, Director McCray. Moving right along."
+    },
+    {
+      "timestamp": "10:41:29AM",
+      "speaker": "Cedric McCray",
+      "text": "Now we're moving on to required approvals. We have Mr. David bailey is up for consideration for reappointment to the Ybor City CAC."
+    },
+    {
+      "timestamp": "10:41:41AM",
+      "speaker": "Naya Young",
+      "text": "I have a motion by board member Maniscalco. Second from board member Miranda to approve Ybor City community advisory council appointment for David bailey. All in favor? Any opposed? Congratulations to Mr. David bailey. And then move to approve items 10 through 13. We have a motion from board member Clendenin and a second from board member Maniscalco. All in favor? Any opposed? All righty. Director McCray?"
+    },
+    {
+      "timestamp": "10:42:24AM",
+      "speaker": "Cedric McCray",
+      "text": "Thank you. It was brought to my attention we may have somewhat of a procedural issue, but we'll make sure that we have conversations with the board members related to some of the items that are listed as receive and file. We'll work with the clerk's office just to make sure we're all on the same page there. One thing I did omit from the director's report and you may have it at your seat at the dais, we have our quarterly newsletter. Maybe sent out electronically and we'll have hard copies for our various CACs when we start back in January. But I wanted to bring that to your attention as well."
+    },
+    {
+      "timestamp": "10:42:59AM",
+      "speaker": "Naya Young",
+      "text": "And then also for item number 10, I was able to go visit sanchez y haya and for the plaque, they are going to include Gwendolyn Henderson's name on the plaque. I think that's very nice to honor her. They are going to put her on there."
+    },
+    {
+      "timestamp": "10:43:19AM",
+      "speaker": "Guido Maniscalco",
+      "text": "[Inaudible]"
+    },
+    {
+      "timestamp": "10:43:20AM",
+      "speaker": "Naya Young",
+      "text": "It's a very, very nice plaque. Yeah, that's all. Carlson."
+    },
+    {
+      "timestamp": "10:43:30AM",
+      "speaker": "Bill Carlson",
+      "text": "No, it was just recently, the third anniversary of black english. Everybody, don't forget that important retail store."
+    },
+    {
+      "timestamp": "10:43:42AM",
+      "speaker": "Naya Young",
+      "text": "Director McCray, did you have anything else?"
+    },
+    {
+      "timestamp": "10:43:44AM",
+      "speaker": "Cedric McCray",
+      "text": "One other thing. As you know, a few years ago, we had a board retreat."
+    },
+    {
+      "timestamp": "10:43:51AM",
+      "speaker": "Naya Young",
+      "text": "I have my motion."
+    },
+    {
+      "timestamp": "10:43:52AM",
+      "speaker": "Cedric McCray",
+      "text": "In looking ahead, would like to have that discussion with the board. I know that come May 1st there may be some different folks in the dynamic of the City Council and the board may be different. I think it would be imperative that we have the conversation because of the dynamics of what we have going on within the community Redevelopment agency here at the City of Tampa. And we were looking at the June 10th meeting to have that retreat with the board."
+    },
+    {
+      "timestamp": "10:44:23AM",
+      "speaker": "Naya Young",
+      "text": "I do have that motion."
+    },
+    {
+      "timestamp": "10:44:25AM",
+      "speaker": "Alan Clendenin",
+      "text": "I recognize Chairwoman Naya Young."
+    },
+    {
+      "timestamp": "10:44:28AM",
+      "speaker": "Naya Young",
+      "text": "I move to make a motion for the community Redevelopment agency staff to host a CRA Board retreat on June 10th, 2027."
+    },
+    {
+      "timestamp": "10:44:35AM",
+      "speaker": "Alan Clendenin",
+      "text": "I have a motion from Chairwoman Young, second from board member Miranda. All those in favor say aye. Opposed? Ayes have it. Anything else? Gavel back."
+    },
+    {
+      "timestamp": "10:44:49AM",
+      "speaker": "Naya Young",
+      "text": "Thank you. All righty."
+    },
+    {
+      "timestamp": "10:44:53AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Real quick, council member Henderson, if you have driven by Jefferson high school where the auditorium is at, her name has been placed as the Gwendolyn, gwen Henderson auditorium. I pass by all the time. If you go by that way, you'll see it. It's very prominently displayed."
+    },
+    {
+      "timestamp": "10:45:14AM",
+      "speaker": "Naya Young",
+      "text": "All righty. That's it for business."
+    },
+    {
+      "timestamp": "10:45:21AM",
+      "speaker": "Naya Young",
+      "text": "The motion, yeah, it would be for 9 a.m. any new business? Board member Clendenin?"
+    },
+    {
+      "timestamp": "10:45:34AM",
+      "speaker": "Alan Clendenin",
+      "text": "Yes. I've been working with CRA Staff and our budget analyst about the bricking on Ybor City. I know we've had this conversation. I motion for expedited completion of Ybor City 7th avenue brick streets. Move the CRA Staff coordinate with Ybor City Community Advisory Committee CAC to develop and present a comprehensive plan to expedite and complete the bricking of 7th avenue by the end of calendar year FY 2027 if possible. Plan should include recommendations for reprogramming existing CRA funds, identifying any additional funding needs, accelerating procurement and construction schedules and coordinating construction activities to minimize disruption to local businesses and special events. Plan should include specific funding allocations, construction milestones and projected completion dates with a goal of completing the entire project in calendar year 2027."
+    },
+    {
+      "timestamp": "10:46:26AM",
+      "speaker": "Naya Young",
+      "text": "We have a motion by board member Clendenin and a second from board member Maniscalco."
+    },
+    {
+      "timestamp": "10:46:31AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Quick comment. It's already been done several blocks at a time and we have seen the difference. What I like about it, first, the historic nature of ybor. It's close to how it originally was. Second, how it slows down traffic because you can't speed on it. Some parts are rougher than others. Council member Miranda noticed this. Closer to 15th, you can see it's very different. It's rockier there, but once you go further, it is a little smoother. Again, it will slow down traffic. It looks nicer. It matches, per the historic district, and I've heard a lot of positive feedback about it. So I'm glad that you made this motion, we get it done. At the end of the day, we'll be glad we did it."
+    },
+    {
+      "timestamp": "10:47:18AM",
+      "speaker": "Naya Young",
+      "text": "Are you finished with yours? Did we vote?"
+    },
+    {
+      "timestamp": "10:47:22AM",
+      "speaker": "Bill Carlson",
+      "text": "I want to add another comment on it. I've been very supportive of this from the beginning. One of the things we did was we did pay-go. That's what you're referring to. Instead of taking out a loan, we decided to go a couple of blocks a year to save taxpayer money by not taking out a loan. We also used historic bricks to make it historically accurate. I think it looks great. Slows people down. There was a vintage car event a few months ago, and that was interesting watching everybody go really, really slow with their vintage cars. My question is, I was just on it again yesterday. It looks like the crosswalk areas have not been done. I don't know what the plan is with that. Do you know what percentage still has to be done? Is it like 20%? Because it's longer than I expected it to be by now. Brenda Thrower, Ybor City CRA manager. We have completed four blocks. There are ten blocks along 7th avenue and ybor one and four blocks in ybor 2. The next phase is to do the intersections of 17th, 18th, 19th. That is actually, they already have a contract on board and we're moving forward to schedule that for early 2027. And with your motion, then we can complete the rest of those blocks. But there are two CRAs that we're having to dip into. Just so you know, just for sensitivity, the neighborhood, ybor 2, has been very interested in sidewalks as a priority. So we want to make sure we also have that priority as well as we're doing the brick segment of 7th."
+    },
+    {
+      "timestamp": "10:48:53AM",
+      "speaker": "Alan Clendenin",
+      "text": "Because of the contracts we're using, also an economy or a fiscal responsibility. We already have contractors there in place. They don't have to stand down, set up. If you're able to combine the projects, should over the long run save us money."
+    },
+    {
+      "timestamp": "10:49:10AM",
+      "speaker": "Naya Young",
+      "text": "Motion from board member Clendenin. Second from board member Maniscalco. All in favor? Any opposed? Quick question for the motion. Director McCray, the location for the retreat will be hanna?"
+    },
+    {
+      "timestamp": "10:49:26AM",
+      "speaker": "Cedric McCray",
+      "text": "To be determined. We have reserved hanna, but logistically it may be easier to be here, but we'll say hanna for now."
+    },
+    {
+      "timestamp": "10:49:37AM",
+      "speaker": "Naya Young",
+      "text": "All righty. That will be publicly noticed as well."
+    },
+    {
+      "timestamp": "10:49:41AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes, ma'am."
+    },
+    {
+      "timestamp": "10:49:45AM",
+      "speaker": "Naya Young",
+      "text": "I like that idea. Any other new business? All right."
+    },
+    {
+      "timestamp": "10:49:52AM",
+      "speaker": "Naya Young",
+      "text": "Motion from board member Maniscalco. A second from board member Miranda. All in favor? Any opposed? We are adjourned. [ sounding gavel ] disclaimer: this file represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Any person who needs a verbatim transcript of the proceedings may need to hire a court reporter. ▶ meeting video community Redevelopment agency - 12/10/26published: December 10, 2026▶ watch on youtube the information contained in these pages represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Persons requiring a verbatim transcript may need to hire a court reporter. © - City of Tampa (813) 274-8211"
+    }
+  ],
+  "segment_count": 195,
+  "scraped_at": "2026-12-15T13:10:54.429971"
+}
