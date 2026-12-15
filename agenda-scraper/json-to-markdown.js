@@ -542,10 +542,10 @@ function renderChangesSection(changeLog, meeting) {
 // ------------------------------------------------------------------
 
 const ADDENDUM_LABELS = {
-    walkons: 'Walk-on Items / New Business',
-    removedFromConsent: 'Removed from Consent for Separate Vote',
-    continuances: 'Continuances & Removals',
-    otherChanges: 'Other Changes',
+    walkons: 'Walk-on items / new business',
+    removedFromConsent: 'Removed from consent for separate vote',
+    continuances: 'Continuances & removals',
+    otherChanges: 'Other changes',
 };
 
 /** First ~max chars of a description, cut at a word boundary. */
