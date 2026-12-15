@@ -5,7 +5,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts } = require('../lib/agenda-stats');
+const { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts, statedTerms } = require('../lib/agenda-stats');
 
 const item = (number, title, raw = '', { fis = '', section = 'Finance Committee' } = {}) => ({
   number,
@@ -164,11 +164,47 @@ test('a row total wildly above the title is flagged, not corrected', () => {
 });
 
 test('an annual figure in the title against a multi-year row total is flagged, with the lower as its floor', () => {
-  // 3/5/26 item 40 F26-21816: rows total $1,000,000, title quotes $200,000 a year
+  // 3/5/26 item 40 F26-21816 with its term left out: rows total $1,000,000, title
+  // quotes $200,000 a year. The real title states a five-year term and reconciles.
   const s = summarizeItem(item(40, 'Resolution approving an Agreement for legal services at $200,000 per year',
     '01100.220500.531002 $1,000,000 (Expenditure)\nGeneral Fund.\n'));
   assert.equal(s.check, 'review');
   assert.equal(s.low, 200000);
+});
+
+test('statedTerms reads a contract term in years, as a digit or a word', () => {
+  assert.deepEqual(statedTerms('$309,825 annually for five (5) years'), [5]);
+  assert.deepEqual(statedTerms('$309,825 on annually for a five year period'), [5]);
+  assert.deepEqual(statedTerms('$40,000 per year for 3 years'), [3]);
+  assert.deepEqual(statedTerms('for a 4-year term'), [4]);
+  assert.deepEqual(statedTerms('$200,000 per year'), []);
+  assert.deepEqual(statedTerms('annually for one (1) year'), []);
+});
+
+// 12/3/26 item 8 PS26-28763: five contract years straddle six fiscal years
+const FIRE_TRAINING_TITLE =
+  'Resolution approving an interlocal agreement between City of Tampa, Florida and the School Board of Hillsborough County, Florida for the provision of fire training education for Tampa Fire Rescue firefighters in the amount of three hundred and nine thousand eight hundred and twenty-five dollars ($309,825) annually for five (5) years; authorizing the execution thereof by the Mayor of the City of Tampa; providing an effective date.';
+const FIRE_TRAINING_FIS =
+  'This resolution approves an agreement between the School Board of Hillsborough County, Florida and the City of Tampa for the provision of fire education training in the amount of $309,825 on annually for a five year period.';
+const fireTrainingRows = (lastYear) =>
+  '01100.215100.531001 $77,456 FY2027 (Expenditure)\nGeneral Fund. Fire Dept Training. Employee Training - Other Professional Services.\n' +
+  ['FY2028', 'FY2029', 'FY2030', 'FY2031']
+    .map((fy) => `01100.215100.531001 $309,825 ${fy} (Expenditure) - subject to annual appropriation\nGeneral Fund. Fire Dept Training. Employee Training - Other Professional Services.\n`)
+    .join('') +
+  `01100.215100.531001 ${lastYear} FY2032 (Expenditure) - subject to annual appropriation\nGeneral Fund. Fire Dept Training. Employee Training - Other Professional Services.`;
+
+test('a yearly price times the stated term agrees with rows across more fiscal years', () => {
+  const s = summarizeItem(item(8, FIRE_TRAINING_TITLE, fireTrainingRows('$232,369'), { fis: FIRE_TRAINING_FIS }));
+  assert.equal(s.kind, 'spending');
+  assert.equal(s.amount, 1549125);
+  assert.equal(s.check, 'verified');
+});
+
+test('rows that are not the yearly price times the term are still flagged', () => {
+  // same item with a last row that leaves the total $50,000 short of five years
+  const s = summarizeItem(item(8, FIRE_TRAINING_TITLE, fireTrainingRows('$182,369'), { fis: FIRE_TRAINING_FIS }));
+  assert.equal(s.amount, 1499125);
+  assert.equal(s.check, 'review');
 });
 
 test('a title figure with no amounts on the sheet is flagged, with no floor', () => {

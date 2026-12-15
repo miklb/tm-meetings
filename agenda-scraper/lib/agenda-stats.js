@@ -74,6 +74,27 @@ const STATED_MONEY_RE = /\$\s*(\d[\d,]*(?:\.\d+)?)\)?(\s*(?:million|billion)\b)?
 const TITLE_FIGURE_RE =
   /(?:appropriation of|(?:amount|sum|total|price|cost|value) of|not (?:to )?exceed(?:ing)?|adding)\s+\$\s*(\d[\d,]*(?:\.\d+)?)(\s*(?:million|billion)\b)?/gi;
 
+// A yearly price over a stated term: "annually for five (5) years", "per year
+// for 3 years", "for a five year period" (12/3/26 item 8).
+const TERM_NUMBER = '(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten)(?:\\s*\\(\\d{1,2}\\))?';
+const TERM_RE = new RegExp(
+  `(?:(?:annually|per\\s+year|a\\s+year|each\\s+year|per\\s+annum)\\s+for\\s+(?:a\\s+)?${TERM_NUMBER}[\\s-]+years?` +
+    `|for\\s+a\\s+${TERM_NUMBER}[\\s-]+year\\s+(?:period|term))`,
+  'gi',
+);
+const TERM_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+
+/** Contract terms in years that a title or fiscal impact statement states. */
+function statedTerms(text) {
+  const terms = [];
+  for (const m of String(text || '').matchAll(TERM_RE)) {
+    const word = (m[1] || m[2]).toLowerCase();
+    const n = TERM_WORDS[word] || Number(word);
+    if (n > 1) terms.push(n);
+  }
+  return [...new Set(terms)];
+}
+
 const round2 = (n) => Math.round(n * 100) / 100;
 const agree = (a, b) => Math.abs(a - b) <= AGREE_WITHIN;
 const dollars = (n) => `$${n.toLocaleString('en-US')}`;
@@ -213,7 +234,10 @@ function summarizeItem(item) {
     return done('reallocation', Math.max(spending, decreases), 'rows', 'unchecked');
   }
 
-  if (spending > 0) return _checkedSpending(base, done, flagged, spending, stated, titleAmounts, fisAmounts);
+  if (spending > 0) {
+    const terms = statedTerms(`${title} ${fis}`);
+    return _checkedSpending(base, done, flagged, spending, stated, titleAmounts, fisAmounts, terms);
+  }
 
   // Only a decrease: a close-out returning money, with nothing new approved.
   if (decreases > 0) {
@@ -254,13 +278,19 @@ function summarizeItem(item) {
   return done('none', 0, 'rows', base.amountTbd ? 'unchecked' : 'verified');
 }
 
-function _checkedSpending(base, done, flagged, spending, stated, titleAmounts, fisAmounts) {
+function _checkedSpending(base, done, flagged, spending, stated, titleAmounts, fisAmounts, terms = []) {
   if (!stated.length) return done('spending', spending, 'rows', 'unchecked');
   if (stated.some((s) => agree(s, spending))) return done('spending', spending, 'rows', 'verified');
   // Staff itemize in prose ("$781,022.21 ... and $881,210.88"), so the rows can
   // match the parts added up (11/5/26 items 41 and 47).
   const addsUp = (figures) => figures.length > 1 && agree(figures.reduce((s, n) => s + n, 0), spending);
   if (addsUp([...new Set(titleAmounts)]) || addsUp([...new Set(fisAmounts)])) {
+    return done('spending', spending, 'rows', 'verified');
+  }
+  // A yearly price times the stated term. The rows can run a fiscal year longer
+  // than the term, since contract years straddle fiscal years (12/3/26 item 8:
+  // five years of $309,825 across FY27 to FY32).
+  if (terms.some((n) => stated.some((s) => agree(s * n, spending)))) {
     return done('spending', spending, 'rows', 'verified');
   }
 
@@ -384,4 +414,4 @@ function computeAgendaStats(meeting) {
   };
 }
 
-module.exports = { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts };
+module.exports = { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts, statedTerms };
