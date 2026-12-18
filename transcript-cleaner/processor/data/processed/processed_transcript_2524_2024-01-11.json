@@ -2827,8 +2827,8 @@
     },
     {
       "timestamp": "02:03:03PM",
-      "speaker": "Jc Hutchinson",
-      "text": "Good afternoon, council. Jc Hutchinson, Chief Building Official, construction service manager to provide an overview of proposed chapter 5 changes. I should have a presentation that is uploaded."
+      "speaker": "JC Hutchinson",
+      "text": "Good afternoon, council. JC Hutchinson, Chief Building Official, construction service manager to provide an overview of proposed chapter 5 changes. I should have a presentation that is uploaded."
     },
     {
       "timestamp": "02:03:17PM",
@@ -6132,5 +6132,5 @@
     }
   ],
   "segment_count": 1225,
-  "scraped_at": "2026-12-18T12:13:21.843371"
+  "scraped_at": "2026-12-18T12:50:50.885323"
 }

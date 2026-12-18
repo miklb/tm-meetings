@@ -62,7 +62,8 @@
           "seconds": 5547
         }
       ],
-      "offset_seconds": 798
+      "offset_seconds": 798,
+      "transcript_start_time": "9:09:23AM"
     }
   ]
 }

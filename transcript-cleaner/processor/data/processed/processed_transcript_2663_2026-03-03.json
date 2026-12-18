@@ -28,7 +28,12 @@
     {
       "timestamp": "5:02:56PM",
       "speaker": "Naya Young",
-      "text": "Here. Carlson?"
+      "text": "Here."
+    },
+    {
+      "timestamp": "5:02:57PM",
+      "speaker": "",
+      "text": "Viera? Carlson?"
     },
     {
       "timestamp": "5:02:58PM",
@@ -53,22 +58,72 @@
     {
       "timestamp": "5:03:27PM",
       "speaker": "Charlie Miranda",
-      "text": "Mr. Chairman, council members, I'm deeply honored today to be here for how many times? 18 times straight, I believe, that this fine department, the Purchasing Department and staff of the designated procurement -- it's procurement month today in the business world that we're in, Tampa City Council hereby acknowledges the fact that march has been designated as procurement month, we, therefore, would like to acknowledge the Purchasing Department and their staff for outstanding achievements. This does not come every year if you don't do anything right. You are following the rules. You do what you have to do. You've been looked at by purchasing departments throughout the country, the procurement process, 55 years has been going on, and this City of Tampa is honored to have with us today the purchasing Director DeAnna Faggart and outstanding staff. Pleasure to present the commendation, procurement month, because it is the month of the procurement. You guys, all of you, and before I finish here, come up to the mike and mention your name because I want you to be recognized. It's not easy to have a city that has the type of budget this city has or any other city no matter how fall or big it is and do it correctly. Beautiful. You all have done this. That's why I want -- [speaking over one another] I did it intentionally to catch you. I'm honored that you caught on. That's why you are the chairman. What I'm saying is that the facts are what they are. You follow the rules. You have the process you go through. You don't say I'm the greatest. You are because you've met the rules and regulations of the procurement process that they have not only here but throughout the country. All of us in the City of Tampa, including the seven council members, we say thank you from the bottom of our hearts for doing what you do. I would appreciate it if you say a couple of words and then let your department, just say your names and what they do. Thank you very much. My honor to be here. [ applause ] DeAnna Faggart, director of purchasing, here with a couple of representatives from our staff. Nigp is the national institute of government purchasing, and they recognize nationally the month of march as procurement month. And the intention is just to bring light to what we do every day as professionals, what our role is in making sure that things -- the process is followed, the ordinances are followed, the rules are followed as we are procuring all of the supplies that are required to keep a city like Tampa running. So I just wanted to bring some staff forward. We appreciate you all, recognizing us 5 p.m. on a Tuesday and just allowing us to celebrate our profession and everything that we do and everything that this staff does. I'll let them introduce themselves. Cheryl aldridge. I am the purchasing systems manager."
+      "text": "Mr. Chairman, council members, I'm deeply honored today to be here for how many times? 18 times straight, I believe, that this fine department, the Purchasing Department and staff of the designated procurement -- it's procurement month today in the business world that we're in, Tampa City Council hereby acknowledges the fact that march has been designated as procurement month, we, therefore, would like to acknowledge the Purchasing Department and their staff for outstanding achievements. This does not come every year if you don't do anything right. You are following the rules. You do what you have to do. You've been looked at by purchasing departments throughout the country, the procurement process, 55 years has been going on, and this City of Tampa is honored to have with us today the purchasing Director DeAnna Faggart and outstanding staff. Pleasure to present the commendation, procurement month, because it is the month of the procurement. You guys, all of you, and before I finish here, come up to the mike and mention your name because I want you to be recognized. It's not easy to have a city that has the type of budget this city has or any other city no matter how fall or big it is and do it correctly. Beautiful. You all have done this. That's why I want -- [speaking over one another] I did it intentionally to catch you. I'm honored that you caught on. That's why you are the chairman. What I'm saying is that the facts are what they are. You follow the rules. You have the process you go through. You don't say I'm the greatest. You are because you've met the rules and regulations of the procurement process that they have not only here but throughout the country. All of us in the City of Tampa, including the seven council members, we say thank you from the bottom of our hearts for doing what you do. I would appreciate it if you say a couple of words and then let your department, just say your names and what they do. Thank you very much. My honor to be here. [ applause ]"
+    },
+    {
+      "timestamp": "5:05:45PM",
+      "speaker": "",
+      "text": "Thank you very much. DeAnna Faggart, director of purchasing, here with a couple of representatives from our staff. Nigp is the national institute of government purchasing, and they recognize nationally the month of march as procurement month. And the intention is just to bring light to what we do every day as professionals, what our role is in making sure that things -- the process is followed, the ordinances are followed, the rules are followed as we are procuring all of the supplies that are required to keep a city like Tampa running. So I just wanted to bring some staff forward. We appreciate you all, recognizing us 5 p.m. on a Tuesday and just allowing us to celebrate our profession and everything that we do and everything that this staff does. I'll let them introduce themselves."
+    },
+    {
+      "timestamp": "5:06:39PM",
+      "speaker": "",
+      "text": "Good evening. Cheryl aldridge. I am the purchasing systems manager."
     },
     {
       "timestamp": "5:06:43PM",
       "speaker": "Alan Clendenin",
-      "text": "How long have you been with the city? My name is celeste gibbons-peoples. I am a certified senior procurement analyst. I've been with the city 40 years. Michelle estevez, senior procurement analyst. Next month I will be 36 years with the city. I'm jill elder. I'm a purchasing technician. I've been with the city for three years. My name is chelsea. I'm a procurement analyst. I've been with the city for about a year and a half. My name is Anthony mcgee. I'm in charge of the City of Tampa warehouses. I've been with the city about 26 years."
+      "text": "How long have you been with the city?"
+    },
+    {
+      "timestamp": "5:06:45PM",
+      "speaker": "",
+      "text": "Since 2020."
+    },
+    {
+      "timestamp": "5:06:50PM",
+      "speaker": "",
+      "text": "Good evening, council. My name is celeste gibbons-peoples. I am a certified senior procurement analyst. I've been with the city 40 years."
+    },
+    {
+      "timestamp": "5:07:00PM",
+      "speaker": "",
+      "text": "Good evening. Michelle estevez, senior procurement analyst. Next month I will be 36 years with the city."
+    },
+    {
+      "timestamp": "5:07:11PM",
+      "speaker": "",
+      "text": "Good evening. I'm jill elder. I'm a purchasing technician. I've been with the city for three years."
+    },
+    {
+      "timestamp": "5:07:18PM",
+      "speaker": "",
+      "text": "Good evening. My name is chelsea. I'm a procurement analyst. I've been with the city for about a year and a half."
+    },
+    {
+      "timestamp": "5:07:25PM",
+      "speaker": "",
+      "text": "Good evening. My name is Anthony mcgee. I'm in charge of the City of Tampa warehouses. I've been with the city about 26 years."
     },
     {
       "timestamp": "5:07:37PM",
       "speaker": "Alan Clendenin",
-      "text": "How long have you been with the city? Two and a half as the director, but 12 years total."
+      "text": "How long have you been with the city?"
+    },
+    {
+      "timestamp": "5:07:38PM",
+      "speaker": "",
+      "text": "12 years. Two and a half as the director, but 12 years total."
     },
     {
       "timestamp": "5:07:43PM",
       "speaker": "Alan Clendenin",
       "text": "For everybody here, I imagine this department has seen some dramatic changes. The difference in what the scope and the scale of the job is just -- has just escalated. Just even the last couple of years."
+    },
+    {
+      "timestamp": "5:08:01PM",
+      "speaker": "",
+      "text": "We have to roll with it, right?"
     },
     {
       "timestamp": "5:08:02PM",
@@ -93,12 +148,32 @@
     {
       "timestamp": "5:09:02PM",
       "speaker": "Alan Clendenin",
-      "text": "Mr. Scaglione, start with your name, please. I have the vice-chair here, Stephanie poynor. Andy joe Scaglione. Number one, would like to thank the committee. We have a very engaged, SMART, attendance ratio is very high. Hardworking group. Hoyt is here and Stephanie and we enjoy great relationship with Hagar and Mr. Mike Perry. And thank you for always being there also at our meetings. Justin. We have really a great team. I don't give compliments unless they are deserving. They are deserving, okay? So we'll go into the first item that we discussed in detail. Our meetings are over three hours once a month. Each one of you all have been there. The first one is property tax reduction risk due to potential tax reform. As you know, this proposal as published would gradually eliminate nonschool property taxes for primary homeowners over a ten-year period starting 2027. It also establishes protections for public safety by prohibiting cities and municipalities from reducing total funding of law enforcement below the 2024-25 levels. We have handed out -- I know you all know this upside down, but the public does not -- a slide from the CFO included in the FY '26 budget to highlight the reliance the city has on property tax to fund public safety. A reduction in property tax revenue --"
+      "text": "Mr. Scaglione, start with your name, please."
+    },
+    {
+      "timestamp": "5:09:05PM",
+      "speaker": "",
+      "text": "Good evening. I have the vice-chair here, Stephanie poynor. Andy joe Scaglione. Number one, would like to thank the committee. We have a very engaged, SMART, attendance ratio is very high. Hardworking group. Hoyt is here and Stephanie and we enjoy great relationship with Hagar and Mr. Mike Perry. And thank you for always being there also at our meetings. Justin. We have really a great team. I don't give compliments unless they are deserving. They are deserving, okay? So we'll go into the first item that we discussed in detail. Our meetings are over three hours once a month. Each one of you all have been there. The first one is property tax reduction risk due to potential tax reform. As you know, this proposal as published would gradually eliminate nonschool property taxes for primary homeowners over a ten-year period starting 2027. It also establishes protections for public safety by prohibiting cities and municipalities from reducing total funding of law enforcement below the 2024-25 levels. We have handed out -- I know you all know this upside down, but the public does not -- a slide from the CFO included in the FY '26 budget to highlight the reliance the city has on property tax to fund public safety. A reduction in property tax revenue --"
     },
     {
       "timestamp": "5:11:00PM",
       "speaker": "Alan Clendenin",
-      "text": "Hold on one second, Andy. CCTV, could you get this on the public monitors, please? Okay. Continue. Maintaining public safety levels extremely challenging, as you can see by the graphs up there. We collect $380 million. Of that 59,700 go into the CRAs. As you can see, our total fire and police expenses are 414.2 million. So we want to be proactive on this. We want to start seeing based on what's being proposed how that would affect the budget. We want to be very reactive on this because at the same time we're concerned about a billion-dollar decision we're having to make with the rays. And our recommendation is to hold off on a big decision like that because we may need some of the CIT money to fill in some of these holes on expenditures. Stephanie poynor. The property tax reduction I'm going to hit on the construction and land development fee study. We're still looking to see that. I also have included the pink sheet that was pink months ago. The things that we recommended to you in September. And one of them was not moving forward on my horizontal projects on the C.I.P. Nothing but infrastructure because how can we spend money if we don't know if we'll have any in a year and a half. We have no clue. To move forward on some of the things, I put in my notes, I think station 24, although we need it, we found out that we're not going to die without it because it's drug along for four years. So some of these other things that people think are a huge priority and make a huge impact don't have to be done today. Actually, I think some of them are on City Council's agenda. I also pulled a memo from Chief Bennett from June the 4th of last year. He always gives me the best Christmas presents. It says in here that the funds from the CIT were not to be spent on the new stadium. And Andy joe knows more about that than I do, and that's his baby. CRAs, as you know, we have nine of them. They have served a great purpose. We wouldn't have the development we have in these areas if it wasn't for the CRAs. But when their life is over, it's over. Okay? And extending the CRA in the Drew Park area further strains the ability to cover citywide services and long-term investments. You're taking away from other revenues and you are taking away from general revenue. For us to say we're not going to be taking away from general revenue is not correct. Extending a CRA beyond 2034 of Drew Park is going to take away from general revenue and from other neighborhoods. As Stephanie had said, the recent CIT 15-year renewal, there were commitments made on how to utilize the funding systems. They clearly -- Mr. Bennett Has been very, very transparent. He put in writing based on the response that we had from the taxpayers saying that they clearly didn't -- they wanted the money to be spent on our current facilities and public -- we took out the word -- I'll get to that -- community stadium and we put public facilities, that Mr. Miranda Has referenced a lot to. And when you kind of think about it, misleading, because you can't go into some of these places without a ticket. But that's done. I just want to reference the letter from June 4 from Mr. Bennett. And if you look at page 2, it clearly, based on the council meetings and the public hearings we had, everybody agreed that there would not be a new stadium. Now, that was on 2/14/24, if you go to the BOCC, there was a hearing that day. And the word community stadium was taken out. And it was taken out for specific purpose, because there was going to be no new stadium. That was the intent, what we told voters, went to public forums, that's what this committee did to pass -- because we were all for the CIT, and we went out there, just like you all did in the community. On 4/17/24, if you listen to the BOCC meeting, every county commissioner on there said there would be no new stadium with the CIT money. Keeping our word to taxpayers is very, very important. Taxpayers have no tolerance for a bait and switch. We all want the rays, and -- I mean, I love baseball. Hell, grew up in West Tampa, playing it all my life. Councilman Miranda grew up at. Love baseball. I want the rays just like everybody else. But we also have obligations to the current, and that's the bucs coming up for an ask. It's going to be a big ask. We had the lightning, a great facility here to keep up and the great corporate citizens of New York yankees. Everybody has priorities on this council. I've heard many years, Mr. Carlson, drainage, making sure you don't have flooding in your areas. Councilman Viera, all about fire stations, fire stations, fire stations. Our new council member, affordable housing, Ms. Young, Councilwoman Young. Affordable housing, Chairman Clendenin, the streetcar, transportation. I heard you talk about streetcar many, many times, which we need it. It's not a matter of wanting it. We need it. Councilwoman Hurtak, better transit, better buses for our people. Maniscalco, I've heard you -- you are a big advocate of parks. Mr. Miranda, water, because we need it every day. So everybody has their priorities. As elected officials trust again depends on transparency. Tampa taxpayers deserve to know the cost, the risk, and the long-term obligations. Again, notwithstanding the effects of this property tax reform that will be on the ballot in November. We don't know what's going to be there, but something is going to be there. Make a 99.99%. And that's going to affect us. So we need to be very careful before we're making billion dollar decisions on how this is going to affect our budget, because we all, every one of you all have priorities that you want to achieve. Again, we want baseball. We love baseball, but we just need to be very, very -- just watch out for the taxpayers. That's the bottom line. Thank you very much. Thank you very much. Any questions?"
+      "text": "Hold on one second, Andy. CCTV, could you get this on the public monitors, please? Okay. Continue."
+    },
+    {
+      "timestamp": "5:11:11PM",
+      "speaker": "",
+      "text": "So a reduction in property tax revenue would make maintaining public safety levels extremely challenging, as you can see by the graphs up there. We collect $380 million. Of that 59,700 go into the CRAs. As you can see, our total fire and police expenses are 414.2 million. So we want to be proactive on this. We want to start seeing based on what's being proposed how that would affect the budget. We want to be very reactive on this because at the same time we're concerned about a billion-dollar decision we're having to make with the rays. And our recommendation is to hold off on a big decision like that because we may need some of the CIT money to fill in some of these holes on expenditures."
+    },
+    {
+      "timestamp": "5:12:27PM",
+      "speaker": "",
+      "text": "Good evening. Stephanie poynor. The property tax reduction I'm going to hit on the construction and land development fee study. We're still looking to see that. I also have included the pink sheet that was pink months ago. The things that we recommended to you in September. And one of them was not moving forward on my horizontal projects on the C.I.P. Nothing but infrastructure because how can we spend money if we don't know if we'll have any in a year and a half. We have no clue. To move forward on some of the things, I put in my notes, I think station 24, although we need it, we found out that we're not going to die without it because it's drug along for four years. So some of these other things that people think are a huge priority and make a huge impact don't have to be done today. Actually, I think some of them are on City Council's agenda. I also pulled a memo from Chief Bennett from June the 4th of last year. He always gives me the best Christmas presents. It says in here that the funds from the CIT were not to be spent on the new stadium. And Andy joe knows more about that than I do, and that's his baby."
+    },
+    {
+      "timestamp": "5:13:53PM",
+      "speaker": "",
+      "text": "So we're going to talk a little bit about CRAs. CRAs, as you know, we have nine of them. They have served a great purpose. We wouldn't have the development we have in these areas if it wasn't for the CRAs. But when their life is over, it's over. Okay? And extending the CRA in the Drew Park area further strains the ability to cover citywide services and long-term investments. You're taking away from other revenues and you are taking away from general revenue. For us to say we're not going to be taking away from general revenue is not correct. Extending a CRA beyond 2034 of Drew Park is going to take away from general revenue and from other neighborhoods. As Stephanie had said, the recent CIT 15-year renewal, there were commitments made on how to utilize the funding systems. They clearly -- Mr. Bennett Has been very, very transparent. He put in writing based on the response that we had from the taxpayers saying that they clearly didn't -- they wanted the money to be spent on our current facilities and public -- we took out the word -- I'll get to that -- community stadium and we put public facilities, that Mr. Miranda Has referenced a lot to. And when you kind of think about it, misleading, because you can't go into some of these places without a ticket. But that's done. I just want to reference the letter from June 4 from Mr. Bennett. And if you look at page 2, it clearly, based on the council meetings and the public hearings we had, everybody agreed that there would not be a new stadium. Now, that was on 2/14/24, if you go to the BOCC, there was a hearing that day. And the word community stadium was taken out. And it was taken out for specific purpose, because there was going to be no new stadium. That was the intent, what we told voters, went to public forums, that's what this committee did to pass -- because we were all for the CIT, and we went out there, just like you all did in the community. On 4/17/24, if you listen to the BOCC meeting, every county commissioner on there said there would be no new stadium with the CIT money. Keeping our word to taxpayers is very, very important. Taxpayers have no tolerance for a bait and switch. We all want the rays, and -- I mean, I love baseball. Hell, grew up in West Tampa, playing it all my life. Councilman Miranda grew up at. Love baseball. I want the rays just like everybody else. But we also have obligations to the current, and that's the bucs coming up for an ask. It's going to be a big ask. We had the lightning, a great facility here to keep up and the great corporate citizens of New York yankees. Everybody has priorities on this council. I've heard many years, Mr. Carlson, drainage, making sure you don't have flooding in your areas. Councilman Viera, all about fire stations, fire stations, fire stations. Our new council member, affordable housing, Ms. Young, Councilwoman Young. Affordable housing, Chairman Clendenin, the streetcar, transportation. I heard you talk about streetcar many, many times, which we need it. It's not a matter of wanting it. We need it. Councilwoman Hurtak, better transit, better buses for our people. Maniscalco, I've heard you -- you are a big advocate of parks. Mr. Miranda, water, because we need it every day. So everybody has their priorities. As elected officials trust again depends on transparency. Tampa taxpayers deserve to know the cost, the risk, and the long-term obligations. Again, notwithstanding the effects of this property tax reform that will be on the ballot in November. We don't know what's going to be there, but something is going to be there. Make a 99.99%. And that's going to affect us. So we need to be very careful before we're making billion dollar decisions on how this is going to affect our budget, because we all, every one of you all have priorities that you want to achieve. Again, we want baseball. We love baseball, but we just need to be very, very -- just watch out for the taxpayers. That's the bottom line. Thank you very much. Thank you very much. Any questions?"
     },
     {
       "timestamp": "5:19:25PM",
@@ -108,7 +183,22 @@
     {
       "timestamp": "5:19:26PM",
       "speaker": "Bill Carlson",
-      "text": "Just for the public, maybe my colleagues will correct me, but I don't think we have it on the agenda, any requests for baseball right now, but it's good Planning for the future. I wonder, Mr. Scaglione, you probably saw the presentation last week on the total debt. Now, our bond ratings have gone up, during the same time debt has gone up. Part of that is we replenished the reserve fund that was raided a few years ago. Do you have any concerns about the total debt? Does your committee have any concerns about the total debt of the city? There are several projects that the administration has proposed that could add half a billion or a billion more in debt in the next year. Do you all think that is a good idea? How do you feel about the debt now? Thank you. The answer to that question the other day. Bottom line is, we're spending money that we don't have and we don't know if we'll have a paycheck come election time. So we really have to start saying no until we figure out whether we actually -- I mean, it's irresponsible to spend money on a want when we don't know if we're going to have the money to pay for our needs. If we can't support public safety, how are we going to pay for anything else? And, yes, there are some sucky places in town. Since the last time we were here, we visited big blue, and we saw the issues with big blue. Big blue is basically a large warehouse, storage house. Is it pretty? No. but does it keep things dry and safe? Yes. Can it last a couple more years? My guess is probably. Does anybody like it? No. I guarantee you they don't. They want a pretty new building. But, unfortunately, we have spent all of our money on other things like Hanna Street that's totally underutilized. I try not to be -- debt is not your friend, okay? In good times, leveraging debt is great. Bad times, debt can get you in a lot of problems. We've discussed this in our committee, and we're not so concerned about the enterprise funds. The monopolies, the sewer, the water, the garbage, and that's the reason we have one of the best ratings in the united states. Our concern is general revenue. If you look at the general revenue, we can't even do a fire station without bonding. We can't even do a park without bonding. You know why? Because we're tapped out of general revenue. We're tapped out with general revenue. We have to go out and get bonding for everything. No, debt is -- I'm ultraconservative, you know, and the committee actually is very conservative also. So we are concerned, mainly about general revenue debt, not enterprise debt."
+      "text": "Just for the public, maybe my colleagues will correct me, but I don't think we have it on the agenda, any requests for baseball right now, but it's good Planning for the future. I wonder, Mr. Scaglione, you probably saw the presentation last week on the total debt. Now, our bond ratings have gone up, during the same time debt has gone up. Part of that is we replenished the reserve fund that was raided a few years ago. Do you have any concerns about the total debt? Does your committee have any concerns about the total debt of the city? There are several projects that the administration has proposed that could add half a billion or a billion more in debt in the next year. Do you all think that is a good idea? How do you feel about the debt now? Thank you."
+    },
+    {
+      "timestamp": "5:20:14PM",
+      "speaker": "",
+      "text": "I'll answer that, but would you like to speak first?"
+    },
+    {
+      "timestamp": "5:20:20PM",
+      "speaker": "",
+      "text": "I'm still dumbfounded that it took us three hours to get the answer to that question the other day. Bottom line is, we're spending money that we don't have and we don't know if we'll have a paycheck come election time. So we really have to start saying no until we figure out whether we actually -- I mean, it's irresponsible to spend money on a want when we don't know if we're going to have the money to pay for our needs. If we can't support public safety, how are we going to pay for anything else? And, yes, there are some sucky places in town. Since the last time we were here, we visited big blue, and we saw the issues with big blue. Big blue is basically a large warehouse, storage house. Is it pretty? No. but does it keep things dry and safe? Yes. Can it last a couple more years? My guess is probably. Does anybody like it? No. I guarantee you they don't. They want a pretty new building. But, unfortunately, we have spent all of our money on other things like Hanna Street that's totally underutilized. I try not to be --"
+    },
+    {
+      "timestamp": "5:21:35PM",
+      "speaker": "",
+      "text": "I'll sum it up. Debt is not your friend, okay? In good times, leveraging debt is great. Bad times, debt can get you in a lot of problems. We've discussed this in our committee, and we're not so concerned about the enterprise funds. The monopolies, the sewer, the water, the garbage, and that's the reason we have one of the best ratings in the united states. Our concern is general revenue. If you look at the general revenue, we can't even do a fire station without bonding. We can't even do a park without bonding. You know why? Because we're tapped out of general revenue. We're tapped out with general revenue. We have to go out and get bonding for everything. No, debt is -- I'm ultraconservative, you know, and the committee actually is very conservative also. So we are concerned, mainly about general revenue debt, not enterprise debt."
     },
     {
       "timestamp": "5:22:33PM",
@@ -143,12 +233,27 @@
     {
       "timestamp": "5:24:06PM",
       "speaker": "Alan Clendenin",
-      "text": "Very good. Go ahead. Committee. So it's not me. I want to make that very clear to you. So that actually is off record to say that, very off record to say that. Actually offensive to say that. We're trying to be proactive here and run this like a business versus being reactive. That's what we're trying to do here. But I'll let you speak -- committee discusses. We haven't gotten down into this list and said this shouldn't be there. This shouldn't be there. This shouldn't be there. What we're saying is that it's your job to say no sometimes and not always say yes. And that's where we run into problems, because we could sit and mark everything off, but it doesn't do any good for us to have those conversations because ultimately they have to come back to you guys. We can have discussions about the bonding and how much money we're spending that we don't have paychecks coming. We don't have a guaranteed paycheck anymore. So we have to take that into consideration when we say yes to a $50 million -- we have $46 million on the agenda on Thursday. Did we have individual conversations about those particular things? Not as one fell swoop, like here, but that's -- we are doing other things in the meeting and these are the big fish. What I gave you on that yellow paper is the big fish that we all voted on and voted to come here with, and there's not bias in it one way or the other. That's what we decided as a group to send forward. I understand if Mr. Scaglione, that's why it is written out, because Stephanie poynor has opinions, too. I can't judge him because I've gotten up here before to represent the committee and kind of got sidetracked and had to pull myself back. I don't disagree that everything that Mr. Scaglione Has said this evening wasn't the thoughts and processes of the budget committee."
+      "text": "Very good. Go ahead."
+    },
+    {
+      "timestamp": "5:24:09PM",
+      "speaker": "",
+      "text": "Anything we said today, this was voted unanimously in our committee. So it's not me. I want to make that very clear to you. So that actually is off record to say that, very off record to say that. Actually offensive to say that. We're trying to be proactive here and run this like a business versus being reactive. That's what we're trying to do here. But I'll let you speak --"
+    },
+    {
+      "timestamp": "5:24:40PM",
+      "speaker": "",
+      "text": "Well, the C.I.P., I think that as the rule, the budget committee discusses. We haven't gotten down into this list and said this shouldn't be there. This shouldn't be there. This shouldn't be there. What we're saying is that it's your job to say no sometimes and not always say yes. And that's where we run into problems, because we could sit and mark everything off, but it doesn't do any good for us to have those conversations because ultimately they have to come back to you guys. We can have discussions about the bonding and how much money we're spending that we don't have paychecks coming. We don't have a guaranteed paycheck anymore. So we have to take that into consideration when we say yes to a $50 million -- we have $46 million on the agenda on Thursday. Did we have individual conversations about those particular things? Not as one fell swoop, like here, but that's -- we are doing other things in the meeting and these are the big fish. What I gave you on that yellow paper is the big fish that we all voted on and voted to come here with, and there's not bias in it one way or the other. That's what we decided as a group to send forward. I understand if Mr. Scaglione, that's why it is written out, because Stephanie poynor has opinions, too. I can't judge him because I've gotten up here before to represent the committee and kind of got sidetracked and had to pull myself back. I don't disagree that everything that Mr. Scaglione Has said this evening wasn't the thoughts and processes of the budget committee."
     },
     {
       "timestamp": "5:26:33PM",
       "speaker": "Alan Clendenin",
       "text": "Yeah, and just to be clear, that's why I didn't gavel you out. I wanted to give you that benefit of the doubt. Some of it was how the question was phrased. I wanted to make sure what you were expressing were the committee thoughts. At the end of the presentation, if you want to come back, you have three minutes at the end to express Andy's thoughts."
+    },
+    {
+      "timestamp": "5:26:54PM",
+      "speaker": "",
+      "text": "I'm here on behalf of the committee."
     },
     {
       "timestamp": "5:26:56PM",
@@ -193,17 +298,32 @@
     {
       "timestamp": "5:34:47PM",
       "speaker": "Lynn Hurtak",
-      "text": "Those were the four things they voted on. That was something brought up at tiger bay. All three of those mayors sat there had told people that they weren't going to vote for it."
+      "text": "Those were the four things they voted on."
+    },
+    {
+      "timestamp": "5:34:52PM",
+      "speaker": "",
+      "text": "That was from tiger bay last week. That was something brought up at tiger bay. All three of those mayors sat there had told people that they weren't going to vote for it."
     },
     {
       "timestamp": "5:35:01PM",
       "speaker": "Charlie Miranda",
-      "text": "Can you tell us what three? Castor."
+      "text": "Can you tell us what three?"
+    },
+    {
+      "timestamp": "5:35:03PM",
+      "speaker": "",
+      "text": "Mayor of Temple Terrace, mayor of Plant City and Jane Castor."
     },
     {
       "timestamp": "5:35:09PM",
       "speaker": "Charlie Miranda",
-      "text": "And who? That's who was there. Remember, I have to read something."
+      "text": "And who?"
+    },
+    {
+      "timestamp": "5:35:10PM",
+      "speaker": "",
+      "text": "Jane Castor. That's who was there. Remember, I have to read something."
     },
     {
       "timestamp": "5:35:21PM",
@@ -223,7 +343,12 @@
     {
       "timestamp": "5:35:39PM",
       "speaker": "Luis Viera",
-      "text": "I know you are. Work with him long enough. I do have a question, if I may. We talk a lot about debt. I'm just curious, again, I'm not an economist or what have you. Do you all think as a committee that the City of Tampa right now that we have a debt problem, that we have too much debt? I say that just as an open question. Do you guys think that right now we have too much debt? 2019. A billion dollars. We have two-thirds more debt than we had in 2019. At my house, that's not okay. That's my opinion."
+      "text": "I know you are. Work with him long enough. I do have a question, if I may. We talk a lot about debt. I'm just curious, again, I'm not an economist or what have you. Do you all think as a committee that the City of Tampa right now that we have a debt problem, that we have too much debt? I say that just as an open question. Do you guys think that right now we have too much debt?"
+    },
+    {
+      "timestamp": "5:36:03PM",
+      "speaker": "",
+      "text": "We have a billion dollars more debt now than we had in 2019. A billion dollars. We have two-thirds more debt than we had in 2019. At my house, that's not okay. That's my opinion."
     },
     {
       "timestamp": "5:36:19PM",
@@ -231,19 +356,39 @@
       "text": "I don't have an agenda on it. I just asked."
     },
     {
+      "timestamp": "5:36:23PM",
+      "speaker": "",
+      "text": "Is that enterprise funds or general?"
+    },
+    {
       "timestamp": "5:36:25PM",
       "speaker": "Luis Viera",
+      "text": "General."
+    },
+    {
+      "timestamp": "5:36:27PM",
+      "speaker": "",
       "text": "General. Okay."
     },
     {
       "timestamp": "5:36:29PM",
       "speaker": "Luis Viera",
-      "text": "Do you think so? That. Not give you my personal opinion on that."
+      "text": "Do you think so?"
+    },
+    {
+      "timestamp": "5:36:31PM",
+      "speaker": "",
+      "text": "I don't want to answer that because we haven't discussed that. Not give you my personal opinion on that."
     },
     {
       "timestamp": "5:36:37PM",
       "speaker": "Luis Viera",
-      "text": "I'll call you tomorrow. We are concerned -- like I said, debt is not your friend, outside of enterprise funds and general revenue."
+      "text": "I'll call you tomorrow."
+    },
+    {
+      "timestamp": "5:36:39PM",
+      "speaker": "",
+      "text": "Thank you. We are concerned -- like I said, debt is not your friend, outside of enterprise funds and general revenue."
     },
     {
       "timestamp": "5:36:49PM",
@@ -251,9 +396,19 @@
       "text": "Property taxes. As of today, it looks like the legislature is not going to reach an agreement on property taxes. It will probably go to special session. You've got the house, the senate, the governor all completely separated and they have no consensus of which way to go. We've lived long enough to know that anytime the legislature is in session, crazy stuff can happen. It will be the same way next year, the year after that, the year after that. We are always subjected to the whims and will of the legislature. Hopefully they will see the insanity of the proposals that have come out or floated out and realize the devastation it would create for cities. We're just one city and one county, but 67 counties and I don't know how many cities --"
     },
     {
+      "timestamp": "5:37:38PM",
+      "speaker": "",
+      "text": "411."
+    },
+    {
       "timestamp": "5:37:39PM",
       "speaker": "Alan Clendenin",
-      "text": "411 cities. The devastation this would create, especially to small towns, small cities in the state. This would completely wipe them out. I suspect, you know, we have to -- whatever happens, happens. We'll have to pivot. As Councilman Maniscalco, the reality is, we're not going to discontinue police and fire in the City of Tampa. We'll have to raise money elsewhere to be able to pay them. And more people will suffer. It will be less equitable, and it will hurt. It will hurt, but we're not going to discontinue the critical services. People are still going to have to pay for it, just how they pay for it. Where the tax money comes from. On the bonding and debt, I think we brought this up at the last council meeting. We're, I think, number two in the country rated as far as the debt per person in the City of Tampa. I know I've said this from the dais many times. There is a difference between bonding, generational type of infrastructure. And like what we're doing with our pipes and our sewers and our stormwater and all those type of things, even large scale buildings like fire stations, maybe future police station. Part of the reason is because you don't want senior citizens. 90 years old living in the City of Tampa, you don't want to pay out of your taxes today that infrastructure that people will be using for the next 30 years. You want to be able to amortize that over the useful life just like a business does, amortize is over the useful life of the product. We do that by bonding. That's fiscal responsibility. What I am encouraging and I think we'll have the conversation tonight, is the things that break down. Like, we shouldn't bond vehicles that are only going to be used for seven years. Now for the next 23 years, people are going to be paying for something that nobody has seen in 23 years because the thing went to the junkyard 23 years ago or the air-conditioning. We talked about that with the Convention Center. Those are maintenance. Those are pay-go, pay as you go, for those type of functions. We shouldn't be bonding that stuff. If we are doing large-scale projects, the generations that use that product should be paying for that product. And the people that are moving to Tampa, so we're all living in Tampa and paying taxes today, I don't think that -- and all these people coming, why should all the people here today pay for everything that they will be using 15, 25 years from now. I think bonding is appropriate where appropriate and I think we are in a good place in the City of Tampa based on the information and subject matter -- spoken with. The CIT. I think that is a little bit of a red herring. I may be wrong on this, but I believe reference how this -- this battle is going to be fought at the county commission or this discussion is going to be had at the county commission. They have a much bigger bite of the apple than we do, of course, because the revenue they are generating versus the small amount we get. I think the county commission is going to make these type of decisions, the legal decisions, what we can or can't do with it. What's appropriate, not appropriate. That decision will be made long before it comes to us, and we'll get that answer and we'll deal with whatever we have to deal with. On extending the CRAs, I think you'll get push-back. East Tampa would love to extend their CRA. They still have a lot of unmet needs there. I think Drew Park is another, taking aside the proposals. These areas that we still have a lot of areas, a lot of blight and things that we need to target. Not necessarily a bad idea to extend them. I'm not taking a position one way or the other, but I also know that improvements in those areas are much needed by the people that live there. And we have to recognize that the mission -- I mean, obviously the mission is near complete in the downtown area and channelside. We're getting there in ybor, maybe not quite yet and other CRAs, I think the mission is not complete, so we still have areas we need to improve. I think we've talked about Sulphur Springs here quite often. I don't necessarily support creating a CRA but I'd love to see us do dedicated funding specifically targeted at Sulphur Springs for that very reason because we have blight. We have hardships. We have a community that needs to be lifted up. I would like to see something done there. Those are my thoughts and observations based on the stuff that was brought up. Does anybody have anything else? A laddering effect corrects that because you'll never have one capital improvement for 20 years. You'll continue to have them as the city, the infrastructure breaks down and as it grows. Regarding the CRA that we talked about, Drew Park actually has a surplus. I had it here."
+      "text": "411 cities. The devastation this would create, especially to small towns, small cities in the state. This would completely wipe them out. I suspect, you know, we have to -- whatever happens, happens. We'll have to pivot. As Councilman Maniscalco, the reality is, we're not going to discontinue police and fire in the City of Tampa. We'll have to raise money elsewhere to be able to pay them. And more people will suffer. It will be less equitable, and it will hurt. It will hurt, but we're not going to discontinue the critical services. People are still going to have to pay for it, just how they pay for it. Where the tax money comes from. On the bonding and debt, I think we brought this up at the last council meeting. We're, I think, number two in the country rated as far as the debt per person in the City of Tampa. I know I've said this from the dais many times. There is a difference between bonding, generational type of infrastructure. And like what we're doing with our pipes and our sewers and our stormwater and all those type of things, even large scale buildings like fire stations, maybe future police station. Part of the reason is because you don't want senior citizens. 90 years old living in the City of Tampa, you don't want to pay out of your taxes today that infrastructure that people will be using for the next 30 years. You want to be able to amortize that over the useful life just like a business does, amortize is over the useful life of the product. We do that by bonding. That's fiscal responsibility. What I am encouraging and I think we'll have the conversation tonight, is the things that break down. Like, we shouldn't bond vehicles that are only going to be used for seven years. Now for the next 23 years, people are going to be paying for something that nobody has seen in 23 years because the thing went to the junkyard 23 years ago or the air-conditioning. We talked about that with the Convention Center. Those are maintenance. Those are pay-go, pay as you go, for those type of functions. We shouldn't be bonding that stuff. If we are doing large-scale projects, the generations that use that product should be paying for that product. And the people that are moving to Tampa, so we're all living in Tampa and paying taxes today, I don't think that -- and all these people coming, why should all the people here today pay for everything that they will be using 15, 25 years from now. I think bonding is appropriate where appropriate and I think we are in a good place in the City of Tampa based on the information and subject matter -- spoken with. The CIT. I think that is a little bit of a red herring. I may be wrong on this, but I believe reference how this -- this battle is going to be fought at the county commission or this discussion is going to be had at the county commission. They have a much bigger bite of the apple than we do, of course, because the revenue they are generating versus the small amount we get. I think the county commission is going to make these type of decisions, the legal decisions, what we can or can't do with it. What's appropriate, not appropriate. That decision will be made long before it comes to us, and we'll get that answer and we'll deal with whatever we have to deal with. On extending the CRAs, I think you'll get push-back. East Tampa would love to extend their CRA. They still have a lot of unmet needs there. I think Drew Park is another, taking aside the proposals. These areas that we still have a lot of areas, a lot of blight and things that we need to target. Not necessarily a bad idea to extend them. I'm not taking a position one way or the other, but I also know that improvements in those areas are much needed by the people that live there. And we have to recognize that the mission -- I mean, obviously the mission is near complete in the downtown area and channelside. We're getting there in ybor, maybe not quite yet and other CRAs, I think the mission is not complete, so we still have areas we need to improve. I think we've talked about Sulphur Springs here quite often. I don't necessarily support creating a CRA but I'd love to see us do dedicated funding specifically targeted at Sulphur Springs for that very reason because we have blight. We have hardships. We have a community that needs to be lifted up. I would like to see something done there. Those are my thoughts and observations based on the stuff that was brought up. Does anybody have anything else?"
+    },
+    {
+      "timestamp": "5:42:15PM",
+      "speaker": "",
+      "text": "I agree with you regarding the generation, but hopefully a laddering effect corrects that because you'll never have one capital improvement for 20 years. You'll continue to have them as the city, the infrastructure breaks down and as it grows. Regarding the CRA that we talked about, Drew Park actually has a surplus. I had it here."
     },
     {
       "timestamp": "5:42:43PM",
@@ -268,12 +423,22 @@
     {
       "timestamp": "5:44:31PM",
       "speaker": "Alan Clendenin",
-      "text": "I think we'll close out saying, Charlie Miranda that is a really nice tie you have on tonight. I like that tie. County level, on the city level, we have about 253 million projected based on the 3%."
+      "text": "I think we'll close out saying, Charlie Miranda that is a really nice tie you have on tonight. I like that tie."
+    },
+    {
+      "timestamp": "5:44:40PM",
+      "speaker": "",
+      "text": "Give a summary, you were talking about the CIT, on the county level, on the city level, we have about 253 million projected based on the 3%."
     },
     {
       "timestamp": "5:44:50PM",
       "speaker": "Alan Clendenin",
-      "text": "Over the 15. Which I think to raise it up to historical 4%, you need a cushion. You don't know what the future is going to hold. I don't think we have a surplus. But of that, 165 was for the current sports facilities that we have. In the county, it was 597 of public facilities. Of that 545 would be among the sports facilities we had. And 52 million would go for parks and conservation. Cumulative of the two would be 710. 710 million. So the city does, the city is 165. That's taken out the 88 million for parks and conservation, just to kind of --"
+      "text": "Over the 15."
+    },
+    {
+      "timestamp": "5:44:51PM",
+      "speaker": "",
+      "text": "Right. Which I think to raise it up to historical 4%, you need a cushion. You don't know what the future is going to hold. I don't think we have a surplus. But of that, 165 was for the current sports facilities that we have. In the county, it was 597 of public facilities. Of that 545 would be among the sports facilities we had. And 52 million would go for parks and conservation. Cumulative of the two would be 710. 710 million. So the city does, the city is 165. That's taken out the 88 million for parks and conservation, just to kind of --"
     },
     {
       "timestamp": "5:45:37PM",
@@ -484,6 +649,11 @@
       "timestamp": "6:08:28PM",
       "speaker": "Luis Viera",
       "text": "I'm not prepared to talk in numbers. I talked about a New Tampa Police station presence. Not a $20 million taj mahal. Just something. And some sort of an investment in either a station in downtown, some additional k-bar ranch."
+    },
+    {
+      "timestamp": "6:08:50PM",
+      "speaker": "",
+      "text": "Parks master plan."
     },
     {
       "timestamp": "6:08:52PM",
@@ -748,57 +918,112 @@
     {
       "timestamp": "6:39:29PM",
       "speaker": "Alan Clendenin",
-      "text": "So the plan of action now is we will have public comment on the workshop item and then we will finish with new business and that's it. If you want to speak to this item. A couple of things. You haven't talked about the loss of ad valorem as a result of the storms and you need that number from the property appraiser's office as an estimate before your budget can even begin. When you talk about safe streets, you really have to be careful because in the minds of mobility, it means narrowing streets and putting on-street parking which adds to your congestion. It's not relieving congestion as Mr. Miranda pointed out or the signalization. A narrower street means more congestion. Bonds are a credit card. You don't issue Bonds to pay off another bond that you had in the past. It's not reasonable. It's not financially responsible to issue a bond to pay off another bond and then living off of the bond for your operational and your normal expenses. Just because you had the capacity for a bond doesn't mean you should use it. And narrowing the streets. Fundamental needs need to be a priority and not necessarily coming out of another bond issue. Single-family house, I think we said this before, single-family house for construction pays $25,000 in fees. So that adds to making housing less affordable. Be careful about adding additional fees to the construction of houses. Legacy projects and vanity projects need to be deferred, especially now that you're going to have less revenue to use for operational expenses. You cannot live off of Bonds, which apparently we've been doing. Salary caps, we've talked about this before. Consider salary caps for senior administrators so that you don't have these exorbitant salaries. I'm not saying that they don't deserve fees, but these cost increase over and above on these high salaries is probably not a good idea. When you talk about Tampa hope and you talk about housing, one of the elements that you're forgetting about is food. A lot of the people that go to the -- to these shelters, and you know that I volunteer for that every Saturday, that's not about housing. That's about feeding people who need food and can't afford food. So that's an important element of servicing those who are less fortunate. Parks, mobility, all the rest, the criteria that you talked about are great. When you talk about stormwater, let's look at the maintenance of stormwater and not the construction of new projects which bypass the existing infrastructure. It's very important to get the infrastructure repaired that you have in place, so you have a baseline and you know what you need. Thank you very much."
+      "text": "So the plan of action now is we will have public comment on the workshop item and then we will finish with new business and that's it. If you want to speak to this item."
+    },
+    {
+      "timestamp": "6:39:44PM",
+      "speaker": "",
+      "text": "Good evening, Steve Michelini. A couple of things. You haven't talked about the loss of ad valorem as a result of the storms and you need that number from the property appraiser's office as an estimate before your budget can even begin. When you talk about safe streets, you really have to be careful because in the minds of mobility, it means narrowing streets and putting on-street parking which adds to your congestion. It's not relieving congestion as Mr. Miranda pointed out or the signalization. A narrower street means more congestion. Bonds are a credit card. You don't issue Bonds to pay off another bond that you had in the past. It's not reasonable. It's not financially responsible to issue a bond to pay off another bond and then living off of the bond for your operational and your normal expenses. Just because you had the capacity for a bond doesn't mean you should use it. And narrowing the streets. Fundamental needs need to be a priority and not necessarily coming out of another bond issue. Single-family house, I think we said this before, single-family house for construction pays $25,000 in fees. So that adds to making housing less affordable. Be careful about adding additional fees to the construction of houses. Legacy projects and vanity projects need to be deferred, especially now that you're going to have less revenue to use for operational expenses. You cannot live off of Bonds, which apparently we've been doing. Salary caps, we've talked about this before. Consider salary caps for senior administrators so that you don't have these exorbitant salaries. I'm not saying that they don't deserve fees, but these cost increase over and above on these high salaries is probably not a good idea. When you talk about Tampa hope and you talk about housing, one of the elements that you're forgetting about is food. A lot of the people that go to the -- to these shelters, and you know that I volunteer for that every Saturday, that's not about housing. That's about feeding people who need food and can't afford food. So that's an important element of servicing those who are less fortunate. Parks, mobility, all the rest, the criteria that you talked about are great. When you talk about stormwater, let's look at the maintenance of stormwater and not the construction of new projects which bypass the existing infrastructure. It's very important to get the infrastructure repaired that you have in place, so you have a baseline and you know what you need. Thank you very much."
     },
     {
       "timestamp": "6:42:39PM",
       "speaker": "Alan Clendenin",
-      "text": "Steve, I have a question for you. You said bonding to pay off bonding. I know we bond and pay off higher interest rate Bonds with bonding. What are you talking about with that? Rogero talked about issuing new Bonds to pay off old Bonds."
+      "text": "Steve, I have a question for you. You said bonding to pay off bonding. I know we bond and pay off higher interest rate Bonds with bonding. What are you talking about with that?"
+    },
+    {
+      "timestamp": "6:42:49PM",
+      "speaker": "",
+      "text": "I noticed at the presentation last week that Dennis Rogero talked about issuing new Bonds to pay off old Bonds."
     },
     {
       "timestamp": "6:42:58PM",
       "speaker": "Alan Clendenin",
-      "text": "Because they have short term and then they roll them into longer term. But it seemed like they were piggybacking and combining Bonds."
+      "text": "Because they have short term and then they roll them into longer term."
+    },
+    {
+      "timestamp": "6:43:02PM",
+      "speaker": "",
+      "text": "I understand that. But it seemed like they were piggybacking and combining Bonds."
     },
     {
       "timestamp": "6:43:08PM",
       "speaker": "Alan Clendenin",
-      "text": "Okay. I'll look into it. Thank you. It just seemed like it was -- we are very fond of issuing a new bond. And I know that when it comes to council, won't be just me but other people will be looking at that and commenting about what are we doing here? The Bonds are debt. They are simply debt. You don't issue another credit card or apply for one to pay for an old credit card."
+      "text": "Okay. I'll look into it. Thank you."
+    },
+    {
+      "timestamp": "6:43:11PM",
+      "speaker": "",
+      "text": "From different areas. It just seemed like it was -- we are very fond of issuing a new bond. And I know that when it comes to council, won't be just me but other people will be looking at that and commenting about what are we doing here? The Bonds are debt. They are simply debt. You don't issue another credit card or apply for one to pay for an old credit card."
     },
     {
       "timestamp": "6:43:38PM",
       "speaker": "Alan Clendenin",
-      "text": "Thank you. Appreciate it. Next speaker. Start with your name. You have three minutes. My name is hoyt prindle. In 18 years of living here, I have never come to this podium to speak to you. I hope you will understand the importance with which why I came to see you tonight and why I am here to speak. As many of you know, I am on the budget and finance committee for the city. Andy and Stephanie got up here and we had a discussion about the rays baseball stadium. I felt it was important to come tonight and clarify my thoughts. And in fairness to the committee, not all of these thoughts have been shared with them. It's a function of having thought more about this issue and having read a lot of facebook comments and seeing that the public discussion is kicking up further about this. But I think it's very important for this council when it comes to the stadium to not let prejudgment, personal interests, or false narratives color the decision, the very important decision that you all have to make. I live in West Tampa. So this project affects me personally. Having talked with other homeowners in the area, there is a lot of excitement about the project. There is a lot of uncertainty, and that's why we do due diligence. That's why we go through a process to determine what is actually going to happen with this project. In doing some additional reading on my own, one of the things that I was surprised to learn was that the overall economic output from this project is estimated by rclco, the outside third-party entity that did the economic performance, estimated to be 34 billion over the life of the project and 12,000 permanent jobs. For an area like Drew Park, that's very important. Drew Park came into the city probably only as Councilman Miranda knows in 1954. If you go down there and you walk that neighborhood, you will see that a lot of it has not been touched from an infrastructure perspective probably since 1954 when it came into the city. This particular project, if it were to go through, is probably the only project of its kind that could deliver some real substantive change to Drew Park from an infrastructure perspective, given that there's not a whole lot of projects that are beating the door to go in there."
+      "text": "Thank you. Appreciate it. Next speaker. Start with your name. You have three minutes."
+    },
+    {
+      "timestamp": "6:43:46PM",
+      "speaker": "",
+      "text": "Good evening, members of council. My name is hoyt prindle. In 18 years of living here, I have never come to this podium to speak to you. I hope you will understand the importance with which why I came to see you tonight and why I am here to speak. As many of you know, I am on the budget and finance committee for the city. Andy and Stephanie got up here and we had a discussion about the rays baseball stadium. I felt it was important to come tonight and clarify my thoughts. And in fairness to the committee, not all of these thoughts have been shared with them. It's a function of having thought more about this issue and having read a lot of facebook comments and seeing that the public discussion is kicking up further about this. But I think it's very important for this council when it comes to the stadium to not let prejudgment, personal interests, or false narratives color the decision, the very important decision that you all have to make. I live in West Tampa. So this project affects me personally. Having talked with other homeowners in the area, there is a lot of excitement about the project. There is a lot of uncertainty, and that's why we do due diligence. That's why we go through a process to determine what is actually going to happen with this project. In doing some additional reading on my own, one of the things that I was surprised to learn was that the overall economic output from this project is estimated by rclco, the outside third-party entity that did the economic performance, estimated to be 34 billion over the life of the project and 12,000 permanent jobs. For an area like Drew Park, that's very important. Drew Park came into the city probably only as Councilman Miranda knows in 1954. If you go down there and you walk that neighborhood, you will see that a lot of it has not been touched from an infrastructure perspective probably since 1954 when it came into the city. This particular project, if it were to go through, is probably the only project of its kind that could deliver some real substantive change to Drew Park from an infrastructure perspective, given that there's not a whole lot of projects that are beating the door to go in there."
     },
     {
       "timestamp": "6:46:18PM",
       "speaker": "Alan Clendenin",
-      "text": "You have 30 seconds. The two other important parts, obviously there will be a lot of tax revenue generated if this project were to go through, but also importantly the benefits to Hillsborough College, as I understand it from some reading, it will assist them with $65 million in past due maintenance that they have been unable to get done at this point. All I ask of this council is do your due diligence, do your process but to reserve judgment until we have all the facts on this particular project. Thank you."
+      "text": "You have 30 seconds."
+    },
+    {
+      "timestamp": "6:46:20PM",
+      "speaker": "",
+      "text": "Thank you. The two other important parts, obviously there will be a lot of tax revenue generated if this project were to go through, but also importantly the benefits to Hillsborough College, as I understand it from some reading, it will assist them with $65 million in past due maintenance that they have been unable to get done at this point. All I ask of this council is do your due diligence, do your process but to reserve judgment until we have all the facts on this particular project. Thank you."
     },
     {
       "timestamp": "6:46:50PM",
       "speaker": "Alan Clendenin",
-      "text": "Next speaker, please. Stephanie poynor."
+      "text": "Next speaker, please."
+    },
+    {
+      "timestamp": "6:47:04PM",
+      "speaker": "",
+      "text": "This is 52 pages to answer two questions. Stephanie poynor."
     },
     {
       "timestamp": "6:47:10PM",
       "speaker": "Alan Clendenin",
-      "text": "Queen of South of Gandy. I'm just the person who keeps powerful people accountable. Bottom line is that it took us 52 pages to answer two questions. That's neither transparent nor is it accountable. This budget is going to be a thousand pages which I've read the last couple of years. I didn't read all of it last year. But the bottom line is that it's amazing how we start moving the shells around and money pops up to pay for things that people who are sitting up there didn't want, but they work in the city. I just want to -- I want you guys to get what you think is important for the citizens, but I want to make sure that it actually happens. Because you guys have asked for things in the past like fire stations and money for the NAACP and then not squat gets done. And that's what really bothers me is somebody blowing smoke up my butt and telling me, oh, we'll get it done and then it still doesn't happen, years and years later. I would say that this is the most important budget. I'm glad we're having this conversation now, but this is going to be the most important budget that you guys have ever done, to include Charlie who has been here forever and a day. Because we don't know where we are going. We have no clue. I'm just so tired of this not being extremely transparent. Two questions. Two fifth grade math questions. Has a lot of zeroes behind it, but they are two fifth grade math questions. My fifth graders could always do this. How much do we owe? How much can we owe? Andy joe and I are not politically aligned, but I'm going to be honest with you, I don't believe in debt. I don't have any debt. None. Not a penny. And I don't believe that we should be out spending money that we don't have. And I have to agree. I actually asked Hagar last week, what happens to the old vehicles that we don't use anymore? Do we get any money back from that? There are so many ways that this city bleeds money that we're not paying attention to. We don't pay attention to the ways that we are bleeding money. I just wonder how much of that blood is going out that we're not paying attention to and we're more concentrated on all this pot here, pot there, and then the same pots aren't -- it just doesn't make sense. Maybe I'm rambling on tonight because y'all did it earlier, so I'm making it up now. I love you but you pontificated a lot."
+      "text": "Queen of South of Gandy."
+    },
+    {
+      "timestamp": "6:47:14PM",
+      "speaker": "",
+      "text": "No. I'm just the person who keeps powerful people accountable. Bottom line is that it took us 52 pages to answer two questions. That's neither transparent nor is it accountable. This budget is going to be a thousand pages which I've read the last couple of years. I didn't read all of it last year. But the bottom line is that it's amazing how we start moving the shells around and money pops up to pay for things that people who are sitting up there didn't want, but they work in the city. I just want to -- I want you guys to get what you think is important for the citizens, but I want to make sure that it actually happens. Because you guys have asked for things in the past like fire stations and money for the NAACP and then not squat gets done. And that's what really bothers me is somebody blowing smoke up my butt and telling me, oh, we'll get it done and then it still doesn't happen, years and years later. I would say that this is the most important budget. I'm glad we're having this conversation now, but this is going to be the most important budget that you guys have ever done, to include Charlie who has been here forever and a day. Because we don't know where we are going. We have no clue. I'm just so tired of this not being extremely transparent. Two questions. Two fifth grade math questions. Has a lot of zeroes behind it, but they are two fifth grade math questions. My fifth graders could always do this. How much do we owe? How much can we owe? Andy joe and I are not politically aligned, but I'm going to be honest with you, I don't believe in debt. I don't have any debt. None. Not a penny. And I don't believe that we should be out spending money that we don't have. And I have to agree. I actually asked Hagar last week, what happens to the old vehicles that we don't use anymore? Do we get any money back from that? There are so many ways that this city bleeds money that we're not paying attention to. We don't pay attention to the ways that we are bleeding money. I just wonder how much of that blood is going out that we're not paying attention to and we're more concentrated on all this pot here, pot there, and then the same pots aren't -- it just doesn't make sense. Maybe I'm rambling on tonight because y'all did it earlier, so I'm making it up now. I love you but you pontificated a lot."
     },
     {
       "timestamp": "6:49:59PM",
       "speaker": "Alan Clendenin",
-      "text": "Thank you. Next speaker. Hello there stranger. Tatiana Morales. I wasn't Planning on coming tonight. I actually came because when I went to lunch with a friend that lived in Tampa her whole life, she's like a fourth generation tampeno, she was telling that me this is her last month in Tampa because she cannot afford to be here anymore. That broke my heart hearing that because that ends a generational line. I want to go backwards a little bit from my own notes. Food access. I forgot who brought up food access. I think that's becoming more and more important as snap cuts are imminent. If you go to any Feeding Tampa Bay, any of the places, the lines are getting longer and longer. It's more families. It's more younger people that should be able to afford it and can't anymore. How can we move forward the plans talked about with Sulphur Springs but also looking at east and West Tampa. I heard from West Tampa businesses that they take the burden. These are businesses that don't have the extra revenue. Maybe there are partnerships that can be built. E-bike rebate, as somebody who got the first e bike rebate, giving an opportunity to not drive in the city benefits everyone. I have over 3,000 miles on my e bike. It has been a life changing experience. I had an e bike that was dangerous to be on and now I have something that I'll have the next ten years. Incredible investment. Really pushing, please do that. Anybody that gets people off of driving is better for all of us. That leads into transportation. I know so much love for repaving the streets. I get it. I live in Hyde Park, go through South Tampa, the roads are all bad. You can pave a road, hundred people move here and drive, you have horrible traffic and it will get worse. Make sure we give money to HART to fund some of the routes because traffic will get worse and people are like you're paving roads but now what? That is the question that keeps coming to you. When you have the conversations, the broader mobility conversations. Parks in district 7. I used to live in district 7. Please, that's it. That's really it. The hurricane housing funds. Finding a way, I know this is more for the administration, obviously, but finding a way to make like the next ten years. We are going to have hurricanes. That just will happen. We are unfortunately on the coast. Figure out how can we fund the programs, longer term programs because there will be another hurricane. If we lose property tax money, we could lose that money and then people are gone. I want to end with housing affordability. The state of the region came out. Like 45% of people living in Tampa Bay are under the guidelines. That is poverty. Working people cannot afford to live and stay in Tampa. People that are 20, 30 are leaving because of better jobs in Orlando and atlanta. They cannot afford to stay here. I really want to you look at our people as our infrastructure. They are essential. There is no city without the soul of South Tampa, East Tampa, West Tampa, and kids cannot afford to stay here when the average house in South Tampa is $600,000 a year. Find ways to lower rents like other cities but make sure we invest in deeply affordable housing. The community land trust, we have to fund that. Jacksonville just built their first house. They are ahead of us. Jacksonville, guys. Thank you very much."
+      "text": "Thank you. Next speaker. Hello there stranger."
+    },
+    {
+      "timestamp": "6:50:02PM",
+      "speaker": "",
+      "text": "Hello. Tatiana Morales. I wasn't Planning on coming tonight. I actually came because when I went to lunch with a friend that lived in Tampa her whole life, she's like a fourth generation tampeno, she was telling that me this is her last month in Tampa because she cannot afford to be here anymore. That broke my heart hearing that because that ends a generational line. I want to go backwards a little bit from my own notes. Food access. I forgot who brought up food access. I think that's becoming more and more important as snap cuts are imminent. If you go to any Feeding Tampa Bay, any of the places, the lines are getting longer and longer. It's more families. It's more younger people that should be able to afford it and can't anymore. How can we move forward the plans talked about with Sulphur Springs but also looking at east and West Tampa. I heard from West Tampa businesses that they take the burden. These are businesses that don't have the extra revenue. Maybe there are partnerships that can be built. E-bike rebate, as somebody who got the first e bike rebate, giving an opportunity to not drive in the city benefits everyone. I have over 3,000 miles on my e bike. It has been a life changing experience. I had an e bike that was dangerous to be on and now I have something that I'll have the next ten years. Incredible investment. Really pushing, please do that. Anybody that gets people off of driving is better for all of us. That leads into transportation. I know so much love for repaving the streets. I get it. I live in Hyde Park, go through South Tampa, the roads are all bad. You can pave a road, hundred people move here and drive, you have horrible traffic and it will get worse. Make sure we give money to HART to fund some of the routes because traffic will get worse and people are like you're paving roads but now what? That is the question that keeps coming to you. When you have the conversations, the broader mobility conversations. Parks in district 7. I used to live in district 7. Please, that's it. That's really it. The hurricane housing funds. Finding a way, I know this is more for the administration, obviously, but finding a way to make like the next ten years. We are going to have hurricanes. That just will happen. We are unfortunately on the coast. Figure out how can we fund the programs, longer term programs because there will be another hurricane. If we lose property tax money, we could lose that money and then people are gone. I want to end with housing affordability. The state of the region came out. Like 45% of people living in Tampa Bay are under the guidelines. That is poverty. Working people cannot afford to live and stay in Tampa. People that are 20, 30 are leaving because of better jobs in Orlando and atlanta. They cannot afford to stay here. I really want to you look at our people as our infrastructure. They are essential. There is no city without the soul of South Tampa, East Tampa, West Tampa, and kids cannot afford to stay here when the average house in South Tampa is $600,000 a year. Find ways to lower rents like other cities but make sure we invest in deeply affordable housing. The community land trust, we have to fund that. Jacksonville just built their first house. They are ahead of us. Jacksonville, guys. Thank you very much."
     },
     {
       "timestamp": "6:53:09PM",
       "speaker": "Alan Clendenin",
-      "text": "Thank you. Next speaker. Start with your name. You'll have three minutes. Hi, council. Thank you for doing this. This is really beneficial, I believe. I find it a little curious done in a mayor candidacy year, but I digress. Wasted money in the City of Tampa. When we look at the hanna building and what that cost and what we were told it was costed and by the time it got to you what it really costed, that is not acceptable. And it's not acceptable when the neighborhood tells me that all night long they leave those lights on and it's not acceptable when I go into that lobby and it's like a ghost town and so many conference rooms that are never used. That was a tremendous waste of money. When you get projects put to you, do your research. When they tell you it's one price and then by the time it's actually enacted it's hundreds of millions of dollars past that, that's where a lot of our money could be coming back into the community. Transparency matters. It really does. It matters to all the taxpayers. They want to know where their money is going. When we look at the city website, and you look at the diagram, the citizens are above the mayor. Then there is the mayor and then everybody else. So we should be privy to everything as far as where the taxpayer money is going, and we're not right now. That's about all I have to say. Transparency matters. Please keep that in mind. And please, the next time you get a thing to vote on that is a million dollars, consider that $4 million by the time it comes back to you, and then we can probably have a lot of extra money. Thank you."
+      "text": "Thank you. Next speaker. Start with your name. You'll have three minutes."
+    },
+    {
+      "timestamp": "6:53:14PM",
+      "speaker": "",
+      "text": "Julie mcgill. Hi, council. Thank you for doing this. This is really beneficial, I believe. I find it a little curious done in a mayor candidacy year, but I digress. Wasted money in the City of Tampa. When we look at the hanna building and what that cost and what we were told it was costed and by the time it got to you what it really costed, that is not acceptable. And it's not acceptable when the neighborhood tells me that all night long they leave those lights on and it's not acceptable when I go into that lobby and it's like a ghost town and so many conference rooms that are never used. That was a tremendous waste of money. When you get projects put to you, do your research. When they tell you it's one price and then by the time it's actually enacted it's hundreds of millions of dollars past that, that's where a lot of our money could be coming back into the community. Transparency matters. It really does. It matters to all the taxpayers. They want to know where their money is going. When we look at the city website, and you look at the diagram, the citizens are above the mayor. Then there is the mayor and then everybody else. So we should be privy to everything as far as where the taxpayer money is going, and we're not right now. That's about all I have to say. Transparency matters. Please keep that in mind. And please, the next time you get a thing to vote on that is a million dollars, consider that $4 million by the time it comes back to you, and then we can probably have a lot of extra money. Thank you."
     },
     {
       "timestamp": "6:54:54PM",
       "speaker": "Alan Clendenin",
-      "text": "Thank you very much. Have a good night. Next speaker, please. Start with your name. You have three minutes. Good evening. My name is hope kiriisa. I'm a resident of Sulphur Springs and also the chair of the Sulphur Springs action league neighborhood association. Thank you for the opportunity today to invite the public out to hear our public comments. I am here advocating for a substantial increase in budget for Sulphur Springs. I did send a letter this Monday to you all. Your assistants. I hope you all received it. First, we want to say thank you for including us in a discussion for the surplus spending of 150,000. We know that you guys are still working that out and that's not final. However, we do say that we are a community of 10,000 residents, so we're really asking you to consider us in the 2027 budget. We're really advocating for our pool that has been shut down for more than two years. In addition to the surrounding boardwalks, we have some boardwalks that have been closed since 2018. We are looking for housing preservation funding. We would like to create long-term affordable strategies to keep our current residents in our neighborhood. We want major streets and sidewalk improvements, ongoing grants or investments for residents and our commercial businesses in our community. We would like to see this turned into a pilot that's reoccurring, that can support everybody that's either partnering in Sulphur Springs or living -- and living in Sulphur Springs. We would really like to see redevelopment of key vacant lots or problem areas. Kind of there were some in the East Tampa CRA. We know we don't have a CRA in Sulphur Springs, but we would like to mimic some of those initiatives or projects taking place there because the communities are similar. And also community safety structure. You all have all spoke on parks and rec and also mobility, so I definitely feel that we're aligned. We understand that there is a master plan in place. I've been a resident of the City of Tampa for a while, and there have been plenty of master plans and Sulphur Springs has had the City of Tampa come in and ask for their feedback and we've also seen our feedback fall on deaf ears. Yes, master plans and Planning are next, but execution is better. Thank you for your consideration."
+      "text": "Thank you very much. Have a good night. Next speaker, please. Start with your name. You have three minutes."
+    },
+    {
+      "timestamp": "6:54:59PM",
+      "speaker": "",
+      "text": "Hi. Good evening. My name is hope kiriisa. I'm a resident of Sulphur Springs and also the chair of the Sulphur Springs action league neighborhood association. Thank you for the opportunity today to invite the public out to hear our public comments. I am here advocating for a substantial increase in budget for Sulphur Springs. I did send a letter this Monday to you all. Your assistants. I hope you all received it. First, we want to say thank you for including us in a discussion for the surplus spending of 150,000. We know that you guys are still working that out and that's not final. However, we do say that we are a community of 10,000 residents, so we're really asking you to consider us in the 2027 budget. We're really advocating for our pool that has been shut down for more than two years. In addition to the surrounding boardwalks, we have some boardwalks that have been closed since 2018. We are looking for housing preservation funding. We would like to create long-term affordable strategies to keep our current residents in our neighborhood. We want major streets and sidewalk improvements, ongoing grants or investments for residents and our commercial businesses in our community. We would like to see this turned into a pilot that's reoccurring, that can support everybody that's either partnering in Sulphur Springs or living -- and living in Sulphur Springs. We would really like to see redevelopment of key vacant lots or problem areas. Kind of there were some in the East Tampa CRA. We know we don't have a CRA in Sulphur Springs, but we would like to mimic some of those initiatives or projects taking place there because the communities are similar. And also community safety structure. You all have all spoke on parks and rec and also mobility, so I definitely feel that we're aligned. We understand that there is a master plan in place. I've been a resident of the City of Tampa for a while, and there have been plenty of master plans and Sulphur Springs has had the City of Tampa come in and ask for their feedback and we've also seen our feedback fall on deaf ears. Yes, master plans and Planning are next, but execution is better. Thank you for your consideration."
     },
     {
       "timestamp": "6:57:22PM",
@@ -894,6 +1119,11 @@
       "timestamp": "7:00:45PM",
       "speaker": "Alan Clendenin",
       "text": "The next is a motion for an off-site commendation to recognize this year's national crime victims rights week which will be occurring April 19 through April 25."
+    },
+    {
+      "timestamp": "7:00:55PM",
+      "speaker": "",
+      "text": "Second."
     },
     {
       "timestamp": "7:00:56PM",
@@ -1041,11 +1271,16 @@
       "text": "Very good. You all have a good night."
     },
     {
+      "timestamp": "7:05:08PM",
+      "speaker": "",
+      "text": "Move to receive and file."
+    },
+    {
       "timestamp": "7:05:11PM",
       "speaker": "Alan Clendenin",
-      "text": "Move to receive and file. Second. All those in favor, aye. [ sounding gavel ] we're adjourned. Disclaimer: this file represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Any person who needs a verbatim transcript of the proceedings may need to hire a court reporter. © - City of Tampa (813) 274-8211"
+      "text": "Move to receive and file. Second. All those in favor, aye. [ sounding gavel ] we're adjourned. Disclaimer: this file represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Any person who needs a verbatim transcript of the proceedings may need to hire a court reporter. ▶ meeting video the information contained in these pages represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Persons requiring a verbatim transcript may need to hire a court reporter. © - City of Tampa (813) 274-8211"
     }
   ],
-  "segment_count": 208,
-  "scraped_at": "2026-03-19T18:18:06.940072"
+  "segment_count": 255,
+  "scraped_at": "2026-12-18T12:50:48.779993"
 }
