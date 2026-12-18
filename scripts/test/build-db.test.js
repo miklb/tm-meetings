@@ -377,3 +377,16 @@ test('a data directory with no meeting files is an error, not an empty database'
   assert.throws(() => f.build(), /No meeting JSON files/);
   assert.equal(fs.existsSync(f.output), false);
 });
+
+test('a transcript with no video mapping is typed from its page header', () => {
+  const { inferMeetingType } = require('../build-db.js');
+  const type = (meeting_title, meeting_date_time = 'THURSDAY, MAY 11, 2023, 9:00 A.M.') =>
+    inferMeetingType({ meeting_id: '1', meeting_title, meeting_date_time });
+  assert.equal(type('TAMPA CITY COUNCIL'), 'regular');
+  assert.equal(type('TAMPA CITY COUNCIL', 'THURSDAY, JULY 20, 2023, 5:00 P.M.'), 'evening');
+  assert.equal(type('CRA'), 'cra');
+  assert.equal(type('TAMPA CRA SPECIAL CALLED MEETING'), 'cra');
+  assert.equal(type('TAMPA CITY COUNCIL BUDGET SPECIAL CALL MEETING', 'TUESDAY, SEPTEMBER 5, 2023, 5:01 P.M.'), 'special');
+  assert.equal(type('TAMPA CITY COUNCIL SPECIAL CALL BUDGET WORKSHOP'), 'workshop');
+  assert.equal(type('TAMPA CITY COUNCIL SPECIAL CALL EVENING MEETING'), 'evening');
+});

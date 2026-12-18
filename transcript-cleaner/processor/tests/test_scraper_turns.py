@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Turn parsing: an unnamed ">>" turn is its own segment, never the last speaker's words.
+"""Transcript page parsing: the header block, and turns (an unnamed ">>" turn is
+its own segment, never the last speaker's words).
 
 Fixture lines are synthetic but follow the shapes on the City's transcript pages.
 """
@@ -52,3 +53,32 @@ def test_triple_arrow_and_empty_turns():
         ('12:54:42PM', '', 'YES.'),
         ('12:54:44PM', 'JOHN ROE', 'OK.'),
     ]
+
+
+def test_untimed_turns():
+    assert parse(
+        '(CAPTIONING TEXT PRODUCED FROM AUDIO RECORDING.)',
+        '>>THE CHAIR: I CALL THIS DISCUSSION',
+        'TO ORDER.',
+        '>>JANE DOE: HERE.',
+        '>> THE TIME IS 9:30.',
+    ) == [
+        (None, 'THE CHAIR', 'I CALL THIS DISCUSSION TO ORDER.'),
+        (None, 'JANE DOE', 'HERE.'),
+        (None, '', 'THE TIME IS 9:30.'),
+    ]
+
+
+def test_header_shapes():
+    def header(*lines):
+        page = ['Tampa City Council - Meeting Transcription Detail', '\u2190 All Transcripts', *lines, 'DISCLAIMER:']
+        return TranscriptScraper(Path(mkdtemp()))._parse_header(page)
+
+    assert header('TAMPA CITY COUNCIL', 'THURSDAY, JUNE 12, 2025, 5:01 P.M.') == (
+        'TAMPA CITY COUNCIL', 'THURSDAY, JUNE 12, 2025, 5:01 P.M.')
+    assert header('Tampa CRA', 'Thursday, July 20, 2023', '9:00 a.m.') == (
+        'TAMPA CRA', 'THURSDAY, JULY 20, 2023, 9:00 A.M.')
+    assert header('TAMPA CITY COUNCIL', 'THURSDAY, MAY 25, 2023', '9:00 A.M. WORKSHOPS') == (
+        'TAMPA CITY COUNCIL WORKSHOPS', 'THURSDAY, MAY 25, 2023, 9:00 A.M.')
+    assert header('TAMPA CITY COUNCIL', 'AUGUST 8, 2024, 5:01 P.M.') == (
+        'TAMPA CITY COUNCIL', 'AUGUST 8, 2024, 5:01 P.M.')

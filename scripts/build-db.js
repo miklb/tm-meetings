@@ -215,6 +215,10 @@ function resolveDate(data, filename) {
  */
 const TRANSCRIPT_TYPE_OVERRIDES = {
   '2645': 'cra', // 2025-11-13 CRA meeting — no type indicators in video mapping or title
+  // 2023 workshops whose transcript pages say only "TAMPA CITY COUNCIL, 9:00 A.M."
+  '2484': 'workshop', // 2023-06-22 (OnBase 2203)
+  '2496': 'workshop', // 2023-08-31 (OnBase 2216)
+  '2511': 'workshop', // 2023-10-26 (OnBase 2205)
 };
 
 /**
@@ -245,7 +249,8 @@ const MEETING_TYPE_OVERRIDES = {
  * Priority:
  *   1. Manual TRANSCRIPT_TYPE_OVERRIDES (for known edge cases)
  *   2. video_mapping.meeting_type (most reliable when present)
- *   3. transcript meeting_title text ("WORKSHOPS" → workshop, etc.)
+ *   3. transcript meeting_title text ("WORKSHOPS" → workshop, "CRA" → cra,
+ *      special-call, budget and organizational meetings → special)
  *   4. time-of-day in meeting_date_time (5 PM-ish → evening)
  *   5. default → 'regular'
  */
@@ -260,7 +265,9 @@ function inferMeetingType(transcriptData, videoMapping) {
   }
   const title = (transcriptData.meeting_title ?? '').toUpperCase();
   if (title.includes('WORKSHOP')) return 'workshop';
-  if (title.includes('COMMUNITY REDEVELOPMENT')) return 'cra';
+  if (/\bCRA\b|COMMUNITY REDEVELOPMENT/.test(title)) return 'cra';
+  if (title.includes('EVENING')) return 'evening';
+  if (/SPECIAL|BUDGET|ORGANIZATIONAL/.test(title)) return 'special';
   const dt = (transcriptData.meeting_date_time ?? '').toUpperCase();
   if (/5:0[01]\s*P|[6-9]:\d\d\s*P/.test(dt)) return 'evening';
   return 'regular';

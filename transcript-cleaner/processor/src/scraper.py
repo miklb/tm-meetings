@@ -27,7 +27,13 @@ class TranscriptScraper:
     TURN_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2}[AP]M)\s+>>+(.*)$')
     # A label is all its line holds and ends in a colon. A digit before the colon
     # is a clock time the page broke in two ("STAYING HERE TILL 1:" / "00").
-    SPEAKER_LABEL_RE = re.compile(r'^([^:]*[^:\d]):$')
+    SPEAKER_LABEL_RE = re.compile(r'^([^:>]*[^:>\d]):$')
+    # Audio-only meetings are captioned without timestamps, the name and the
+    # words on one line: ">>LYNN HURTAK: HERE."
+    UNTIMED_TURN_RE = re.compile(r'^>>(?:([A-Za-z][^:\d]*):)?(.*)$')
+    HEADER_DATE_RE = re.compile(
+        r'\b(?:JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER)'
+        r'\s+\d{1,2},\s*\d{4}')
     
     def __init__(self, output_dir: Path = None):
         """
@@ -73,6 +79,32 @@ class TranscriptScraper:
             logger.error(f"Failed to fetch transcript {meeting_id}: {e}")
             return None
     
+    def _parse_header(self, lines: list) -> tuple:
+        """
+        Read the block above the disclaimer: title line(s), then the date, with
+        the time on the same line or the next. Words that share the time's line
+        ("9:00 A.M. WORKSHOPS") belong to the title.
+
+        Returns:
+            (meeting title, date and time), upper-cased; None for a missing part
+        """
+        start = next((i + 1 for i, l in enumerate(lines[:20]) if 'All Transcripts' in l), 0)
+        end = next((i for i, l in enumerate(lines[:20]) if l.upper().startswith('DISCLAIMER')), start + 4)
+        header = [l.upper() for l in lines[start:end]]
+
+        date_at = next((i for i, l in enumerate(header) if self.HEADER_DATE_RE.search(l)), None)
+        if date_at is None:
+            return None, None
+
+        title, when = header[:date_at], [header[date_at]]
+        for line in header[date_at + 1:]:
+            time = re.match(r'\d{1,2}:\d{2}(?:\s*[AP]\.?M\.?)?', line)
+            if time:
+                when.append(time.group(0))
+                line = line[time.end():]
+            title.append(line.strip())
+        return ' '.join(filter(None, title)) or None, ', '.join(when)
+
     def _parse_transcript_lines(self, lines: list, meeting_id: str, url: str) -> Dict[str, Any]:
         """
         Parse transcript lines into structured data.
@@ -85,38 +117,33 @@ class TranscriptScraper:
         Returns:
             Dictionary with meeting info and segments
         """
-        # Extract meeting header (usually lines 4-6)
-        meeting_title = None
-        meeting_date_time = None
+        meeting_title, meeting_date_time = self._parse_header(lines)
         disclaimer = None
-        
+
         for i, line in enumerate(lines[:20]):
-            if 'TAMPA CITY COUNCIL' in line:
-                meeting_title = line
-            elif re.match(r'[A-Z]+DAY,', line):  # THURSDAY, OCTOBER 23, 2025...
-                meeting_date_time = line
-            elif 'DISCLAIMER:' in line:
+            if 'DISCLAIMER:' in line:
                 # Collect disclaimer text
                 disclaimer_lines = []
                 for j in range(i+1, min(i+10, len(lines))):
-                    if re.match(r'\d{1,2}:\d{2}:\d{2}[AP]M', lines[j]):
+                    if self.TURN_RE.match(lines[j]) or lines[j].startswith('>>'):
                         break
                     disclaimer_lines.append(lines[j])
                 disclaimer = ' '.join(disclaimer_lines)
                 break
-        
+
         # Parse transcript segments. Every ">>" in the captions marks a change of
         # speaker; the name is often missing. An unnamed turn is kept with an
         # empty speaker, never folded into the turn before it: until 2026-12-18
         # its first line was dropped and the rest credited to whoever had spoken
         # last, usually the chair.
         segments = []
+        in_turn = False
         current_timestamp = None
         current_speaker = ''
         current_text = []
 
         def close_turn():
-            if current_timestamp and current_text:
+            if current_text:
                 segments.append({
                     'timestamp': current_timestamp,
                     'speaker': current_speaker,
@@ -125,16 +152,25 @@ class TranscriptScraper:
 
         for line in lines:
             turn = self.TURN_RE.match(line)
+            untimed = self.UNTIMED_TURN_RE.match(line)
 
-            if turn:
+            if untimed:
                 close_turn()
+                in_turn = True
+                current_timestamp = None
+                current_speaker = (untimed.group(1) or '').strip()
+                current_text = [untimed.group(2).strip()] if untimed.group(2).strip() else []
+
+            elif turn:
+                close_turn()
+                in_turn = True
                 current_timestamp = turn.group(1)
                 rest = turn.group(2).strip()
                 label = self.SPEAKER_LABEL_RE.match(rest)
                 current_speaker = label.group(1).strip() if label else ''
                 current_text = [rest] if rest and not label else []
 
-            elif current_timestamp:
+            elif in_turn:
                 # Skip lines that are clearly not transcript content
                 if line and not line.startswith('Tampa City Council') and not line.startswith('Skip to'):
                     current_text.append(line)
