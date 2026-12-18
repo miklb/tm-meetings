@@ -102,7 +102,7 @@ Source of truth: `transcript-cleaner/processor/requirements.txt` and `opengov/re
 ### Quarterly (Jan, Apr, Jul, Oct)
 
 - [ ] `source pipeline/activate.sh && pip list --outdated` — review and apply safe upgrades
-- [ ] Review Node.js minor/patch: `nvm ls-remote 26 | tail -5` — update `.nvmrc` to latest `26.x.x` if desired
+- [ ] Node.js minor/patch: CI takes the newest 26.x by itself (`check-latest`); locally `nvm install 26 --reinstall-packages-from=current`
 - [ ] Review `@11ty/eleventy` for minor/major releases (breaking changes common on majors)
 
 ### Annually (October — aligns with Node LTS activation)

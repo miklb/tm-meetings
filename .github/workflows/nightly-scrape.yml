@@ -32,7 +32,10 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
+          # without check-latest, setup-node settles for the older 26.x on the
+          # runner image, which can trail a security release by weeks
           node-version: '26'
+          check-latest: true
           cache: 'npm'
           cache-dependency-path: agenda-scraper/package-lock.json
 
