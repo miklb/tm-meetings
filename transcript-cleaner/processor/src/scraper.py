@@ -21,6 +21,13 @@ class TranscriptScraper:
     """Scrape transcripts from Tampa Gov website."""
     
     BASE_URL = "https://apps.tampagov.net/cttv_cc_webapp"
+
+    # "9:04:21AM   >>ALAN CLENDENIN:" opens a named turn; "9:04:30AM >> SECOND."
+    # opens an unnamed one.
+    TURN_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2}[AP]M)\s+>>+(.*)$')
+    # A label is all its line holds and ends in a colon. A digit before the colon
+    # is a clock time the page broke in two ("STAYING HERE TILL 1:" / "00").
+    SPEAKER_LABEL_RE = re.compile(r'^([^:]*[^:\d]):$')
     
     def __init__(self, output_dir: Path = None):
         """
@@ -98,51 +105,42 @@ class TranscriptScraper:
                 disclaimer = ' '.join(disclaimer_lines)
                 break
         
-        # Parse transcript segments
+        # Parse transcript segments. Every ">>" in the captions marks a change of
+        # speaker; the name is often missing. An unnamed turn is kept with an
+        # empty speaker, never folded into the turn before it: until 2026-12-18
+        # its first line was dropped and the rest credited to whoever had spoken
+        # last, usually the chair.
         segments = []
         current_timestamp = None
-        current_speaker = None
+        current_speaker = ''
         current_text = []
-        
-        # Pattern: HH:MM:SSAM   >>SPEAKER NAME:
-        timestamp_speaker_pattern = re.compile(r'^(\d{1,2}:\d{2}:\d{2}[AP]M)\s+>>([^:]+):')
-        # Pattern to detect timestamp continuation without speaker
-        timestamp_only_pattern = re.compile(r'^\d{1,2}:\d{2}:\d{2}[AP]M\s+>>')
-        
+
+        def close_turn():
+            if current_timestamp and current_text:
+                segments.append({
+                    'timestamp': current_timestamp,
+                    'speaker': current_speaker,
+                    'text': ' '.join(current_text)
+                })
+
         for line in lines:
-            match = timestamp_speaker_pattern.match(line)
-            
-            if match:
-                # Save previous segment
-                if current_speaker and current_text:
-                    segments.append({
-                        'timestamp': current_timestamp,
-                        'speaker': current_speaker,
-                        'text': ' '.join(current_text)
-                    })
-                
-                # Start new segment
-                current_timestamp = match.group(1)
-                current_speaker = match.group(2).strip()
-                current_text = []
-            
-            elif current_speaker:
-                # Skip lines that start with timestamp continuation (no speaker change)
-                if timestamp_only_pattern.match(line):
-                    continue
-                
+            turn = self.TURN_RE.match(line)
+
+            if turn:
+                close_turn()
+                current_timestamp = turn.group(1)
+                rest = turn.group(2).strip()
+                label = self.SPEAKER_LABEL_RE.match(rest)
+                current_speaker = label.group(1).strip() if label else ''
+                current_text = [rest] if rest and not label else []
+
+            elif current_timestamp:
                 # Skip lines that are clearly not transcript content
                 if line and not line.startswith('Tampa City Council') and not line.startswith('Skip to'):
                     current_text.append(line)
-        
-        # Add final segment
-        if current_speaker and current_text:
-            segments.append({
-                'timestamp': current_timestamp,
-                'speaker': current_speaker,
-                'text': ' '.join(current_text)
-            })
-        
+
+        close_turn()
+
         return {
             'meeting_id': meeting_id,
             'url': url,
