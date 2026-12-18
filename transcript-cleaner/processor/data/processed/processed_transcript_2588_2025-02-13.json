@@ -1,0 +1,1271 @@
+{
+  "meeting_id": "2588",
+  "url": "https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=2588",
+  "meeting_title": "CRA",
+  "meeting_date_time": "THURSDAY, FEBRUARY 13, 2025, 9:00 A.M.",
+  "disclaimer": "THIS FILE REPRESENTS AN UNEDITED VERSION OF REALTIME CAPTIONING WHICH SHOULD NEITHER BE RELIED UPON FOR COMPLETE ACCURACY NOR USED AS A VERBATIM TRANSCRIPT. ANY PERSON WHO NEEDS A VERBATIM TRANSCRIPT OF THE PROCEEDINGS MAY NEED TO HIRE A COURT REPORTER.",
+  "segments": [
+    {
+      "timestamp": "9:02:25AM",
+      "speaker": "Gwen Henderson",
+      "text": "I'm calling this community Redevelopment agency board meeting to order. We have the invocation presented by board member Carlson this morning."
+    },
+    {
+      "timestamp": "9:02:36AM",
+      "speaker": "Bill Carlson",
+      "text": "Good morning. I'll introduce Robert pechacek who goes by Mr. P. Mr. P was born with a learning disability and a speech impediment but persevered through public school determined to succeed. After high school, he joined the air force and served with honor. Eventually he made his way to Tampa graduating cum laude from University of Tampa with a degree in secondary education. Past ten years, Mr. P Has been a dedicated educator at Coleman middle school. This year he coordinated thanksgiving meals for nine families, organized the donation of hundreds of toys and assisted with neighborhood cleanup efforts after hurricanes helene and milton. His dedication to his students and community was recognized when he was named teacher of the year at Coleman middle school. Mr. P is an active member at Hyde Park methodist church, leads Coleman's student government, and devotes his free time to helping struggling students achieve academic success. I want to thank his principal and colleagues for allowing him to go to school late this morning. If everyone would please stand for the invocation and the pledge."
+    },
+    {
+      "timestamp": "9:03:51AM",
+      "speaker": "",
+      "text": "Good morning, City Council members, attendees, and the people of Tampa. My name is Mr. P. I'm privileged of teaching on this beautiful day. Today, I stand before you as a testimony to those who come before me and those who have paved the way to offer me the opportunity to succeed. I'm reminded of paul's letters to the ephesians writes in 6:4, fathers, do not exasperate your children but raise them in the love of the lord. This verse reminds me we are one large family united in common purpose to nurture, guide and uplift the next generation. Let us pray. Heavenly father, we are here today. We lift up our city. We ask for your guidance and wisdom for our leaders that they may work to make Tampa safer, cleaner, and more affordable place for all those who call it home. Bless our efforts as a community that we may build a future where our children can thrive and one day inherit a city filled with hope, opportunity, and unity. In your holy name we pray, amen."
+    },
+    {
+      "timestamp": "9:04:53AM",
+      "speaker": "",
+      "text": "Amen. [Pledge of allegiance]"
+    },
+    {
+      "timestamp": "9:05:10AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you. Can we have roll call, please?"
+    },
+    {
+      "timestamp": "9:05:18AM",
+      "speaker": "Bill Carlson",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:18AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:20AM",
+      "speaker": "Alan Clendenin",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:20AM",
+      "speaker": "Charlie Miranda",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:24AM",
+      "speaker": "Gwen Henderson",
+      "text": "Present."
+    },
+    {
+      "timestamp": "9:05:27AM",
+      "speaker": "The clerk",
+      "text": "We have a physical quorum."
+    },
+    {
+      "timestamp": "9:05:28AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Maniscalco and board member Viera will be arriving shortly this morning. Can I have a motion to adopt the minutes from the last meeting?"
+    },
+    {
+      "timestamp": "9:05:37AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "9:05:38AM",
+      "speaker": "Gwen Henderson",
+      "text": "Motion by board member Clendenin. Second by board member Miranda. All those in favor? Motion carries. We are going to move on to public comment. We have one speaker online. We need to adopt the agenda. Let's do that first. We have a walk-on item. Can I have a motion to have a walk-on item first for the City of Tampa black history committee? All those in favor?"
+    },
+    {
+      "timestamp": "9:06:16AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "9:06:17AM",
+      "speaker": "Gwen Henderson",
+      "text": "Motion carries. Now, interim Director McCray, good morning. Let's set the agenda."
+    },
+    {
+      "timestamp": "9:06:24AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. Good morning. Cedric McCray, interim Tampa CRA director. The agenda will follow. You do have a request for continuance as it relates to the gasworx cdd, submitted by Mr. Tyler Hudson yesterday afternoon to continue that to march. We also are requesting a continuance of the Tampa Heights and central park updates to the march agenda."
+    },
+    {
+      "timestamp": "9:06:54AM",
+      "speaker": "Bill Carlson",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "9:06:55AM",
+      "speaker": "Gwen Henderson",
+      "text": "I have a motion by board member Carlson. Second by board member Miranda. All those in favor?"
+    },
+    {
+      "timestamp": "9:07:02AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "9:07:02AM",
+      "speaker": "Gwen Henderson",
+      "text": "That's number 1 and number 3, moved to March 13."
+    },
+    {
+      "timestamp": "9:07:14AM",
+      "speaker": "Bill Carlson",
+      "text": "It was 4."
+    },
+    {
+      "timestamp": "9:07:15AM",
+      "speaker": "Gwen Henderson",
+      "text": "I'm sorry. Gasworx is 4. Not the CAC presentation. Excuse me. Hold on just a second. It is number 4 and the agreement, the commercial agreement, number 5."
+    },
+    {
+      "timestamp": "9:07:40AM",
+      "speaker": "Lynn Hurtak",
+      "text": "3."
+    },
+    {
+      "timestamp": "9:07:41AM",
+      "speaker": "Gwen Henderson",
+      "text": "I can't see it. The update redevelopment for central park is number 3. That needs to be continued to March 13. And then gasworx. 3 and 4 are continued to March 13. Can I have a motion just to get it right? Motion by Carlson, second by Miranda. All those in favor? Aye. Okay. Motion carries. Now we can get started with public comments."
+    },
+    {
+      "timestamp": "9:08:12AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I move to adopt the agenda."
+    },
+    {
+      "timestamp": "9:08:14AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you. Board member Hurtak moved to adopt the agenda. Second by board member Clendenin. All those in favor?"
+    },
+    {
+      "timestamp": "9:08:23AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "9:08:23AM",
+      "speaker": "Gwen Henderson",
+      "text": "Motion carries. Now we have public comment. We have one person online. Mr. Randolph is online available to speak. We can start with him."
+    },
+    {
+      "timestamp": "9:08:47AM",
+      "speaker": "",
+      "text": "-- CDC. Since we last spoke at the meeting last week related to our upcoming meeting on gentrification, public safety and economic development and connecting the dots, we've had over 60 residents and others from the -- this week we want to expand it to invite people from around the nation. Unfortunately, it's limited to a hundred seats. Attracting people nationally is how able to deal with no money, no website, and no office, position ourselves to increase the economic opportunity for all residents from the bottom up by creating a public/private relationship using a resident driven approach. Two of those programs, the first one is artificial intelligence. Related to education. Virtual a.i. So that no student will be left behind. This software would teach students to identify their weaknesses and strength and how to excel in school. There will be no failing students in West Tampa. Teacher a.i. Starting with grades 7 and beyond we'll be working with students to get a handle on the technology. This includes learning how to develop mobile applications, game applications and beyond. Our goal is to create the first millionaire out of West Tampa using this program. By providing skills that increase their economic value, even those with less than a ninth grade education will benefit. This initiative aims to enhance employability. Home-based initiative. This is how we reduce gentrification by providing residents with the opportunity to start their own business and providing them with to do so. Includes residents with less than ninth grade education, those with a criminal record, those disabled and at-risk youth as a whole. In addition to that, we're going to talk about the West Tampa cultural center which is the first cultural center, community-based cultural center in the State of Florida and, of course, we will talk about bringing back the yellow jackets home to where they should be. Thank you."
+    },
+    {
+      "timestamp": "9:11:28AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you, Mr. Randolph. Mr. Katrina house, we'll have you come before us for the City of Tampa black history committee. Good morning."
+    },
+    {
+      "timestamp": "9:11:38AM",
+      "speaker": "",
+      "text": "Good morning. My name is Katrina house, the current president of the City of Tampa black history committee. I would like to formally invite our honorable Mayor Jane Castor, our chief of staff, the administration, all of the honorable chairpersons, our distinguished sponsors, family, friends, my new family, the CRA team, and the community to join us as we host our 37th celebration. Our theme this year, trailblazers leading change will honor a few individuals within our community that have been identified as trailblazers in their field. I'm excited to share with you, we have a phenomenal speaker, Dr. Hill. She is -- Dr. Angela hill. She is the associate of clinical affairs at USF health college of pharmacy. Dr. Hill is a licensed pharmacist with clinical focus on alzheimer's disease and related dementia, research on biomarkers, vaccine, disease-modifying therapies and medical foods being investigated to treat alzheimer's disease. We would also be entertained by what about mama, jazz group along with an authentic african dance by the kumba dancers. We'll have on display original artwork by four local African American artists whose work is currently displayed at city hall and hanna city center. We will also have the pleasure of having in attendance men vision who will help be our greeters. This event is free and open to the public. The event will be held at a new location. The exciting Tampa theatre located at 711 North Franklin Street on Monday, February 17th at 11 a.m. doors will open At 10 a.m. and parking is made available at fort brooke garage, the first 600 guests will have their parking validated once the program concludes. Other exciting events to look forward to from the City of Tampa black history committee this year include hosting our 10th anniversary for a golf tournament on April 26 at rogers park. Our 27th anniversary for scholarship ceremony where we provide scholarships for graduating seniors late may and essays are now being accepted and we will also have a community outreach and more. I would like to thank once again Tampa City Council for the opportunity to appear before you today to extend this invitation to the public. I would also like to thank the members of the City of Tampa black history committee for all of their hard work putting this committee together and to the members who joined me here today in support of this invitation. Again, this invitation is free and it is open to the public and will be on Monday, February 17th. Doors will open at Tampa theatre At 10:00 a.m. come on out and have a great time."
+    },
+    {
+      "timestamp": "9:14:39AM",
+      "speaker": "Gwen Henderson",
+      "text": "I saw some medals you wanted to give us."
+    },
+    {
+      "timestamp": "9:14:45AM",
+      "speaker": "",
+      "text": "I didn't know I could bring them up."
+    },
+    {
+      "timestamp": "9:14:46AM",
+      "speaker": "Gwen Henderson",
+      "text": "Of course."
+    },
+    {
+      "timestamp": "9:14:49AM",
+      "speaker": "",
+      "text": "I do have a token of appreciation to extend to you all for allowing us to bring this invitation to Tampa City Council. I would like to present to you guys, honored by us, a nice medal."
+    },
+    {
+      "timestamp": "9:15:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "We can get ready for our next public speakers as Ms. House Finishes up."
+    },
+    {
+      "timestamp": "9:15:31AM",
+      "speaker": "",
+      "text": "Those are an example of a token of appreciation that we will also present to our honorees on Monday. But we have not had an opportunity to formally honor you guys at all of our events. You guys have been in support of us. Most of you have also extended a proclamation to us from time to time. So this is just our way of saying thank you."
+    },
+    {
+      "timestamp": "9:15:53AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "9:15:54AM",
+      "speaker": "",
+      "text": "You're welcome. If anyone has any other questions regarding our event, you can find it cotbhc.org online or e-mail us at cotbhc@gmail.com. If you have any questions, I'm here. If not, I will see you guys Monday morning."
+    },
+    {
+      "timestamp": "9:16:16AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you so much, Ms. House."
+    },
+    {
+      "timestamp": "9:16:22AM",
+      "speaker": "Alan Clendenin",
+      "text": "Is our attorney online?"
+    },
+    {
+      "timestamp": "9:16:25AM",
+      "speaker": "Cliff Shepard",
+      "text": "He is."
+    },
+    {
+      "timestamp": "9:16:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Good morning. We will continue with public comment. Those of you interested in speaking, please come forward. Thank you, board member Carlson."
+    },
+    {
+      "timestamp": "9:17:05AM",
+      "speaker": "",
+      "text": "Good morning. Stephanie poynor. You know, here lately we've been talking a lot about garages and the sizes of garages. I realized that we have a technical standard for the City of Tampa for our garages. This is if you come straight into the garage. If you are driving straight into it from the street, not if you are turning in. So we've got our nine-foot wide garages, which we found, because we all know how wide your cars are, that that's not really wide enough to be able to open the door. But what's funny to me is why are we still having developments, a technical standard can be changed without a lot of hoopla. All it takes is you guys to make a motion to change this technical standard. I'm trying to figure out why when staff presented a powerpoint to you guys on March 7 of 2024 and this is their powerpoint slide right here -- I just showed you guys this the last couple of weeks -- that we know that nine feet isn't wide enough and we still haven't made a motion since March the 7th of last year to fix this problem. What I'm really dumbfounded by is the fact that all this stuff was presented and we didn't do anything with it. I noticed that Councilman Clendenin at one of the last couple of hearings made a comment about, I thought we took care of this garage issue. This is not a land development code change. This is a technical standard change that you guys can ask for, you can make motions for and have them changed in the technical standards. And they should be on every single site plan that's presented to council. And we also, with the same -- in the same motion, they kind of traveled together, was the definition of courtyards and the aisle-style. We need to have a definition of what an alleyway is, what a street is, and the width of those and a drive aisle, what the definition of that is. Because if we're allowing developers to put in drive aisles instead of putting in streets because they are private, they get to call them whatever they want. If they are not wide enough, then we end up with all the overflow, just like I have in my little neighborhood right here that I've told you guys about and everybody has been to. We have deficient driveways, drive aisles that aren't wide enough. We have made 27 parking spaces in my community. Every time we walk the dogs, I count how many cars are on the street. Doesn't matter if it is 7:00 in the morning or 10:00 at night. There are at least 8 vehicles sitting on the street in visitor parking that belong to homeowners because we have deficient driveways. Just keep that in mind. I'd love to see somebody make a motion and get started on fixing this problem. Thank you."
+    },
+    {
+      "timestamp": "9:20:48AM",
+      "speaker": "Gwen Henderson",
+      "text": "Next speaker, please. Good morning."
+    },
+    {
+      "timestamp": "9:20:53AM",
+      "speaker": "",
+      "text": "Good morning. Alison hewitt, East Tampa resident and business owner. My comments will be directed to the East Tampa district projects capital update. One is the community redevelopment plan. They presented on the 22nd to the community, asking the community what they wanted to see and things like that and that nature. My concern is the CRP is what governs the CRA, East Tampa CRA. So there were no comments on whether or not the strategic priorities in the current CRP, did they work? Were they successful? And do we still want them? Now we see that 60% of the CRP will be presented on March 4th, but we have not had a community conversation to see this is what has worked so how do we know where we are going unless we plan it or trying to create a CRP that matches the sap. The current sap that's approved does not correlate with the current CRP. Is it the plan for the city to give us a plan or is there a process like the original CRP to have a true economic development plan? That's one issue. The second issue is the stormwater ponds. It's number 6. In the current CRP, it states that a systemwide stormwater study should be conducted to know whether or not we need the amount of size for the stormwater plan because they would like to reclaim some of that land to build housing and commercial. Was that done or are we still going to keep that stormwater plan and then go against the CRP, which the CRP clearly states, please create additional housing in commercial areas to reclaim the stormwater. That's item 6. And then lastly, I have a comment about the special projects request, number 15. Page 15 on the CRP it said how the questions and things that should be asked before you do a significant for private enterprise. That information, all of that page was not presented to the CAC for them to make and ask the questions on whether or not that funding falls within the CRP. Another question. They asked additional questions at the CAC, but this here says that it is not started. Not have to have a CAC recommendation before it comes back to you, does it not have to pass you before it gets on these project plans? Because what you -- appears to say to the community this is already approved and it says not started, like it could say become started, not approved. Doesn't say still needs to go through the process. It just says not started. We need to make sure we're having clear communication with our community to make sure we maintain trust and accountability and transparency. Thank you so much and have a great day."
+    },
+    {
+      "timestamp": "9:23:59AM",
+      "speaker": "",
+      "text": "Good morning. Aileen Henderson. I'm here today after a meeting that we had with the CAC last week. It's in regards to the 1601 East Columbus Drive special projects grant request. There was a lot of questions. It was a great presentation. First and foremost, I want to make it clear that everyone on that committee was on board for that restoration project. I just want that to be understood because I think that's important that you all know that. The questions that came into play, and they were brought to us by citizens and I think it's important and responsible, me as a member, to bring that forward. It was a very good one because I didn't understand it. It talked about how did this request get past the process and to us for us to vote on it when -- if liquor sales are over 50%, then a grant cannot be given. So my question is, they haven't even built it, so how do you know? We're being asked to grant money for a restoration project, who is going to monitor that? What are we going to do if they go past the 50% sales? Take the money back? It just didn't make sense to me in terms of process. I needed to bring that to your attention. It came up at the meeting, and I thought it was a very valid question to ask for us to get some answers on how does that work. The question I had, most importantly, was how did we get here to begin with? Why is this before me? What is that process? I don't think there were clear-cut answers for us. Apparently people meet but there's no meeting minutes for that meeting and then there is another meeting and then they decide to bring it to us. I'm a process kind of gal. That just doesn't jive in terms of go of the in process. Just my opinion. The other thing for me which is paramount, this project sits in Ybor City. I don't care how you color it. I don't care what the boundaries are. It is Ybor City. I asked Mr. Ybor City himself, joe king carter, and 110% he agrees, although it is north of columbus, you can look at the map for the Barrio Latino Commission here with the City of Tampa, and they will tell you that J.C. Newman sits in national historic landmark district since 1990 and the project that we're specifically talking about sits in the Ybor City local historic district since 1974. As an East Tampa representative, why is this before me? I don't understand it. I have been told boundaries can't be changed. This is not right. Asking for $5 million from the East Tampa community where it can be better served for a project that the Ybor City CRAs, because they have two, should be funding is where this should go. You all need to be aware of that. I'm here representing the citizens that were there and the committee members that can't be here because some of us have to go to work. Thank you, council. I do appreciate all of you. I hope we can do something about this."
+    },
+    {
+      "timestamp": "9:27:07AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you. Next speaker, please."
+    },
+    {
+      "timestamp": "9:27:12AM",
+      "speaker": "",
+      "text": "Good morning. My name is drew Newman. That's actually my project. My great grandfather founded our cigar company in 1895. In 1953 he bought the cigar factory at 16th and columbus. We proudly called it our home for the last 72 years. As Ms. Henderson noted, she's absolutely right. We're in the Ybor City National Historic Landmark District, city's local historic district. For reasons I don't understand either, we're in the East Tampa CRA. As you may know, we've been working to restore our factory and improve our neighborhood because it is our home too and we care a lot about it and we want to preserve Tampa's cultural heritage. We're asking the CRA in going through the process now for a grant to support that process. It's not on the agenda before you today. Instead, I'm here for two reasons. The first is to support what Ms. Henderson said, which is it does seem awfully odd for us to be in the Ybor City historic district and in the East Tampa CRA. I'm sure there is a story behind it because there is a story behind everything, but if the city ever decided to adjust the boundaries, I think it would make a lot of sense and would be happy to be part of that process. And then secondly, Ms. Henderson said, I attended the CAC meeting in East Tampa last weekend. I learned a lot. It was a really good experience. Got a lot of thoughtful questions. And thankfully, very grateful for this that the CAC invited me back next month to bring answers to those questions. I'm diligently working to get answers and look forward to sharing it with them. I know there are a lot of questions about our project. If anybody in the audience has questions or wants to talk about it, happy to step outside and answer anything. Anyone who is listening online, my e-mail address is dnewman@jcnewman.com. Call, e-mail, happy to meet with anyone, have people over, walk the site and continue the process. One thing I learned going through the process is that there are a lot of people in our city who deeply care about Tampa and want to make it better. And that is a really great thing because there is a lot of need, a lot of opportunity and I'm very happy that we can be a part of the process and look forward to coming back to you at a future date after we go back before the CAC and continue the conversation and work through all this. Thank you very much."
+    },
+    {
+      "timestamp": "9:29:40AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "9:29:45AM",
+      "speaker": "",
+      "text": "Good morning. My name is kella mccaskill, founder of the center of economic development, advocate in East Tampa and concerned citizen for many reasons. Some of you seem to have turned a deaf ear to the people in East Tampa that serve the community over and over again. You seem to have turned a blind eye to what's happening in East Tampa. What's concerning is the East Tampa CAC is new. The majority of the group is new. They have been presented with two major projects and they haven't had training. They don't know Robert's rules of order. They don't know sunshine. They don't know nothing. They don't know the priorities of the community. They don't know anything, but yet a $5 million request and the 6 to 9 million dollar request is in front of them with absolutely no training. It's concerning to me because your track record in the city, not you individually, but your track record in the city concerning black people and their real estate has been questionable. Remember madam fortune teller, just recently we begged to get a name on the bridge. She owned 33 acres of real estate, but the mayor turned developer after he took it from her, became a developer. All we have left is a bridge and her name may not be on it. Remember Tampa park, before, when those people tried to rehab those apartments that was built by black people for black people to have affordable housing, and they couldn't get two cents from that CRA that is sitting in the middle of that. No support. But when the new developer came along -- and I like the developer, so I won't say nothing about him. I'm talking about your part in this involvement. No support from the CRA. That existed but yet when the new developer came along, that respectfully didn't want your money because they could do it on their own, you offered all kinds of assistance. I'm concerned as a citizen because -- again, your track record is ridiculous concerning our people and their real estate. Looking at channelside CRP was written 2004 and so was East Tampa. Do you see the disparity? Seen channelside from 2004, they are winning from an old CRP and East Tampa looks the same. You police a police station. Criminalize and they pay for it. We do that and put a wellness center that was a community-led project. I'm a concerned citizen -- [ sounding gavel ]"
+    },
+    {
+      "timestamp": "9:32:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "Please be quiet --"
+    },
+    {
+      "timestamp": "9:32:15AM",
+      "speaker": "",
+      "text": "I'm a concerned citizen because of those reasons and I think they are legit. If you have any decency in you, any moral compass, you know the concerns are legit. Some of you are immature and unprofessional enough to not support people that didn't vote for you. To the rest of you, one vote and many of you have aspirations when they are no longer on the board. They know they are done. I'm asking you to make this be a wake-up call. Wake up and pay attention to what's happening. Both CRAs, CRP was 2004. Look at the difference. Nobody is that dumb, deaf, or blind. Thank you."
+    },
+    {
+      "timestamp": "9:33:03AM",
+      "speaker": "",
+      "text": "Good morning. Connie burton. I'm here to first celebrate a 116-year history of the NAACP. We are celebrating founder's day on February 12th. And in that recognition, I would also like to recognize a young Sister, Young woman that died at the age of 44, but was 23 at the time that had enough courage to say and to bring attention to the suffering of black men in particular through her lyrics called strange fruit. Sister billie holiday. Why is that important, because we still see the ongoing slaughter and brutality, whether it be physical or through policy that black people is still suffering. Happy black history month. So I want to bring also to the item of Tampa Heights, I remember in 2020, there was a proposal by eight folks, eight residents of Tampa Heights at that time said they want to extend the boundaries all the way down to Martin Luther King. Guess what. They have succeeded. They have succeeded. If you look at now Robles park and one street over, you will see houses in that development at $500,000. All gone. All semblance of black landmarks gone in this city as we continue to put this city as being somewhat progressive. I admire women who have done research about the special grant project. I want to see how you shove that down our throats. Alcohol, cigar lounge, bar, restaurant, and they want $5 million from poor people. I want to see how you dress that up and tell us how many afro cubans rolled cigars and how that will be to our best benefit. I want to see how when you bought on Lake Avenue and you talk about walkable communities, you have the gated building right there that can serve interests for our community to have training and entrepreneurship, but that's not the landmark for East Tampa. You know what the landmark for East Tampa is now, go down Columbus Drive where houses cannot even be rented out. Leased for almost $4,000 a month. This is the stuff you want to shove down our throats. While each of you all have your own vision, the sad reality in the black community is that we always start at square one every time we get a new legislator, a new activist, a new politician to take us to their vision. Their vision is what they want. Not what the community want. We are sick and tired of being sick and tired."
+    },
+    {
+      "timestamp": "9:36:13AM",
+      "speaker": "",
+      "text": "Uhuru, metesnot. Uhuru means freedom in swahili. Metesnot means anything is possible. When people come to public meeting and people -- you have a double standard. I wish they could stop my time so I could talk about the double standard. You have police officers, firefighters. People yeah, yeah, yeah, yeah. But when common citizens come up and say something and people want to acknowledge it, no, you have decorum then. It is a double standard. No mfing way a person is going to tell me, no way, absolutely positively no way. You have to take me out of here in handcuffs just like they brought us from africa, in handcuffs. If you're going to tell me I can't acknowledge somebody speaking in an mfing political meeting. That's what people do. They show approval, disapproval in public meetings. They show approval or disapproval. You all with your nonsense trying to treat adults like little children, like we don't know what we came down here for. Like we don't know why we got in our cars, got on a bus, walk down here, came upstairs and came in the building. Like we little mf-in' children. What kind of nonsense is that? But the fact of the matter is what I'm here to talk about is child support. It's illegal and unconstitutional and this City Council need to do something about it. It need to start somewhere. You all mfers don't do nothing. Didn't do nothing about palestine. Bunch of people massacred in your face. Cowards. Every last one of you cowards. You all are shameful, shameful expectations of a human being. Shameful expectations of human beings, plain and simple. Every last one of you. Child support has been killing black people. Been killing black families. It's been murdering black families. Driver's license suspensions, incarceration, purges, writ of bodily attachment. That sound like some slave stuff. Ruining black men's lives. Ruining it. Ruining their families. That has to stop. This City Council has to do something, say something about palestine. Something got to come out of your mouth because if not, you are garbage. And something have to come out of your mouth about child support. Black people scared to come down here and you are making them more scared to come down here. You have to do something about it. Always got a scam. You all scammers, nothing more, nothing less. Every one of you, scammers."
+    },
+    {
+      "timestamp": "9:39:17AM",
+      "speaker": "Gwen Henderson",
+      "text": "Next speaker, please."
+    },
+    {
+      "timestamp": "9:39:22AM",
+      "speaker": "",
+      "text": "Good afternoon, my name is Ryan hayes, president of cairo and friends. Been coming here probably the last nine months to gain traction and so forth. Just bringing it to your attention at the oldsmar flea market where we have resided the last two years, two tractor trailers, 48-foot and 40-foot full of inventory that's been donated to us. We're at the point right now if I could put this right here, they are Planning on evicting us from our trailers because our department store has closed since milton. I have over 24 invoices of paying on time my monthly rent was $50 per trailer. The gentleman, flea market owner, has went up to $340 per tractor trailer, which is completely egregious and just showing what individuals are facing but furthermore nonprofit organization can be dismantled and demolished due to the fact of these predatorial actions. Quite egregious. I reached out to the owner. His name is grady pregin. The property manager is mark Jones. I have sent three e-mails, no correspondence. I don't know what to do right now. It's not as if I can haul the tractor trailers. Put them at my home. 48-foot and 40-foot. For the record, you see three trailers, hundred dollars. I have over 24 invoices and so forth. I'm just trying to see if there's any type of emergency funding or anything of that sort that I can help us reallocate to what we're trying to save our nonprofit at this point. It's been nine months of us coming here, not even asking for grants nor funding. Just trying to be pointed in the right direction to better equip ourselves and have a sustainable platform continuously to help our local community and beyond. Once again, Ryan hayes with cairo and friends. Thank you very much for your time."
+    },
+    {
+      "timestamp": "9:41:41AM",
+      "speaker": "",
+      "text": "Good morning. My name is malik abdullah, a member of Florida rising. What I'm speaking of -- what I'll be speaking on is not necessarily representative of Florida rising, but I am a member in good standing. I think the address by a couple of people that I heard that is apropos. You all should hear it or pay attention to it. We're asking you all to be concerned about what your citizens are saying, what the people are going to be voting for, whom they are going to be voting for. It's going to affect you all. I think in most cases, those people that are concerned don't necessarily need to be addressing you all, except to inform you. We need to be addressing the people that vote for you all. Let them know what a dismal job we think you all are doing. I don't say feel. I say think. So when I look at the record, I see there are a lot of complaints being lodged in regard to the work that you all are doing. I don't remember the brother name. Speak about a slave mentality. And how black community are suffering the lack of liveliness, educational facility, hospitals, jobs in the community, reteaching and reteaching educating our people to the reality. I don't know what is appropriate for this term. You're not white. White people have built an environment that's conducive to what they want, excluding people of color. Why do you say that, Mr. Abdullah? I say that because you go look at the prisons. Young men, come out of the institution, can't get a job. You have a man -- I might get arrested for saying this -- man leading the white house, 34 indictments against him, don't spend a minute in jail. What the hell are you talking about. A man drop a cigarette on the floor and you arrest him. Why is that white supremacy entitlement? Don't deserve that. You are the chair for this affair today, right? Miss?"
+    },
+    {
+      "timestamp": "9:44:39AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yeah, I am the chair, sir."
+    },
+    {
+      "timestamp": "9:44:42AM",
+      "speaker": "",
+      "text": "Thank you, ma'am."
+    },
+    {
+      "timestamp": "9:44:44AM",
+      "speaker": "Gwen Henderson",
+      "text": "Your time is up. Thank you for your comments. Next speaker, please."
+    },
+    {
+      "timestamp": "9:45:02AM",
+      "speaker": "",
+      "text": "Good morning. My name is Pastor Williams."
+    },
+    {
+      "timestamp": "9:45:04AM",
+      "speaker": "Gwen Henderson",
+      "text": "Good morning."
+    },
+    {
+      "timestamp": "9:45:05AM",
+      "speaker": "",
+      "text": "Located 1112 East Scott Street where my church is located. I come up here week after week listening to these speakers, but nothing getting done. Never. It's sad. The mayor, she done include the black folks in her budget and got that place over there called the Jackson house. Been there for 20 years. Now the city own it now. You think they are doing something? Not doing a damn thing about it and we in trouble. The reason we in trouble is not because we are trying to do the best we can or the best you all can, it is the zero nothing. You all have to get on the ball. We are not responsible what color we are. We are responsible for doing the right thing in the name of Jesus. That is the way it is going to be for me. I'm sorry you give me three seconds, but you need to give me more time because I got a lot that I need to say. In fact, I want to dedicate a hymn to you all this morning for Valentine's Day, but you won't give me time to do nothing like that. I want to do something right for all of us. You know what? I'm happy to be here as I was last week or week before, whenever. You know what? You all got to give us the right respect that we give you all. And just don't think that because you all are white we have to give you respect. You have to return respect to us. When they come up here crying, hollering, all they do is ring the bell for us to sit down. You know what, you ain't got to ring but one time for me. I'll sit down anyways because I know you all only give me three seconds, but I thank god for the three seconds. I want to bless you all this morning with a nice hymn. Noon day sun living in the valley rising in the noon day sun amen, amen amen there is Jesus in the valley noon day sun, amen happy valentine's to all of you, and that's tomorrow, right?"
+    },
+    {
+      "timestamp": "9:47:59AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a final speaker."
+    },
+    {
+      "timestamp": "9:48:11AM",
+      "speaker": "",
+      "text": "Good morning."
+    },
+    {
+      "timestamp": "9:48:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "State your name for the record."
+    },
+    {
+      "timestamp": "9:48:13AM",
+      "speaker": "",
+      "text": "Robin Lockett. I'm coming up with a concern. I am a part of the Racial Reconciliation Committee. Our meeting is next week. Data, data, data. Data may not be important to everybody, but data is important to me. In order for us to evaluate, come up with a solution and/or a solution, I need data. I'm not sure who the data is flowing through, who is responsible for it, but if we don't have data to support or deny what the concerns are, then we're set up for failure and I don't want to fail. You spend a lot of time -- last month was my first meeting, and it blew my mind because, again, I'm asking questions and there's no data. I'm not sure what route to take. I don't know, Luis, your aide has been there, which has been very helpful but she can't do everything. I don't know whether it is the administration's part in doing it or providing us with that information. I know the administration chose not to be a part of it because they didn't appoint anyone to it. But that shouldn't leave us to be in a situation that we are in regards to having no data. And timely. The time has been extended to I think august, but, again, we're talking about housing right now and not even finished with it. Certain issues are going to be in depth. Certain issues will take longer than the others. If we don't have data, that is a problem. I'm so serious about this. Like I said, the outline was laid out. I asked questions in the last meeting for clarity, but we need data. I don't know how this is going to work. Thank you."
+    },
+    {
+      "timestamp": "9:50:21AM",
+      "speaker": "Gwen Henderson",
+      "text": "That concludes public comment. We're moving on to agenda item number 1."
+    },
+    {
+      "timestamp": "9:50:30AM",
+      "speaker": "",
+      "text": "Good morning. Courtney Orr, CRA development manager. I'm proud to introduce Andy Scaglione, a man who you know very well, so he does not need a long introduction. I'm proud to work alongside him as he leads the Channel District advisory committee."
+    },
+    {
+      "timestamp": "9:50:50AM",
+      "speaker": "Gwen Henderson",
+      "text": "Good morning. Clerk, please set the timer."
+    },
+    {
+      "timestamp": "9:50:56AM",
+      "speaker": "Andy Scaglione",
+      "text": "Okay. We're going to start out with the Washington Street parks renovation. Parks and rec and staff reviewing the design criteria package. Staff is working with Contract Administration on a design bid RFP. Second item is new siting, neighborhood park at 810 Channelside Drive. Great buy looking back. It was a really, really good decision that we bought that. Staff is working with Solid Waste and Hillsborough county EPC on a browns field site rehab. Staff is procuring additional environmental services for comprehensive environmental site assessment report. Staff would be working with CAD for a pick of three design firms for the project. The third item, channelside district infrastructure improvements, phase c-is 1 Twiggs Street will be completed by the end of May. Can't happen soon enough. The two remaining phases of this project are phase e-1, which is north of 12th street and phase d, which is Whiting Street. These phases are programmed to be complete in the next two years. Fourth subject, landscaping and irrigation. Parks and rec staff attend our meeting last week. At our CAC meeting, they were very transparent and honest. We had a very engaged neighborhood, and they just said what the shortcomings are and how we need to make it happen. I appreciate the transparency and the honesty. CAC discussed what they would like to see in the landscaping improvement irrigation, and there's ongoing conversations as to how we'll get that accomplished. The exciting news, as you recall, there was some litigation at 111 north meridian regarding the -- I call it climate controlled mini-storage. You all were SMART enough, thank god that you all required them to do the apartments before they did the mini-storage because they could get the financing for the mini-storage and we were concerned at that point we wouldn't have the apartments. Well, what's happened is they built the apartments through the mediation, came back to you all. And now we just -- the developer with mckinson, very, very local developer of hotels, very reputable, joe taggart is the CFO I know very well. He made a presentation, mckinson actually made the presentation to us. The property at 111 north meridian and the storage facility is not going to be built. They are selling the property for a marriott dual hotel with adjoining ac hotel. 300 rooms, 13 stories, and we're really excited about this because heads in beds is what we want to see. What we don't -- that's 330 minimum heads in beds. What we don't want to see is a mini-climate controlled facility that you have one employee there all day, that the highest and best use for the property was not that, and that's why we fought it all these years. So very, very exciting about that. We only have a certain amount of land. Highest and best use theory prevails. Something special to me. Green area in parks. Can't have enough. Urban land institute when they did the study, this area should have 11%. We're less than 2. We have to continue being aggressive trying to buy real estate. As I said before, you can't go wrong with buying dirt. You only regret what you didn't buy. We are actually still pursuing a couple of pieces there that we will be getting new appraisals on, especially on the a and d auto which would clean up a big eyesore, but at the same time, been there since other development and he has the right to be there. At this point, I'll open it up for questions. As you know, channelside is very, very special. We have a great relationship. You all have been very strategic in putting a very good CAC board. They are very engaged. They show up to every meeting. We have an excellent relationship with Courtney and Cedric. And more importantly, the neighbors show up and they are very respectful, but they are asking for things to be done. I'll open it up for questions. As you know, I've been involved, June will be 42 years in the channelside area. We'll open it for any questions."
+    },
+    {
+      "timestamp": "9:56:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Clendenin."
+    },
+    {
+      "timestamp": "9:56:12AM",
+      "speaker": "Alan Clendenin",
+      "text": "Thank you, Mr. Scaglione. I appreciate the fact that you called out the greenspace. Definitely one of the issues that I've championed and I know other board members have as well in the channelside district specifically. You hit it right. There's very little greenspace and very little opportunities. I was excited to hear what the ybor harbor expansion proposed project on the north side of the channel, the amount of greenspace incorporated there. Hopefully the CAC will work closely with that developer to ensure that greenspace is incorporated in well and fits you-all's vision, CAC vision of what that looks like as far as a master plan. I definitely encourage you when that project moves forward that we make sure that greenspace exists. I have another question. One of these government things that happens. I see my good friend linda saul-sena had brought this, your monthly report back in 2008 that this was a monthly report. Is this something for government efficiency? Something that we can do as a written report and possibly a quarterly in person or as needed? It seems weird that we have this continuing since 2008 as a monthly report."
+    },
+    {
+      "timestamp": "9:57:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "9:57:28AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Every CAC comes through."
+    },
+    {
+      "timestamp": "9:57:31AM",
+      "speaker": "Alan Clendenin",
+      "text": "Is it something that could be a written report?"
+    },
+    {
+      "timestamp": "9:57:34AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I really like hearing from the CACs. For me, it's very helpful. I wouldn't support a written report."
+    },
+    {
+      "timestamp": "9:57:41AM",
+      "speaker": "Alan Clendenin",
+      "text": "How much of a burden is it to come down every month?"
+    },
+    {
+      "timestamp": "9:57:46AM",
+      "speaker": "",
+      "text": "It's once a year actually. I was involved in 1994 when we did the renaming of the street. Linda saul-sena was a big part of channelside."
+    },
+    {
+      "timestamp": "9:58:01AM",
+      "speaker": "Alan Clendenin",
+      "text": "We're saying we only get these reports once a year."
+    },
+    {
+      "timestamp": "9:58:06AM",
+      "speaker": "Lynn Hurtak",
+      "text": "There are 8 CACs. One every month."
+    },
+    {
+      "timestamp": "9:58:09AM",
+      "speaker": "Alan Clendenin",
+      "text": "How have I missed that?"
+    },
+    {
+      "timestamp": "9:58:12AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "9:58:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Carlson."
+    },
+    {
+      "timestamp": "9:58:15AM",
+      "speaker": "Bill Carlson",
+      "text": "Andy, two, three years ago, there was another piece of land. You were saying it was a good decision to buy the one piece of land, the small park. Another piece of land that is was $400 a foot. I think you and we and everybody thought it was really expensive at the time. Do you know what happened to the land? Should we have bought the land back then?"
+    },
+    {
+      "timestamp": "9:58:36AM",
+      "speaker": "Andy Scaglione",
+      "text": "Actually, it is still available and we are pursuing it. We have a willing seller, which is unusual in channelside. So we are pursuing that."
+    },
+    {
+      "timestamp": "9:58:46AM",
+      "speaker": "Bill Carlson",
+      "text": "Great."
+    },
+    {
+      "timestamp": "9:58:47AM",
+      "speaker": "Andy Scaglione",
+      "text": "It would give us a great window from twiggs onto an existing large park that we have. It really makes strategic sense and gets rid of an eyesore --"
+    },
+    {
+      "timestamp": "9:58:59AM",
+      "speaker": "Bill Carlson",
+      "text": "The other thing and this probably jumps over to City Council at some point, you all were talking about linda and you. As I recall, you all wrote the guidelines for Channel District in the beginning. The idea originally, the vision you all had was that it would step up from the water. Now what we see is because of all the exceptions along Channel District, we have some four-, five-story buildings like pier house. Right across the street from pier house, we're going to have sbp that will go up to the FAA limit, and on the City Council side, I still wish we could either include Channel District or part of it in the CBD and/or raise the height limit. Talk about this privately but do you have any other thoughts on that?"
+    },
+    {
+      "timestamp": "9:59:45AM",
+      "speaker": "Andy Scaglione",
+      "text": "Absolutely. I have to say linda and I were totally incorrect on the vision we had in channelside back 30, 40 years ago. It was five stories, three stories. We were incorrect. You got to get the density. That's what they have done, thank god that started with the towers at channelside. That rezoning, when that happened, everything else blew up. There should be no difference between downtown f.a.r., which doesn't have an f.a.r. And channelside. You want the remaining parcels, you want to get density. You all shouldn't even have an f.a.r. Requirement."
+    },
+    {
+      "timestamp": "10:00:23AM",
+      "speaker": "Bill Carlson",
+      "text": "On the CRA side, we could subsidize something. On the regulatory side, by lifting the regulation, we could help developers reduce cost, this is an area where people want density. Do you have any idea how much it costs to get an exception to go from five stories or up to 20 or whatever is allowed?"
+    },
+    {
+      "timestamp": "10:00:41AM",
+      "speaker": "Andy Scaglione",
+      "text": "Currently, amendment in front of you, 10.5 f.a.r., but, again, there should be -- downtown doesn't have one. You shouldn't even have one in channelside. It's antiquated to have that. There should be no f.a.r. In channelside."
+    },
+    {
+      "timestamp": "10:01:02AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Clendenin."
+    },
+    {
+      "timestamp": "10:01:03AM",
+      "speaker": "Alan Clendenin",
+      "text": "Is that something that you could come through with? I concur with Councilman Carlson. Is that something that the CAC could come through with a recommendation for action. Could they come through and maybe kick it off."
+    },
+    {
+      "timestamp": "10:01:16AM",
+      "speaker": "Bill Carlson",
+      "text": "We've had it before council several times and staff pushed back on it. If there is a group in the Channel District that could push for it, you know, we know there is a push for more development and more density. We need more units, although the rentals, prices are cooling off a little bit now. We still need more units. This is an area where people want them. It doesn't make sense that we would tell somebody, oh, you can only have a four-story building, unless you spend 250,000, 300,000 to come before us to ask for an exception. Also, with the capital markets right now, you know how long that delays it and it puts the capital at risk. If there's any group in Channel District that could come before us as City Council and ask us to do that, it seems to me by lifting some of the regulations and making it in parity with downtown, which is just across the street that would be a lot better than pumping a lot of money and subsidize something they probably should have by right."
+    },
+    {
+      "timestamp": "10:02:10AM",
+      "speaker": "Andy Scaglione",
+      "text": "Yeah, I think we need to put that on the agenda, Courtney, for next meeting. I can't see no opposition coming from the CAC on that. You want density, especially when you have remaining parcels left. And you read that rents are going down right now, that's only temporary. It's just because there is a lot coming through the pipeline at one time. What's in the pipeline right now, because of the capital markets, you're going to see a very big slowdown come in two years."
+    },
+    {
+      "timestamp": "10:02:44AM",
+      "speaker": "Gwen Henderson",
+      "text": "We'll move on with our agenda. [Microphone not on]"
+    },
+    {
+      "timestamp": "10:02:51AM",
+      "speaker": "Cedric McCray",
+      "text": "Cedric McCray, interim Tampa CRA director. Just to start the director's report, you all received at your request for monthly project tracking report. I'll pause for any questions at all. If not, I will go on."
+    },
+    {
+      "timestamp": "10:03:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "Do you have anything else you want to say?"
+    },
+    {
+      "timestamp": "10:03:14AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. I have a few things."
+    },
+    {
+      "timestamp": "10:03:17AM",
+      "speaker": "Gwen Henderson",
+      "text": "Excuse me, board member Carlson. Go ahead and finish your report and then board member Carlson will go first."
+    },
+    {
+      "timestamp": "10:03:23AM",
+      "speaker": "Bill Carlson",
+      "text": "I think he just asked us if we had any questions."
+    },
+    {
+      "timestamp": "10:03:26AM",
+      "speaker": "Gwen Henderson",
+      "text": "He did ask that, but he will finish his report at the pleasure of the chair and then we will take questions."
+    },
+    {
+      "timestamp": "10:03:31AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes, ma'am. Thank you. All righty. I would like to introduce, as you know we had several vacancies in our commercial branch team led by Ms. Reed. One of the individuals just recently hired a couple, few weeks ago, Ms. Katrina house. You heard from her earlier. I wanted to acknowledge that. Also Ms. Celeste Lau who started last Monday and we have someone else on boarding officially next Monday, tiffany mitchell. I wanted to highlight that as we're building out our team. We had several new hires on the project side and now we're working on the commercial grants and look forward to working with them so as we're having the grants come forward, they are going to be facilitating and processing those to fruition. Okay. CAC orientation, I'll slide something on the elmo. As you know, last year, we had two dates for orientation for new CAC members. We will do that again this year on March 10. It will be at the entrepreneurial collaborative center in Ybor City. We will be surveying and confirming with our CAC members, but they are aware it is coming and it will be open to all current and new CAC members. We will discuss everything under the sun for the two and a half hours related to chapter 163 and everything that governs the Tampa CRAs. There is an item that will be coming before you on February 20th as the City Council related to the interests from the fiscal year 2024. I did share this with several of you during the briefings. That amount across all the CRAs came to $4.6 million. As you instructed a couple of years ago, those dollars will either go into the Neighborhood Infrastructure line items within the respective CRA districts or district improvements. That information will be coming before you because it is a budgetary item at the council meeting on February 20. The other item that I would like to touch on, you have on your agenda the grant template. As we are processing those grants, I believe you have the language in front of you. It has gone through review process with our new attorney, Mr. Shephard, as well as Attorney Massey. Staff is going to request approval of the revised commercial grant master template and authorization potentially for the CRA director to approve any non-substantive changes to the text and any changes that would be deemed necessary that would be brought to you during the director's report on a monthly basis. I'll stop there."
+    },
+    {
+      "timestamp": "10:06:20AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Carlson with the first question."
+    },
+    {
+      "timestamp": "10:06:24AM",
+      "speaker": "Bill Carlson",
+      "text": "Thank you. Just a couple of things, on the interest, thank you for following up. You and I had a conversation about this too. For the public and anybody who doesn't know about the history of this, during covid, the administration asked the CRA to put in $2 million in covid relief. We said we didn't know where the $2 million was. They said, oh, it's in the interest accounts. What we found is that they essentially were hiding money in the interest accounts. I've asked the new attorney, and I made a motion at the time when we passed that it should be swept into other accounts as you just said. I don't know that it happened right away, but we've been pushing for it ever since. What I also confirmed with the attorney, the Florida law says if you don't move it, you have to refund it. I'm not going to go back and look at all that, but we should have been following the law and it shouldn't have been something that City Council had to make a motion on. And that was before Cedric and any of the folks who are working there now. Number 2 is that listening to the comments from the public, Cedric and I had this conversation the other day too. We've created a new grant process. And the idea of the grant process, which Erica, Alis and Nicole and others were working on before they left, the idea of it that it would be more transparent, more equitable for people to apply for grants and there would be specific criteria. One of the reasons we did that is so that the staff could also say no and then it would be less likely that people would jump over staff and demand to come to the board because then we would empower staff to say, no, you don't meet the criteria. One thing -- there were two things at least that we missed in that process. It could have been that we lost it in translation, but I know I didn't ask for it. I don't know if others asked for it. One is unlike City Council, on City Council, the administration can put an RFP, get applicants, choose an RFP and we don't even know the RFP is going on until we get asked to approve the contract. In the CRA, we are also the deciding body. We're both branches. So there needs to be some preview process for us because as great as an application is, the one that was talked about during public comment, I didn't know about it until I started getting calls this week. Just for the public to know, on the city side, City Council has no idea what's coming through the pipeline until it comes before us for contract approval. On the CRA side, we're going through this new grant process, which is supposed to be better but somehow we need to figure out a preview process so that City Council members can get an idea of what's coming through and maybe individual briefings or something like that and maybe the attorney can advise on that or Cedric and his team can advise on it. The second thing Cedric and I talked about is some of the CRA districts are bigger than others. So a number that might not sound big in downtown is really huge in a place like central because there's not that much money going through. So we probably should put some guidelines down and I'm not going to make a motion about it now, but we should ask staff to look at some kind of guidelines. For example, no one project can take more than 20% or 30% per year from a CRA district. Because we have so many projects coming through, one project request to take up all the money in one -- for one year in one district. It's not about the dollar amount because in downtown that might be a small percentage. But in a place like East Tampa, it is a huge number. At some point I think we need to pass a requirement to add to the grant process that limits the percentage per year. It could be the multiyear deal, but at least in one year there will be a limitation because not fair for the CAC to go through all the work of Planning and everything and then we have one project per year that takes up all the money. Thank you."
+    },
+    {
+      "timestamp": "10:10:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "10:10:30AM",
+      "speaker": "Lynn Hurtak",
+      "text": "We already limit that by the budget we pass every year. So I think in East Tampa, the available funds in that is around $2 million, if I'm correct. So 1.2. So it kind of -- we kind of do that already. If you wanted to do a percentage of that particular line item, maybe. But I would be open to that. But we already decide how much is going to be spent in each category per year. And if we wanted to change that, we could. That's the only comment I had."
+    },
+    {
+      "timestamp": "10:11:07AM",
+      "speaker": "Gwen Henderson",
+      "text": "Any other comment? Okay. I have a couple of comments. I wanted to just state that the applications for special projects, as soon as they apply, that would be one great way for us to find out as a board what's going on at the onset of the application and presenting that to us so it won't be a surprise is something that I'm recommending. And also, I wanted to ask you about under the director's report where you provide us with the information, number 7, is the army navy store. I made a motion a couple of weeks back asking for the scope of that project. That's something that we're entitled to. We voted on that when I first became a board member. And so I feel like the administration has ignored that request but it was a formal motion and I recommend that your staff go back and look to see what was stated about that. But I do remember asking specifically for the scope of the project according to our previous administrator who is no longer with us. That portion of it was done. And just kindly, I want this to be my last time asking and I'll ask for it publicly. Thank you. Can we have -- anyone else? Board member Hurtak."
+    },
+    {
+      "timestamp": "10:12:32AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I think that is a great idea about knowing. Both of you talked about learning about projects. Why don't we do it as a once a month thing as part of the director's report, getting a written report of all the applications. That way we do have knowledge. If we want to know more, we can simply ask. I think that also allows the public to see what's coming forward. If it's okay, I'll make a motion -- and help me with it. I want to make a motion that any applications in the large --"
+    },
+    {
+      "timestamp": "10:13:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "Special projects."
+    },
+    {
+      "timestamp": "10:13:11AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Any applications support special projects be per CRA in a similar format as the current --"
+    },
+    {
+      "timestamp": "10:13:29AM",
+      "speaker": "Gwen Henderson",
+      "text": "It could be an addition to the list that we receive. In that same section."
+    },
+    {
+      "timestamp": "10:13:34AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Like an excel, very similar to the current projects, where we are -- project tracker. That's what I was looking for. To add that -- part of the director's report monthly, excel chart that mimics the project tracker for each CRA."
+    },
+    {
+      "timestamp": "10:13:57AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion by board member Hurtak. Second by board member Maniscalco. All those in favor? Any opposed? Motion carries. I had another thought. Board member Carlson."
+    },
+    {
+      "timestamp": "10:14:12AM",
+      "speaker": "Bill Carlson",
+      "text": "Although it's work for staff to put it in a spreadsheet, I think it helps staff, because staff is in the difficult position. I think I said this a couple of weeks ago, but when you're giving out money, 90% of the time you're saying no. it helps staff to understand what's going on. Madam chair, you asked for information from the administration. Did you want to make a motion about that?"
+    },
+    {
+      "timestamp": "10:14:34AM",
+      "speaker": "Gwen Henderson",
+      "text": "Already a motion. It was a specific motion already where I asked for the scope of the project."
+    },
+    {
+      "timestamp": "10:14:39AM",
+      "speaker": "Bill Carlson",
+      "text": "Do you want to ask it again?"
+    },
+    {
+      "timestamp": "10:14:41AM",
+      "speaker": "Gwen Henderson",
+      "text": "No. I'll give them the opportunity to do that. This 60-year-old brain had a freeze. The $5 million that was presented in the application, I want to say this publicly, just because someone applies and asks for a certain dollar amount does not mean that that is what they are going to receive. It is fair for anyone to ask. They can ask, but it is our responsibility as a board to do our due diligence, to take every single thing into consideration, and that's really important. I do appreciate the public comments. That's also an important piece, at least for me, to have that information, to hear what the community is thinking. It's not just that we are all on board because someone created an application and started a process that we would automatically approve it, does not exist, especially on my part, when it comes to black spaces. If you are listening every week, that is extremely important to me, not only as a board member but a City Council member, the preservation of predominantly, at one time, African American spaces. And addressing the administration in that capacity as I did last week when they worked so diligently to take care of the interlocal agreement for the University of Tampa with such great care. But when it comes to other spaces and I asked this board, This City Council, that those are things that we have to consider when it comes to the African American community and it's really important. I just wanted to say that publicly. I had another comment and I'm kind of mad at myself I can't remember it. Anything else on that? Okay. Can I get also a motion about the commercial grant agreement recommendation? Go ahead."
+    },
+    {
+      "timestamp": "10:16:28AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I move items 5, 6, 7."
+    },
+    {
+      "timestamp": "10:16:32AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion for the approvals and a second by board member Maniscalco. All those in favor? Any opposed? Motion carries. Now we have -- yes, board member Carlson."
+    },
+    {
+      "timestamp": "10:16:46AM",
+      "speaker": "Bill Carlson",
+      "text": "Just to follow up on something you said, you talked about the African American spaces and where we have been trying for years to fund the Jackson house. Besides the feedback we've had from the CAC on their priorities, I don't know that we've had a presentation or discussion about historic building or historic meeting spaces in East Tampa. I would leave it up to you to make a motion. If you ever wanted to do that, I would support having historic preservation and/or the community come before us and talk about these important spaces that we should put at least on our long-term list."
+    },
+    {
+      "timestamp": "10:17:19AM",
+      "speaker": "Gwen Henderson",
+      "text": "Absolutely. It is my aim for us to get past just putting up historical markers for what used to be. I am definitely past that. That is very obvious in my public comments on a regular basis. It's actually kind of hard for me to even sit and enjoy those, rightfully so the recognition is there, but the historical spaces are gone and no longer existing. Even developers are very careful. They no longer use, and I got this from someone yesterday. They intentionally do not use the word gentrification because they know it is a negative connotation. We are under new business. We can start from here, board member Miranda, board member Viera."
+    },
+    {
+      "timestamp": "10:18:05AM",
+      "speaker": "Luis Viera",
+      "text": "I have something. Chairwoman, I asked this because you are on the HART board with me. I want to make sure because it's your district. Are you going to be motioning on the fare-free streetcar?"
+    },
+    {
+      "timestamp": "10:18:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Am I doing that today or this afternoon? That is not a CRA."
+    },
+    {
+      "timestamp": "10:18:34AM",
+      "speaker": "Luis Viera",
+      "text": "It's CRA. That's fine. Let me go last with a motion, if I may, please. I want to -- many of you all know lieutenant baldomero Lopez, who was our, I think, one of our first medal of honor recipients here in the City of Tampa, September 15, 1950, battle in korea, he jumped on the grenade and saved lives of fellow marines in the Korean War. I've been working with City staff and former judge e.j. Salcines on having a proper memorial for him --"
+    },
+    {
+      "timestamp": "10:19:19AM",
+      "speaker": "Gwen Henderson",
+      "text": "Excuse me, board member Viera, those type of motions are not made at CRA."
+    },
+    {
+      "timestamp": "10:19:24AM",
+      "speaker": "Luis Viera",
+      "text": "This is for CRA."
+    },
+    {
+      "timestamp": "10:19:26AM",
+      "speaker": "Gwen Henderson",
+      "text": "It is for CRA?"
+    },
+    {
+      "timestamp": "10:19:30AM",
+      "speaker": "Luis Viera",
+      "text": "It is."
+    },
+    {
+      "timestamp": "10:19:31AM",
+      "speaker": "Gwen Henderson",
+      "text": "I apologize."
+    },
+    {
+      "timestamp": "10:19:32AM",
+      "speaker": "Luis Viera",
+      "text": "So I've been working with staff on this and we're gearing it towards the CRA. So I motion for corey Robinson with the CRA to work with Robin Nigh and judge ej Salcines on a prospective monument within our CRA to honor the late Tampa hero Lopez. And I want this to be brought back on a report under status let's say at our June CRA meeting."
+    },
+    {
+      "timestamp": "10:19:59AM",
+      "speaker": "Gwen Henderson",
+      "text": "Which CRA?"
+    },
+    {
+      "timestamp": "10:20:02AM",
+      "speaker": "Luis Viera",
+      "text": "So that is unknown. It may be the Ybor City CRA. It may be the West Tampa CRA. They are going to work on that. So we don't know yet."
+    },
+    {
+      "timestamp": "10:20:10AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion by board member Viera. Second by board member Maniscalco. All those in favor?"
+    },
+    {
+      "timestamp": "10:20:16AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "10:20:17AM",
+      "speaker": "Gwen Henderson",
+      "text": "Any opposed? Motion carries."
+    },
+    {
+      "timestamp": "10:20:19AM",
+      "speaker": "Luis Viera",
+      "text": "Let me go last with a motion, if I may."
+    },
+    {
+      "timestamp": "10:20:24AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Clendenin passes. Board member Hurtak? Board member Carlson?"
+    },
+    {
+      "timestamp": "10:20:29AM",
+      "speaker": "Bill Carlson",
+      "text": "I don't know what motion you all are going to make on the streetcar, in general I think it is the city's duty to support the streetcar, but I think we ought to have a robust public discussion before we propose any specific dollar amount or anything like that. Let me make this motion and then I can explain it. I would like to make a motion to ask CRA Staff to speak with Chief Tripp and the firefighters union to determine a proposed ballpark budget for a downtown fire station and necessary equipment. Also to ask CRA Staff to work with the CRA attorney shephard on a proposed amendment that could be proposed to the county. Request staff to return on March 13 for approval of amendment and budget to be presented to the county for approval."
+    },
+    {
+      "timestamp": "10:21:27AM",
+      "speaker": "Guido Maniscalco",
+      "text": "I'll second for discussion."
+    },
+    {
+      "timestamp": "10:21:28AM",
+      "speaker": "Gwen Henderson",
+      "text": "Okay. We have a motion and second by board member Maniscalco. Board member Maniscalco, discussion."
+    },
+    {
+      "timestamp": "10:21:34AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Are we allowed to use CRA funds for the fire station?"
+    },
+    {
+      "timestamp": "10:21:40AM",
+      "speaker": "Bill Carlson",
+      "text": "There is a specific exclusion on paying for buildings that would be in the city budget. However, there's also a loophole that says that you can spend money on additional projects if you have the approval of the other participating government agencies. So what we need to do is get an amendment from the county. If the county approves spending money on a fire station in downtown, we can do that. I think the attorney is online. He can explain."
+    },
+    {
+      "timestamp": "10:22:15AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Hurtak has a comment first."
+    },
+    {
+      "timestamp": "10:22:18AM",
+      "speaker": "Lynn Hurtak",
+      "text": "What are you talking about, proposed ballpark budget? I'm confused."
+    },
+    {
+      "timestamp": "10:22:22AM",
+      "speaker": "Bill Carlson",
+      "text": "Let me put estimate instead of ballpark."
+    },
+    {
+      "timestamp": "10:22:25AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Oh, okay. Ballpark."
+    },
+    {
+      "timestamp": "10:22:28AM",
+      "speaker": "Bill Carlson",
+      "text": "Estimating."
+    },
+    {
+      "timestamp": "10:22:30AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I was like, hold on."
+    },
+    {
+      "timestamp": "10:22:32AM",
+      "speaker": "Bill Carlson",
+      "text": "The gist of it is to ask the Fire Chief and the firefighters union how much it would be to build a fire station and the equipment that goes in it -- sorry, shouldn't have included that word, that was a bad word. And then to ask the CRA attorney to develop the amendment, the proposed amendment that could go to the county and then present it to us at the next meeting and we'll hear the budget and what would be included and we'll see the amendment and then we can approve those if we want or we can edit them and come back the next month. If we approve them, then the CRA attorney could take that to the county attorney and the county attorney could look at it and determine if the county commission voted on it and if we voted on it and they voted on it, we could set aside a budget to be used on a fire station in downtown."
+    },
+    {
+      "timestamp": "10:23:20AM",
+      "speaker": "Gwen Henderson",
+      "text": "You already had the conversation with the CRA attorney?"
+    },
+    {
+      "timestamp": "10:23:22AM",
+      "speaker": "Bill Carlson",
+      "text": "Would you like him to explain."
+    },
+    {
+      "timestamp": "10:23:24AM",
+      "speaker": "Gwen Henderson",
+      "text": "I would like for the public to hear that there is confirmation on the possibility of this happening."
+    },
+    {
+      "timestamp": "10:23:29AM",
+      "speaker": "Cliff Shepard",
+      "text": "Yes, ma'am. Happy to do that. The statute that governs how you spend money in a CRA is 163.387. Within that statute, section 3b says, alternate provisions contained in an interlocal agreement between a taxing authority and the governing body that created the community Redevelopment agency may supersede the provisions of this section with respect to that taxing authority. The community Redevelopment agency may be an additional party to any such agreement. What that leaves you able to do is if you can get the county to agree via interlocal agreement, because, obviously, they contribute to the TIF, then you can do things that otherwise would clearly be prohibited under the statute. The difficulty, frankly, is usually getting the county to agree. But as I explained to member Carlson, and have explained at various times to others, if you have a good enough relationship where the project is meritorious enough you might be able to get it done. I used the example, when speaking to Mr. Carlson, of jacksonville beach and where the former CRA director there was able to get an agreement with jacksonville, which is a consolidated county with duval county, as you know, to build -- I can't remember if it was a police station or fire station, one of those two -- and because there was an agreement, there was no issue there. More recently in fort myers, another one of the CRAs I represent, there was an interlocal agreement, a copy of which I sent to Mr. Carlson this morning at his request, to allow money to be expended on marketing and special events. Again, this is typically not an easy ask, and it would not surprise me for counties to say no. but in lee county, fort myers was able to convince enough commissioners to vote for it with certain caps that can only spend a certain amount of money. Has to be relegated to the specific CRA. It's only so much based on a percentage of the overall budget for that CRA and so forth. But they were able to take a number of marketing events and special events that they wanted to be able to fund and get the permission of the county to spend up to a certain amount of money on those events. So the trick being, getting agreement from the county, but with that, I already have a template of an agreement which, again, I forwarded to member Carlson and certainly can send it to you all as something to look at."
+    },
+    {
+      "timestamp": "10:26:06AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yes, please share it with all of us."
+    },
+    {
+      "timestamp": "10:26:09AM",
+      "speaker": "Cliff Shepard",
+      "text": "And take it from there. Is it possible? Yes. Can it be done? Will the county agree? That is the unknown."
+    },
+    {
+      "timestamp": "10:26:18AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you so much for that clarification. If you can send that to all of us, that is greatly appreciated. Board member Hurtak, you have another comment?"
+    },
+    {
+      "timestamp": "10:26:29AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Yes. Again, I know this is very broad, but I just spent eight hours Monday night with station one doing a ride-along. I don't know, for lack of a better word, kind of hangout room where they watch tv, have desks, computers, smells like a sewer or mold. It's bad. It's like really bad. Station one needs to be redone. Would this be what you're talking about?"
+    },
+    {
+      "timestamp": "10:27:00AM",
+      "speaker": "Bill Carlson",
+      "text": "Yeah, I think, you know, the study that was done by joe greco and the union a few years ago shows we need another station downtown and in particular near where the garage is for the port. So we could add that in. This is in a way a test case to see if the county would do it. It is a separate agreement. It's not reopening the interlocal agreement. It's an amendment to it. If somebody says, well, now we have to worry about the money in East Tampa, that's not it. I can't imagine that the county commission would turn down supporting the firefighters. We could see as a test case. Next month, after we get this presentation, you might want to add that in and we could try for both at the same time."
+    },
+    {
+      "timestamp": "10:27:44AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Or, honestly, the expansion of station one may be able to do a lot. Actually that's what we talked about when I was talking with the firefighters at station one, the ability to add the stuff the port needs. I would be interested in that conversation. But station one, I mean, a lot of the stations need help, but station one particularly, it truly bothered me that we have our first responders spending time in a space that just is not safe."
+    },
+    {
+      "timestamp": "10:28:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion by board member Carlson -- I apologize. You did have a comment. Board member Clendenin."
+    },
+    {
+      "timestamp": "10:28:16AM",
+      "speaker": "Alan Clendenin",
+      "text": "Are you sure the stink wasn't those big old sweaty firefighters?"
+    },
+    {
+      "timestamp": "10:28:22AM",
+      "speaker": "Gwen Henderson",
+      "text": "Don't answer that, board member Hurtak."
+    },
+    {
+      "timestamp": "10:28:24AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I assure you."
+    },
+    {
+      "timestamp": "10:28:28AM",
+      "speaker": "Alan Clendenin",
+      "text": "I think Councilwoman Hurtak mentioned this as well, we've had many conversations about this. Chief -- I support Chief Tripp and her agenda on this. We have land at station one. We have opportunities there to move administrative staff, work anywhere. Don't have to be at fire station one. We have enough to add bays there. I think incorporating into your motion that that should be explored, we also have to be fiscally prudent and conservative with our money and how we spend it and prioritization. We're moving forward on fleet maintenance. Moving forward on the new fire stations up north. As Councilwoman Hurtak said, we have so many needs. We're so far behind, decades behind in some of the stations, renovations, improvements, adding bays. I think one of the biggest needs, if my memory serves me correct about the expert testimony that's come before us, emergency response and specifically southern parts of Harbour Island getting an ambulance down there where we may have response time issues. We need to have quantitative. I believe Ms. Lockett was talking about data and dealing with issues that they are dealing with. I think it is the same thing. Data, we need to make the fiscal decisions based on quantitative analysis and what the actual need is. I want to right set this conversation and not be limited. I think it's a great idea of entering in this conversation with the county, specifically if we could do something with maybe creating emergency response bay that would be able to service the southern parts of this area with maybe channelside because that's where we have more abundant available funds. Let's look at it. I think we need to right set that and look at the data."
+    },
+    {
+      "timestamp": "10:30:24AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Viera followed by a comment from interim director. And then circle back to you, board member Carlson."
+    },
+    {
+      "timestamp": "10:30:31AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you. Yeah, I'm supportive of any method we can use to help remedy what I think is a challenge we have downtown. If you take a look at downtown 30 years ago, we had one fire station there. We pretty much built a city within the city of downtown. The idea that we don't need at the very least, at the very least something akin to station 25, medical only in downtown, geared towards channelside, I just don't see any rational basis in that. That is, we need that. If we use general revenue dollars or CRA dollars or we successfully fund it through lemonade stands, whatever, let's get it done. If this is a way we can help move that forward. My goal, whenever I talk to the Tampa firefighters, I go by the time we leave, we ought to do three things. Number one, get station 25 built or 24 built for North Tampa. Number two, have concrete movement on fleet maintenance and have the property purchased and begin on the construction. Number three, have something in design conception for downtown. So if this helps us move forward and it's consistent with the law, maybe you do it, Councilman Carlson, for feasibility, whatever. Let's do it. Whatever method we can, we should go forward with all vigor."
+    },
+    {
+      "timestamp": "10:31:50AM",
+      "speaker": "Gwen Henderson",
+      "text": "Interim Director McCray."
+    },
+    {
+      "timestamp": "10:31:52AM",
+      "speaker": "Cedric McCray",
+      "text": "Yes. One housekeeping item."
+    },
+    {
+      "timestamp": "10:31:55AM",
+      "speaker": "Gwen Henderson",
+      "text": "Is it about this topic?"
+    },
+    {
+      "timestamp": "10:31:58AM",
+      "speaker": "Cedric McCray",
+      "text": "No, ma'am."
+    },
+    {
+      "timestamp": "10:31:59AM",
+      "speaker": "Gwen Henderson",
+      "text": "Let us vote."
+    },
+    {
+      "timestamp": "10:32:02AM",
+      "speaker": "Bill Carlson",
+      "text": "The union has data, the Fire Department has data. We've had long discussions about this topic before, but we would encourage them to bring it back next month and then to board member Hurtak's point, yeah, there are fire stations all over the city that need help. Fire stations in South Tampa that desperately need help but they are not in CRA districts. If we can find a way to fund firefighters, that would be great. I changed -- also, don't forget this, the summary of this is that we're just bringing it for discussion next month. You're not voting for anything yet. Can I read it again to reflect the edits? I changed ballpark to estimate. And then I added and/or renovation of station one."
+    },
+    {
+      "timestamp": "10:32:50AM",
+      "speaker": "Gwen Henderson",
+      "text": "And a second by board member Maniscalco. Thank you."
+    },
+    {
+      "timestamp": "10:32:53AM",
+      "speaker": "Bill Carlson",
+      "text": "I'll give the clerk a written copy of this. Motion to ask CRA Staff to speak with Chief Tripp and the firefighters union to determine a proposed estimate budget for a downtown fire station and/or renovation of station one and necessary equipment. Also to ask CRA Staff to work with CRA attorney shephard on a proposed amendment that could be proposed to the county, request staff to return on March 13 for approval of amendment and budget to be presented to the county for approval."
+    },
+    {
+      "timestamp": "10:33:23AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have that and a second by board member Maniscalco. All those in favor?"
+    },
+    {
+      "timestamp": "10:33:27AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "10:33:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Anyone opposed? Motion carries. Yes, board member Carlson."
+    },
+    {
+      "timestamp": "10:33:33AM",
+      "speaker": "Bill Carlson",
+      "text": "One other quick thing, just pass this down. This is a recurring issue in the CRA that has been the source of difficulty for staff. And attorney -- I'll give these to the clerk. These are two job descriptions. One for CRA communication engagement manager and the other for CRA contracts and development manager. To my knowledge, these were not approved by us. But the last sentence at the end of the nature work, says this is an appointed position with the employee serving at the pleasure of the mayor. I sent e-mails back and forth to chief of staff and Andrea Zelman. We might need to end up tweaking our agreement with the city at some point just to clarify. We already voted that we believe that all positions within the CRA report to the executive director. But if for whatever reason the city disagrees with that, then we might need to change the agreement. We could do that with a couple of sentences, probably. But it's not fair -- the point here, it's not fair to somebody applying because it doesn't explain to them what their real condition is. Yes, technically at the city and through the agreement we have with the city, the mayor can fire somebody. But in reality, day to day, they are working for the CRA people. If you go down, then it says examples of duties. This is under communications which happens to be an area that I specialize in. Supervise and guide CRA development managers and community advisory committees. That's surprising that now the community development -- CRA development managers report to this certain. That doesn't seem right. Assist with implementation of community redevelopment plans. Okay. Maybe. Takes a leading role in strategic Planning -- this is saying the communication person is taking the leading role in strategic Planning. Getting input on strategic Planning I can understand but not that. The next one says -- two down says represents the city, collaborating with citizen boards, commissions and public on city-related redevelopment issues. It doesn't talk about the CRA. The Attorney Will confirm and this is where we've had problems with the arts position and others and housing, the city cannot subsidize city positions with CRA money. CRA money can only be spent by law on CRA activities. What this specifically says is city related development issues. That implies it would include Non-Cra issues. It's misleading to the applicants because they only will be working on CRA development. Next one, activity seeks additional funding opportunities to leverage -- now the person is a fund-raiser too. Anyway, I could go through both of these in had detail. The point is, I would like to -- let me read my motion. I would like to make a motion to ask the city HR department to stop advertising the CRA communication and the contract positions to get board and Mr. Shephard's feedback on criteria and return on March 13 with revised job descriptions and ads for CRA approval. So we're not going to debate -- instead of debating all the merits of this now, what we would do is just ask staff to talk to us individually and talk to the CRA attorney who can clearly tell them some of this is not legal and then come back with proposed solutions we can approve and debate at the next meeting."
+    },
+    {
+      "timestamp": "10:37:25AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion and second. Board member Miranda."
+    },
+    {
+      "timestamp": "10:37:28AM",
+      "speaker": "Charlie Miranda",
+      "text": "I've been listening to everything and I appreciate the conversation on all sides. As I listen to what Councilman Carlson said, I start thinking of the other side. I have not spoken to the mayor or administration about this. In all my years of public service, does CRA have HR by themselves?"
+    },
+    {
+      "timestamp": "10:37:52AM",
+      "speaker": "Gwen Henderson",
+      "text": "No."
+    },
+    {
+      "timestamp": "10:37:53AM",
+      "speaker": "Charlie Miranda",
+      "text": "We're looking at opening up something that you may not want to open up. I'm not an attorney, but the attorney is listening. And all this is about HR. All the items that the city does in conjunction working with the CRA and helping the city turn around and be something much better than it was four, five, ten years ago and into the future, to make it for everyone to have a nice place, so forth and so on. There are certain things that the city gives or applies to receiving from the CRA with the city. I don't know what all of them are. If we're going to do this, we better make sure that everything that the CRA employees and others benefit from the city, am I going too far here? Am I wrong? Somebody correct me if I'm wrong. The city gives certain things to the CRA, maybe that's why this is written that way. I'm not an attorney. You spoke to the attorney. I have never called this gentleman. Maybe he should give us an opinion before we go forward with these things to find out what the city does to give to the CRA without any calls."
+    },
+    {
+      "timestamp": "10:39:08AM",
+      "speaker": "Cliff Shepard",
+      "text": "I have no problem."
+    },
+    {
+      "timestamp": "10:39:11AM",
+      "speaker": "Charlie Miranda",
+      "text": "I'm not sure this is correct."
+    },
+    {
+      "timestamp": "10:39:13AM",
+      "speaker": "Bill Carlson",
+      "text": "The motion is to ask him to come back next month and brief us."
+    },
+    {
+      "timestamp": "10:39:16AM",
+      "speaker": "Charlie Miranda",
+      "text": "I want to make sure we don't look like we're going in really, really strong and then all of a sudden you slip all the way down. I don't want to embarrass anyone, including ourselves."
+    },
+    {
+      "timestamp": "10:39:29AM",
+      "speaker": "Alan Clendenin",
+      "text": "I think having him come back and report but I suspect what Councilman Miranda says has got to be part of the direction of this, this is kind of a can of worms. It's a weird situation, but you look, the CRA is basically contracting with the city to provide these services. By contracting, you are getting HR. You're getting all the employment benefits of being an employee of the city. They are our vendor for these personnel services, at least that is my understanding with our agreement. As far as accountability in reporting, I think that probably should be addressed separately. I agree that these positions should probably be at least as far as chain of command and accountability need to be more straight lined through the director and thus to us. It's maybe a can of worms we don't want to open but let the attorney decide that when it comes back to us next month."
+    },
+    {
+      "timestamp": "10:40:35AM",
+      "speaker": "Gwen Henderson",
+      "text": "Also, I want to say ultimately it's our responsibility. We get to vote on everything as a CRA Board that is going to come in our direction, including these positions. That's why we took over the hiring, which our next conversation will be even the CRA director role, the specifics regarding the City of Tampa. We can't get around the fact that the City of Tampa services the people who work for us. HR, everything falls under them. They handle payroll, health care, they handle all that. I don't want to get into the weeds of every specific detail, but the responsibility and who they report to and how it's written, I'm not supposed to making sure that there's clarity there. Any other comments on this?"
+    },
+    {
+      "timestamp": "10:41:23AM",
+      "speaker": "Charlie Miranda",
+      "text": "Put it to a motion --"
+    },
+    {
+      "timestamp": "10:41:25AM",
+      "speaker": "Gwen Henderson",
+      "text": "He already has a motion."
+    },
+    {
+      "timestamp": "10:41:27AM",
+      "speaker": "Bill Carlson",
+      "text": "Can I clarify? I'm not asking to reopen the agreement between the city and the CRA. All I'm asking right now is for us to look at these job descriptions. As a communication professional, it's communication engagement is the position. Usually that kind of person wouldn't do fund-raising, for example. This is where we need to -- HR department, yes, giving services for free to us but we have to direct them on what we want and our expectations are. Why aren't we hiring a communications Director? Cedric is interim but can you imagine being Cedric, Erica, whomever, having 15 staff, whatever it is and none of them report to you? How could you possibly manage? Because they are city employees, the city ultimately has the right to fire them, but there's got to be some reporting structure that will allow collaboration in the department. Not against the city but to make sure everything is working together."
+    },
+    {
+      "timestamp": "10:42:35AM",
+      "speaker": "Charlie Miranda",
+      "text": "This may happen in the future. But as far as I know in all my years of public service, that has never happened between the CRA and the mayor. Maybe I'm wrong. I can almost assure you that we need this attorney to clear the fact because there's more to it than just a conversation once you start this. That's all I'm going to say."
+    },
+    {
+      "timestamp": "10:42:58AM",
+      "speaker": "Gwen Henderson",
+      "text": "Restate your motion for me, please. Someone reduce the noise."
+    },
+    {
+      "timestamp": "10:43:05AM",
+      "speaker": "Bill Carlson",
+      "text": "Motion to ask the city HR department to stop advertising the CRA communication position and the contracts position and to get board -- and Mr. Shephard's feedback on criteria and return on March 13 with revised job descriptions and ads for CRA Board approval."
+    },
+    {
+      "timestamp": "10:43:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion and second by board member Maniscalco. All those in favor? Any opposed? The motion carries. Board member Viera."
+    },
+    {
+      "timestamp": "10:43:39AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you, ma'am. Were you going to make the motion?"
+    },
+    {
+      "timestamp": "10:43:47AM",
+      "speaker": "Gwen Henderson",
+      "text": "Discuss the CRA director position. Interim Director McCray also has something. Mr. McCray."
+    },
+    {
+      "timestamp": "10:43:56AM",
+      "speaker": "Cedric McCray",
+      "text": "Just a housekeeping item. Wanted to bring to your attention we had discussions previously part of the grants process related to the predevelopment grant program. We have now advertised the RFQ for design assistant services and development consultation for the CRA commercial development grants. We are currently in a cone of silence. But I wanted to acknowledge that. Any questions, concerns related to the RFQ should go through Mr. Jim Greiner with the City of Tampa."
+    },
+    {
+      "timestamp": "10:44:29AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you for the clarification. Did you want to discuss something before we discuss our CRA director position proposed selection process?"
+    },
+    {
+      "timestamp": "10:44:41AM",
+      "speaker": "Luis Viera",
+      "text": "Yeah. I can go after you."
+    },
+    {
+      "timestamp": "10:44:43AM",
+      "speaker": "Gwen Henderson",
+      "text": "All right. You all received a memo. Can we at least get the motion to close the director position posting effective today?"
+    },
+    {
+      "timestamp": "10:44:52AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:44:53AM",
+      "speaker": "Gwen Henderson",
+      "text": "All those in favor?"
+    },
+    {
+      "timestamp": "10:44:55AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "10:44:57AM",
+      "speaker": "Gwen Henderson",
+      "text": "And Maniscalco. Any opposed? The next one is the CRA Board members individually interview selected candidates to meet the minimum post requirement and report their top three candidates to the office by March 6, is that acceptable? Do we need a motion for that?"
+    },
+    {
+      "timestamp": "10:45:17AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I'm curious who is going to organize these meetings? Who is going to organize the interviews? What is the time frame?"
+    },
+    {
+      "timestamp": "10:45:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "You have a window to do it individually within your office between now and March 6. Receive the applications."
+    },
+    {
+      "timestamp": "10:45:36AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Yes, but when we did this for Ms. Kopesky's position, council member Clendenin's office took on that role and gave us certain windows, worked with the applicant so they could be available and then we kind of slid in. It was much easier to do it. The reasoning is because otherwise we are taking that applicant, seven different things. If we could choose a day and each of us get time if we need it. It might be better for the applicants. That would be my recommendation."
+    },
+    {
+      "timestamp": "10:46:25AM",
+      "speaker": "Gwen Henderson",
+      "text": "Between now and March 6, we can select one or two dates to make sure that all of the applicants are available and schedule it -- our aides can work together make that decision to make sure we're available."
+    },
+    {
+      "timestamp": "10:46:38AM",
+      "speaker": "Lynn Hurtak",
+      "text": "I would leave it up to the aides to organize, work together. It worked very clearly with Mr. Heberlein to do that."
+    },
+    {
+      "timestamp": "10:46:51AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Carlson."
+    },
+    {
+      "timestamp": "10:46:53AM",
+      "speaker": "Bill Carlson",
+      "text": "The other thing that happened the last time we looked for an executive Director, Nicole and Alis, I don't remember who else, they actually sat in the room during the interviews and they wrote minutes or notes from the meetings. For whatever HR people or legal listening, I don't know if that was a suggestion or requirement by HR or legal but it's a good idea because it protects all of us. If that is a recommendation of HR, we probably ought to try to find somebody to sit as a witness."
+    },
+    {
+      "timestamp": "10:47:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "We took it over. It is our responsibility. Board member Clendenin."
+    },
+    {
+      "timestamp": "10:47:38AM",
+      "speaker": "Alan Clendenin",
+      "text": "Again, HR aspects of this, I urge if this is an interview process, there are lots of things that you can and cannot ask. All kinds of laws and rules for folks who have not been involved in interviews and hiring and firing. I would urge you to consult with HR to have them brief you on what an appropriate interview process looks like. Types of questions and answers you can expect and the areas you cannot enter into."
+    },
+    {
+      "timestamp": "10:48:06AM",
+      "speaker": "Gwen Henderson",
+      "text": "Remember, we just reviewed applications the last time. You're not required to talk to them. The option is there for those who want to talk. It is not a requirement that you speak to the applicant. You can base it on the qualified five applicants who already submitted their application and take your top three decisions from there. Is that acceptable?"
+    },
+    {
+      "timestamp": "10:48:27AM",
+      "speaker": "",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:48:27AM",
+      "speaker": "Gwen Henderson",
+      "text": "Does anyone plan on interviewing or they just want to go with the application? Okay. All right."
+    },
+    {
+      "timestamp": "10:48:38AM",
+      "speaker": "Bill Carlson",
+      "text": "Just to respond to what board member Clendenin said, in the private sector, I hire people all the time. I'm interviewing people and I talk to my lawyers and HR people. Can't say I'm perfect at it but I have a lot of experience."
+    },
+    {
+      "timestamp": "10:48:52AM",
+      "speaker": "Gwen Henderson",
+      "text": "Me too. Yeah, I've hired a lot of teachers, I mean, sat in interviews. Anything else? Board member Viera. We're going to move forward. We'll have our aides. Follow that back up with our aides, those of you interested in interviewing. But we agree to come back with our top applicants by March 6. Can I have a motion to receive and file -- oh, yes, I keep forgetting about you. I apologize. Board member Viera. Trying to break a record here."
+    },
+    {
+      "timestamp": "10:49:26AM",
+      "speaker": "Luis Viera",
+      "text": "No worries. I forgot to make a motion. I apologize. I was approached by some folks in East Tampa -- long story short -- on job training programs for people with disabilities. What I want to do is a motion for feasibility, and it can be a written report from our council, on CRA funds to assist youth with disabilities in job training and/or internship programs in the CRA. Again, if we get a negative report on that, then I'll look at something another way that will be next month."
+    },
+    {
+      "timestamp": "10:50:08AM",
+      "speaker": "Gwen Henderson",
+      "text": "Returning March 13."
+    },
+    {
+      "timestamp": "10:50:10AM",
+      "speaker": "Luis Viera",
+      "text": "Let's do April."
+    },
+    {
+      "timestamp": "10:50:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "April CRA meeting. And we have a second. Discussion by board member Carlson."
+    },
+    {
+      "timestamp": "10:50:17AM",
+      "speaker": "Bill Carlson",
+      "text": "You all see that we've been shifting from programs of grants, and that's to try to keep the overhead and staff down. Just a recommendation, I wonder instead of -- the motion kind of implies that the city or CRA would implement it. There are a lot of great nonprofits that do what you say and you're probably thinking of some. Maybe what we could do is get a CRA Staff person to come back with a list of nonprofits in East Tampa that provide these services and to tell us what the differences are for the purposes of defining a possible grant and then if we approve, at that point we could approve grant with certain specification."
+    },
+    {
+      "timestamp": "10:51:00AM",
+      "speaker": "Luis Viera",
+      "text": "Yes, sir. I was going to respond."
+    },
+    {
+      "timestamp": "10:51:07AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Hurtak."
+    },
+    {
+      "timestamp": "10:51:08AM",
+      "speaker": "Lynn Hurtak",
+      "text": "My only thing, I'm just not sure we have the ability to use funds, CRA funds to do that, especially because that is the whole reason we had to move the summer youth program out because it didn't have to do with the CRA goals."
+    },
+    {
+      "timestamp": "10:51:31AM",
+      "speaker": "Luis Viera",
+      "text": "That's why I talked about the backup. This is something talked about with community members that I would first try to see if something could be done here. Councilman Carlson talked about grants. Again, we'll get a report back on it. If I was a betting man, I would bet a certain way on what it would say. Your point is well taken."
+    },
+    {
+      "timestamp": "10:51:53AM",
+      "speaker": "Bill Carlson",
+      "text": "He could probably give us an answer now which probably would be no. but the attorney, had a great conversation with him yesterday. I think if you talk to him about other case studies, there may be other cities that maybe package this with something else that would make it allowable."
+    },
+    {
+      "timestamp": "10:52:13AM",
+      "speaker": "Luis Viera",
+      "text": "Yes, sir, I appreciate that. Since I made the motion, Councilwoman Hurtak, I think you were the last CRA person, because I'm vice-chair, do you want to call the motion?"
+    },
+    {
+      "timestamp": "10:52:23AM",
+      "speaker": "Lynn Hurtak",
+      "text": "Sure. Motion made by board member Viera and seconded by board member Maniscalco. All in favor? Aye. Any opposed?"
+    },
+    {
+      "timestamp": "10:52:34AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you. That's to come back in April. Justin Willits with HART is here. Things going on. This is going to be my motion, guys. Long story short, you all know with the streetcar fare-free issue, we brought it up in the HART board meeting. I was tasked with meeting with the castor administration to talk about a potential compromise. We have a potential compromise. We're not going to be asked to vote on it today because, of course, people will have questions on it and so forth. We're not going to be asked for allocating today. The potential compromise is that CRA, and we'll talk about this next month if this motion passes, that CRA had allocated funds to help out with bus stops. I had actually motioned for that. Because of HART's, the number of bus stops that HART is looking at right now, they won't be able to get to that for another year. Therefore, those funds for the next year could be used for the streetcar, right, for the next year. And Mr. Willets, did you want to add anything, Justin, to that at all, if I may."
+    },
+    {
+      "timestamp": "10:53:57AM",
+      "speaker": "Gwen Henderson",
+      "text": "No. we can discuss it without Mr. Willets. This is our decision."
+    },
+    {
+      "timestamp": "10:54:04AM",
+      "speaker": "Luis Viera",
+      "text": "Yes, ma'am. If any board members had any questions. If I may just to clarify, my motion then would be based upon this, motion to have a discussion next month on CRA funding the fare-free streetcar. There is a proposal that we have come to with the castor administration. We can discuss that proposal and this would have to include retroactive funding as well, not a ton of money, but that's where we are at. That would be my proposal for next month."
+    },
+    {
+      "timestamp": "10:54:40AM",
+      "speaker": "Gwen Henderson",
+      "text": "[Microphone not on] thank you for doing that. So we have a motion and a second. Board member Miranda for discussion."
+    },
+    {
+      "timestamp": "10:54:49AM",
+      "speaker": "Charlie Miranda",
+      "text": "When I hear things like not going to be a ton of money. I don't know what that means. Use those dollars this year, how you supplement future dollars in the future?"
+    },
+    {
+      "timestamp": "10:55:02AM",
+      "speaker": "Luis Viera",
+      "text": "I don't have the exact amount. Mr. Willets probably does. Again, my motion is for us to have a discussion on that. It is not for any specific proposal on it. It's just for us to have the discussion including on that proposal. We're not passing anything."
+    },
+    {
+      "timestamp": "10:55:25AM",
+      "speaker": "Gwen Henderson",
+      "text": "Board member Carlson."
+    },
+    {
+      "timestamp": "10:55:26AM",
+      "speaker": "Bill Carlson",
+      "text": "One thing you might want to do is add Mr. Willets to your motion so he can come back. The other thing is you all will remember, I'm against the city funding HART because HART was moved out of the city during the Martinez administration and the taxing authority of it went. However, the streetcar in its newest form was created during the greco administration, which was after the Martinez move. I don't object to having a discussion about it. I hope we can be creative about how we look at it. But I think the streetcar is different than the other services that HART provides because it was created after HART was moved out."
+    },
+    {
+      "timestamp": "10:56:12AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion and a second by who was it? Board member Hurtak. All those in favor?"
+    },
+    {
+      "timestamp": "10:56:20AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "10:56:21AM",
+      "speaker": "Luis Viera",
+      "text": "I apologize. That includes Mr. Willets coming. My apologies."
+    },
+    {
+      "timestamp": "10:56:26AM",
+      "speaker": "Gwen Henderson",
+      "text": "Including comments from HART, Mr. Willets. All those in favor? Any opposed? Motion to receive and file. I gave you your opportunity, interim director."
+    },
+    {
+      "timestamp": "10:56:40AM",
+      "speaker": "Cedric McCray",
+      "text": "Interim CRA director. Just so we have direction as staff, I wanted to make sure, are we looking at one specific CRA district or is this all of the CRAs that the streetcar may go through?"
+    },
+    {
+      "timestamp": "10:56:55AM",
+      "speaker": "Luis Viera",
+      "text": "306 Jackson to you guys before and that's why I was outside for a little bit. I will disclose that it would prospectively be where the streetcar runs and that would be ybor, downtown, channelside perspectively. Again, they will brief you on this."
+    },
+    {
+      "timestamp": "10:57:13AM",
+      "speaker": "Gwen Henderson",
+      "text": "We have a motion to receive and file by board member Clendenin. Second by board member Maniscalco. All those in favor?"
+    },
+    {
+      "timestamp": "10:57:19AM",
+      "speaker": "",
+      "text": "Aye."
+    },
+    {
+      "timestamp": "10:57:19AM",
+      "speaker": "Gwen Henderson",
+      "text": "Motion carries. [ sounding gavel ] meeting adjourned. Disclaimer: this file represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Any person who needs a verbatim transcript of the proceedings may need to hire a court reporter. ▶ meeting video community Redevelopment agency - 02/13/25published: February 13, 2025▶ watch on youtube the information contained in these pages represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Persons requiring a verbatim transcript may need to hire a court reporter. © - City of Tampa (813) 274-8211"
+    }
+  ],
+  "segment_count": 252,
+  "scraped_at": "2026-12-18T12:14:15.773416"
+}

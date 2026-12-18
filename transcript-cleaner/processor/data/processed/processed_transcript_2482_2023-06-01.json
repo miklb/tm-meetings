@@ -1,0 +1,1841 @@
+{
+  "meeting_id": "2482",
+  "url": "https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=2482",
+  "meeting_title": "TAMPA CITY COUNCIL",
+  "meeting_date_time": "THURSDAY, JUNE 1, 2023, 9:00 A.M.",
+  "disclaimer": "THIS FILE REPRESENTS AN UNEDITED VERSION OF REALTIME CAPTIONING WHICH SHOULD NEITHER BE RELIED UPON FOR COMPLETE ACCURACY NOR USED AS A VERBATIM TRANSCRIPT. ANY PERSON WHO NEEDS A VERBATIM TRANSCRIPT OF THE PROCEEDINGS MAY NEED TO HIRE A COURT REPORTER.",
+  "segments": [
+    {
+      "timestamp": "9:03:49AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Good morning, everyone. Welcome to Tampa City Council. I'd like to begin with the invocation. It's my pleasure to welcome our chief of staff with the mayor's office, John Bennett. A quick bio, he's been with the city many, many years, from TPD now to the administration, Mayor Castor. He's no stranger to Tampa. Chief Bennett, take it away. We'll begin with the invocation. If we can please stand and we'll continue with the pledge of allegiance."
+    },
+    {
+      "timestamp": "9:04:21AM",
+      "speaker": "John Bennett",
+      "text": "Good morning, council. Good morning to our Tampa community. In the words of our chaplain, allow us to bow our heads and feel god's presence. Today, I offer a short quote from a 4th century doctor of the faith, short prayer for community perseverance and simple question we can repeatedly ask ourselves as public servants. First the quote of augustine of hippo. Let us pray as all depends on god and let us work like all depends on us. A prayer for the community perseverance for our city reads: lord, our strength, please empower us with the perseverance we need to continue working to improve our city. Strengthen our fortitude to keep pressing on no matter what the obstacles and challenges. May we be steadfast and unwavering in our prayers for the city and in our practical actions to turn things around. Encourage us, we pray, by showing us ways our work is bearing fruit. We thank you for your strength. Amen. We end with a question of, how do we care for our most vulnerable population through our resources, outputs and outcomes as we work together. Amen. [Pledge of allegiance]"
+    },
+    {
+      "timestamp": "9:05:38AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Roll call, please."
+    },
+    {
+      "timestamp": "9:05:44AM",
+      "speaker": "Bill Carlson",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:45AM",
+      "speaker": "",
+      "text": "Hurtak? Clendenin?"
+    },
+    {
+      "timestamp": "9:05:46AM",
+      "speaker": "Alan Clendenin",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:47AM",
+      "speaker": "Gwen Henderson",
+      "text": "Present."
+    },
+    {
+      "timestamp": "9:05:49AM",
+      "speaker": "Charlie Miranda",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:50AM",
+      "speaker": "Luis Viera",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:51AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Here."
+    },
+    {
+      "timestamp": "9:05:52AM",
+      "speaker": "The clerk",
+      "text": "We have a physical quorum."
+    },
+    {
+      "timestamp": "9:05:54AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. If we can get a motion to adopt the minutes from our regular session of May 18, 2023, and the workshop and evening sessions held on May 25. Motion from council member Miranda. Second from council member Viera. All in favor? I would like to put this in the record, council member Hurtak had to go out of town unexpectedly and will not be here today. I will put this in the record so we have it. All right. At this point, I would like to welcome the mayor's youth corps and molly biebel, our youth development coordinator. Ms. Biebel, if you would like to come up and say hello and welcome the members of the mayor's youth corps and the members, if you want to come up, say your name and where you go to school and give us a brief introduction. Yes, ma'am. Go ahead."
+    },
+    {
+      "timestamp": "9:06:44AM",
+      "speaker": "",
+      "text": "Thank you, Chairman Maniscalco. And thank you, council, for having us back. I have most of the youth corps with me today. So I'm very happy to bring them here. I am molly biebel, youth development coordinator for the City of Tampa. I will let them take the floor."
+    },
+    {
+      "timestamp": "9:06:59AM",
+      "speaker": "",
+      "text": "Hi, council members. My name is livvy maddox. I am a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:07:07AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm Sylvia, I'm also a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:07:14AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm sophia buttel. I'm also a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:07:21AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm a rising sophomore at plant high school. I'm Roland morgan."
+    },
+    {
+      "timestamp": "9:07:29AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm a rising sophomore at strawberry crest high school. Suham patel."
+    },
+    {
+      "timestamp": "9:07:36AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm argnier, a rising junior at brooks debartolo."
+    },
+    {
+      "timestamp": "9:07:45AM",
+      "speaker": "",
+      "text": "Hi, council members. I'm a rising senior at Tampa prep."
+    },
+    {
+      "timestamp": "9:07:49AM",
+      "speaker": "",
+      "text": "Hello, council members. I'm bobby toletti, rising sophomore at strawberry crest."
+    },
+    {
+      "timestamp": "9:07:57AM",
+      "speaker": "",
+      "text": "Hello. I'm debrago, rising senior at pepin academy, Tampa campus."
+    },
+    {
+      "timestamp": "9:08:09AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is christina manguson, rising sophomore at parachoice school."
+    },
+    {
+      "timestamp": "9:08:18AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is Michelle kelly. I'm a rising senior at Bayshore Christian school in South Tampa."
+    },
+    {
+      "timestamp": "9:08:26AM",
+      "speaker": "",
+      "text": "Hello, council members. My name -- I'm a rising senior at Robinson high school."
+    },
+    {
+      "timestamp": "9:08:36AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is ellie shames. I'm a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:08:44AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is amelia nost. I'm a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:08:50AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is Tyler sylvain. I'm a rising junior at brooks debartolo collegiate high school."
+    },
+    {
+      "timestamp": "9:08:59AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is quinnson Erickson. I'm a rising junior at Robinson high school."
+    },
+    {
+      "timestamp": "9:09:07AM",
+      "speaker": "",
+      "text": "Hello, council members. I'm maddie berg. A rising senior at Robinson high school."
+    },
+    {
+      "timestamp": "9:09:14AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is sarah kenyan. I'm a rising junior at Blake High School."
+    },
+    {
+      "timestamp": "9:09:22AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is ava parader. I'm a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:09:28AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is harley Williams. I'm a rising senior at Blake High School."
+    },
+    {
+      "timestamp": "9:09:36AM",
+      "speaker": "",
+      "text": "Hello, council members. My name is debaro dean. I'm a rising senior at barber truth academy."
+    },
+    {
+      "timestamp": "9:09:45AM",
+      "speaker": "",
+      "text": "Good morning, council members. Carrie chase. I'm a rising junior."
+    },
+    {
+      "timestamp": "9:09:51AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is mia Ingram. I'm a rising junior at plant high school."
+    },
+    {
+      "timestamp": "9:09:57AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is sandra miller. Rising junior at middleton high school."
+    },
+    {
+      "timestamp": "9:10:06AM",
+      "speaker": "",
+      "text": "Hello, council members. I'm Luis. I'm going to be a junior at freedom high school."
+    },
+    {
+      "timestamp": "9:10:11AM",
+      "speaker": "Guido Maniscalco",
+      "text": "What is your last name, sir?"
+    },
+    {
+      "timestamp": "9:10:14AM",
+      "speaker": "",
+      "text": "Viera."
+    },
+    {
+      "timestamp": "9:10:14AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Luis Viera! [ laughter ]"
+    },
+    {
+      "timestamp": "9:10:18AM",
+      "speaker": "",
+      "text": "What are the odds of having two vieras in the same room?"
+    },
+    {
+      "timestamp": "9:10:22AM",
+      "speaker": "",
+      "text": "Good morning, council members. I'm a rising senior at brooks debartolo collegiate high school."
+    },
+    {
+      "timestamp": "9:10:27AM",
+      "speaker": "",
+      "text": "Good morning, council members. Lauren kimball. Incoming junior at plant high school."
+    },
+    {
+      "timestamp": "9:10:31AM",
+      "speaker": "",
+      "text": "Good morning. My name is neil. I'm a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:10:39AM",
+      "speaker": "",
+      "text": "Good morning, council members. Abbye pointer, rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:10:44AM",
+      "speaker": "",
+      "text": "Hi. My name is ann marie lynch. I'm a rising senior at plant high school."
+    },
+    {
+      "timestamp": "9:10:52AM",
+      "speaker": "",
+      "text": "Good morning, council members. My name is valentino. I'm a rising sophomore at Robinson high school."
+    },
+    {
+      "timestamp": "9:11:00AM",
+      "speaker": "",
+      "text": "Good morning."
+    },
+    {
+      "timestamp": "9:11:01AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. Thank you very much. The future of our city is very, very bright. As you can see here with the wonderful members of the mayor's youth corps. Thank you very much, Ms. Biebel, and to your team. Now, council member Henderson, if you'd like to go ahead and recognize -- we have some special guests in the room."
+    },
+    {
+      "timestamp": "9:11:19AM",
+      "speaker": "Gwen Henderson",
+      "text": "This is exciting. Good morning, everyone. Will the members of delta sigma theta sorority incorporated please rise? I bring you greetings, the women that stand before you are members of an international public service sorority founded in 1913 at Howard university by 22 amazing women at a turbulent time in our country. The women that stand before you today are members of four chapters. They are represented from the Tampa alumni chapter, the Tampa metro chapter, and our education chapters at University of South Florida and the University of Tampa. We are here today because we believe in public service as well as social action and under our program, political awareness and involvement is also something that we do. We are all over the city. We wear red very proudly. And I want to bring greetings to my sorority that I am so proud to be a member of, particularly a woman named sandra levins cooke. Please raise your hand, Ms. Levins. She was my teacher in high school and the reason why I am a member of the great organization. Thank you for being here today. [ applause ]"
+    },
+    {
+      "timestamp": "9:12:38AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. Thank you very much, everybody. We're going to go to approval of the agenda. I have a couple of items here. First, we have a request from council member Carlson that we continue item number 4 until June 22. Would you like to make that motion?"
+    },
+    {
+      "timestamp": "9:12:57AM",
+      "speaker": "Bill Carlson",
+      "text": "Yes, so moved."
+    },
+    {
+      "timestamp": "9:12:58AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to move item number 4 to June 22. Motion from council member Carlson, second from council member Miranda. All in favor? Aye. All right. We have a request from Ms. Schaler to withdraw item number 5. Motion from council member Miranda. Second from council member Viera. All in favor? Aye. Item 57 is a 9:30 public hearing. There is a motion to continue, but we'll have to do that after 9:30. Item 64, 5, and 6, there is a request from our city attorney to continue those items until August 24th."
+    },
+    {
+      "timestamp": "9:13:35AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "9:13:35AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Miranda. Second from council member Clendenin. All in favor? Aye. And then, finally, we have a request from a Mr. Martin Shelby, item number 67 to continue this to a date in July. Do you have a date, sir?"
+    },
+    {
+      "timestamp": "9:13:51AM",
+      "speaker": "Martin Shelby",
+      "text": "Is the 27th acceptable to council, please?"
+    },
+    {
+      "timestamp": "9:13:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. We have a motion from council member Miranda and a second from council member Viera to continue item 67 to July 27."
+    },
+    {
+      "timestamp": "9:14:06AM",
+      "speaker": "Martin Shelby",
+      "text": "Yes, the regular meeting."
+    },
+    {
+      "timestamp": "9:14:11AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All in favor? Aye. May I have a motion to approve the agenda?"
+    },
+    {
+      "timestamp": "9:14:16AM",
+      "speaker": "Luis Viera",
+      "text": "This will make the meeting shorter, if I may. Item 62, I was speaking to staff on that. That is on an -- a paid internship for people with intellectual disabilities with the City of Tampa. I think they need more time and the staff member with whom I was speaking agreed. So I wish to give them two more weeks to the second week in June, if I may."
+    },
+    {
+      "timestamp": "9:14:35AM",
+      "speaker": "Guido Maniscalco",
+      "text": "June 22?"
+    },
+    {
+      "timestamp": "9:14:38AM",
+      "speaker": "Luis Viera",
+      "text": "Is that it? Is there one before? 15th, if I may. And this won't take any more than one minute, I promise."
+    },
+    {
+      "timestamp": "9:14:50AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to continue item 62 to June 15th under staff reports from council member Viera. Second from council member Miranda. All in favor? Aye."
+    },
+    {
+      "timestamp": "9:14:57AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you. 63, the report as written is fine from Mr. Bhide. I appreciate that."
+    },
+    {
+      "timestamp": "9:15:04AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. That's great. Administration update, we'll have Chief Bennett if you need it. We might get out of here by lunch. Motion to approve the agenda and the addendum."
+    },
+    {
+      "timestamp": "9:15:16AM",
+      "speaker": "Martin Shelby",
+      "text": "Mr. Chairman, did I hear correctly, is staff -- the written report, no staff on 63 just to receive and file?"
+    },
+    {
+      "timestamp": "9:15:25AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to approve the agenda, Viera."
+    },
+    {
+      "timestamp": "9:15:27AM",
+      "speaker": "Luis Viera",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "9:15:28AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Second from council member Miranda. All in favor? Aye. Okay. Council member Clendenin, you have item number 1, which is our ATU local 1464 employee of the month. Go ahead, sir. We have Mr. Steven Simon here, a good friend to all of us."
+    },
+    {
+      "timestamp": "9:15:56AM",
+      "speaker": "Alan Clendenin",
+      "text": "Good morning, council. It is my pleasure this morning to introduce the head of the ATU, the head of the union that keeps Tampa working, representing the working people that work so hard every day to make sure that our city is functional and does the job the citizens expect. He's going to present the ATU employee of the month to Kevin ridgeway. Take it away, Steve."
+    },
+    {
+      "timestamp": "9:16:20AM",
+      "speaker": "",
+      "text": "Thank you, sir. Good morning, Mr. Chairman. Good morning, council, and good morning, City of Tampa. I'm Steve simon, president of ATU local 1464. I'm happy to be here this morning to introduce to you the ATU employee of the month. Mr. Kevin ridgeway. [ applause ] Kevin is a valuable member of the special events operations team. He has maintained and improved our special events parks and Tampa riverwalk through his hard work and dedication. Kevin routinely jumps into work extra hours when needed, frequently receives compliments from event promoters, park users, and fellow City staff for his helpful and customer-focused approach. He also assists with supporting press conferences and other ceremonial activities. Recently, he and his colleague, Robert Jones, went above and beyond expectations when responding to an emergency situation. During Robert's morning park duties, he encountered an elderly gentleman who collapsed during his morning walk and was experiencing cardiac arrest. He then called Kevin and 911 and Kevin responded immediately. Robert and Kevin determined the park patron wasn't breathing and didn't have a pulse. Kevin started cpr while Robert controlled the scene and stayed on the phone with 911. Kevin and Robert both took turns performing cpr until E.M.S. Arrived. The gentleman was transported to the hospital via ambulance. Later, E.M.S. Personnel called back to inform us the gentleman's life was saved due to the fact that Kevin and Robert quickly acted and performed cpr. Learning of this incident and Kevin's role in the response and aid to a community member was not surprising given Kevin's dedication and diligence on the job. Kevin has been selected as the ATU employee of the month for his ongoing dedication to the city and willingness to go above and beyond and we thank you for all you do to keep the City of Tampa running. [ applause ] we'd also like to recognize Robert Jones, unfortunately wasn't able to make it here this morning, but he is a service attendant, too, and for his actions in response to the emergency situation and service to the community. He's been with the special events division since June of 2022. Kevin, on behalf of ATU local 1464, I'd like to present you with this award. Congratulations. [ applause ]"
+    },
+    {
+      "timestamp": "9:19:14AM",
+      "speaker": "",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "9:19:15AM",
+      "speaker": "",
+      "text": "Absolutely. Kevin, because of your dedication to the City of Tampa and your exemplary work of going above and beyond, and you have chosen for the mark of distinction by the ATU employee of the month, Tampa City Council, your peers, superiors, would like to commend you for your quick thinking and service to our community. We recognize your commitment to your team, your willingness to step up and help when it is needed and your role in saving the life of a park pay thereon. Kevin is frequently recognized as an invaluable member of the Parks and Recreation team. It is the honor of the Tampa City Council to present Kevin ridgeway with this commendation on this 1st day of June, 2023. Kevin, congratulations. [ applause ] I think there are members of the community here that would like to present something to you as well."
+    },
+    {
+      "timestamp": "9:20:14AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. Do you all want to come up?"
+    },
+    {
+      "timestamp": "9:20:17AM",
+      "speaker": "",
+      "text": "Good morning, council. Good morning, Mr. Ridgeway. I'm grace gonzalez. I'm here on behalf of the 1905 family of restaurants and the gonzmart family. We would be honored to present you with this gift card to enjoy at any of our restaurants around the State of Florida. Please enjoy some sangria, paella, night at ulele on the riverwalk. Thank you so much for all you do. We appreciate it. [ applause ]"
+    },
+    {
+      "timestamp": "9:20:47AM",
+      "speaker": "",
+      "text": "Good morning, council. Brian ford with the Tampa Bay buccaneers. Thank you for keeping this program intact. Mr. Simon, Mr. Ridgeway, Congratulations, and with a story like that, we have a little tradition over at one buc, on behalf of the glazer family and our entire organization, we'd like to present you with a game ball. Unfortunately, I get the information on your award a little late. I'd like to give you my information, Mr. Simon, if you could join. I met a young man who is very proud of you in the audience there. If you could bring them over to one buc, you just contact me anytime next week and we'll get a little tour and a presentation of that in the right way. It's going to look something like this. Congratulations and thank you. [ applause ]"
+    },
+    {
+      "timestamp": "9:21:33AM",
+      "speaker": "",
+      "text": "Good morning, council. Mike mcarthur, stepp's towing. We're very proud to be a part of the program and present awards to gentlemen like yourself. Thank you so much for everything you do for our community. On behalf of Todd stepp's and stepp's towing, present you a gift card for a restaurant of your choice. Take some time off, enjoy it. Thank you for everything you do. [ applause ]"
+    },
+    {
+      "timestamp": "9:21:57AM",
+      "speaker": "",
+      "text": "Good morning, council. Pete brevi on behalf of neil thurman and busch gardens of Tampa Bay. As been reiterated by my colleagues, I would like to continue or thank you for your continued support of not only the ATU employee of the month but the police officer of the month and fireman of the quarter as well. Sir, thank you for not only what was exemplified in your bio today, but thank you for your continued support and your efforts in what you do every day to make our community safer and better and always possible. As a token of our appreciation, like to give you four tickets to busch gardens for you and your family."
+    },
+    {
+      "timestamp": "9:22:28AM",
+      "speaker": "",
+      "text": "Thank you very much."
+    },
+    {
+      "timestamp": "9:22:29AM",
+      "speaker": "",
+      "text": "You're welcome. [ applause ]"
+    },
+    {
+      "timestamp": "9:22:32AM",
+      "speaker": "",
+      "text": "Good morning. Bill Roland from the straz center for the performing arts. Kevin, thank you so much for all your service and for everything you're doing.the straz center would like to present up to five tickets to see Annie, broadway tour because the sun will come out tomorrow because of you."
+    },
+    {
+      "timestamp": "9:22:48AM",
+      "speaker": "",
+      "text": "Thank you. [ applause ]"
+    },
+    {
+      "timestamp": "9:22:54AM",
+      "speaker": "",
+      "text": "Good morning. How are you?"
+    },
+    {
+      "timestamp": "9:22:55AM",
+      "speaker": "",
+      "text": "Good morning. I'm doing great. Thank you."
+    },
+    {
+      "timestamp": "9:22:58AM",
+      "speaker": "",
+      "text": "Do you have enough stuff yet? [ laughter ]"
+    },
+    {
+      "timestamp": "9:23:00AM",
+      "speaker": "",
+      "text": "I've got more than enough."
+    },
+    {
+      "timestamp": "9:23:03AM",
+      "speaker": "",
+      "text": "We'll give you more. I would like to just go off the record a little bit here and thank those that save lives. It's so precious that you've done that and there's no way that can ever be repaid. And there's no telling what that individual will end up contributing to this community. May the good lord protect you and shield you in your duties and go on to help other people as much as you can. That's called passing it forward."
+    },
+    {
+      "timestamp": "9:23:34AM",
+      "speaker": "",
+      "text": "Yes, sir."
+    },
+    {
+      "timestamp": "9:23:34AM",
+      "speaker": "",
+      "text": "On behalf of yummy house china bistro, we'll provide with you a gift certificate so you can enjoy yourself over there for lunch or dinner. On behalf of the ciccio restaurant group, providing you with your choice, breakfast, lunch, or dinner. Enjoy yourself over there. On behalf of the bellabrava restaurant group in the midtown section of Tampa, we're providing you with a gift certificate for lunch or dinner. And on behalf of meat market Tampa Bay, we're providing you with a gift certificate for lunch or dinner. Here are your certificates. Make sure you bring them with you. And enjoy yourself. Again, thank you for your service and thank you for protecting a precious life. [ applause ]"
+    },
+    {
+      "timestamp": "9:24:23AM",
+      "speaker": "",
+      "text": "Once again, congratulations."
+    },
+    {
+      "timestamp": "9:24:28AM",
+      "speaker": "",
+      "text": "I forgot to mention that I also have a letter from the mayor. If you don't mind, I would like to read a portion of it. Okay. You are admired, well-respected and set a shining example for others to follow. It is employees like you, Kevin, that make me proud to serve as mayor. Thank you for your dedication and service. Sincerely, Mayor Jane. [ applause ]"
+    },
+    {
+      "timestamp": "9:24:52AM",
+      "speaker": "",
+      "text": "I'm sure my fellow councilmen would like to acknowledge."
+    },
+    {
+      "timestamp": "9:24:59AM",
+      "speaker": "Bill Carlson",
+      "text": "Thank you so much for what you did and your quick response and leadership. Thank you to ATU for bringing these excellent awardees to us."
+    },
+    {
+      "timestamp": "9:25:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "Thank you for your service. That was amazing. I am just so jealous of all the things you got today. [ laughter ]"
+    },
+    {
+      "timestamp": "9:25:19AM",
+      "speaker": "",
+      "text": "Really not necessary. I just did what I thought anyone should have done at the time."
+    },
+    {
+      "timestamp": "9:25:24AM",
+      "speaker": "Gwen Henderson",
+      "text": "You did a great job and we thank you."
+    },
+    {
+      "timestamp": "9:25:26AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you very much for all the work that you do. I'm glad that you were able to be recognized today. I know you'll look forward to going with the bucs and getting that football with that youngster there. That's great that your loved ones and your family can see the work that you've done and how we honor you for that because it is honorable work. Thank you so much, sir."
+    },
+    {
+      "timestamp": "9:25:48AM",
+      "speaker": "Charlie Miranda",
+      "text": "Thank you, Mr. Chairman. Again, echoing what they said, I saw the presenter of the football drop it, but he made a quick recovery. [ laughter ] picked up his own fumble and scored when he saw you. But what I'm saying, you were at the right time at the right place at the right date because if you hadn't been there and your colleague that was with you, there's 100% chance that individual would not be here on this side of the crust. Again, I want to say thank you for reacting. And sometimes when you're put in that position, you don't know to go forward or go backwards. You went forward and did the right thing. For that alone, thank you. You've got a great heart, great mind, congratulations to you."
+    },
+    {
+      "timestamp": "9:26:26AM",
+      "speaker": "",
+      "text": "Thank you, sir. Thank you."
+    },
+    {
+      "timestamp": "9:26:27AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Again, thank you very much. You went above and beyond. You're an exemplary member of the City of Tampa family. You make us very, very proud. Again, thank you. Well deserved. Everything has been said, but we appreciate you very much, sir."
+    },
+    {
+      "timestamp": "9:26:45AM",
+      "speaker": "",
+      "text": "Thank you. I'm proud to be here."
+    },
+    {
+      "timestamp": "9:26:46AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you, sir."
+    },
+    {
+      "timestamp": "9:26:47AM",
+      "speaker": "",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "9:26:47AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. [ applause ] next up we have police officer of the month. Councilman Viera."
+    },
+    {
+      "timestamp": "9:27:39AM",
+      "speaker": "Luis Viera",
+      "text": "Mr. Chairman, it's my pleasure today to do the Tampa Police officer of the month. We always honor our police officers all the time because of the wonderful work they do and because how much our City of Tampa and our State of Florida and I believe our United States of America supports law enforcement and those individuals, those men and women who run into the most dangerous situations. They always have our backs, so we have to have their back. So it is our great pleasure here today, sir, to recognize our officer of the month, detective josh o'nolan. It's a surprise to say I never thought I would see an irish american cop, but here we are. I'm joking. To see a few words about this fine gentleman's work and service, we have Chief Bercaw to come forward."
+    },
+    {
+      "timestamp": "9:28:30AM",
+      "speaker": "",
+      "text": "Good morning, council. It is my honor to be here to recognize our officer of the month. It's also an honor that you all take the time to do this. Before we get started, I knew there was a reason why Brian ford was not on the playing staff and on the management staff and I think we realize that today. [ laughter ] on a serious note, what you'll hear today literally from detective josh o'nolan, he literally saved the streets of the City of Tampa and then beyond. I don't know if you've had a chance to hear why he's recognized, but I'm going to highlight this. And this is just truly incredible police work and intelligence sharing. So Detective Joshua o'nolan has been employed since 2009. He recently led the charge in curbing street takeover groups throughout the Tampa Bay area and beyond. I'm sure you may have seen that on the news. We'll get a little more depth into it. Back in January, when this all started, we were doing our gasparilla, which is our busiest weekend in Tampa. Detective o'nolan conducted extensive research into known groups responsible for illegal street takeovers. He worked in coordination with each of the Tampa Police Department's three districts, our real-time crime center and reached out to the Hillsborough County Sheriff's Office to share intelligence. The operation was successful, resulting in 13 related arrests, a complete shutdown of all known takeovers and no major issues throughout the county. And that was crucial because that was at the beginning portion of this and instantly they knew right away that Tampa wasn't a place for this. But detective o'nolan didn't stop there. These street takeovers has unfortunately started trending on social media platforms nationwide. Not only are they illegal, but they are dangerous and can result in injuries to onlookers, participants, and law enforcement officers who try to stop them before happening in the first place. And you may have seen from st. pete, there was actually a fatality there that happened. Detective o'nolan whose work speaks for itself here in Tampa reached out to the surrounding agencies to assist them with shutting down the street takeovers in their respective jurisdictions. He even started a communications group for those law enforcement agencies to share ongoing intelligence about any possible organized street takeovers. Had he not start this group, the agency would not have had the information known to stop these events. Recently because of the information that he shared in pinellas county, they resulted in 69 arrests and we're talking about saving lives who knows how many lives that could have been saved just from these incidents because they are actually really violent when they are on the street, if you've ever seen the video of the way they are driving those cars. Now, as a result of his intelligence sharing efforts, there are over 60 members in his group, including more than 20 agencies throughout Florida from miami to jacksonville. For his diligent investigative work to combat these groups associated with the street takeovers in Tampa and his willingness to do this across the entire state and the nation, he is definitely worthy of our officer of the month for June 2023. [ applause ]"
+    },
+    {
+      "timestamp": "9:31:44AM",
+      "speaker": "Luis Viera",
+      "text": "Before we present this to you, sir, we have some members of the community here who want to show their appreciation."
+    },
+    {
+      "timestamp": "9:31:50AM",
+      "speaker": "",
+      "text": "Thank you very much."
+    },
+    {
+      "timestamp": "9:31:53AM",
+      "speaker": "",
+      "text": "Good morning. My name is grace. I'm here on behalf of the 1905 family of restaurants and the gonzmart family. We would like to thank you for everything you do for the City of Tampa and beyond. I would like to present you with this gift card to enjoy at any of our restaurants around the State of Florida. Restaurants in st. augustine, all over. Enjoy sangria, paella with your loved ones. Thank you very much. Congratulations. [ applause ]"
+    },
+    {
+      "timestamp": "9:32:21AM",
+      "speaker": "",
+      "text": "Congratulations and thank you so much for all the work that you did and being so -- your perseverance and making sure that was taken care of. Straz center, five tickets to see Annie at the straz center. Enjoy a night out. [ applause ]"
+    },
+    {
+      "timestamp": "9:32:40AM",
+      "speaker": "",
+      "text": "Good morning. My name is mary lou bailey."
+    },
+    {
+      "timestamp": "9:32:45AM",
+      "speaker": "",
+      "text": "Mark Haney with Zoo Tampa."
+    },
+    {
+      "timestamp": "9:32:47AM",
+      "speaker": "",
+      "text": "Congratulations. Thank you so much for your service and keeping our streets safe. I'm on the board at Zoo Tampa and the volunteers at Zoo Tampa bought you an annual membership to the zoo. We hope you and your friends enjoy in good health. Also includes access to special events like Christmas in the wild and things like that. Also take a minute to thank everybody who serves. You guys are all awesome and congratulations for you standing out amongst an excellent group."
+    },
+    {
+      "timestamp": "9:33:13AM",
+      "speaker": "",
+      "text": "Thank you very much. [ applause ]"
+    },
+    {
+      "timestamp": "9:33:25AM",
+      "speaker": "",
+      "text": "Councilmen, chief, chief, and detective. 15 years of service. I know the story that was presented today was a small of what you've done. Thank you on behalf of the glazer family, the entire organization, just for your sacrifice and what you do for our city. Like the last gentleman I don't have his ball done, but something like that. There's all my information. Give you and your family and whoever you would like to bring a tour anytime next week. And we'll get you your ball."
+    },
+    {
+      "timestamp": "9:33:54AM",
+      "speaker": "",
+      "text": "Awesome. Thank you very much. [ applause ]"
+    },
+    {
+      "timestamp": "9:33:59AM",
+      "speaker": "",
+      "text": "Good morning, council. Mick mcarthur, stepp's towing. We got to know each other back in the corner there, so I know he's familiar with our company and the people that work for us. We're very proud to be here and support you and what you've done for our community. Behalf of Todd stepp and stepp's towing, present with you a gift card to go out to dinner and night out in our company limousine. Take advantage of it. You deserve it. [ applause ]"
+    },
+    {
+      "timestamp": "9:34:26AM",
+      "speaker": "",
+      "text": "Good morning, council. Pete brevi again from busch gardens, Tampa Bay. Josh, it's a pleasure, not only do you exemplify what being a police officer is all about, you're very professional law enforcement officer. But despite his gruff appearance, he is one of the kindest, gentlest humor beings. He has a servant's heart. We'd like to give you four tickets to our park for you and your family. Pick up the limo, eat dinner, and then come to busch gardens. [ applause ]"
+    },
+    {
+      "timestamp": "9:34:56AM",
+      "speaker": "",
+      "text": "Good morning, council. My name is Leo geary. This is grace Thomas. We're here on behalf of bill currie ford. Detective, I want to present this to you. [Inaudible] also want to give you a full maintenance on your personal vehicle as well. Bring it out to bill currie ford and we'll take care of it for you. Here is some other stuff as well. [ applause ]"
+    },
+    {
+      "timestamp": "9:35:29AM",
+      "speaker": "",
+      "text": "Good morning, christina, behalf of Tampa pba. Thank you, detective, for your dedication and commitment to the citizens of Tampa and also to this department. We would like to present you with a plaque from the pba, a flag. Thank you very much. Thank you. [ applause ]"
+    },
+    {
+      "timestamp": "9:35:59AM",
+      "speaker": "",
+      "text": "Good morning, council. Leah on behalf of Tampa theatre. Detective, on behalf of the theater, I'm so excited to give you the gift of a membership so you can come for members or a tour of the theater and congratulations and thank you for everything that you do for our community."
+    },
+    {
+      "timestamp": "9:36:13AM",
+      "speaker": "",
+      "text": "Thank you very much. [ applause ]"
+    },
+    {
+      "timestamp": "9:36:20AM",
+      "speaker": "",
+      "text": "Good morning, sir. Pete brevi forgot to mention we have the same hair cut. I want to make sure. Anyway, Steve \"mccleany,\" not Michelini. Be irish today. On behalf of several different restaurants, we'll provide you with a gift certificates. One is the ciccio restaurant group, provide with you a $50 gift certificate. Bellabrava again in midtown, provide you with $50 so you can enjoy yourself over there. On behalf of meat market Tampa Bay, we're providing you with another gift certificate so you can enjoy yourself over there. Yummy house china bistro providing you a gift certificate there. Please make sure you bring the certificates. Some guys bring the letter and they want to double dip. But you wouldn't do that. Right? [ laughter ] anyway, congratulations again. And as I said earlier, you are on the firing line. We all appreciate you being out there, protesting us and making us safe every day. Thank you and congratulations. [ applause ]"
+    },
+    {
+      "timestamp": "9:37:27AM",
+      "speaker": "Luis Viera",
+      "text": "Detective, on behalf of a grateful Tampa City Council and a very grateful City of Tampa, it is our great pleasure to present you for your courageous work, your humility and servant's heart like was talked about, the Tampa City Council commendation. God bless you. Thank you, sir. If you would like to speak, you may, sir."
+    },
+    {
+      "timestamp": "9:37:45AM",
+      "speaker": "",
+      "text": "I'll make it brief. Thank you to the City Council, Chief Bercaw, TPD command staff and my coworkers back there, I appreciate the opportunity. Thank you."
+    },
+    {
+      "timestamp": "9:37:53AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. [ applause ] council member Miranda."
+    },
+    {
+      "timestamp": "9:38:01AM",
+      "speaker": "Charlie Miranda",
+      "text": "I never saw rambo with a shave, but here you are. I just want to say thank you very much for all you've done. It's a grind every day, and to connect with all the agencies and make this something that is worthwhile not only here in Tampa but make the streets safe throughout Florida and make sure that lives of young people, mostly that's what I've seen on the tv, the ones doing it, have to have a change in direction. I hope you made it a two-way street instead of a one-way street. I'm sure you taught them about the other side of life, to protect not only themselves but the families of others. For that, thank you very much, officer, for what you do every day."
+    },
+    {
+      "timestamp": "9:38:40AM",
+      "speaker": "Gwen Henderson",
+      "text": "Mr. O'nolan, thank you so much. You shut down the reckless action through these street takeovers and you shared that knowledge all over our state. That is greatly appreciated. Since my sorority is sitting here, I think you all should include this in the budget so we can celebrate everyone like this as well. Giving you a little something. Because it is really important that we recognize the service of folks like you, and I just am very impressed about what you've done to keep our streets safe and definitely save lives. Thank you so much."
+    },
+    {
+      "timestamp": "9:39:16AM",
+      "speaker": "Alan Clendenin",
+      "text": "I think the City of Tampa is so well served by all of our public servants, but specifically our folks that are in public safety and our police. They can rest well tonight knowing that our Tampa Police is one of the finest in the country and you exemplify that. It's incredible to hear the stories. Sometimes folks in the public don't recognize public servants, the dedication and how much they live for their job and love their job and what they do. And to go above and beyond the way you did and to make a difference is so significant. On behalf of my family and everybody else that lives in the City of Tampa, thank you for you and your coworkers and everything you do every day. Thank you."
+    },
+    {
+      "timestamp": "9:40:04AM",
+      "speaker": "Bill Carlson",
+      "text": "Thank you. This is a really big issue that you addressed. Luckily you got it quickly and early as it popped up. There was a lot of concern online. I got a bunch of calls. People don't like to have things going on in the middle of the street because it's dangerous and they don't know who the folks are. Thank you for getting ahead of it quickly and resolving it. Thank you for being collaborative across the region and it sounds like across the state and other places. Thank you to your colleagues for focusing resources on it. TPD has to decide where do they put their resources in. This was something that on the surface, some people might think is not as important as solving some other kinds of problems. As you said, people have died in other cities and it is a big issue. So thank you so much for your creativity and persistence on it."
+    },
+    {
+      "timestamp": "9:41:00AM",
+      "speaker": "",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "9:41:00AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. We received complaints as well. We were receiving calls from concerned neighbors. Very, very dangerous situation, and you helped combat that and find solutions, and we're very grateful here and I know people in the community are very grateful because we heard a lot from folks on social media, contacting us directly, and this was a big deal. This was a major problem. Again, thank you to you and your team."
+    },
+    {
+      "timestamp": "9:41:32AM",
+      "speaker": "",
+      "text": "Thank you very much. [ applause ]"
+    },
+    {
+      "timestamp": "9:41:39AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Can I get a motion to open the 9:30 public hearing? Motion from council member Miranda. Second from council member Carlson. All in favor? May I have a motion to continue item number 57 to June 15, 2023?"
+    },
+    {
+      "timestamp": "9:41:56AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "9:41:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Clendenin. Second from council member Miranda. All in favor? Aye. We'll wait a moment as the room clears out and then we'll continue with the agenda. Just a clarification -- so just a clarification for that last motion, item number 57, continuance that will be for June 15 at 9:30 a.m."
+    },
+    {
+      "timestamp": "9:43:35AM",
+      "speaker": "Martin Shelby",
+      "text": "Thank you very much, Mr. Chairman. Members of council, Martin Shelby, City Council attorney. I want to bring this to council's attention because this is a change in the law that's going to require us when we do do continuances that we state the state, the time, and the place of the continuance."
+    },
+    {
+      "timestamp": "9:43:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "June 15, 2023, 9:30 a.m., old city hall, third floor, 315 East Kennedy Boulevard."
+    },
+    {
+      "timestamp": "9:44:02AM",
+      "speaker": "Martin Shelby",
+      "text": "Thank you, sir."
+    },
+    {
+      "timestamp": "9:44:04AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Now that's a record. All right. Next up, I'd like to welcome an applicant who is expressing an interest to be reappointed to the Affordable Housing Advisory Committee. I have Jennifer hall who is expressing an interest in being reappointed. Jennifer hall, if you would like to come up and introduce yourself and then we would take a vote."
+    },
+    {
+      "timestamp": "9:44:28AM",
+      "speaker": "",
+      "text": "Good morning, City Council. I thought I had to be here yesterday. So this is shooting from the hip. My name is Jennifer hall. I'm seeking reappointment for my second term on the Affordable Housing Advisory Committee. As you can tell, I can clear out a room pretty effectively and I lost all the gift cards. But the Affordable Housing Advisory Committee is comprised of volunteer members of our community, citizens, professionals, akin to housing and housing needs to advise this council and the mayor when making some decisions in terms of how to allocate funds, different things to take into consideration when looking at the affordable housing marketplace. I know that this is a widespread issue in our city for sure. In my private, personal, professional world, I'm involved in real estate. So I am up to here in terms of discussion on this all the time. The committee is very dedicated. We meet once a month. Usually for about two hours, depending. And upon special request by council or by the attorney's office, if we have something pressing. So I just would like to continue on. It's been amazing. I can't believe it's been three years that I've been on this committee. I would like to be on it another three and continue to give my time and thoughts to help out the citizens of Tampa."
+    },
+    {
+      "timestamp": "9:45:46AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. Any questions or comments from council members? No. do I have a motion to reappoint? Motion -- and this is to prepare the resolution."
+    },
+    {
+      "timestamp": "9:45:55AM",
+      "speaker": "Martin Shelby",
+      "text": "Actually, the resolution is prepared. Move the resolution."
+    },
+    {
+      "timestamp": "9:45:58AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to move the resolution from council member Miranda to reappoint. Second from council member Clendenin. All in favor? Aye. Congratulations. [ applause ] next we go to public comment. We have one registered speaker. We'll end with the registered speaker. Is there anybody here there the public that wishes to speak? If so, you have three minutes, and please state your name on any item on the agenda. Yes, sir. Go ahead."
+    },
+    {
+      "timestamp": "9:46:34AM",
+      "speaker": "",
+      "text": "Good morning. My name is Mr. David Cornell. Sunni delhi. State university New York, marketing degree. It is an honor to be before the council again. The reason I've come here, first, I'd like to give a little plug for voting. As you can see, take three steps and just show my party of the libertarian of the State of Florida. Give a plug for that. I come here before the honorable committee members to present my brief presentation for the ray Charles project. What I have before me are a series of stickers of only one I'll present. What I'm going to show you is how this black-and-white image of ray Charles, and each council member Will get the stickers, how it will look basically -- black-and-white image of ray Charles. See if I can find one. Here's one over here, although it's color."
+    },
+    {
+      "timestamp": "9:47:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Turn it upside down."
+    },
+    {
+      "timestamp": "9:47:59AM",
+      "speaker": "",
+      "text": "The other way. That is a nice one. Didn't expect that one. I think I'll use that one. Each sticker will have something like this. And with the council members' approval, I would like it placed, not me personally, I will place a few, a black american gentleman lives in the same building I do right now. And how they work. There's going to be about a thousand of them. Local establishment called gorilla. Not sure if you're aware of it. Big gorilla off of Kennedy. They make cards. Maybe not stickers, but maybe zazzle will do it online. The ease of this is you just take the sticker off. Get another one. And it just comes off and sticks like this on the box like that. That easy. And so, yeah, that almost concludes it. Another way of doing it is by placing it over here and stick it like that. It's designed for this legal gentleman over here, Mr. Shelby. That's my presentation. Thank you very much."
+    },
+    {
+      "timestamp": "9:49:16AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much, sir."
+    },
+    {
+      "timestamp": "9:49:21AM",
+      "speaker": "",
+      "text": "If somebody would kindly pass these on to each councilmen."
+    },
+    {
+      "timestamp": "9:49:25AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. All right. Ms. Chloe."
+    },
+    {
+      "timestamp": "9:49:33AM",
+      "speaker": "",
+      "text": "Good morning. Chloe coney, woman who has worn many hats. I want to stop by this morning and thank City Council for the funding for fair oaks. I think all of you know that I have a love for East Tampa, worked over there, probably the last 40 or 50 years, and working with so many of the seniors and you know I'm one of them. So I'm standing here with a hidden agenda, okay. We want to have a place that we can have for our senior citizens. Jazz and chicks are awesome. Again, for what you're gonna put there at fair oaks on 34th street will be something that will be remembered forever. I know that I've worked there and I've advocated before for our YMCA, for gym, for whatever, and because of this investment in our community there, we don't have many things like that. So, again, City Council, thank you so much for investing in fair oaks in East Tampa. As a senior citizen, right on. Okay. Thank you all."
+    },
+    {
+      "timestamp": "9:50:31AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. [ applause ] yes, ma'am. Please state your name. You have three minutes."
+    },
+    {
+      "timestamp": "9:50:40AM",
+      "speaker": "",
+      "text": "Yes, good morning. My name is sallyise lee. I represent the volunteer missionary society penny fund. And I would just like to read a few short scriptures and then I'll tell you what I'm gonna say. Generosity. Give generously to them and to those without a grudgingly heart, then because of this, the lord god will bless you and all your works is in everything put your hands to. Deuteronomy 15:10. I'll skip so I have time. If you help the poor, you are to the lord and he will repay you. Proverbs 19:17. 9:17, excuse me. To the councilmen, Jane Castor, Chief Bennett, the volunteer missionary society satellite office has 10 days before closing due to egress space. We need your help. There's an empty space, lack of funds. I am now a vendor for Tampa housing, but I don't have money for insurance to continue the process of the application. And this is for the center. We have no money for insurance and utilities. $150,000 would start us up with utilities, rent, and transportation. Send donations to the volunteer missionary society to suncoast bank, 1920 Hillsborough Avenue, Tampa, Florida. Or to the say so penny card cash app. Please give. I have done all I can to stand with our funding, and I have done the best I can, and I'm still standing and I'm going to turn this over to god. I have done everything I can. So if you all decide to give, then we will not close, but if we do, like I say the rights of space, too much in my apartment, so I have my equipment and supplies and I need somewhere to put it. Please help us out. Thank you."
+    },
+    {
+      "timestamp": "9:53:15AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much."
+    },
+    {
+      "timestamp": "9:53:17AM",
+      "speaker": "",
+      "text": "Oh, and one more thing, sir, from the masjid nasr, starting Tuesday, June the 6th, they are having youth programs, summer youth, ages 9 to 15. Conflict resolution, knowledge of self and true black history, peer pressure, building positive self-esteem on 905 skagway at masjid nasr. Thank you."
+    },
+    {
+      "timestamp": "9:53:50AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, sir. Next speaker."
+    },
+    {
+      "timestamp": "9:53:54AM",
+      "speaker": "",
+      "text": "Good morning, council. My name is bobby kraden. 1213 east 33rd avenue. I'm here today to speak in support of item number 6, the East Tampa overlay. When I name streets like Bayshore or Howard or places like Hyde Park Village, streets like Kennedy and some of the other streets, probably have an image that comes to mind that's crystal clear. You know what that looks like, know what it feels like to be there. What if I say streets like 15th or 29th or 34th? What comes to mind when you hear that? It's probably something different. I understand that there might be some background sounds because the implication is gentrification. But what I want to make clear is that design is like a language. What gets built is like a vocabulary. What does the message say when you go to these places in East Tampa. It says you park your car right in front of the business and you can't walk here. It says the sidewalks are too narrow and you can't walk here. It says this is not a place for new business. This is not a place for commerce. This is a place for slum and blight, unfortunately, because of the code that we have now and the one that we've had for 20 years. What we'll hear today will be an improvement in those conditions and hopefully within the next 20 years, when we hear street names like 15th or 29th or 34th, a different image will come to mind than the one we probably all have right now. This is a good ordinance. It's one that will bring more development to East Tampa. It's one that will encourage good development in East Tampa, and it's one that will encourage economic development in East Tampa, which we all know is very desperately needed. There are some really great things in the adaptive reuse of structures with less parking than would be required otherwise. The wider sidewalks, which I know everybody has been pining for that for years. The commercial structures right up against the street. I don't know if I mentioned the adus, these are all things people have been asking for a long time and it's in this new overlay. East Tampa deserves a little love, a lot of love and some respect. And this new overlay will help to achieve that. Thank you."
+    },
+    {
+      "timestamp": "9:56:44AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, ma'am."
+    },
+    {
+      "timestamp": "9:56:50AM",
+      "speaker": "",
+      "text": "Hi. Good morning. My name is mida Martinez. I live in ybor heights. Also known at mimi. Current president of ybor heights neighborhood association and watch group. I am here today to talk about item 6 on the agenda, which is the East Tampa overlay. As you know, the purpose of an overlay is to preserve our unique character of a neighborhood and it's also meant to serve community goals. So in the East Tampa area, we have several community goals that we're trying to achieve. We have been behind the rest of the city for too long, and we're hoping with this overlay it will achieve some of the goals that we have in our area. Some of those goals are keeping residents here. We see lot of gentrification all over the City of Tampa. It's not just East Tampa. We are able to slow that down if we can provide alternative housing such as accessory dwelling units, and you will hear that today in the overlay presentation as a proposed change. Road safety and pedestrian safety is a big goal for us as well. Widening the sidewalks will be able to provide more walkability for the residents and make it a more community environment. Economic development. It's huge for us to be -- to have success in East Tampa and to remain successful for generations to come. Allowing current commercial property owners to have more space so they can renovate and redevelop will achieve the economic development goal. Alleyways. The alleyways are very much underutilized and they can provide a community space and they also allow residents to park their vehicles there. Kim will present the East Tampa overlay and go into more details about the proposed changes, but I really wanted to press upon you guys why I believe you should support the overlay because as the prior speaker mentioned, this code hasn't been updated in 20 years, and it's one piece of the puzzle that keeps East Tampa behind. We have lots of people in East Tampa that are working hard behind the scenes at the community level to try to uplift the area. Unfortunately, there has been decades of laws and ordinances and codes that have kept us behind the rest of the city, and we're working very hard to try to untangle that so that we can be on an even playing field with the rest of successful neighborhoods in the City of Tampa. This overlay has been in work since 2016, so it's well overdue to be updated, and I implore upon to you please support it. Thank you."
+    },
+    {
+      "timestamp": "9:59:32AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, ma'am."
+    },
+    {
+      "timestamp": "9:59:37AM",
+      "speaker": "",
+      "text": "Good morning. Connie burton. Item number 6 is something that has to happen. It has to happen in relation to the ongoing resolutions that four of you guys recognize when you said you acknowledge Tampa's past history of racism and policies and discrimination that kept african americans behind. So now we come to the overlay. One thing we have to ensure in the development of this overlay is that the people that live, when East Tampa has been at its worst is not forced out now. Those are the watchful eyes that we will be watching, that when you're talking about the creation of business, we want to see the Ms. Sallies be able to participate. We want to see as you build new homes in that area, it is not out of the reach of mothers that are working at walmart. So we don't want to see something that's going to happen that's going to be shiny and brand new and we can't put our hands on it. So when we talk about and I've expressed when Dr. King talk about the other america, I see the other Tampa every day. I see people, starving for jobs but forced into job fairs but cannot get jobs. I see people that's living in East Tampa not only in rat-infested apartments but mold-infested apartments when you have the capabilities of holding management companies accountable. You can do all of that. We see young people starving for opportunities, but yet what they are giving is the backhand of share cropping. We want to see all of that change. It will change because the reason why I know it will change, because I understand political accountability. I know some people sitting on that dais have a long-term political future for themselves and goals. And it's my job as an activist and organizer to ensure our community that those that do not support the goals in the interests of our community shall not continue to ride on the backs of the vulnerable. As Mr. Bennett Started in his prayer this morning, it is your responsibility. Hopefully your obligation to do all that is necessary to ensure that East Tampa and the residents of East Tampa move from this code of having to beg, and that we are treated not as three-fifths of a citizen but a citizen that can be a thriving member of this City of Tampa. Thank you. [ applause ]"
+    },
+    {
+      "timestamp": "10:02:40AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, sir."
+    },
+    {
+      "timestamp": "10:02:44AM",
+      "speaker": "",
+      "text": "Start off by saying uhuru. Uhuru means freedom in swahili. We say we as african people should always be thinking about our freedom. We should never let down about thinking about our freedom. Our freedom is so important because for the past 623 years, every perspective of what they have told us, we are not free. No black person with black skin for the last 623 years have been free. That's part of the untold story. The untold story or the story behind the story, there's always a story behind the story that only a few people know about. We need the story behind the story why the City of Tampa decided to move the Police Department from downtown Tampa. Have you paid attention that no police departments in white communities? White people would not allow a standing military occupational force within any sector of their community. It is my belief that the Tampa Police Department was forced out of downtown Tampa at the taxpayers' expense in order for white investors to continue investing in downtown. The Police Department had to go. Now it's June 1st. Let's talk about Juneteenth and the freeing of the slaves. Major general Gordon granger on June 19, 1865 proclaimed that three-fifths compromise slaves in Texas were free. How did major general Gordon granger free the slaves six months before Monday, December 13, 1865, 13th amendment, that allegedly freed the slave. That is another untold story or not knowing the story behind the story. The united states constitution, the bill of rights, the emancipation proclamation, reconstruction, the 1964, 1965 civil rights or voting rights act did nothing for african people. The bill Clinton 1994 crime bill, welfare, section 8, affirmative action, nothing for african people. If america, private industry, or american federal state and county governments have any interest in solving or resolving the african problem of 400 years of overt oppression of african people, then america has to seriously deal with the reparations question. We want our reparations. It is legally and rightfully owed to us, and we are demanding the $3 million that is owed to every african man, woman, and child in this City of Tampa and other cities throughout the united states. We are demanding our reparations. We want this City Council to elevate or escalate the conversations that where they are doing something, where they are looking at these city budgets and seeing that we're 26% of the population and we get nothing out of city agenda after city agenda since 1855. Can't happen like that no more. [ applause ]"
+    },
+    {
+      "timestamp": "10:05:51AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, ma'am."
+    },
+    {
+      "timestamp": "10:05:55AM",
+      "speaker": "",
+      "text": "Good morning council. Robin Lockett. I came here on one issue, but I want to identify issue number 6, the overlay park in East Tampa -- overlay project in East Tampa. As connie just indicated, I think that is something that is really needed. When I asked, what exactly is an overlay? What does that consist of? You have to keep the character of the community, right? With the blight and the despair in East Tampa, what is our character? How would we, you know, go through that process and keep -- we have to decide on what our character is, right? But what I would suggest and I just ask the young man that just was up here, there's people that live in East Tampa, own homes in East Tampa, make sure you have the conversation with them in regards to what character is being created. It's still attainable and still there. Last week, I was watching City Council -- when I'm not here, I watch you all on tv. The conversation came up about fair oaks park. I don't understand what is -- that situation, the conversation about fair oaks park being dilapidated, run down. The decision was made that it need to be rebuilt because it is a fire hazard, right? Then the idea about the senior citizens building came up to make it a big unit, right? It's two different projects. Cost $41 million. Who cares? The question keeps coming up, $41 million. It's two separate projects. New buildings on both sides. A new facility. The ones that were here prior to the new electeds, you-all voted on it. And if you were not here when the vote happened, I'm quite sure you read the notes. But it passed. So the question and the question and the question, and it's being depicted as just a park, it's two separate buildings. It's fair oaks park and it's the senior building. It's a whole establishment, building, recreation area that's being built. But the idea that a lot of stuff has not gone on in East Tampa and the one shining new coin that's coming up, it's being questioned. Let it move through. Let it move through. East Tampa deserves that. Especially with the new overlay district they are trying to put in there. So threat go through. Thank you."
+    },
+    {
+      "timestamp": "10:09:00AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much, ma'am. Pastor Williams."
+    },
+    {
+      "timestamp": "10:09:26AM",
+      "speaker": "",
+      "text": "Good morning. My name is Pastor Frank Williams. Located at 1112 East Cotton Street. The way they are running this city called Tampa is ridiculous. My church is at 1112. Certain people want to take it away from me. Because they want to put whites in there. I've been there for 30 years. But do you think they give a damn? They don't give a damn about a black man. We must stand up regardless of how they feel about it. We are created by the almighty god. And I thank him for letting me be here again. I'm not a healthy man, but I thank god that he spared me and see another day. We need black people to come up here begging you all, they begging you all for justice. But you think you care. No, you care less than a damn. But I'm saying this here, god spare my life, I will be hitting the street, preaching the word of god and giving him the glory and the praise. These cowboys going to come up and tell me it's illegal. So I want one of you all, whoever in charge, to give me a permit to go to any parts of Tampa that I want to and preach god word. I used to preach downtown, but so much going on down there in the front of the courthouse where I used to preach, they practically run me from down there. I took my Bible and went in the church. Lady judge tell me, no, you can't bring that in here. Ain't that something? We got people that believe in god, and then we got people that don't care about god. But as long as we ain't bothering nobody and we believe in god, we're trying to do the will of god, not the will of man. We don't want you to -- want the money. You promise that you're going to give us. We just want to tell the truth, in the name of Jesus Christ. That's all we're all about. We don't want you all to do nothing that you all won't do for yourself and other people. And one other thing, belmont heights, all that beautiful land out there, put fence around it so we can't be yelling at them like we ought to have. Really, it's our land. That's where brought up in and god blessed us with that land. Now you all want to take it. If you don't want to take it, you want to put a fence around it and put a pond in the middle of it so we can have it. Want to tell you all something, give us back our land, please. In the name of Jesus, we appreciate it. We ain't going to do no harm. Do good. Whether you like it or not."
+    },
+    {
+      "timestamp": "10:12:41AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much, sir. Anybody else here for public comment? If not, we have one registered speaker. Mr. Michael Randolph."
+    },
+    {
+      "timestamp": "10:12:54AM",
+      "speaker": "",
+      "text": "Good morning."
+    },
+    {
+      "timestamp": "10:12:55AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Good morning, sir."
+    },
+    {
+      "timestamp": "10:12:57AM",
+      "speaker": "",
+      "text": "Good morning. I want to start off by giving a shout-out to the mayor's youth council. Do us well. We're proud. I want to talk about a partnership between the West Tampa CDC and the center for nonprofit and community development. They are focused on West Tampa and Robles park. The first workshop that's coming up -- development workshop, focus on youth, but specifically the hard core and at-risk youth. This is a course, partnership with the small business administration. The next workshop that's coming up is -- six to eight week course for helping people to start their own business. Next coming up is our leadership development class. Preparing the next generation for leadership. Focus on youth and the young adult. This will be a three-month to six-month course. Next -- I'm really happy about this -- we're going to introduce a first in the nation in terms of inner city. Focus on artificial intelligence, cpt. Six to eight week course. Focus on youth and youth and young adults. Again, I'm loving this new technology. All of this is part of our public safety initiative. It's directed towards those young people hanging on the corner. We're bypassing everything. Talk with them. Our promise to them we will never forget. Thank you very much."
+    },
+    {
+      "timestamp": "10:14:44AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much, sir. All right. That concludes public comment. Do we have any requests by the public for reconsideration of legislative matters? I hear and see none. We will now go to item number 6. Who will be presenting on this? This is the East Tampa overlay. Yes, ma'am."
+    },
+    {
+      "timestamp": "10:15:09AM",
+      "speaker": "LaChone Dock",
+      "text": "Good morning. LaChone Dock, Development Coordination. Item 6 is a privately initiated text amendment. This is an amendment to the East Tampa overlay language. Under section 27-240. The applicant is kim headland, but I did want to take a second to give a preview and talk about the scheduling and the processing for the request. You heard earlier mention of when this first started. The overlay is in place, that language. It has existed in place in the code for years. This was a request from the CRA and the CAC of East Tampa. This is to provide an update to the existing language. Some of what you'll hear incorporate some of the elements that exist in current special districts, but this would apply to the overlay, if it is adopted today. As far as the scheduling, just for the benefit of the public and for the newer members on council, This item held a public information meeting in September, on September 28. City Council workshop was held November 17 of 2022. This went to Planning Commission for briefing in December, and then it went to Planning Commission for public hearing in February. So February 13th of this year, Planning Commission heard the request and they had a finding of consistent on the language proposed. So this item is before you this morning for first reading and adoption. These are the dates of the meetings that were held by the city, City staff, scheduling and processing. Kim headland will come before you and provide you with the dates of the outreach which occurred as part of the CAC's outreach to the community. Also, I have staff findings I'm going to put into the record. CAC and CRA started working with City Planning staff early on. The ordinance that is before you, it consists of language that City staff finds consistent because they have worked with us so long on modifying that language to bring it before you. With that, I'm going to pass out the comments that I have, the staff findings and I'll turn it over to the applicant, kim, to make the presentation. Staff is available for questions if needed."
+    },
+    {
+      "timestamp": "10:17:31AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Do we have any questions at this time? No."
+    },
+    {
+      "timestamp": "10:17:35AM",
+      "speaker": "LaChone Dock",
+      "text": "Thank you, council."
+    },
+    {
+      "timestamp": "10:17:35AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Yes, ma'am."
+    },
+    {
+      "timestamp": "10:17:57AM",
+      "speaker": "",
+      "text": "I believe there is a presentation as part of your packet. I believe LaChone is going to check on that. I will talk through a few key points. First, my name is kim headland. I live at 1023 east 17th avenue. That is in East Tampa. And I have lived in East Tampa for well over 20 years now. I had the honor of serving back in 2016 as land use chair for the East Tampa CAC subcommittee. We started this process at the request of then chair best in 2016, and we made this a standing committee item. 2016 to 2018, we met monthly, so at least 14 meetings specifically on the overlay, the guidelines that were in place when the overlay was formed, and then we followed up with two additional presentations. So I'm going to talk through as much of this as possible. I believe it is linked in your packet. The committee work included two additional presentations to the partnership and to the CAC. In 2018, the CAC then voted to go ahead and allocate the funding to initiate this application privately. So there was a funding allocation associated with that. A draft was submitted in 2018. In the 2019 City staff made recommendations based on that submittal for some revisions, some rework. That was then tabled between 2019-2021. And we picked this up again in 2022. We have had 14 committee meetings since January of 2022 where the public has been invited. They were East Tampa land use committee meetings in addition to that, we've had two presentations to the partnership, two presentations to the CAC, and a couple of special-called meetings that included mailers and reach-out to the community as well. That would be fantastic. So while we try to do that, I'll go over -- it's broken into two sections: residential and commercial or nonresidential. Residential proposed changes includes revisions to the setback orientation and a range that's allowed for setbacks now. Permitted carport and garage locations. That is a revision and the allowance and encouraging of the alley use for parking. In addition, we looked at transparency, so we don't have any more blank walls facing major corners or major streets, so there was an added transparency requirement. Probably most significantly in the residential section is the allowance of adus by special use. Similar to what's in the code now for extended family for East Tampa, it is the request that through the special use process that adus would be allowed, not only does this allow aging in place, the opportunity for added income and generational wealth, but it's something that can improve density for East Tampa and give a whole lot more housing options. On the nonresidential side, we looked at transparency requirements. You will see a revision for entries. That allows or requires increased transparency. We modified the overlay in terms of setbacks, providing a range and requiring six-foot sidewalks because walkability to just about everybody, hundreds of people that have communicated over the last six years or so have expressed walkability as being something really important. Open storage, that was a hot issue. Folks want it to be very clear that your dumpsters, your trash receptacles, all that, should be shielded in a way and not readily visible. So we do have an open storage screening section now. Most significantly is the parking requirements and reductions and offsets, especially for existing buildings. Adaptive reuse of existing buildings is something that's critical along our historic commercial corridors. A lot of those properties at this point cannot be redeveloped if they were to meet current City of Tampa parking requirements. So there is -- this includes waivers of reductions in parking along those historic corridors that allows business owners to go ahead and update, renovate, improve their existing business and still meet current code. And then finally, the recognition of neighborhood main streets that coincides with the strategic action plan to ensure that those neighborhood main streets are developing in a way that is basically what the community wants and supports existing businesses and existing stakeholders. I have some graphics that go along with this. I will flip through this because we touched on most of this very briefly, but you can see our timeline here. There's been a significant amount of community input since 2016 to the point where I'm sure everybody is tired at East Tampa meetings of hearing us talk about it. Again, the allowance of adus, that's probably the most significant change on the residential side. Again, this image here touches on the parking garages and the requirements for those parking garages to be set back two foot to be more compatible and more sympathetic and, quite honestly, in concert with our existing residential fabric. So the focus is on the front of the home. So we can see the porch, the front, and the garage become secondary. Again, the allowance of carports that they can be allowed within three foot of the property line, as long as they meet building code, that's something to kind of maintain the existing look and feel of our communities. And then the allowance of alleys for access to parking. It's not a requirement, but it now, as part of the overlay, it is now an option and can be encouraged. This is where I was talking about transparency. The blank walls were of great concern over the last couple of years from residents, and we have included the requirement for transparency on all sides of the structure. Adus may be located on a single family parcel or in a conforming -- current conforming accessory structure. It still requires a special use one approval, somewhat similar to extended family residences. Again, generational living, housing affordability, housing options, really key for East Tampa and the stability of East Tampa. On the nonresidential side, I will say this image is an image of a newly constructed sidewalk. And this is what initiated a lot of the conversation about ensuring that our sidewalks are wide and walkable, and that developers when they do come in are not putting in just the code minimum, more narrow sidewalk that it encourages walkability in our community. Again, no chain-link for nonresidential developments and open storage must be screened. One of the bigger issues was seeing open dumpsters all over East Tampa. That became a concern. Back to that six-foot sidewalk requirement, and then the principal facade, ensuring that main entry space, the right-of-way, and that they are at least 50% transparent. So it increases kind of that exposure. It increases that visibility, and just creates a better environment for a community. So main streets were designated, and that was in this revised language, and that was in concert with the community plan. Those corridors include incentivize redevelopment opportunities on those historic commercial corridors and it especially deals with issues that are difficult to tackle, like the parking. We have parking reductions included for existing structures and the rehabilitation or even adaptive reuse of existing structures. But, most importantly, of an existing building owner wants to improve their property, oftentimes the parking requirements triggered make it not possible right now. So with these parking reductions, especially for reuse, we are hopefully assisting existing stakeholders in kind of meeting those requirements. A little bit more about each of those commercial corridors that are identified, 22nd street, 34th street, 29th and 15th street. And then, finally, setback ranges instead of, there's now a range, which gives increased flexibility and hopefully allows folks that are coming in and infilling a little bit of flexibility as they develop a parcel and hopefully eliminates the need for some of the costly design exception and waivers and even rezonings that we see folks having to go through right now. I appreciate everyone's patience as you work with me through some presentation challenges. Thank you very much. And I am available for questions."
+    },
+    {
+      "timestamp": "10:28:53AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Yes, ma'am."
+    },
+    {
+      "timestamp": "10:28:57AM",
+      "speaker": "Gwen Henderson",
+      "text": "Kim, good morning. Kudos for all the work that has taken place on this overlay revision. I am so proud of you and everyone involved in this process. I just look forward to us moving forward in a positive way with this. Thank you."
+    },
+    {
+      "timestamp": "10:29:13AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Any other questions? No. is there any further presentation or is that it?"
+    },
+    {
+      "timestamp": "10:29:18AM",
+      "speaker": "",
+      "text": "That would be it."
+    },
+    {
+      "timestamp": "10:29:18AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Okay. We heard from several members of the community in support of this. Councilman Miranda, would you like to read the item?"
+    },
+    {
+      "timestamp": "10:29:29AM",
+      "speaker": "Charlie Miranda",
+      "text": "-- CRA and CDC, if I remember. Item number 6, file e2023-8 chapter 27, an ordinance being presented for first reading consideration, an ordinance of the City of Tampa, Florida, relating to East Tampa overlay district, making revisions to City of Tampa Code of Ordinances, chapter 27 (zoning and land development); amending section 27-240, East Tampa overlay district design standards; repealing all ordinances or parts of ordinances in conflict therewith; providing for severability; providing an effective date."
+    },
+    {
+      "timestamp": "10:30:05AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Do we have a second? Second from council member Henderson. All in favor? Aye. Roll call."
+    },
+    {
+      "timestamp": "10:30:15AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:30:15AM",
+      "speaker": "Luis Viera",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:30:16AM",
+      "speaker": "Charlie Miranda",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:30:17AM",
+      "speaker": "Bill Carlson",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:30:19AM",
+      "speaker": "",
+      "text": "Hurtak, Maniscalco."
+    },
+    {
+      "timestamp": "10:30:20AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:30:21AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Clendenin being absent at vote and Hurtak being absent. Second reading and adoption will be held on July 13th, 2023, at 9:30 a.m."
+    },
+    {
+      "timestamp": "10:30:32AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. There is a young lady in the front, we were talking before the meeting, I have all the details of what the overlay entails. When I meet with you, we'll go over everything. All right. Thank you very much. We go to our consent agenda. Council member Viera, items 7-12."
+    },
+    {
+      "timestamp": "10:30:51AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you very much, Mr. Chair. By the way, before I get into this, because I wanted to recognize, I have a new intern in my office, harrison tenenbaum, who I see here. Harrison, how are you doing, buddy? Good to see you. He will be working with me. A very nice young man who goes to George Washington university. Just wanted to give him a shout-out. Happy to have him. If I may, I move items 7-12."
+    },
+    {
+      "timestamp": "10:31:22AM",
+      "speaker": "Charlie Miranda",
+      "text": "Second."
+    },
+    {
+      "timestamp": "10:31:22AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Viera. Second from Councilman Miranda. All in favor? Any opposed? Next up we have council member Henderson, items 13-17."
+    },
+    {
+      "timestamp": "10:31:31AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yes, I move items 13-17."
+    },
+    {
+      "timestamp": "10:31:35AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a second from council member Viera. All in favor? Aye. Any opposed? Public works committee, council member Carlson, items 18-26."
+    },
+    {
+      "timestamp": "10:31:43AM",
+      "speaker": "Bill Carlson",
+      "text": "I move 18-26."
+    },
+    {
+      "timestamp": "10:31:45AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Carlson. Second from council member Viera. All in favor? Any opposed? Council member Miranda, you have the finance committee, 27-30."
+    },
+    {
+      "timestamp": "10:31:54AM",
+      "speaker": "Charlie Miranda",
+      "text": "27-30, Mr. Chairman."
+    },
+    {
+      "timestamp": "10:31:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Miranda. Second from council member Henderson. All in favor? Any opposed? Next up, council member Carlson, items 31-44."
+    },
+    {
+      "timestamp": "10:32:03AM",
+      "speaker": "Bill Carlson",
+      "text": "I move items 31-44."
+    },
+    {
+      "timestamp": "10:32:05AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Carlson. Second from council member Miranda. All in favor? Any opposed? Next up, council member Clendenin, 45 through 50."
+    },
+    {
+      "timestamp": "10:32:15AM",
+      "speaker": "Alan Clendenin",
+      "text": "Suddenly the average age in here suddenly dropped -- rose, excuse me. I move items 45-50."
+    },
+    {
+      "timestamp": "10:32:23AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Second from council member Miranda. All in favor? Aye. Items 51, 2, and 3 need to be set for public hearing. Do we have a motion?"
+    },
+    {
+      "timestamp": "10:32:33AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:32:34AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion to set items 51, 2, and 3 by council member Miranda for public hearing, seconded by council member Viera. All in favor? Aye. Any opposed? We already made a motion to open the 9:30 a.m. public hearings. We'll go to item number 54. Who will be presenting for 54? Yes, ma'am."
+    },
+    {
+      "timestamp": "10:33:05AM",
+      "speaker": "Susan Johnson-Velez",
+      "text": "Susan Johnson-Velez, Legal Department. Item 54 is a second public hearing for a second amendment to the development agreement for midtown development. This would allow for an encroachment into the public drainage easement to allow for a crane and concrete crane foundation for a temporary period of about 12 months. It does provide safeguards as detailed in the agreement that would require the removal of the concrete pilings and other encroachments into the easement once the construction is concluded. I believe the developer's representative is here as well if you have any questions."
+    },
+    {
+      "timestamp": "10:33:39AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any request he is? Yes, sir."
+    },
+    {
+      "timestamp": "10:33:41AM",
+      "speaker": "",
+      "text": "Good morning, City Council. Ryan manasse, 401 East Jackson Street. Great seeing everybody. I'm here to answer questions should you have any and respect your approval."
+    },
+    {
+      "timestamp": "10:33:52AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions for the gentleman? Anybody for public comment on this item? Item 54."
+    },
+    {
+      "timestamp": "10:33:56AM",
+      "speaker": "",
+      "text": "Move to close."
+    },
+    {
+      "timestamp": "10:33:57AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion to close from council member Miranda. Seconded by council member Henderson. All in favor? Aye. Who would like to move the resolution?"
+    },
+    {
+      "timestamp": "10:34:06AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:34:06AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Viera. Second from council member Carlson. All in favor? Aye. Any opposed? All right. Next up is item number 55. Yes, sir."
+    },
+    {
+      "timestamp": "10:34:30AM",
+      "speaker": "",
+      "text": "Justin Vaske, Legal Department. I'm here to answer any questions on this item."
+    },
+    {
+      "timestamp": "10:34:33AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions? No. do we have anybody in the public who wishes to speak on item number 55? Motion to close from council member Miranda. Second? Second from council member Clendenin. All in favor? Aye. Council member Henderson, would you mind reading this item?"
+    },
+    {
+      "timestamp": "10:34:51AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yes. File number e2023-8 CH 2, unanimous. Ordinance being presented for second reading and adoption. An ordinance of the City of Tampa, Florida, amending City of Tampa code chapter 2, article v, division 3, purchases and contracts, by enacting section 2-285, City Council consideration and approval of contracts for public improvements or other purchases exceeding $20 million; providing for repeal of all ordinances or parts of ordinances in conflict therewith; providing for severability; providing for an effective date."
+    },
+    {
+      "timestamp": "10:35:31AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Henderson. Second from council member Viera. Please record your vote."
+    },
+    {
+      "timestamp": "10:35:46AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Hurtak being absent."
+    },
+    {
+      "timestamp": "10:35:49AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Okay. Can I get a motion to open the 10:30 public hearings?"
+    },
+    {
+      "timestamp": "10:35:54AM",
+      "speaker": "Charlie Miranda",
+      "text": "Did we move the resolution with that one? Oh, the second reading."
+    },
+    {
+      "timestamp": "10:36:00AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We're good. Can I get a motion to open the 10:30 public hearings? Motion by council member Miranda. Second from council member Viera. All in favor? Aye. All public hearings are open. If anybody is going to speak on items 56 through 60, would you please stand and raise your right hand and we'll swear you in."
+    },
+    {
+      "timestamp": "10:36:21AM",
+      "speaker": "The clerk",
+      "text": "Please raise your right hand. [Oath administered by the clerk] thank you."
+    },
+    {
+      "timestamp": "10:36:30AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. We will go to item number 56. This is a second reading. It is a scrivener's error."
+    },
+    {
+      "timestamp": "10:36:42AM",
+      "speaker": "Ross Samons",
+      "text": "Presenting file vac-23-14. Ordinance being presented for second reading and adoption. This is to correct a scrivener's error in a previously approved vacating. I'm available if you have any questions."
+    },
+    {
+      "timestamp": "10:36:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions for the gentleman? No. do we have anybody in the public that wishes to speak on item number 56? I see no one. Can I get a motion to close?"
+    },
+    {
+      "timestamp": "10:37:05AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:37:05AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Miranda. Seconded from council member Henderson. All in favor? Aye. Council member Clendenin, would you mind reading item number 56?"
+    },
+    {
+      "timestamp": "10:37:13AM",
+      "speaker": "Alan Clendenin",
+      "text": "I move file number vac-23-14, an ordinance of the City of Tampa, Florida, correcting a scrivener's error by amending ordinance 2022-165 which vacated, closed, discontinued and abandoned that portion of north 34th street instead of the intended portion of 37th street, located south of 3rd avenue, of North Adamo Drive, east of 35th street and west of 39th street, within the plat of second revision of east bay park subdivision in the City of Tampa, Hillsborough county, Florida; amending the title and section 2 of said ordinance; repealing conflicts; providing for severability; providing an effective date."
+    },
+    {
+      "timestamp": "10:37:51AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Clendenin. Second from council member Viera. Record your vote."
+    },
+    {
+      "timestamp": "10:37:59AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Hurtak being absent."
+    },
+    {
+      "timestamp": "10:38:03AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Next up is item number 57."
+    },
+    {
+      "timestamp": "10:38:08AM",
+      "speaker": "",
+      "text": "That was continued."
+    },
+    {
+      "timestamp": "10:38:08AM",
+      "speaker": "Guido Maniscalco",
+      "text": "I'm sorry. Item number 58."
+    },
+    {
+      "timestamp": "10:38:13AM",
+      "speaker": "",
+      "text": "Good morning, chairman and council. LaChone Dock, Development Coordination. Item number 58 is before you for second reading. This is rez-23-26. It's for the property located at 1236 Channelside Drive. The request is to rezone the property from CD 2 to cd-2 to allow for storefront residential and commercial uses and hotel on-site. The site plans have been certified and provided to the clerk. Modifications were required to be made between first and second reading. Staff is available if you have any questions."
+    },
+    {
+      "timestamp": "10:38:47AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Do we have any questions for staff? Do we have an applicant for item number 58? Yes, ma'am. We already continued the other item right before you came in."
+    },
+    {
+      "timestamp": "10:38:57AM",
+      "speaker": "",
+      "text": "Good morning, council. Alex Schaler, North Ashley Drive. This was unanimously approved back on May 11. I think it was actually May 12, and we respectfully request your approval today and happy to answer any remaining questions."
+    },
+    {
+      "timestamp": "10:39:10AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions or comments? No. anybody in the public that wishes to speak on item 58? I see no one. Anybody registered? Yes, sir, Councilman Carlson."
+    },
+    {
+      "timestamp": "10:39:18AM",
+      "speaker": "Bill Carlson",
+      "text": "Before we close, I want to say I was absent on that date. Sorry I missed the midnight, as I was watching the videos, the last thing I heard was Viera -- sorry, Maniscalco asking why Lisa was still here way after midnight. Thank you all for staying up. Anyway, I want to say I read the files and I watched the videos. I'm ready to vote on this."
+    },
+    {
+      "timestamp": "10:39:40AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Very good. Yes, ma'am."
+    },
+    {
+      "timestamp": "10:39:42AM",
+      "speaker": "",
+      "text": "Council, as a reminder, bonus provision agreement also with this resolution."
+    },
+    {
+      "timestamp": "10:39:47AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Yes, ma'am. We will do the bonus after the second reading. Anybody registered? No. can I get a motion to close?"
+    },
+    {
+      "timestamp": "10:39:54AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:39:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to close from council member Miranda. Second from council member Viera. All in favor? Aye. Council member Clendenin, did I leave off with you? No, council member Carlson."
+    },
+    {
+      "timestamp": "10:40:09AM",
+      "speaker": "Bill Carlson",
+      "text": "I'd like to move file rez-23-26, ordinance being presented for second reading and adoption, an ordinance rezoning property in the general vicinity of 1236 Channelside Drive, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification cd-2 (Channel District-2) to cd-2 (Channel District-2, storefront residential, commercial general uses and hotel); providing an effective date. Should I say including the resolution?"
+    },
+    {
+      "timestamp": "10:40:43AM",
+      "speaker": "Guido Maniscalco",
+      "text": "No, that's second. We have a motion from council member Carlson. Second from council member Viera. Please record your vote."
+    },
+    {
+      "timestamp": "10:40:52AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Hurtak being absent."
+    },
+    {
+      "timestamp": "10:40:57AM",
+      "speaker": "Bill Carlson",
+      "text": "Move the resolution."
+    },
+    {
+      "timestamp": "10:40:58AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Carlson to move the resolution. Second from council member Viera. All in favor? Aye. Any opposed? Yes, ma'am."
+    },
+    {
+      "timestamp": "10:41:06AM",
+      "speaker": "LaChone Dock",
+      "text": "Yes, council, thank you. LaChone Dock, Development Coordination. Council, item number 59 is before you for second reading. This is rez-23-33. It's for the property located at 1509 North Morgan Street. The request is to rezone the property from rm-24 (residential, multifamily) to PD (Planned Development) and this would allow for residential single-family, semi detached uses on-site. Modifications were required to be made to the site plan between first and second reading. Those changes have been made. The site plan has been certified and provided to the clerk. I'm available if you have any questions."
+    },
+    {
+      "timestamp": "10:41:43AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Do we have any questions?"
+    },
+    {
+      "timestamp": "10:41:45AM",
+      "speaker": "LaChone Dock",
+      "text": "Thank you."
+    },
+    {
+      "timestamp": "10:41:46AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Anybody -- do we have an applicant for 59? Yes, sir."
+    },
+    {
+      "timestamp": "10:41:52AM",
+      "speaker": "",
+      "text": "Good morning, joe gibbons, gulf bay builders. I'm the applicant and was here for the marathon session until the wee hours of May 12th. I'm available for questions and answers."
+    },
+    {
+      "timestamp": "10:42:04AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions for the gentleman? Thank you for sticking with us."
+    },
+    {
+      "timestamp": "10:42:09AM",
+      "speaker": "",
+      "text": "It was a marathon."
+    },
+    {
+      "timestamp": "10:42:10AM",
+      "speaker": "",
+      "text": "I survived, too. Trust me."
+    },
+    {
+      "timestamp": "10:42:12AM",
+      "speaker": "Guido Maniscalco",
+      "text": "May I have a motion to close?"
+    },
+    {
+      "timestamp": "10:42:14AM",
+      "speaker": "",
+      "text": "So moved."
+    },
+    {
+      "timestamp": "10:42:15AM",
+      "speaker": "Bill Carlson",
+      "text": "Just for the record, also, I want to say I reviewed this file and watched the video. Thank you."
+    },
+    {
+      "timestamp": "10:42:21AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion to close from council member Miranda. Second from council member Henderson. All in favor? Aye. Council member Miranda, read number 59."
+    },
+    {
+      "timestamp": "10:42:34AM",
+      "speaker": "Charlie Miranda",
+      "text": "59, file number rez-23-33, ordinance being presented for second reading and adoption, an ordinance rezoning property in the general vicinity of 1509 North Morgan Street, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification, rm-24 (residential, multifamily) to PD (Planned Development, residential, single-family semi detached; providing for an effective date."
+    },
+    {
+      "timestamp": "10:43:02AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Miranda. Second from council member Viera. Record your vote."
+    },
+    {
+      "timestamp": "10:43:09AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Hurtak being absent."
+    },
+    {
+      "timestamp": "10:43:16AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. I can't believe it. It is a 10:30 public hearing and it's close to 10:30. Wow."
+    },
+    {
+      "timestamp": "10:43:22AM",
+      "speaker": "Charlie Miranda",
+      "text": "You're not running on time, Mr. Chairman, something wrong."
+    },
+    {
+      "timestamp": "10:43:27AM",
+      "speaker": "Guido Maniscalco",
+      "text": "After the fact and then that's it. We have a 10:30 public hearing here for a vacating of an alley. We're going to have Mr. Samons present first and then go from there. Yes, sir."
+    },
+    {
+      "timestamp": "10:43:39AM",
+      "speaker": "Ross Samons",
+      "text": "Ross Samons, Development Coordination. I'd like to ask the clerk to share my screen, please. Thank you. Ross Samons, Development Coordination, presenting vac-23-12. The applicant's name is darren green. Representative's name is Matt Sienk. Property address is 105 East Woodlawn Avenue. Proposed vacating request is to vacate a portion of the alleyway lying of North Emily Street, of South Woodlawn Avenue, east of 10th street and of West Florida Avenue. The application was filed on March 6, 2023. The applicant owns property on the north side of the alleyway that is requested to be vacated. The applicant's reason for the application is d.o.t. Will not allow a curb cut at the Tampa Avenue alleyway intersection. And there are vagrants and illegal dumping in the alleyway area. This alley was created in subdivision plat. Existing alley is currently 3,500 square feet. The applicant's property in red. Proposed vacating of the alley in yellow. This is the proposed vacating in red, and within the subdivision plat. This is an aerial or a map view of our internal City of Tampa atlas sheet. Again in red is the alleyway that is requested to be vacated. The applicant's property and an image of the alleyway looking from East Tampa Street. Staff had no objection to this vacating request, easement reservations are required by wastewater, frontier, and TECO. Special conditions include natural resources that must comply with chapter 27 regarding tree preservation and site design for improvements placed adjacent to trees in any vacated area. That concludes my presentation. I'm available if you have any questions."
+    },
+    {
+      "timestamp": "10:46:01AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions for the gentleman? Darren green. Yes, sir."
+    },
+    {
+      "timestamp": "10:46:08AM",
+      "speaker": "",
+      "text": "Good afternoon. Or good morning. Matt Sienk green in full transparency. Darren green is my husband and also the authorized agent and the resident of this property. So the big thing on this is that usually d.o.t. Is a little bit frustrating when it comes to some of their things. I think the reason they did that is for safety reasons. They won't allow us to do a curb cut. When we did the addition on the property, I tried to do a rear-loading garage and they had a full objection saying they would not allow the curb cut to be added onto Tampa Street. If you look at the photos, they actually have -- whoops this way -- they actually created a curb there and they will not remove it. So when we did the addition onto the house, they wouldn't allow us to do a rear load garage and they cited safety reasons because of the st. pete that people come down and the lack of -- you can't see. So you'll get nailed if you try to pull out of that alleyway. We tried to preserve as much as we could, which is the north-south will stay open but east-west will close up so we can prevent people from dumping mattresses and everything else over there. We also had some problems with people leaving needles and drug paraphernalia in a back alley. For safety reasons, we're trying to get that closed up. That's all I've got."
+    },
+    {
+      "timestamp": "10:47:33AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions for the gentleman? No. very, very busy street."
+    },
+    {
+      "timestamp": "10:47:39AM",
+      "speaker": "",
+      "text": "Yeah, scary."
+    },
+    {
+      "timestamp": "10:47:41AM",
+      "speaker": "Gwen Henderson",
+      "text": "Can you leave the map up for a little bit so I can see it again, please? Thank you."
+    },
+    {
+      "timestamp": "10:47:55AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Anybody in the public that wishes to speak on this item? Motion to close if there are no further questions? Motion from council member Viera. Second from council member Miranda. All in favor? Council member Viera, would you like to read this item, 60?"
+    },
+    {
+      "timestamp": "10:48:11AM",
+      "speaker": "Luis Viera",
+      "text": "Yes, sir. I move an ordinance being presented for first reading consideration, an ordinance of the City of Tampa, Florida, vacating, closing, discontinuing and abandoning that east/west portion of alleyway located of North Emily Street, of South Woodlawn Avenue, of East Tampa Street and of West Florida Avenue, within the plat of piney woods addition to Tampa subdivision, in the City of Tampa, Hillsborough county, Florida, as more particularly described in section 2 hereof, subject to certain covenants, conditions and restrictions as more particularly set forth herein; providing for enforcement and penalties for violations; providing for definitions, interpretations and repealing conflicts; providing for severability; providing an effective date."
+    },
+    {
+      "timestamp": "10:48:52AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Viera. A second from council member Miranda. Council member Clendenin, you have something."
+    },
+    {
+      "timestamp": "10:48:58AM",
+      "speaker": "Alan Clendenin",
+      "text": "Typically I would be opposed to vacating the alleys. I think you've probably approached this with the same type of ideas that I would have. It's unfortunate that you're in that circumstance. I wanted to make a point that, again, other applicants that come before the council, I'm not going to be necessarily agreeable to these types of vacating. Obviously, you went above and beyond attempting to salvage a useful alley, I appreciate that. It is a very different situation now because of Tampa Street not being able to get that curb cut so the utility of the alley is taken away. So I'll be voting in favor of it. I just wanted to make a point for future reference that I'm not in favor of vacating alleys like this. Thank you."
+    },
+    {
+      "timestamp": "10:49:46AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right."
+    },
+    {
+      "timestamp": "10:49:47AM",
+      "speaker": "Gwen Henderson",
+      "text": "I want to go on the record and say kudos. Clendenin, you said it perfectly. Being a resident of Tampa Heights and how alleyways are used, but in this instance, I'm going to grant this because you've done everything you can. Thank you."
+    },
+    {
+      "timestamp": "10:50:05AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Council member Carlson."
+    },
+    {
+      "timestamp": "10:50:07AM",
+      "speaker": "Bill Carlson",
+      "text": "I'll say the same thing. I vote against most alley vacations but I'll vote for this one."
+    },
+    {
+      "timestamp": "10:50:14AM",
+      "speaker": "Guido Maniscalco",
+      "text": "All right. Very good. We have a motion and a second. Roll call vote."
+    },
+    {
+      "timestamp": "10:50:20AM",
+      "speaker": "Alan Clendenin",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:50:22AM",
+      "speaker": "Gwen Henderson",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:50:22AM",
+      "speaker": "Luis Viera",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:50:24AM",
+      "speaker": "Charlie Miranda",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:50:26AM",
+      "speaker": "",
+      "text": "Carlson? Maniscalco?"
+    },
+    {
+      "timestamp": "10:50:27AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:50:28AM",
+      "speaker": "The clerk",
+      "text": "Motion carried unanimously with Hurtak being absent. Second reading and adoption will be held on July 13, 2023, at 9:30 a.m."
+    },
+    {
+      "timestamp": "10:50:36AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much, sir."
+    },
+    {
+      "timestamp": "10:50:38AM",
+      "speaker": "",
+      "text": "Have a good day."
+    },
+    {
+      "timestamp": "10:50:40AM",
+      "speaker": "Guido Maniscalco",
+      "text": "I can't believe it. We're at the end of the agenda. We have administration update from Abbye Feeley."
+    },
+    {
+      "timestamp": "10:50:48AM",
+      "speaker": "Abbye Feeley",
+      "text": "Good morning, council. Abbye Feeley, deputy administrator of development and growth management. I'm coming before you today to give you an update on some of our operations over at the construction services center and some changes we're going to be making as of July 1st. I'll put this up on the elmo. In preparing for this today, I was thinking back to some of the few months ago, some complaints and things that had come in in relation to permits, how long it was taking us to process permits or that people would submit and get no comments and then they would submit again and get comments, and we've taken an approach to improving our process in a number of different ways. Our first was a sufficiency checklist that we instituted back in November basically requiring certain elements of a permit to come in the door with the permit in order to stop things like that first round of comments asking for the initial materials we would need to actually complete a full permit review. So we've done that. And then this is now the second part where we'll make some adjustments to our key performance indicators. The other sheet I have for you this morning before I go into that are the qr codes. I shared this with you last week in relation to accela, and I'm going to put it on the elmo for just a moment in case anybody watching at home wants to go ahead -- let's zoom out -- they can scan these from their tv as well. The first one is our construction services metrics, and that is where we keep real got a our permits, how we process them, how long it's taking, how many we're doing, and all that information is available to the public and we want to continue, like we're here today, to share that transparency and accountability with you. The second is our active permit map. That is all of our demos and new construction, commercial and residential. That does not have any trades permits like an ac change-out or a hot water change-out, but it does have all the rest of our active permits. You can scan on that and the nice thing about that, that I showed last week as well is you can just be where you are on your phone. You can see around you, you don't have to have an address. You pick it out on the map, click on it. When you get the information, there is a little link at the bottom that says accela. It takes you right into accela and it gives you all the information based on that. The last is in relation to Development Coordination. They have that map as well. That's all your rezonings, special uses, design exceptions, formal determinations, anything that's going on that you've either received a letter on or driven by, you can see those things in just a matter of four clicks. So I think we're really working to provide that information in real time and at a very user-friendly level. I have those for you as well if you want to take a picture, share them with anyone, those are available. In relation to the update, I have a few quick slides. As I provided to you, the advisory team kicked off in 2019. The report was issued. Three major recommendations that came out of that group. Ensure sufficient capacity and resources to meet our demand. Increase transparency and accountability, and streamline the process. And we have been working on all of those actively, and kudos to Jc Hudgison, our Building Official. He really is tech savvy, always looking at how we can make our process better and serve our clients more efficiently. Just to show you numbers in relation to the sufficient capacity and resources, you can see all those accela records and tasks turn into items that our team is performing. I've broken this down through our client facilitation, which is our planned intake. The plan reviewers, and then our inspections. You'll see that from 2010 to 2022 we have had huge increases in the demand that is on our department, is going from 5,000 permit intake applications to 20,000 in ten years. Just wanted to share that with you and now go over some of the changes that we're going to make. I think one of the other things working with our team is that we have seen that when there is a kpi, a turnaround of two days or five days, sometimes they'll meet the kpi but they won't give the best quality review. And our goal is to do both. So we want to ensure that we're going to make some adjustments to that. We are committed to maintaining the 90% benchmark that we operate within 90% of the time with those kpis. If you go to the metrics, you can see that we're doing that. And then we are going to put these new kpis or these adjustments into effect on July 1. So over the next 30 days, we are going to communicate this information with our clients and our users, tbba. We have quarterly focus groups with developers, contractors, as well as send messaging out through accela, which when we do that, we reach about 15,000 people that are registered in the accela system. So we will be using the next 30 days to do that communication with our effective July 1 date. Just some of the changes I just wanted to go over and none of them are huge. Our application review, right now, if you submit a permit, 48 hours or two business days, we're going to move that to three. The same thing with when we close out a permit, we'll ask for one more day to be able to do that. Our inspections, right now, we offer next-day inspection. That's 500 inspections a day. Our inspectors are running about 13 to 15 inspections a day. Right now, we're pursuing accreditation for our department, and that range should be somewhere in the 9 to 11 range. So also next-day service never gives our inspectors a day off to participate in training, get certification, have a little bit more of that balance in what we're providing from our resource and recruitment and retention standpoint. So this will give us that by going to a two day. So if you call in your inspection on Friday, you will get it by Tuesday. Normally you would get it on Monday. So that's going to be an adjustment as well. That also allows our inspectors to spend a little bit more time and sometimes they get called back because they failed the inspection. One thing needed to be changed, now they need to go back or spend a few more minutes, and this will give them that allowance. In terms of residential permit review, for new residential construction or residential addition, our first round of review, we work in ten business days. We are going to keep that. When you resubmit to us, we've been at five business days. We're going to move that to seven. Because normally you've addressed all our first round of comments. Our goal is that you only have two rounds of review, and then you are issued your permit and you are on your way. For alterations or miscellaneous, the initial review, five days, we are going to move that to seven and for resubmittal from three to five. All in all, you can see if somebody came in, took us two days to do their intake and then five days for the first review, they should be getting that first set of comments in seven business days. If they resubmit back to us, that's five. So overall, it's about three weeks. By the state, we're required to process within 30 days, so we're still at roughly 21 days. So we are working hard to make sure that we are being timely. Lastly on commercial permits, we're making some adjustments there. I think in the briefings I mentioned to you all, right now, if you come in with a publix store, a 40,000-square-foot store, or you come in with a 32-story high-rise, we are working under the same review period. And as you all know, those are very different types of projects. So we are instituting a new large-scale commercial review, and I listed some of those items that would be considered large scale at the bottom of that for our other commercial construction review, we're not making any changes there. For the large scale, we'll go from 15-day first review to 21 days and for a second submission from 10 to 15. And then alterations and for the miscellaneous, we're not making any changes there, but minor commercial alterations would go from 10 to the 15 and then the second review from 7 to 10. As I mentioned to you, these will go into effect on July 1. We are working with tni because all this is automated through accela that all these dates and time frames are updated and then we will begin our messaging here in the next few days once we presented this information to you this morning, wanted to come to you first and share that information. We're available for any questions."
+    },
+    {
+      "timestamp": "11:00:49AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Any questions at this time?"
+    },
+    {
+      "timestamp": "11:00:51AM",
+      "speaker": "Gwen Henderson",
+      "text": "When is the accreditation?"
+    },
+    {
+      "timestamp": "11:00:54AM",
+      "speaker": "Abbye Feeley",
+      "text": "It's like an 18-month process. So we're just starting. It got funded through the fiscal year '23 budget. We can't use enhancement funds for that, but we're just getting that started now. One other thing I wanted to mention, we have lined up our zoning 102. I know many citizens came to my zoning 101 class. It was held at the river center. Zoning 102, they have been asking for, will be June 28 at the river center. I believe at 6:00 as well, and the messaging will go out for that coming here in the next few weeks. But if anybody is out there listening, I know Ms. Poynor Has asked a couple of times, when is 102, it's on its way and we'll see you at the end of June."
+    },
+    {
+      "timestamp": "11:01:38AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Council members?"
+    },
+    {
+      "timestamp": "11:01:41AM",
+      "speaker": "Bill Carlson",
+      "text": "Thank you to you and your colleagues for doing this. This is a lot of work. I think what we need to do. I said this before publicly, this area, this department, I heard a lot of complaints in the first two years I was on council and I had lots of conversations with carol and then I've heard fewer in the last few months, so that shows that some things are working. I've also been talking to Nicole, I think I talked some to you. Every complaint I always forwarded verbally or in writing to either carol or Nicole. With the idea of helping them to make things better. But the thing, I think it's great to have kpis. The thing I would ask, and not a motion or anything, but just ask you all, the biggest complaint I get it inspectors being arbitrary and not so much recently as I did before about decisions being made that seemed to not strictly follow rule or that one time an inspection would say one thing and next time say something else. Maybe what I would suggest is something like if somebody has failed for inspection twice that you and probably Nicole also at least for the next year get alerted so you can check into that. Recently, I had a conversation with a builder who actually complimented the staff and said the staff are working really well now. Obviously, the changes you are making are right, but to the extent that there's anybody still making arbitrary decisions, if you all could try to flag that and get ahead of that, that would be great. The second thing and this is not directly related, also, I heard from builders that there is a requirement for them to put in trees. A little bit different, but requirement to put in trees and then they find that after they hand over the keys to the owner, the new owner of the house, that they go in and rip out the trees. Have you heard of this happening?"
+    },
+    {
+      "timestamp": "11:03:47AM",
+      "speaker": "Abbye Feeley",
+      "text": "I have not."
+    },
+    {
+      "timestamp": "11:03:47AM",
+      "speaker": "Bill Carlson",
+      "text": "I won't make a motion about it later, but something for everybody to be aware of. Apparently, I'm told that this is happening a lot. I heard this from builders who say, I'm spending the money to put the tree in, but because it's not a grand oak, they can rip it out and they don't like them. So maybe there's a better way that we can work with the city so we don't waste the money. If you could just keep your ear out for it and your staff, and if you all hear that is an issue, we can make a motion about it or some kind of suggestion. I just wanted to give you that feedback."
+    },
+    {
+      "timestamp": "11:04:20AM",
+      "speaker": "Abbye Feeley",
+      "text": "Thank you very much. I appreciate it."
+    },
+    {
+      "timestamp": "11:04:22AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Anybody else? Thank you very much."
+    },
+    {
+      "timestamp": "11:04:24AM",
+      "speaker": "Abbye Feeley",
+      "text": "Thank you. Have a great day."
+    },
+    {
+      "timestamp": "11:04:28AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Mr. Shelby? That's the whole agenda."
+    },
+    {
+      "timestamp": "11:04:32AM",
+      "speaker": "Martin Shelby",
+      "text": "Yes, sir."
+    },
+    {
+      "timestamp": "11:04:34AM",
+      "speaker": "Guido Maniscalco",
+      "text": "This is very rare. We'll go to new business. Councilman Miranda? No. council member Henderson?"
+    },
+    {
+      "timestamp": "11:04:41AM",
+      "speaker": "Gwen Henderson",
+      "text": "I would like to make a motion."
+    },
+    {
+      "timestamp": "11:04:42AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Yes, ma'am, go ahead."
+    },
+    {
+      "timestamp": "11:04:43AM",
+      "speaker": "Gwen Henderson",
+      "text": "Present a commencing to delta sigma theta sorority incorporated in recognition for their effort and tireless dedication to the strength of local communities through sisterhood scholarship and service and social action, commendation to be presented off-site."
+    },
+    {
+      "timestamp": "11:04:57AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Henderson. Second from council member Miranda. All in favor? Aye. Anything else? Yes, sir."
+    },
+    {
+      "timestamp": "11:05:08AM",
+      "speaker": "Alan Clendenin",
+      "text": "I would like to recognize that this morning at 8:00 I was joined by the mayor of Tampa and fellow council members to raise the pride flag over city hall. I want to emphasize today is the beginning of pride month and highlight what an inclusive city we live in and what an incredible city that values diversity. I would appreciate my fellow council members for continuing in that direction and members of the community to join us in celebrating an incredible month of welcoming people from all walks of life and enjoying that quilt that we've created in the City of Tampa. Thank you."
+    },
+    {
+      "timestamp": "11:05:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Very good. Councilman Carlson."
+    },
+    {
+      "timestamp": "11:05:58AM",
+      "speaker": "Bill Carlson",
+      "text": "I want to echo that. Thank you to council member Clendenin and mayor for leading on that this morning. And this is a scary time for people in the lgbt community. As the mayor said this morning, Tampa is a place where everybody is welcome. Those of us on the Charter Review Commission and then several on the City Council approved it. Years ago we approved special or additional protections that the voters approved in the charter to protect people in the community. And at the time we did it, we thought, what happens if the state or federal government go backwards and none of us thought it would actually happen, but it has. To the extent that we have any autonomy as a city, I know we are all committed to protect everybody in our city and make this a place that everybody feels welcome. Also, I'll say to my colleagues, I'm glad we're getting done early this morning, but usually I think they have been easy on us the first few meetings because in the last couple of years, we've had 100, 120 items. This is like 60. I expect that there will be longer meetings coming, but it's good sometimes to get done early. Another thing is that there's been -- this is a CRA issue, but just to mention it because I can't talk to you all privately. There's some issue about the subcommittees in the CRA. As I remember IT, staff suggested that we get rid of the subcommittees and then they announce it to everyone. I don't remember if we voted on CRA Board or not, but there is a lot of angst about it. I was never consulted as to whether I thought it was a good idea or not. I actually think it is a good idea if it saves staff time, although some people disagree with that in the community. But I would suggest staff has recommended that people -- members of the public who are in favor of subcommittees show up at public comment at our CRA retreat and what I would suggest is two things. One that we tell folks they can meet anyway. The subcommittees can continue to meet. They are just not going to be staffed. Anybody in the public is welcome to meet, but instead of making it a public meeting where you take notes, they can meet anyway. And we take feedback at the CRA Board meeting, at the City Council meeting and at the CAC meetings. And the purpose of the CAC anyway is to get feedback from the public. So all that is filtered through the CAC. The other thing, though, is that if the community feels that there is a need to have representation in subcommittee-like activities in the city, it really should be the city, not the CRA, which is why I'm bringing this up. Because the CRA meets to talk about spending 53 or whatever million dollars a year and smaller amounts in each district, but that's a huge apparatus and huge staff to get feedback to spend a small amount of money. If the community wants a process to give us feedback, it should be under the city, not the CRA, because that whole process leads to lots of feedback that may or may not be able to be resolved through the CRA process. So since it kind of crosses both levels, I wanted to let you all know. I want to make two quick motions. One is we had an item this morning that was in Channel District. Channel District is not in the CBD. City Council before my time gave staff authority to approve projects inside the central business district, and these big projects that are in Channel District and about to close the gap between CBD and Channel District, it's all from a developer point of view kind of one contiguous area. I recommend that we at least look at or investigate expanding the CBD to include parts of Channel District. So I'd like to make a motion to ask City staff to report on September 7 as to the possibility of expanding the CBD's eastern boundary to Channelside Drive."
+    },
+    {
+      "timestamp": "11:10:14AM",
+      "speaker": "Guido Maniscalco",
+      "text": "When did you want this?"
+    },
+    {
+      "timestamp": "11:10:16AM",
+      "speaker": "Bill Carlson",
+      "text": "September 7."
+    },
+    {
+      "timestamp": "11:10:17AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Carlson. Do we have a second? We have a second from council member Viera. All in favor? Any."
+    },
+    {
+      "timestamp": "11:10:26AM",
+      "speaker": "Bill Carlson",
+      "text": "Thank you. Again, for anybody watching, that's just to have them come back and talk about the possibility. Anybody in the community for/against it, they have a chance to talk."
+    },
+    {
+      "timestamp": "11:10:34AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Before you go to the next motion, wanted to address the CAC -- yes, sir."
+    },
+    {
+      "timestamp": "11:10:43AM",
+      "speaker": "",
+      "text": "Good morning, Mr. Chair and members of City Council. Thank you. For the record, deputy administrator for economic opportunity, Alis Drumgo. I just wanted to add a point of clarity to what the councilman just stated. I apologize I'm not there present. I came back to the office to do some work. The intent was not to completely eliminate the CACs. Those advisory -- excuse me, the subcommittees or the CACs. It's actually to encourage them to do the business during the actual CAC meetings so that we can do that for a level of efficiency because of the number of meetings that we do hold. And then also as a board, the council did hear all of the recommendations that staff provided during the April meeting, which included the elimination of some of those subcommittee meetings. I just wanted to make sure that it's just -- kind of clarify. We're not trying to completely eliminate the subcommittees. It's just to, as a point of efficiency, to get the subcommittees to meet when the CACs actually convene and to do some of that business and to create a schedule that allows for those meetings to take place so that we don't have multiple stand-alone meetings on several dates needing the staff -- impeding the staff time and effectiveness. Also, keeping in mind that the CAC members and subcommittee members are volunteers and they have to convene to have all those meetings as well and their personal time and professional time. During the upcoming retreat, we did add an opportunity for folks to come and speak initially during the meeting, but the intent is not to do so to encourage or to get folks to come out and speak in favor of a subcommittee. I just wanted to make sure we have some clarity on that. I thank you, councilman, for putting the information out there to start the conversation."
+    },
+    {
+      "timestamp": "11:12:38AM",
+      "speaker": "Bill Carlson",
+      "text": "Yeah, just to say again, I'm in favor of the efficiencies. And if we find that we need an apparatus with lots of subcommittees, it should be to get feedback on the $2 billion city budget, not the $53 million CRA budget. It is part of a larger conversation. I would just not like the CRA retreat to be hijacked by discussion about subcommittees. I would encourage folks who are in favor of them to think about other alternatives and come talk to us about it. Another motion, I'd like to -- I've heard complaints about helicopters, some in South Tampa, but a lot in East Tampa. I've been shown some spaghetti models of regularly helicopters are circling, circling, circling around East Tampa and keeps people awake at night. I don't know if you all have heard the feedback. I'd like to make a motion to ask TPD to report on August 3rd as to the use of helicopters at night in particular East Tampa. Not for or against it. Just want them to report to us why they are used and when so we can answer the public about it."
+    },
+    {
+      "timestamp": "11:13:43AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from Councilman Carlson. Do we have a second? Very good motion because I've received quite a few complaints, too. Helicopters on a daily basis and people are being kept up at night and whatnot. Motion there council member Carlson. Second from council member Viera. This is for August 3rd under staff reports. All in favor? Aye. Any opposed? Anything else."
+    },
+    {
+      "timestamp": "11:14:03AM",
+      "speaker": "Bill Carlson",
+      "text": "Last thing, informational, the governor, either today or yesterday, signed the bill that eliminates enterprise Florida. Enterprise Florida is the public/private partnership that was set up to do economic development in the State of Florida. And it's been controversial for a long time. What he's doing is he's moving those resources back into the state. I think the most effective the department of commerce ever was, was 20, 30 years ago when it was all state staff. That way there's no conflicts of interest that are influenced by investors, and there's no exclusion of small to medium sized companies because only the large companies participate. The point is that the public/private partnership for economic development doesn't really work, and the idea is they are taking it in-house. If there are chambers of commerce and EDCs around the state that are controlled by business, and they give feedback to governor and the legislature, and they will to the department of commerce, but the public/private partnership model, what it does, it drags, using public dollars, drags economic development in a direction that's not effective for communities. I say this because for the third time I'm going to advocate in the next couple of months that we reduce the amount that we're spending with the Tampa EDC, the model does not work. Proved that several times in their reporting. For example, they take credit for bringing pfizer, Adam Harden came before us and said, no, he recruited pfizer. There's going to be a lot of lobbying the next couple of months where they will ask you to go on tours. Because I criticized the lack of effectiveness in East Tampa, they are trying to create this whole new partnership which many in East Tampa are against. The problem is, we need effective economic development. The way we get effective economic development is to have it controlled by someone like Nicole inside the city. We spend about $550,000 a year with the EDC. They have a budget of about 4 million a year. Our 550,000 is a small part of that, although we are the biggest investor. They don't treat City Council very well. They ignore us. They don't communicate with us very well. And it is not an organization that's effective if you really dig into the numbers. If you ask questions about the numbers. For the new colleagues, I can go back and talk about this when we come back again. But I've had interns go in and look at the numbers and found out they were millions of dollars off because of what they put in. What we need is really good economic development that's not biased by big business, that is focused on really adding to this community. And the economic numbers of this community are not good. And EDC just hit about 12 years in business, and during the time that they have been in business, our economic numbers have gone down. If a model is not working, let's fix it. It's not a political issue where some business people can lobby us. I know most of them. It is about how do we create a model that works for our community? I ask you to look at why, whether you agree with the governor or not, the model of enterprise Florida did not work for the State of Florida. The model for the EDC in Tampa does not work. In st. pete, I helped create the EDC. The EDC they are focused on bringing small to medium size businesses. With two employees, a lot more effective than the EDC in Tampa. The equity numbers are a lot better in st. pete. And the city of st. pete is a member of the EDC but they are not the major funder of it. It is a separate entity and they -- they say why they are kicking our butts all over the place. If we took that 500,000 and stayed as members of the EDC but gave 500,000 to Nicole to hire four or five people, we would -- this city would do better exponentially because she knows what she's doing. Thank you."
+    },
+    {
+      "timestamp": "11:17:56AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Thank you very much. Councilman Viera."
+    },
+    {
+      "timestamp": "11:17:59AM",
+      "speaker": "Luis Viera",
+      "text": "Thank you. If I may, Mr. Chairman, I want to echo some of the comments that folks have made, too, about our friends here. I see the lgbtq+ caucus. Thank you for coming and for all the work you're doing. I'm speaking to you all I think on June 14 I believe it is. I look forward to that. Thank you for you guys. Always appreciate you. Very briefly, a couple of things, we have the public safety master plan coming up again before Tampa City Council. I wanted to motion for a request like before. I believe this time it is TFR that the union, number one, come as part of that presentation. Number two, at least seven days before or let's say five days before that Thursday, 754 get the documents that are going to be used by TFR before City Council."
+    },
+    {
+      "timestamp": "11:18:49AM",
+      "speaker": "Martin Shelby",
+      "text": "Do you recall the date?"
+    },
+    {
+      "timestamp": "11:18:51AM",
+      "speaker": "Luis Viera",
+      "text": "I think it's June, the middle of June."
+    },
+    {
+      "timestamp": "11:18:56AM",
+      "speaker": "Martin Shelby",
+      "text": "This coming? June 15."
+    },
+    {
+      "timestamp": "11:19:01AM",
+      "speaker": "Luis Viera",
+      "text": "22."
+    },
+    {
+      "timestamp": "11:19:02AM",
+      "speaker": "Martin Shelby",
+      "text": "It was on for the workshop. Let's check with the clerk. You have June 15."
+    },
+    {
+      "timestamp": "11:19:12AM",
+      "speaker": "Luis Viera",
+      "text": "If we may, by that Monday, that they get those documents, please. And that's my motion."
+    },
+    {
+      "timestamp": "11:19:18AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from Councilman Viera. Second from Councilman Miranda. All in favor? Anything else?"
+    },
+    {
+      "timestamp": "11:19:23AM",
+      "speaker": "Luis Viera",
+      "text": "Couple things, if I may. I've been talking about the Ybor City history museum in our CRA. I started looking into what our city gives our good friends at the Ybor City history museum. They really do wonderful, wonderful, wonderful work. It appears that their funding was seriously reduced about 10, 11 years ago, down to the present I believe it is $50,000. I want to do a request from City Council with a response back from the mayor's office to increase that to $150,000 in this year's budget and for them to come back, for the administration to come back on June 15th to see as to what their position is."
+    },
+    {
+      "timestamp": "11:19:59AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Viera. Second from council member Carlson. All in favor? Any opposed? Anything else?"
+    },
+    {
+      "timestamp": "11:20:06AM",
+      "speaker": "Luis Viera",
+      "text": "Yes. Second to last, on July 27, a lot of us have gone out to camp hopetake, the wonderful camp that Local 754 does, Tampa firefighters. I wanted to give a commendation to their leadership for doing that great work as well as to have them over, as well as this burn dog. It's a burn victim's companion dog by the name of denali who met at the Tampa firefighters run a couple of weeks ago, just to come and talk about the work they do and give them a commendation, if I may. That's for Local 754 and to burn victims companion dog denali, d-e-n-a-l-i, on July 27 of 2023."
+    },
+    {
+      "timestamp": "11:20:45AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Viera. Second from Councilman Miranda. All in favor? Any opposed?"
+    },
+    {
+      "timestamp": "11:20:51AM",
+      "speaker": "Luis Viera",
+      "text": "Lastly, if I may, I've spoken about this briefly, about us having a formal City of Tampa historian on board. I mentioned the administration talking to our good friend, Mr. Fred Hearns, who is just such a wonderful guy. We've all interacted with him on many, many different levels. I think that's something that would really benefit us. We saw recently the efforts that were done at memorial cemetery. Have somebody readily accessible as a retained individual within our City of Tampa. I can't think of a better person than fred hearns. I want to motion for that to come back on their position on that on July 13 of this year."
+    },
+    {
+      "timestamp": "11:21:29AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Viera. Second from council member Miranda."
+    },
+    {
+      "timestamp": "11:21:37AM",
+      "speaker": "The clerk",
+      "text": "[Inaudible]"
+    },
+    {
+      "timestamp": "11:21:38AM",
+      "speaker": "Luis Viera",
+      "text": "That's it. Thank you, sir."
+    },
+    {
+      "timestamp": "11:21:40AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion to --"
+    },
+    {
+      "timestamp": "11:21:42AM",
+      "speaker": "The clerk",
+      "text": "To receive and file."
+    },
+    {
+      "timestamp": "11:21:43AM",
+      "speaker": "Guido Maniscalco",
+      "text": "I want to talk to. I would like to make a motion that we present a commentation to sandy sanchez for all her efforts at Armory Gardens, specifically the vila brothers park which we rededicated on Monday. And everything else that she does from involvement in than, involvement all over the place."
+    },
+    {
+      "timestamp": "11:22:04AM",
+      "speaker": "Alan Clendenin",
+      "text": "We have a motion. Is there a second?"
+    },
+    {
+      "timestamp": "11:22:07AM",
+      "speaker": "Charlie Miranda",
+      "text": "I don't have a date specific yet, but I'll follow up with that."
+    },
+    {
+      "timestamp": "11:22:11AM",
+      "speaker": "Gwen Henderson",
+      "text": "Second."
+    },
+    {
+      "timestamp": "11:22:12AM",
+      "speaker": "Alan Clendenin",
+      "text": "We have a motion from Councilman Maniscalco. Second from Councilwoman Henderson. All those in favor say aye. Opposed? Motion passes."
+    },
+    {
+      "timestamp": "11:22:20AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Also, words of our vice-chair here about the raising of the flag this morning, the pride flag and the beginning of celebrating now in June and everything that you said, and even the mayor said this morning regarding Tampa is open and welcoming to everybody. At the same time, we have to protect the people that are most vulnerable in this community all across the spectrum. And that's it. You have an ally here and you have allies up here. We're always in your corner."
+    },
+    {
+      "timestamp": "11:22:54AM",
+      "speaker": "Gwen Henderson",
+      "text": "Second that. Sorry that I missed it."
+    },
+    {
+      "timestamp": "11:22:57AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Mr. Shelby."
+    },
+    {
+      "timestamp": "11:22:58AM",
+      "speaker": "Martin Shelby",
+      "text": "Thank you, Mr. Chairman. Two things. Number one, just to remind council, pursuant to your rules, there is a maximum of three commendations per meeting. When you try to schedule your commendations please refer to the calendar so you see how many commendations or presentations have already been scheduled. Also, council, I'm asking for council ratify by way of a resolution a previous appointment made to the Affordable Housing Advisory Committee of Shawn Wilson that had not been done."
+    },
+    {
+      "timestamp": "11:23:25AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We have a motion from council member Viera. Second from --"
+    },
+    {
+      "timestamp": "11:23:35AM",
+      "speaker": "",
+      "text": "[Inaudible]"
+    },
+    {
+      "timestamp": "11:23:39AM",
+      "speaker": "Luis Viera",
+      "text": "I withdraw the motion."
+    },
+    {
+      "timestamp": "11:23:41AM",
+      "speaker": "Martin Shelby",
+      "text": "It was already approved."
+    },
+    {
+      "timestamp": "11:23:43AM",
+      "speaker": "Guido Maniscalco",
+      "text": "We'll just forget about it for now. Postpone until a future time."
+    },
+    {
+      "timestamp": "11:23:47AM",
+      "speaker": "",
+      "text": "Can we do it next week?"
+    },
+    {
+      "timestamp": "11:23:55AM",
+      "speaker": "Martin Shelby",
+      "text": "We could do it next week."
+    },
+    {
+      "timestamp": "11:23:59AM",
+      "speaker": "Bill Carlson",
+      "text": "I want to consult with marty before I recuse myself. [Inaudible] -- rather not do that without --"
+    },
+    {
+      "timestamp": "11:24:10AM",
+      "speaker": "Martin Shelby",
+      "text": "Let me --"
+    },
+    {
+      "timestamp": "11:24:11AM",
+      "speaker": "Bill Carlson",
+      "text": "Can I talk to you privately?"
+    },
+    {
+      "timestamp": "11:24:14AM",
+      "speaker": "Martin Shelby",
+      "text": "We can wait an extra period of time."
+    },
+    {
+      "timestamp": "11:24:16AM",
+      "speaker": "Guido Maniscalco",
+      "text": "The evening session next Thursday. Motion to receive and file."
+    },
+    {
+      "timestamp": "11:24:21AM",
+      "speaker": "",
+      "text": "Motion to receive and file."
+    },
+    {
+      "timestamp": "11:24:23AM",
+      "speaker": "Guido Maniscalco",
+      "text": "Motion from council member Henderson. Second from council member Miranda. All in favor? Aye. We are adjourned. [ sounding gavel ] disclaimer: this file represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Any person who needs a verbatim transcript of the proceedings may need to hire a court reporter. ▶ meeting video TCC 6/1/23published: June 2, 2023▶ watch on youtube the information contained in these pages represents an unedited version of realtime captioning which should neither be relied upon for complete accuracy nor used as a verbatim transcript. Persons requiring a verbatim transcript may need to hire a court reporter. © - City of Tampa (813) 274-8211"
+    }
+  ],
+  "segment_count": 366,
+  "scraped_at": "2026-12-18T12:12:43.774055"
+}
