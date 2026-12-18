@@ -1,14 +1,31 @@
 # OnBase date search and gap backfill: notes and prompts
 
 _Written 2026-10-29 from a research session in `~/tampa-monitor`. Everything
-under "Verified" was tested by hand that day with curl. Nothing here has been
-built yet._
+under "Verified" was tested by hand that day with curl. Updated 2026-12-18:
+transcripts are done, agendas are not. What's left is in issue #137._
+
+## Status, 2026-12-18
+
+- **Transcripts: done.** 138 council and CRA transcripts, 2023-05-01 to
+  2025-06-26 (pkeys 2474 to 2613), are in the archive without agendas or video.
+  Meeting types come from the page title, with three corrected by hand in
+  `scripts/build-db.js`.
+- **Not covered:** 2023-01-20 to 2023-04-30.
+- **No City transcript:** 2023-12-21, 2024-02-01, 2024-07-25, 2024-09-17,
+  2024-12-05, 2024-12-12, 2024-12-19.
+- **Agendas, 2023-11-30 on:** the current scraper handles the format (tested on
+  OnBase 2437, 2024-10-03). 133 OnBase entries to 2025-07-16, 24 of them addenda.
+- **Agendas, 2023-05-01 to 2023-11-16:** older format, zero items from the
+  scraper, so they need their own parser. 53 entries. The last one, 2023-11-16,
+  is untested.
+- **Search:** a working version of the date-range search below exists in a
+  separate private research toolkit. `pipeline/` still has none.
 
 ## Why
 
-`meetings.db` has a hole from 2023-01-20 to 2025-07-16. Research keeps landing
-in it (FY24 budget hearings, the 2024 CIT special call), and each time the
-meetings get found by hand: probing OnBase ids, paging the CTTV grid. Two
+`meetings.db` had a hole from 2023-01-20 to 2025-07-16 when this was written.
+Research kept landing in it (FY24 budget hearings, the 2024 CIT special call), and each time the
+meetings were found by hand: probing OnBase ids, paging the CTTV grid. Two
 goals:
 
 1. A utility that does what the OnBase UI search does: a date range in, a list
@@ -105,14 +122,14 @@ more than one pkey per date:
 
 | pkey | First date string on page | Notes |
 |---|---|---|
-| 2495 | 8/31/2023 | workshop |
-| 2496 | AUGUST 31, 2023 | second 8/31 meeting? |
-| 2497 | AUGUST 31, 2023 | third 8/31 meeting? |
+| 2495 | 8/31/2023 | regular, held 2023-08-24; the first date on the page is a later one |
+| 2496 | AUGUST 31, 2023 | workshop (OnBase 2216) |
+| 2497 | AUGUST 31, 2023 | evening |
 | 2498 | SEPTEMBER 5, 2023 | budget hearing (OnBase 2103) |
 | 2499 | SEPTEMBER 7, 2023 | regular (OnBase 1820) |
 | 2500 | SEPTEMBER 13, 2023 | budget workshop (OnBase 2121) |
 | 2501 | SEPTEMBER 19, 2023 | final budget hearing (OnBase 2128) |
-| 2502 | SEPTEMBER 14, 2023 | out of order; evening and/or CRA |
+| 2502 | SEPTEMBER 14, 2023 | out of order; CRA (2503 is the evening session) |
 | 2713 | (newest on the index, 2026-10-29) | |
 
 The "first date string on the page" heuristic is good enough for a first pass
@@ -140,7 +157,8 @@ both directions. Speaker turns look like
 
 ## Open questions before a big backfill
 
-1. **Agenda format before the SIRE → OnBase migration (fall 2023).** Older
+1. **Agenda format before the SIRE → OnBase migration (fall 2023).** _Answered
+   2026-12-18: the scraper finds no items in them; see Status._ Older
    meetings were migrated into OnBase. Does `json-scraper.js` parse them, and do
    supporting documents download? Test one meeting first (OnBase 1820,
    2023-09-07 regular).
@@ -172,7 +190,8 @@ both directions. Speaker turns look like
 > using the Sept 2023 fixture in the notes (synthetic HTML with the embedded
 > `SearchResults` JSON, no network in tests).
 
-**2. Resolve transcript pkeys for a date range**
+**2. Resolve transcript pkeys for a date range** _(no longer needed for
+2023-05-01 on: those transcripts are in)_
 
 > Add a way to find CTTV transcript pkeys by date without paging the grid:
 > fetch `Agenda.aspx?pkey=N` directly, read the meeting date and title from the
@@ -181,7 +200,8 @@ both directions. Speaker turns look like
 > JSON under `data/` so we never fetch the same pkey twice. Pkeys aren't
 > strictly date-ordered (2502 = 2023-09-14), so walk a margin past each end.
 
-**3. Prove one historical meeting end to end**
+**3. Prove one historical meeting end to end** _(for the older agenda format;
+its transcript is already in. For 2023-11-30 on, start with prompt 4)_
 
 > Using the two tools, archive the 2023-09-07 regular meeting (OnBase 1820,
 > addendum 2021, transcript pkey 2499) with `--skip-video` and no site deploy.
@@ -192,7 +212,7 @@ both directions. Speaker turns look like
 **4. Generate the gap checklist and run batches**
 
 > Generate `docs/plans/backfill-2023-2025-checklist.md` in the same format as
-> `backfill-2025-checklist.md` for 2023-01-20 to 2025-07-16 (OnBase search +
-> pkey cache). Then process one month at a time with `--skip-video`, rebuilding
+> `backfill-2025-checklist.md` for 2023-11-30 to 2025-07-16 (OnBase search;
+> transcripts are already in). Then process one month at a time with `--skip-video`, rebuilding
 > the db once per batch, and update the checklist as you go. Pause after each
 > month for me to spot-check.
