@@ -53,6 +53,22 @@ def test_speaker_roster_cases():
     assert not failures, "\n".join(failures)
 
 
+def test_roster_casing_and_common_words(tmp_path):
+    import json
+    from scripts.build.build_speaker_roster import build_roster, proper_case
+
+    assert proper_case("JC HUDGISON") == "JC Hudgison"
+    assert proper_case("LaCHONE DOCK") == "LaChone Dock"
+    assert proper_case("AL NG") == "Al Ng"
+
+    labels = ["RICH MILLS", "ERICA MOODY"]
+    (tmp_path / "t.json").write_text(json.dumps({"segments": [{"speaker": l} for l in labels]}))
+    roster = build_roster(str(tmp_path / "*.json"), 1, "")
+    assert "rich mills" in roster["full_names"]
+    assert "mills" not in roster["single_word_names"]  # "5.9535 mills" is a tax rate
+    assert roster["single_word_names"]["erica"] == "Erica"
+
+
 if __name__ == "__main__":
     test_speaker_roster_cases()
     print(f"\n{len(tests)}/{len(tests)} passed")

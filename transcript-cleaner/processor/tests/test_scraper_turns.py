@@ -69,6 +69,23 @@ def test_untimed_turns():
     ]
 
 
+def test_untimed_turn_inside_a_timed_transcript_takes_the_time_before_it():
+    assert parse('10:11:50AM   >>THE CHAIR:', 'ANY QUESTIONS?', '>>JANE DOE: YES, ONE.', '10:12:30AM >>JOHN ROE:', 'OK.') == [
+        ('10:11:50AM', 'THE CHAIR', 'ANY QUESTIONS?'),
+        ('10:11:50AM', 'JANE DOE', 'YES, ONE.'),
+        ('10:12:30AM', 'JOHN ROE', 'OK.'),
+    ]
+
+
+def test_name_and_words_split_over_two_lines_of_the_same_second():
+    assert parse('5:42:47PM  >>JANE DOE:', '5:42:47PM  >> CAN I MAKE A STATEMENT?', '5:42:51PM  >> YES.') == [
+        ('5:42:47PM', 'JANE DOE', 'CAN I MAKE A STATEMENT?'),
+        ('5:42:51PM', '', 'YES.'),
+    ]
+    # A later second is someone else answering
+    assert parse('5:42:47PM  >>JANE DOE:', '5:42:49PM  >> SECOND.') == [('5:42:49PM', '', 'SECOND.')]
+
+
 def test_header_shapes():
     def header(*lines):
         page = ['Tampa City Council - Meeting Transcription Detail', '\u2190 All Transcripts', *lines, 'DISCLAIMER:']

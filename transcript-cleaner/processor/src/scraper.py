@@ -29,7 +29,8 @@ class TranscriptScraper:
     # is a clock time the page broke in two ("STAYING HERE TILL 1:" / "00").
     SPEAKER_LABEL_RE = re.compile(r'^([^:>]*[^:>\d]):$')
     # Audio-only meetings are captioned without timestamps, the name and the
-    # words on one line: ">>LYNN HURTAK: HERE."
+    # words on one line: ">>LYNN HURTAK: HERE." A few such lines also turn up
+    # inside timed transcripts.
     UNTIMED_TURN_RE = re.compile(r'^>>(?:([A-Za-z][^:\d]*):)?(.*)$')
     HEADER_DATE_RE = re.compile(
         r'\b(?:JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER)'
@@ -157,17 +158,23 @@ class TranscriptScraper:
             if untimed:
                 close_turn()
                 in_turn = True
-                current_timestamp = None
+                # Keeps the time of the turn before it, the closest there is
+                # (None when the whole transcript is untimed)
                 current_speaker = (untimed.group(1) or '').strip()
                 current_text = [untimed.group(2).strip()] if untimed.group(2).strip() else []
 
             elif turn:
                 close_turn()
-                in_turn = True
-                current_timestamp = turn.group(1)
                 rest = turn.group(2).strip()
                 label = self.SPEAKER_LABEL_RE.match(rest)
-                current_speaker = label.group(1).strip() if label else ''
+                # "5:42:47PM >>JANE DOE:" with no words, then "5:42:47PM >> MAY I
+                # SPEAK?": one turn split over two lines, so the name carries over
+                split_turn = (in_turn and not label and current_speaker and not current_text
+                              and turn.group(1) == current_timestamp)
+                in_turn = True
+                current_timestamp = turn.group(1)
+                if not split_turn:
+                    current_speaker = label.group(1).strip() if label else ''
                 current_text = [rest] if rest and not label else []
 
             elif in_turn:

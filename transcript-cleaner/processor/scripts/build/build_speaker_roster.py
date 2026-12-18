@@ -73,9 +73,12 @@ def _case_word(word: str) -> str:
 
 def proper_case(name: str) -> str:
     """Proper-case a full speaker label, handling hyphens and intercaps."""
+    tokens = name.split()
     return ' '.join(
-        '-'.join(_case_word(p) for p in tok.split('-'))
-        for tok in name.split()
+        # A first or middle name of two consonants is initials: "JC", "DJ"
+        tok if i < len(tokens) - 1 and re.fullmatch(r'[B-DF-HJ-NP-TV-XZ]{2}', tok)
+        else '-'.join(_case_word(p) for p in tok.split('-'))
+        for i, tok in enumerate(tokens)
     )
 
 
@@ -132,6 +135,11 @@ def build_roster(transcript_glob: str, min_count: int, config_path: str) -> dict
                 counts[label] += 1
 
     common = load_common_words()
+
+    def is_common(word):
+        # The word list has few plurals: "mills" (a tax rate) and "hills" count too
+        return word in common or (word.endswith('s') and word[:-1] in common)
+
     allowlist = load_name_allowlist(config_path)
 
     # Pass 1: best proper-casing and total count per name (merging source
@@ -153,7 +161,7 @@ def build_roster(transcript_glob: str, min_count: int, config_path: str) -> dict
         tokens = proper.split()
         for tok in (tokens[0], tokens[-1]):
             t = tok.lower().rstrip('.')
-            if len(t) >= 3 and t.isalpha() and (t not in common or t in allowlist):
+            if len(t) >= 3 and t.isalpha() and (not is_common(t) or t in allowlist):
                 single_word_names[t] = tok
 
     return {
