@@ -1,0 +1,28 @@
+{
+  "meetingId": "2065",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "6/15/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2065&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 67,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 11\nAdministration to report on what steps are being taken from here to then for the Public Safety Master Plan, to include feasibility of a consultant; new stations; response time; working conditions; citizen to firefighter ratio (10%); equipment. (Original motion initiated by Viera-Hurtak on March 16, 2023)\n \nEmail from Lisa Edwards, Legislative Aide to Chair Maniscalco, transmitting PowerPoint presentations for said agenda item. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 11\nAdministration to report on what steps are being taken from here to then for the Public Safety Master Plan, to include feasibility of a consultant; new stations; response time; working conditions; citizen to firefighter ratio (10%); equipment. (Original motion initiated by Viera-Hurtak on March 16, 2023)\n \nEmail from Lisa Edwards, Legislative Aide to Chair Maniscalco, transmitting PowerPoint presentations for said agenda item. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-06-15"
+}

@@ -1,0 +1,28 @@
+{
+  "meetingId": "2022",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "9/21/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2022&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 40,
+      "agendaItemId": null,
+      "title": "File No. BZP23-83749\nResolution approving the execution by the Mayor and attestation by the City Clerk of an agreement between the City of Tampa and Accardi Properties, LLC; Providing for the conveyance to the City of Tampa by Accardi Properties, LLC of a portion of property located at 851 E Zack Street, and the potential vacation by the City of Tampa of property located at Nebraska Avenue at the corner of Nebraska Avenue and Twiggs Street, and the alley located to the west of Nebraska Avenue and between Twiggs Street and Zack Street; Providing an effective date.\n \nMemorandum from Alis Drumgo, Deputy Administrator of Development and Economic Opportunity, requesting that said agenda item be continued to October 5, 2023. (To be R/F)",
+      "rawTitle": "File No. BZP23-83749\nResolution approving the execution by the Mayor and attestation by the City Clerk of an agreement between the City of Tampa and Accardi Properties, LLC; Providing for the conveyance to the City of Tampa by Accardi Properties, LLC of a portion of property located at 851 E Zack Street, and the potential vacation by the City of Tampa of property located at Nebraska Avenue at the corner of Nebraska Avenue and Twiggs Street, and the alley located to the west of Nebraska Avenue and between Twiggs Street and Zack Street; Providing an effective date.\n \nMemorandum from Alis Drumgo, Deputy Administrator of Development and Economic Opportunity, requesting that said agenda item be continued to October 5, 2023. (To be R/F)",
+      "fileNumber": "BZP23-83749",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-09-21"
+}

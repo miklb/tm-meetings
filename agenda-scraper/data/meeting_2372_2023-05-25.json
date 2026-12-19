@@ -1,0 +1,27 @@
+{
+  "meetingId": "2372",
+  "meetingType": "cra",
+  "meetingName": "CRA Special",
+  "meetingTime": "16:45",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "5/25/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2372&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "Resolution of The Community Redevelopment Agency of The City of Tampa, Florida, approving the purchase of Real Property in The East Tampa Community Redevelopment Area located at 1102 East Curtis Street, 1009 East Osborne Avenue, 1011 East Osborne Avenue, and 1108 East Osborne Avenue, Tampa, Florida, for Community Redevelopment purposes, at a purchase price of $2,000,000 together with closing costs in the approximate amount of $22,000, pursuant to a contract for sale and purchase between The City of Tampa, as purchaser and destination Church of Tampa, inc., as seller; authorizing payment of the purchase price and closing costs associated with the purchase of said Real Properties with proceeds from the East Tampa Community Redevelopment area fund; providing an effective date.",
+      "rawTitle": "Resolution of The Community Redevelopment Agency of The City of Tampa, Florida, approving the purchase of Real Property in The East Tampa Community Redevelopment Area located at 1102 East Curtis Street, 1009 East Osborne Avenue, 1011 East Osborne Avenue, and 1108 East Osborne Avenue, Tampa, Florida, for Community Redevelopment purposes, at a purchase price of $2,000,000 together with closing costs in the approximate amount of $22,000, pursuant to a contract for sale and purchase between The City of Tampa, as purchaser and destination Church of Tampa, inc., as seller; authorizing payment of the purchase price and closing costs associated with the purchase of said Real Properties with proceeds from the East Tampa Community Redevelopment area fund; providing an effective date.",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "SPECIAL CALL REQUIRED APPROVAL:"
+    }
+  ],
+  "formattedDate": "2023-05-25"
+}

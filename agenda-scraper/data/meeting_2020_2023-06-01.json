@@ -1,0 +1,28 @@
+{
+  "meetingId": "2020",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "6/1/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2020&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 5,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 27\n(Ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, relating to off-street parking, landscape buffer and tree planting requirements in CBD Periphery, making revisions to City of Tampa Code of Ordinances, Chapter 27 (Zoning and Land Development); amending Section 27-283.7, number of off-street parking spaces; amending Section 27-283.14, off-street loading space - required; amending Section 27-283.15, same - standards; amending Section 27-284.3.3, Landscaped Area and Tree Planting Requirements; repealing all ordinances or parts of ordinances in conflict therewith; providing for severability; providing an effective date. (Continued from May 18, 2023)\n \nEmail from Alex Schaler, requesting to withdraw said agenda item. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 27\n(Ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, relating to off-street parking, landscape buffer and tree planting requirements in CBD Periphery, making revisions to City of Tampa Code of Ordinances, Chapter 27 (Zoning and Land Development); amending Section 27-283.7, number of off-street parking spaces; amending Section 27-283.14, off-street loading space - required; amending Section 27-283.15, same - standards; amending Section 27-284.3.3, Landscaped Area and Tree Planting Requirements; repealing all ordinances or parts of ordinances in conflict therewith; providing for severability; providing an effective date. (Continued from May 18, 2023)\n \nEmail from Alex Schaler, requesting to withdraw said agenda item. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-06-01"
+}

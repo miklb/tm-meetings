@@ -1,0 +1,70 @@
+{
+  "meetingId": "2024",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "8/24/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2024&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "Memorandum from Councilmember Miranda requesting the Mayor’s Hispanic Heritage Committee appear before Council to extend an invitation for their 35th Annual Hispanic Heritage Celebration. (To be R/F)",
+      "rawTitle": "Memorandum from Councilmember Miranda requesting the Mayor’s Hispanic Heritage Committee appear before Council to extend an invitation for their 35th Annual Hispanic Heritage Celebration. (To be R/F)",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "walkons",
+      "continuedToDate": null
+    },
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "File No. E2023-15\nPresentation of commendation to ATU Local 1464 Employee of the Month.\n \nMemorandum from John Bennett, Chief of Staff, requesting that said agenda item be continued; further, that in lieu of said item, Council allow a walk-on ceremonial to introduce Ms. Xernona Clayton, who worked directly with Dr. Martin Luther King, Jr. and other Civil Rights leaders. (To be R/F)",
+      "rawTitle": "File No. E2023-15\nPresentation of commendation to ATU Local 1464 Employee of the Month.\n \nMemorandum from John Bennett, Chief of Staff, requesting that said agenda item be continued; further, that in lieu of said item, Council allow a walk-on ceremonial to introduce Ms. Xernona Clayton, who worked directly with Dr. Martin Luther King, Jr. and other Civil Rights leaders. (To be R/F)",
+      "fileNumber": "E2023-15",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 17,
+      "agendaItemId": null,
+      "title": "File No. PS23-83305\nResolution approving a proposed Transition and Operations Agreement (\"Agreement\") between the Police Athletic League of Tampa, INC. (\"PAL\") and the City of Tampa (\"CITY\") relating to the operation of a youth athletic program in partnership with the Tampa Police Department; authorizing execution thereof by the Mayor of the City of Tampa and providing an effective date.\n \nMemorandum from Councilmember Hurtak requesting that said agenda item be pulled for discussion under Staff Reports and Unfinished Business. (To be R/F)",
+      "rawTitle": "File No. PS23-83305\nResolution approving a proposed Transition and Operations Agreement (\"Agreement\") between the Police Athletic League of Tampa, INC. (\"PAL\") and the City of Tampa (\"CITY\") relating to the operation of a youth athletic program in partnership with the Tampa Police Department; authorizing execution thereof by the Mayor of the City of Tampa and providing an effective date.\n \nMemorandum from Councilmember Hurtak requesting that said agenda item be pulled for discussion under Staff Reports and Unfinished Business. (To be R/F)",
+      "fileNumber": "PS23-83305",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 61,
+      "agendaItemId": null,
+      "title": "File No. PW23-83319\nResolution approving a Declaration of Cooperation of the Tampa Bay Nitrogen Management Consortium; authorizing the Mayor to execute said Declaration; and providing an effective date.\n \nMemorandum from Councilmember Hurtak requesting that said agenda item be pulled for discussion under Staff Reports and Unfinished Business. (To be R/F)",
+      "rawTitle": "File No. PW23-83319\nResolution approving a Declaration of Cooperation of the Tampa Bay Nitrogen Management Consortium; authorizing the Mayor to execute said Declaration; and providing an effective date.\n \nMemorandum from Councilmember Hurtak requesting that said agenda item be pulled for discussion under Staff Reports and Unfinished Business. (To be R/F)",
+      "fileNumber": "PW23-83319",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-08-24"
+}

@@ -1,0 +1,42 @@
+{
+  "meetingId": "2038",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "5/18/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2038&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 6,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 27\n(Substitute ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, relating to off-street parking, landscape buffer and tree planting requirements in CBD Periphery, making revisions to City of Tampa Code of Ordinances, Chapter 27 (Zoning and Land Development); amending Section 27-283.7, number of off-street parking spaces; amending Section 27-283.14, off-street loading space - required; amending Section 27-283.15, same - standards; amending Section 27-284.3.3, Landscaped Area and Tree Planting Requirements; repealing all ordinances or parts of ordinances in conflict therewith; providing for severability; providing an effective date.\n \nMemorandum from LaChone Dock, Zoning Supervisor, transmitting staff findings and recommendations for said agenda item. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 27\n(Substitute ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, relating to off-street parking, landscape buffer and tree planting requirements in CBD Periphery, making revisions to City of Tampa Code of Ordinances, Chapter 27 (Zoning and Land Development); amending Section 27-283.7, number of off-street parking spaces; amending Section 27-283.14, off-street loading space - required; amending Section 27-283.15, same - standards; amending Section 27-284.3.3, Landscaped Area and Tree Planting Requirements; repealing all ordinances or parts of ordinances in conflict therewith; providing for severability; providing an effective date.\n \nMemorandum from LaChone Dock, Zoning Supervisor, transmitting staff findings and recommendations for said agenda item. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 32,
+      "agendaItemId": null,
+      "title": "File No. F23-81690\nResolution approving the nominations of the Mayor and appointing the following department heads, officers and personnel of the City of Tampa: Kelly Austin, as the Director of Human Resources and Talent Development; Brad Baird, as the Deputy Administrator of Infrastructure; John Bennett, as the Chief of Staff; Lee Bercaw, as the Interim Chief of Police; Vik Bhide, as the Director of Mobility; Adriana Colina, as the Director of Logistics and Asset Management; Alis Drumgo, as the Deputy Administrator for Development and Economic Opportunity; Jean Duncan, as the Administrator of Infrastructure and Mobility; Abbye Feeley, as the Deputy Administrator for Development and Economic Opportunity; Christine Glover, as the Director of Internal Audit; Russell Haupert, as the Director of Technology and Innovation; Sherisha Hills, as the Director of Parks and Recreation; David Ingram; as the Executive Director of the Tampa Convention Center; Dennis Rogero, as the Chief Financial Officer; Sal Ruggiero, as the Deputy Administrator of Infrastructure Services; Adam Smith, as the Director of Communications; Nicole Travis; as the Administrator for Development and Economic Opportunity; Barbara Tripp, as the Fire Chief; Larry Washington, as the Director of Solid Waste; Eric Weiss, as the Director of Wastewater; Ocea Wynn, as the Administrator of Neighborhood and Community Affairs; and Andrea Zelman, as the City Attorney; providing an effective date.\n \nMemorandum from Chair Maniscalco, requesting that said agenda item be heard as the first item on the agenda. (To be R/F)",
+      "rawTitle": "File No. F23-81690\nResolution approving the nominations of the Mayor and appointing the following department heads, officers and personnel of the City of Tampa: Kelly Austin, as the Director of Human Resources and Talent Development; Brad Baird, as the Deputy Administrator of Infrastructure; John Bennett, as the Chief of Staff; Lee Bercaw, as the Interim Chief of Police; Vik Bhide, as the Director of Mobility; Adriana Colina, as the Director of Logistics and Asset Management; Alis Drumgo, as the Deputy Administrator for Development and Economic Opportunity; Jean Duncan, as the Administrator of Infrastructure and Mobility; Abbye Feeley, as the Deputy Administrator for Development and Economic Opportunity; Christine Glover, as the Director of Internal Audit; Russell Haupert, as the Director of Technology and Innovation; Sherisha Hills, as the Director of Parks and Recreation; David Ingram; as the Executive Director of the Tampa Convention Center; Dennis Rogero, as the Chief Financial Officer; Sal Ruggiero, as the Deputy Administrator of Infrastructure Services; Adam Smith, as the Director of Communications; Nicole Travis; as the Administrator for Development and Economic Opportunity; Barbara Tripp, as the Fire Chief; Larry Washington, as the Director of Solid Waste; Eric Weiss, as the Director of Wastewater; Ocea Wynn, as the Administrator of Neighborhood and Community Affairs; and Andrea Zelman, as the City Attorney; providing an effective date.\n \nMemorandum from Chair Maniscalco, requesting that said agenda item be heard as the first item on the agenda. (To be R/F)",
+      "fileNumber": "F23-81690",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-05-18"
+}

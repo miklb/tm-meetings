@@ -1,0 +1,56 @@
+{
+  "meetingId": "2059",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "7/27/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2059&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "Memorandum from Councilmember Viera, requesting that Council present a commendation to Mechy Fernandez Wright, to honor her as the first female firefighter in the City of Tampa on the 45th anniversary of her hiring. (To be R/F)",
+      "rawTitle": "Memorandum from Councilmember Viera, requesting that Council present a commendation to Mechy Fernandez Wright, to honor her as the first female firefighter in the City of Tampa on the 45th anniversary of her hiring. (To be R/F)",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "walkons",
+      "continuedToDate": null
+    },
+    {
+      "number": 38,
+      "agendaItemId": null,
+      "title": "File No. BZP23-82663\nResolution partially vacating the plat of revised map of Macfarlane’s Additions to West Tampa, as recorded in Plat Book 3, Page 30, of the public records of Hillsborough County and approving a replat of same to be known as Cigar Loft Townhomes at Albany Warren Ave Townhomes Subdivision, contingent upon certain conditions; authorizing the Chairman of the City Council and the City Clerk to execute a proper certificate of the replat; providing an effective date.\n \nMemorandum from Ron Wigginton, Assistant City Attorney, transmitting a substitute resolution for said agenda item. (To be R/F) (Title of said substitute resolution listed below)\n \nSubstitute resolution partially vacating the plat of revised map of MacFarlane’s Additions to West Tampa, as recorded in Plat Book 3, Page 30, of the public records of Hillsborough County and approving a replat of same to be known as Cigar Loft Townhomes at Albany, contingent upon certain conditions; authorizing the Chairman of the City Council and the City Clerk to execute a proper certificate of the replat; providing an effective date.",
+      "rawTitle": "File No. BZP23-82663\nResolution partially vacating the plat of revised map of Macfarlane’s Additions to West Tampa, as recorded in Plat Book 3, Page 30, of the public records of Hillsborough County and approving a replat of same to be known as Cigar Loft Townhomes at Albany Warren Ave Townhomes Subdivision, contingent upon certain conditions; authorizing the Chairman of the City Council and the City Clerk to execute a proper certificate of the replat; providing an effective date.\n \nMemorandum from Ron Wigginton, Assistant City Attorney, transmitting a substitute resolution for said agenda item. (To be R/F) (Title of said substitute resolution listed below)\n \nSubstitute resolution partially vacating the plat of revised map of MacFarlane’s Additions to West Tampa, as recorded in Plat Book 3, Page 30, of the public records of Hillsborough County and approving a replat of same to be known as Cigar Loft Townhomes at Albany, contingent upon certain conditions; authorizing the Chairman of the City Council and the City Clerk to execute a proper certificate of the replat; providing an effective date.",
+      "fileNumber": "BZP23-82663",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 50,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 27\nPublic hearing for all matters pertinent to the proposed suspension of an approval to sell alcoholic beverages relating to the social House, located at 6310 N. Florida Avenue. (Motion to schedule said public hearing initiated by Clendenin-Viera on June 22, 2023)\n \nMemorandum from Eric Cotton, Zoning Administrator, requesting that said public hearing be removed from the agenda. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 27\nPublic hearing for all matters pertinent to the proposed suspension of an approval to sell alcoholic beverages relating to the social House, located at 6310 N. Florida Avenue. (Motion to schedule said public hearing initiated by Clendenin-Viera on June 22, 2023)\n \nMemorandum from Eric Cotton, Zoning Administrator, requesting that said public hearing be removed from the agenda. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-07-27"
+}

@@ -1,0 +1,66 @@
+{
+  "meetingId": "2111",
+  "meetingType": "special",
+  "meetingName": "Council Special",
+  "meetingTime": "14:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "5/1/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2111&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "Election of Chair of the City Council of the City of Tampa",
+      "rawTitle": "Election of Chair of the City Council of the City of Tampa",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "ELECTION OF OFFICERS:"
+    },
+    {
+      "number": 2,
+      "agendaItemId": null,
+      "title": "Election of the Chair Pro-Tem of the City Council of the City of Tampa.",
+      "rawTitle": "Election of the Chair Pro-Tem of the City Council of the City of Tampa.",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "ELECTION OF OFFICERS:"
+    },
+    {
+      "number": 3,
+      "agendaItemId": null,
+      "title": "Election by City Council of the Chair of the Community Redevelopment Agency (CRA).",
+      "rawTitle": "Election by City Council of the Chair of the Community Redevelopment Agency (CRA).",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "ELECTION OF OFFICERS:"
+    },
+    {
+      "number": 4,
+      "agendaItemId": null,
+      "title": "Election by City Council of the Vice-Chair of the Community Redevelopment Agency (CRA).",
+      "rawTitle": "Election by City Council of the Vice-Chair of the Community Redevelopment Agency (CRA).",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "ELECTION OF OFFICERS:"
+    }
+  ],
+  "formattedDate": "2023-05-01"
+}

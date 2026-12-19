@@ -1,0 +1,28 @@
+{
+  "meetingId": "2019",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "7/13/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2019&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 121,
+      "agendaItemId": null,
+      "title": "File No. SU1-23-54-C\nReview hearing on petition for review filed by Ely Payne, Baysite Engineering LLC, requesting a review hearing regarding a decision of the Zoning Administrator/Historic Preservation Manager, SU1-23-000054, pertaining to the property located at 4901 & 4903 South Quincy Street. (Original motion to schedule said review hearing initiated by Miranda-Viera on June 1, 2023)\n \nEmail from  P. Ely Payne, requesting that said review hearing be withdrawn. (To be R/F)",
+      "rawTitle": "File No. SU1-23-54-C\nReview hearing on petition for review filed by Ely Payne, Baysite Engineering LLC, requesting a review hearing regarding a decision of the Zoning Administrator/Historic Preservation Manager, SU1-23-000054, pertaining to the property located at 4901 & 4903 South Quincy Street. (Original motion to schedule said review hearing initiated by Miranda-Viera on June 1, 2023)\n \nEmail from  P. Ely Payne, requesting that said review hearing be withdrawn. (To be R/F)",
+      "fileNumber": "SU1-23-54-C",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-07-13"
+}

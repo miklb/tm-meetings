@@ -1,0 +1,27 @@
+{
+  "meetingId": "2104",
+  "meetingType": "special",
+  "meetingName": "Council Special",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "8/14/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2104&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "File No. B2024-2\nSpecial Call FY2024 Budget Workshop. (Original motion initiated by Miranda-Henderson on August 3, 2023)",
+      "rawTitle": "File No. B2024-2\nSpecial Call FY2024 Budget Workshop. (Original motion initiated by Miranda-Henderson on August 3, 2023)",
+      "fileNumber": "B2024-2",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2023-08-14"
+}

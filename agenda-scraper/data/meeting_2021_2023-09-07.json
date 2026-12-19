@@ -1,0 +1,42 @@
+{
+  "meetingId": "2021",
+  "meetingType": "regular",
+  "meetingName": "Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": true,
+  "meetingDate": "9/7/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2021&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 72,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 11 & 18; CM23-82356; CM23-82357; and CM23-82358\nTampa Fire Rescue and Tampa Police Department to provide an action plan to address the fire and police deficits as part of a Public Safety Master Plan; further, that said plan include various potential revenue sources to cure these deficits, including funding for additional stations, manpower, equipment, and mental health support, utilizing updated and timely data points. (Original motion initiated by Viera-Hurtak on March 16, 2023)(Updated motion initiated by Viera-Clendenin on June 15, 2023)(Public safety related motions consolidated by Viera-Carlson on August 24, 2023)(Continued from August 31, 2023)\n \nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 11 & 18; CM23-82356; CM23-82357; and CM23-82358\nTampa Fire Rescue and Tampa Police Department to provide an action plan to address the fire and police deficits as part of a Public Safety Master Plan; further, that said plan include various potential revenue sources to cure these deficits, including funding for additional stations, manpower, equipment, and mental health support, utilizing updated and timely data points. (Original motion initiated by Viera-Hurtak on March 16, 2023)(Updated motion initiated by Viera-Clendenin on June 15, 2023)(Public safety related motions consolidated by Viera-Carlson on August 24, 2023)(Continued from August 31, 2023)\n \nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 73,
+      "agendaItemId": null,
+      "title": "File No. CM23-83546\nStaff and the construction company to appear to explain why residents were not allowed to ask questions during the East Tampa Rec Center final renderings meeting, and a dedicated plan on how residents can have regular updates and Q&A sessions throughout the project; further, that SKANSKA be recommended to look at the history of the SESH Stormwater Project and its successes and failures in crafting the plan. (Original motion initiated by Hurtak-Henderson on August 24, 2023)\n \nMemorandum from Councilmember Hurtak, requesting that said agenda item be heard after Item 5. (To be R/F)",
+      "rawTitle": "File No. CM23-83546\nStaff and the construction company to appear to explain why residents were not allowed to ask questions during the East Tampa Rec Center final renderings meeting, and a dedicated plan on how residents can have regular updates and Q&A sessions throughout the project; further, that SKANSKA be recommended to look at the history of the SESH Stormwater Project and its successes and failures in crafting the plan. (Original motion initiated by Hurtak-Henderson on August 24, 2023)\n \nMemorandum from Councilmember Hurtak, requesting that said agenda item be heard after Item 5. (To be R/F)",
+      "fileNumber": "CM23-83546",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2023-09-07"
+}

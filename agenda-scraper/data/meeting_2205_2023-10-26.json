@@ -1,0 +1,79 @@
+{
+  "meetingId": "2205",
+  "meetingType": "workshop",
+  "meetingName": "Council Workshop",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "10/26/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2205&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 11\nAdministration to present a proposed plan of action for bonding of future fire stations for public safety needs; further, that the plan include all revenue sources and not just public safety impact fees, and to include bonding projects for all stations needs across the city.  (Updated motion initiated by Viera-Hurtak on September 7, 2023)(Updated motion to reschedule from December 7, 2023 initiated by Viera-Clendenin on September 21, 2023)(Updated motion to reschedule from October 5, 2023 to October 26, 2023 initiated by Viera-Hurtak on September 28, 2023)",
+      "rawTitle": "File No. E2023-8 CH 11\nAdministration to present a proposed plan of action for bonding of future fire stations for public safety needs; further, that the plan include all revenue sources and not just public safety impact fees, and to include bonding projects for all stations needs across the city.  (Updated motion initiated by Viera-Hurtak on September 7, 2023)(Updated motion to reschedule from December 7, 2023 initiated by Viera-Clendenin on September 21, 2023)(Updated motion to reschedule from October 5, 2023 to October 26, 2023 initiated by Viera-Hurtak on September 28, 2023)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 2,
+      "agendaItemId": null,
+      "title": "File No. CM23-83076\nStaff to present a written report on the different possible options of how the construction of a fixed rail extension of the streetcar to Palm Avenue could be funded, and a timeline by which it could be built with those different financial scenarios. (Original motion initiated by Clendenin-Viera on August 3, 2023) (Continued from September 21, 2023)",
+      "rawTitle": "File No. CM23-83076\nStaff to present a written report on the different possible options of how the construction of a fixed rail extension of the streetcar to Palm Avenue could be funded, and a timeline by which it could be built with those different financial scenarios. (Original motion initiated by Clendenin-Viera on August 3, 2023) (Continued from September 21, 2023)",
+      "fileNumber": "CM23-83076",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 3,
+      "agendaItemId": null,
+      "title": "File No. CM23-81953\nRepresentative of Port Tampa Bay to appear and explain why the City needs to protect Maritime land in Tampa; in addition, to provide an update on the approved master plan as it impacts the City of Tampa. (Original motion initiated by Carlson-Miranda on May 18, 2023)(Updated motion initiated by Clendenin-Miranda on August 24, 2023)(Continued from August 31, 2023)",
+      "rawTitle": "File No. CM23-81953\nRepresentative of Port Tampa Bay to appear and explain why the City needs to protect Maritime land in Tampa; in addition, to provide an update on the approved master plan as it impacts the City of Tampa. (Original motion initiated by Carlson-Miranda on May 18, 2023)(Updated motion initiated by Clendenin-Miranda on August 24, 2023)(Continued from August 31, 2023)",
+      "fileNumber": "CM23-81953",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 4,
+      "agendaItemId": null,
+      "title": "File No. CM23-79913\nStephen Benson, City Planning Director, and staff to provide a written report regarding the Natural Resources Advisory Committee and how we can further increase the meeting times during the year, the makeup of the board and how we can expand it, tweak it and modify it. (Original motion initiated by Hurtak-Carlson on February 2, 2023) (Continued from March 16, 2023 and April 20, 2023)(Updated motion initiated by Maniscalco-Gudes on April 27, 2023)(Continued from July 13, 2023)\n \nMemorandum from Evan Johnson, Chief Planner, and Brian Knox, Senior Forester Examiner, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM23-79913\nStephen Benson, City Planning Director, and staff to provide a written report regarding the Natural Resources Advisory Committee and how we can further increase the meeting times during the year, the makeup of the board and how we can expand it, tweak it and modify it. (Original motion initiated by Hurtak-Carlson on February 2, 2023) (Continued from March 16, 2023 and April 20, 2023)(Updated motion initiated by Maniscalco-Gudes on April 27, 2023)(Continued from July 13, 2023)\n \nMemorandum from Evan Johnson, Chief Planner, and Brian Knox, Senior Forester Examiner, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CM23-79913",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 5,
+      "agendaItemId": null,
+      "title": "File No. E2023-8 CH 27\nCouncil to have discussion on PDs. (Original motion initiated by Clendenin-Carlson on July 13, 2023)\nMemorandum from Councilmember Alan Clendenin, requesting that said agenda item be continued to November 30, 2023. (To be R/F)",
+      "rawTitle": "File No. E2023-8 CH 27\nCouncil to have discussion on PDs. (Original motion initiated by Clendenin-Carlson on July 13, 2023)\nMemorandum from Councilmember Alan Clendenin, requesting that said agenda item be continued to November 30, 2023. (To be R/F)",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2023-10-26"
+}

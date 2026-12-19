@@ -1,0 +1,29 @@
+{
+  "meetingId": "2381",
+  "meetingType": "special",
+  "meetingName": "Council Special Discussion Meeting",
+  "meetingTime": "08:30",
+  "agendaType": "DRAFT",
+  "isAddendum": false,
+  "meetingDate": "12/7/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2381&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "1966",
+      "title": "File No. E2023-48\nSpecial Discussion Meeting is being held pursuant to Tampa City Council Rules of Procedure Rule 3E, for the discussion of options for improvement to the efficiency of meetings. No official action will be taken. A quorum is not required. There will be no opportunity for public comment.",
+      "rawTitle": "File No. E2023-48\nSpecial Discussion Meeting is being held pursuant to Tampa City Council Rules of Procedure Rule 3E, for the discussion of options for improvement to the efficiency of meetings. No official action will be taken. A quorum is not required. There will be no opportunity for public comment.",
+      "fileNumber": "E2023-48",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "SPECIAL DISCUSSION MEETING CALLED TO ORDER – GUIDO MANISCALCO, CHAIR"
+    }
+  ],
+  "formattedDate": "2023-12-07"
+}

@@ -1,0 +1,27 @@
+{
+  "meetingId": "2105",
+  "meetingType": "special",
+  "meetingName": "Council Special",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "5/22/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2105&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "File No. B2023-2\nResolution making certain changes in the budget of the City of Tampa for the fiscal year ending September 30, 2023; approving the transfer, reallocation, and/or appropriation of $20,002,430 within the American Rescue Plan Act Fund, ARPA Capital Construction Project Fund, Housing Non-Grants Fund, Utilities Services Tax Capital Construction Fund and the General Fund, to be used for various purposes; providing an effective date.",
+      "rawTitle": "File No. B2023-2\nResolution making certain changes in the budget of the City of Tampa for the fiscal year ending September 30, 2023; approving the transfer, reallocation, and/or appropriation of $20,002,430 within the American Rescue Plan Act Fund, ARPA Capital Construction Project Fund, Housing Non-Grants Fund, Utilities Services Tax Capital Construction Fund and the General Fund, to be used for various purposes; providing an effective date.",
+      "fileNumber": "B2023-2",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "SPECIAL CALL MEETING:"
+    }
+  ],
+  "formattedDate": "2023-05-22"
+}

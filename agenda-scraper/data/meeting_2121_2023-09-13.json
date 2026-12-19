@@ -1,0 +1,40 @@
+{
+  "meetingId": "2121",
+  "meetingType": "special",
+  "meetingName": "Council Special",
+  "meetingTime": "15:00",
+  "agendaType": "FINAL",
+  "preSwitch": true,
+  "isAddendum": false,
+  "meetingDate": "9/13/2023",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2121&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": null,
+      "title": "File No. B2024-2\nStaff to report on the feasibility of including Design Funds and potential Land Acquisition plans for fire stations and/or expansions at the following 3 station locations in the FY24 budget: Downtown, North Tampa/Fowler, and K-Bar Ranch. (Motion to defer said item for discussion initiated by Viera-Carlson on September 5, 2023)",
+      "rawTitle": "File No. B2024-2\nStaff to report on the feasibility of including Design Funds and potential Land Acquisition plans for fire stations and/or expansions at the following 3 station locations in the FY24 budget: Downtown, North Tampa/Fowler, and K-Bar Ranch. (Motion to defer said item for discussion initiated by Viera-Carlson on September 5, 2023)",
+      "fileNumber": "B2024-2",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 2,
+      "agendaItemId": null,
+      "title": "File No. B2024-2\nCouncil to discuss changes to the Fiscal Year 2024 Budget and Capital Improvement Plan for the City of Tampa, as amended by City Council.",
+      "rawTitle": "File No. B2024-2\nCouncil to discuss changes to the Fiscal Year 2024 Budget and Capital Improvement Plan for the City of Tampa, as amended by City Council.",
+      "fileNumber": "B2024-2",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2023-09-13"
+}
