@@ -28,6 +28,16 @@ test('front matter, item, mirrored document and supporter line', () => {
   assert.doesNotMatch(md, /## Transcript|## Video/);
 });
 
+test('an unnumbered walk-on is labeled, not "null."', () => {
+  const md = meetingMarkdown({ ...base, items: [{ item_number: null, file_number: null, title: 'Memo.', documents: [] }] }, site);
+  assert.match(md, /^### Walk-on\n\nMemo\.$/m);
+});
+
+test('a note about the agenda sits between the facts and the agenda', () => {
+  const md = meetingMarkdown({ ...base, agenda_note: 'No supporting documents.' }, site);
+  assert.match(md, /Official agenda: https:\/\/onbase\.example\/7\n\nNo supporting documents\.\n\n## Agenda/);
+});
+
 test('consecutive segments from one speaker become one turn', () => {
   const md = meetingMarkdown({ ...base, transcript_segments: [
     { speaker: 'Chair', timestamp: '9:00:00AM', text: 'Call to order.' },

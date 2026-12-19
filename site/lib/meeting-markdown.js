@@ -15,7 +15,7 @@ function cleanTitle(title) {
 const oneLine = (s) => String(s || '').replace(/\s+/g, ' ').trim();
 
 function item(it) {
-  const head = `### ${it.item_number}.${it.file_number ? ` File No. ${it.file_number}` : ''}`;
+  const head = `### ${it.item_number ? `${it.item_number}.` : 'Walk-on'}${it.file_number ? ` File No. ${it.file_number}` : ''}`;
   const out = [head, '', oneLine(cleanTitle(it.title))];
   if (it.continued_to_date) out.push('', `Continued to ${it.continued_to_date}`);
   if (it.background && it.background.trim()) out.push('', '**Background**', '', oneLine(it.background));
@@ -61,6 +61,7 @@ function meetingMarkdown(detail, site) {
   if (detail.item_count) facts.push(`Agenda items: ${detail.item_count}`);
   if (detail.source_url) facts.push(`Official agenda: ${detail.source_url}`);
   parts.push(facts.map((f) => `- ${f}`).join('\n'));
+  if (detail.agenda_note) parts.push(detail.agenda_note);
 
   if (detail.videos.length) {
     parts.push('## Video', detail.videos.map((v) =>

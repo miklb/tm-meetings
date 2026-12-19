@@ -1,12 +1,13 @@
 {# Render a single agenda item. Set idPrefix before including when the same
    agenda_item_id can appear twice on a page (addendum items re-list parent
    items they amend). Items without an OnBase id (older scrapes) fall back to
-   their item number so every id on the page stays unique. #}
+   their item number, and unnumbered walk-ons to their place in the list, so
+   every id on the page stays unique. #}
 {% set idPrefix = idPrefix or "item" %}
-{% set itemKey = item.agenda_item_id or ("n" ~ (item.item_number or loop.index)) %}
+{% set itemKey = item.agenda_item_id or (("n" ~ item.item_number) if item.item_number else ("walkon" ~ loop.index)) %}
 <li class="agenda-item" id="{{ idPrefix }}-{{ itemKey }}">
     <div class="item-header">
-        <span class="item-number">{{ item.item_number }}.</span>
+        <span class="item-number">{% if item.item_number %}{{ item.item_number }}.{% else %}Walk-on{% endif %}</span>
         {% if item.file_number %}
             <span class="file-number">
                 <a href="#{{ idPrefix }}-{{ itemKey }}">{{ item.file_number }}</a>

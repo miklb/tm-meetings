@@ -25,6 +25,9 @@
           (opens in new tab)</span></a>
     </p>
   {% endif %}
+  {% if meeting.agenda_note %}
+    <p>{{ meeting.agenda_note }}</p>
+  {% endif %}
 </div>
 
 {% set detail = meetings.details[meeting.id] %}

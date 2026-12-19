@@ -75,7 +75,8 @@ module.exports = function () {
   // Prepared statements for detail queries
   // ------------------------------------------------------------------
   const stmtItems = db.prepare(`
-    SELECT * FROM agenda_items WHERE meeting_id = ? AND from_addendum = 0 ORDER BY item_number
+    SELECT * FROM agenda_items WHERE meeting_id = ? AND from_addendum = 0
+    ORDER BY CAST(item_number AS INTEGER), id -- "2a" and "2b" sort with 2
   `);
   // Items build-db.js folded in from an addendum (a second OnBase meeting on
   // the same date). Rendered as their own block, grouped by the addendum's

@@ -390,3 +390,30 @@ test('a transcript with no video mapping is typed from its page header', () => {
   assert.equal(type('TAMPA CITY COUNCIL SPECIAL CALL BUDGET WORKSHOP'), 'workshop');
   assert.equal(type('TAMPA CITY COUNCIL SPECIAL CALL EVENING MEETING'), 'evening');
 });
+
+// ---------------------------------------------------------------------------
+// Agendas from before the City's November 2023 system change
+// ---------------------------------------------------------------------------
+
+test('a pre-switch agenda carries a note, keeps "2a" as written, and a current one has no note', () => {
+  const f = makeFixture();
+  f.meeting({ id: 1820, date: '2023-09-07', items: [f.item(1, 'E2023-15', { agendaItemId: null, number: 1 }), f.item(2, 'CM23-83539', { agendaItemId: null, number: '2a' })] });
+  f.meeting({ id: 154, date: '2023-11-16', items: [f.item(10, 'CM23-1')] });
+  f.meeting({ id: 1812, date: '2023-07-27', items: [] });
+  const patch = (id, date, extra) => {
+    const p = path.join(f.dataDir, `meeting_${id}_${date}.json`);
+    fs.writeFileSync(p, JSON.stringify({ ...JSON.parse(fs.readFileSync(p, 'utf8')), ...extra }));
+  };
+  patch(1820, '2023-09-07', { preSwitch: true });
+  patch(1812, '2023-07-27', { preSwitch: true, postedAgendaDate: '2023-08-03' });
+
+  buildDatabase({ dataDir: f.dataDir, transcriptDir: f.transcriptDir, output: f.output, log: { info() {}, warn() {} } });
+  const db = new Database(f.output, { readonly: true });
+  const note = (id) => db.prepare('SELECT agenda_note FROM meetings WHERE id = ?').get(id).agenda_note;
+  assert.match(note(1820), /no supporting documents/);
+  assert.match(note(1812), /dated August 3, 2023, so its items are not listed/);
+  assert.equal(note(154), null);
+  assert.deepEqual(db.prepare('SELECT item_number FROM agenda_items WHERE meeting_id = 1820 ORDER BY CAST(item_number AS INTEGER), id').all().map((r) => r.item_number), [1, '2a']);
+  db.close();
+  fs.rmSync(f.root, { recursive: true, force: true });
+});

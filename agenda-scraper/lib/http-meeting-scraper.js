@@ -25,6 +25,11 @@ const {
   parseAgendaSections,
   parseAddendumSections,
   parseStaticAddendumItems,
+  isPreSwitchAgenda,
+  wrongAgendaDate,
+  extractPreSwitchAgendaType,
+  preSwitchFileNumber,
+  parsePreSwitchAgendaItems,
   parseSupportingDocuments
 } = require('./http-utils');
 
@@ -338,6 +343,10 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
   const meetingTime = extractMeetingTime(html) || null;
   console.log(`[HTTP] Meeting time: ${meetingTime || '[unknown]'}`);
 
+  // Agendas from before Nov. 16, 2023 are one static page with no item links
+  const preSwitch = isPreSwitchAgenda(meetingDate);
+  const readAgendaType = () => (preSwitch ? extractPreSwitchAgendaType(agendaHtml) : extractAgendaType(agendaHtml));
+
   // Parse agenda table
   let agendaItems = parseAgendaTable(agendaHtml, extractFileNumber);
   console.log(`[HTTP] Found ${agendaItems.length} agenda items`);
@@ -349,8 +358,19 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
   // loadAgendaItem links, so the structural parse finds nothing. Fall back
   // to the static addendum parser before giving up.
   if (agendaItems.length === 0 && isAddendum) {
-    agendaItems = parseStaticAddendumItems(agendaHtml, extractFileNumber);
+    agendaItems = parseStaticAddendumItems(
+      agendaHtml,
+      preSwitch ? (text) => preSwitchFileNumber(text, extractFileNumber) : extractFileNumber
+    );
     console.log(`[HTTP] Static addendum fallback found ${agendaItems.length} item(s)`);
+  }
+
+  const postedAgendaDate = preSwitch && !isAddendum ? wrongAgendaDate(agendaHtml, meetingDate) : null;
+  if (postedAgendaDate) {
+    console.warn(`[HTTP] The agenda posted for meeting ${meetingId} (${meetingDate}) is dated ${postedAgendaDate} — its items were not taken.`);
+  } else if (agendaItems.length === 0 && preSwitch && !isAddendum) {
+    agendaItems = parsePreSwitchAgendaItems(agendaHtml, extractFileNumber);
+    console.log(`[HTTP] Pre-switch agenda (no item links): ${agendaItems.length} item(s), no documents`);
   }
 
   if (agendaItems.length === 0) {
@@ -360,7 +380,9 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
       meetingType,
       meetingName,
       meetingTime,
-      agendaType: extractAgendaType(agendaHtml),
+      agendaType: readAgendaType(),
+      ...(preSwitch && { preSwitch }),
+      ...(postedAgendaDate && { postedAgendaDate }),
       isAddendum,
       meetingDate,
       sourceUrl: `${AGENDA_BASE}/Documents/ViewAgenda?meetingId=${meetingId}&type=agenda&doctype=1`,
@@ -369,7 +391,7 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
   }
 
   // Extract agenda type (DRAFT or FINAL)
-  const agendaType = extractAgendaType(agendaHtml);
+  const agendaType = readAgendaType();
   console.log(`[HTTP] Agenda type: ${agendaType}`);
 
   // Process each agenda item with concurrency limit
@@ -551,8 +573,8 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
     // so downstream emitters can render real section headings. Additive:
     // null when the agenda has no section rows.
     const sectionMap = parseAgendaSections(agendaHtml);
-    processedItems.forEach(item => {
-      item.section = sectionMap.get(item.number) ?? null;
+    processedItems.forEach((item, idx) => {
+      item.section = sectionMap.get(item.number) ?? agendaItems[idx].section ?? null;
     });
   }
 
@@ -563,6 +585,8 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
     meetingName,
     meetingTime,
     agendaType,
+    // Set only on agendas that never had item links or documents in OnBase
+    ...(preSwitch && { preSwitch }),
     isAddendum,
     meetingDate,
     sourceUrl: `${AGENDA_BASE}/Documents/ViewAgenda?meetingId=${meetingId}&type=agenda&doctype=1`,

@@ -1,10 +1,11 @@
 # OnBase date search and gap backfill: notes and prompts
 
 _Written 2026-10-29 from a research session in `~/tampa-monitor`. Everything
-under "Verified" was tested by hand that day with curl. Updated 2026-12-18:
-transcripts are done, agendas are not. What's left is in issue #137._
+under "Verified" was tested by hand that day with curl. Updated 2026-12-19:
+transcripts are done; agendas are done through 2023. What's left is in issue
+#137._
 
-## Status, 2026-12-18
+## Status, 2026-12-19
 
 - **Transcripts: done.** 138 council and CRA transcripts, 2023-05-01 to
   2025-06-26 (pkeys 2474 to 2613), are in the archive without agendas or video.
@@ -13,11 +14,30 @@ transcripts are done, agendas are not. What's left is in issue #137._
 - **Not covered:** 2023-01-20 to 2023-04-30.
 - **No City transcript:** 2023-12-21, 2024-02-01, 2024-07-25, 2024-09-17,
   2024-12-05, 2024-12-12, 2024-12-19.
-- **Agendas, 2023-11-30 on:** the current scraper handles the format (tested on
-  OnBase 2437, 2024-10-03). 133 OnBase entries to 2025-07-16, 24 of them addenda.
-- **Agendas, 2023-05-01 to 2023-11-16:** older format, zero items from the
-  scraper, so they need their own parser. 53 entries. The last one, 2023-11-16,
-  is untested.
+- **Agendas, 2023-05-01 to 2023-12-31: done.** 60 OnBase entries. Documents are
+  not mirrored; items link the City's copies.
+- **The switch, 2023-11-16.** From that meeting on, OnBase links each item to its
+  own page and documents. Earlier agendas are one static page: item numbers,
+  file numbers and descriptions, no documents and no agenda packet. They parse
+  with `parsePreSwitchAgendaItems` (`agenda-scraper/lib/http-utils.js`), their
+  JSON says `preSwitch: true`, and `meetings.agenda_note` says so on the page.
+- **Where the older documents are.** Those agendas point to the City's earlier
+  "Sire" site, which drops the connection (checked 2026-12-19). The City's
+  [Public Access Viewer](https://tampagov.hylandcloud.com/251publicaccess/) has
+  signed resolutions and ordinances from 2019 on, by number or meeting date, as
+  scans. Nothing here reads it.
+- **No agenda for 2023-07-27** (OnBase 1812): the City posted the Aug. 3 draft
+  there. The scraper compares the printed date with the meeting's and leaves a
+  mismatch out (`postedAgendaDate`).
+- **Smaller holes in 2023:** OnBase has no agenda for the Nov. 9 CRA meeting. The
+  June 8 CRA retreat (2373) posts a schedule with no numbered items. Neither the
+  retreat nor the Dec. 7 special discussion (2381) has a City transcript here.
+- **Agendas, 2024-01-01 to 2025-07-16:** not started. The current scraper handles
+  the format (tested on OnBase 2437, 2024-10-03).
+- **Pull past meetings with `json-scraper.js <id> --type <type>`,** not
+  `process-agenda.sh`, which would also mirror the documents and write agenda
+  posts. The nightly scrape reads only the current list, so it never touches
+  these files, and alerts go out only for meeting ids named by hand.
 - **Search:** a working version of the date-range search below exists in a
   separate private research toolkit. `pipeline/` still has none.
 
@@ -158,7 +178,7 @@ both directions. Speaker turns look like
 ## Open questions before a big backfill
 
 1. **Agenda format before the SIRE → OnBase migration (fall 2023).** _Answered
-   2026-12-18: the scraper finds no items in them; see Status._ Older
+   2026-12-19: they parse, without documents; see Status._ Older
    meetings were migrated into OnBase. Does `json-scraper.js` parse them, and do
    supporting documents download? Test one meeting first (OnBase 1820,
    2023-09-07 regular).
@@ -173,8 +193,10 @@ both directions. Speaker turns look like
 6. **Politeness.** Batch by month with pauses. No retry storms against OnBase
    or CTTV.
 7. **Nightly CI** must not pick up historical meeting files as "changes."
+   _Answered 2026-12-19: it doesn't; see Status._
 8. **Agenda posts.** Historical meetings probably shouldn't generate tm-static
-   agenda posts. Check what `process-agenda.sh` does for past dates.
+   agenda posts. Check what `process-agenda.sh` does for past dates. _Answered
+   2026-12-19: it writes them; use `json-scraper.js`._
 
 ## Suggested prompts (for a session opened inside `meetings/`)
 
@@ -201,7 +223,7 @@ both directions. Speaker turns look like
 > strictly date-ordered (2502 = 2023-09-14), so walk a margin past each end.
 
 **3. Prove one historical meeting end to end** _(for the older agenda format;
-its transcript is already in. For 2023-11-30 on, start with prompt 4)_
+done 2026-12-19; start with prompt 4)_
 
 > Using the two tools, archive the 2023-09-07 regular meeting (OnBase 1820,
 > addendum 2021, transcript pkey 2499) with `--skip-video` and no site deploy.
@@ -212,7 +234,7 @@ its transcript is already in. For 2023-11-30 on, start with prompt 4)_
 **4. Generate the gap checklist and run batches**
 
 > Generate `docs/plans/backfill-2023-2025-checklist.md` in the same format as
-> `backfill-2025-checklist.md` for 2023-11-30 to 2025-07-16 (OnBase search;
+> `backfill-2025-checklist.md` for 2024-01-01 to 2025-07-16 (OnBase search;
 > transcripts are already in). Then process one month at a time with `--skip-video`, rebuilding
 > the db once per batch, and update the checklist as you go. Pause after each
 > month for me to spot-check.

@@ -86,7 +86,8 @@ CREATE TABLE meetings (
   source_url TEXT,
   item_count INTEGER DEFAULT 0,    -- own items + folded addendum items
   transcript_source_id TEXT,       -- tampagov transcript pkey once matched
-  addendum_ids TEXT                -- JSON array of OnBase ids folded into this meeting
+  addendum_ids TEXT,               -- JSON array of OnBase ids folded into this meeting
+  agenda_note TEXT                 -- caveat shown on the page (pre-Nov. 16, 2023 agendas have no documents)
 );
 
 CREATE TABLE agenda_items (

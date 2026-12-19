@@ -488,6 +488,124 @@ function parseStaticAddendumItems(html, extractFileNumber) {
   return items;
 }
 
+/**
+ * First meeting whose OnBase agenda links each item to its own page (and so to
+ * its documents). Agendas before it came over from the City's earlier system
+ * as one static page: numbers, file numbers and descriptions, no links.
+ */
+const ITEM_LINKS_SINCE = '2023-11-16';
+
+/**
+ * True for an agenda from before the City's switch to item links.
+ * Decided by date, not by "no links found", so a current agenda that comes
+ * back broken is never read as an old one.
+ * @param {string} meetingDate - Date as scraped ("9/7/2023", "September 7, 2023")
+ * @returns {boolean}
+ */
+function isPreSwitchAgenda(meetingDate) {
+  const iso = toIsoDate(meetingDate);
+  return iso !== null && iso < ITEM_LINKS_SINCE;
+}
+
+/** "9/7/2023" or "September 7, 2023" as YYYY-MM-DD; null when unreadable. */
+function toIsoDate(text) {
+  const d = new Date(text || '');
+  if (isNaN(d.getTime())) return null;
+  return [d.getFullYear(), d.getMonth() + 1, d.getDate()]
+    .map((n) => String(n).padStart(2, '0')).join('-');
+}
+
+/**
+ * The date a pre-switch agenda prints in its own header ("DATE: 08/03/2023"),
+ * when it is not the meeting's date. The City posted the Aug. 3, 2023 draft
+ * under the July 27 meeting; taking its items would file them on the wrong day.
+ * @param {string} html - Agenda HTML
+ * @param {string} meetingDate - Date of the meeting the agenda is posted under
+ * @returns {string|null} - YYYY-MM-DD of the other meeting, or null
+ */
+function wrongAgendaDate(html, meetingDate) {
+  const cheerio = require('cheerio');
+  const text = cheerio.load(html)('body').text().replace(/\s+/g, ' ');
+  // No \b: the header's own lines run together ("REGULAR DRAFT AGENDADATE: 08/03/2023").
+  const printed = text.match(/DATE:\s*(\d{1,2}\/\d{1,2}\/\d{4}|[A-Z][a-z]+ \d{1,2}, \d{4})/);
+  const iso = printed && toIsoDate(printed[1]);
+  return iso && iso !== toIsoDate(meetingDate) ? iso : null;
+}
+
+/**
+ * FINAL or DRAFT for a pre-switch agenda. The label sits in a plain block
+ * there, not the <h1> current agendas use. Null when the page has neither
+ * (a CRA retreat notice).
+ * @param {string} html - Agenda HTML
+ * @returns {string|null}
+ */
+function extractPreSwitchAgendaType(html) {
+  const cheerio = require('cheerio');
+  const match = cheerio.load(html)('body').text().replace(/\s+/g, '').match(/(FINAL|DRAFT)AGENDA/i);
+  return match ? match[1].toUpperCase() : null;
+}
+
+/**
+ * File number of a pre-switch item. Only one at the head of the item counts
+ * ("File No. CM23-83539", now and then a bare "REZ-23-18"): CRA items and
+ * walk-ons have none, and the general patterns would read "R/F" (receive and
+ * file) in their text as one.
+ * @param {string} text - Item text
+ * @param {Function} extractFileNumber - File number extraction function
+ * @returns {string|null}
+ */
+function preSwitchFileNumber(text, extractFileNumber) {
+  return /^\s*(?:File\s+No\b|[A-Z]{1,5}-?\d{2}-\d)/.test(text || '') ? extractFileNumber(text) : null;
+}
+
+/**
+ * Parse a pre-switch agenda. Each item is a table row with its number in one
+ * cell and its text in the next; now and then the row starts with a blank
+ * cell, or shares a table with another item. One-cell rows are headings.
+ * The clerk's lettered numbers ("2a.") are kept as strings.
+ * @param {string} html - Agenda HTML
+ * @param {Function} extractFileNumber - File number extraction function
+ * @returns {Array} - Same shape as parseAgendaTable, plus `section`
+ */
+function parsePreSwitchAgendaItems(html, extractFileNumber) {
+  const cheerio = require('cheerio');
+  const $ = cheerio.load(html);
+  const items = [];
+  let section = null;
+
+  $('tr').each((_, row) => {
+    const $row = $(row);
+    // A table inside an item's own text is part of that item.
+    if ($row.parents('td').length > 0) return;
+
+    const cells = $row.children('td').toArray().map((td) => blockText($(td))).filter(Boolean);
+    if (cells.length === 0) return;
+
+    if (cells.length === 1) {
+      const heading = cells[0].split('\n')[0].trim();
+      // "… continued" only repeats the outer heading after a page break, and
+      // longer one-cell rows are notices to the public.
+      if (!/\bcontinued\b/i.test(heading) && heading.length <= 160) section = heading;
+      return;
+    }
+
+    const number = cells[0].match(/^(\d+)\s*([a-z])?\.$/i);
+    if (!number) return;
+
+    const rawText = cells.slice(1).join('\n');
+    items.push({
+      number: number[2] ? `${number[1]}${number[2].toLowerCase()}` : parseInt(number[1], 10),
+      agendaItemId: null,
+      rawText,
+      linkId: null,
+      extractedFileNumber: preSwitchFileNumber(rawText, extractFileNumber),
+      section
+    });
+  });
+
+  return items;
+}
+
 module.exports = {
   BASE_URL,
   ONBASE_PATH,
@@ -504,5 +622,11 @@ module.exports = {
   parseAgendaSections,
   parseAddendumSections,
   parseStaticAddendumItems,
+  ITEM_LINKS_SINCE,
+  isPreSwitchAgenda,
+  wrongAgendaDate,
+  extractPreSwitchAgendaType,
+  preSwitchFileNumber,
+  parsePreSwitchAgendaItems,
   parseSupportingDocuments
 };

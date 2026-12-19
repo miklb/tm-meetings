@@ -54,7 +54,8 @@ CREATE TABLE IF NOT EXISTS meetings (
   source_url TEXT,
   item_count INTEGER DEFAULT 0,
   transcript_source_id TEXT,
-  addendum_ids TEXT
+  addendum_ids TEXT,
+  agenda_note TEXT
 );
 
 CREATE TABLE IF NOT EXISTS agenda_items (
@@ -716,10 +717,25 @@ function findParent(addendum, meetingsOnDate) {
   return pool.reduce((best, m) => (m.items.length > best.items.length ? m : best));
 }
 
+/**
+ * What a reader should know about a meeting's agenda before relying on it.
+ * Null for agendas with item links and documents (Nov. 16, 2023 on).
+ */
+function agendaNote(data) {
+  if (data.postedAgendaDate) {
+    const d = new Date(data.postedAgendaDate + 'T12:00:00');
+    const posted = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+    return `The agenda the City has posted for this meeting is dated ${posted}, so its items are not listed here.`;
+  }
+  if (!data.preSwitch) return null;
+  return 'The City changed agenda systems in November 2023. For meetings before Nov. 16, 2023, ' +
+    'its current system has item numbers and descriptions but no supporting documents.';
+}
+
 function importMeetings(db, meetings, addenda) {
   const insertMeeting = db.prepare(`
-    INSERT INTO meetings (id, date, meeting_type, title, clerk_title, agenda_type, source_url, item_count, addendum_ids)
-    VALUES (@id, @date, @meeting_type, @title, @clerk_title, @agenda_type, @source_url, @item_count, @addendum_ids)
+    INSERT INTO meetings (id, date, meeting_type, title, clerk_title, agenda_type, source_url, item_count, addendum_ids, agenda_note)
+    VALUES (@id, @date, @meeting_type, @title, @clerk_title, @agenda_type, @source_url, @item_count, @addendum_ids, @agenda_note)
   `);
   const insertItem = db.prepare(`
     INSERT INTO agenda_items
@@ -783,6 +799,7 @@ function importMeetings(db, meetings, addenda) {
       source_url: rec.data.sourceUrl || null,
       item_count: rec.items.length,
       addendum_ids: null,
+      agenda_note: agendaNote(rec.data),
     });
     stats.meetings++;
     insertItems(rec.meetingId, rec.items);
