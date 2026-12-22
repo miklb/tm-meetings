@@ -1,0 +1,715 @@
+{
+  "meetingId": "127",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "February 22, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=127&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "1515",
+      "title": "File No. TA/CPA 22-23\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Imagine 2040: Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and 205, 207 and 209 East Columbus Drive, from Community Commercial-35 (CC-35) and Residential-35 (R-35) to Urban Mixed Use-60 (UMU-60) and Community Mixed Use-35 (CMU-35); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date. (Continued from January 26, 2023, March 23, 2023 and August 31, 2023)\nEmail received from Tyler J. Hudson, Esq., requesting that said agenda item be withdrawn. (To be R/F)",
+      "rawTitle": "File No. TA/CPA 22-23\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Imagine 2040: Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and 205, 207 and 209 East Columbus Drive, from Community Commercial-35 (CC-35) and Residential-35 (R-35) to Urban Mixed Use-60 (UMU-60) and Community Mixed Use-35 (CMU-35); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date. (Continued from January 26, 2023, March 23, 2023 and August 31, 2023)\nEmail received from Tyler J. Hudson, Esq., requesting that said agenda item be withdrawn. (To be R/F)",
+      "fileNumber": "TA/CPA22-23",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA22-23 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA22-23%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25435&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA22-23 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA22-23 - ORDINANCE.PDF"
+        },
+        {
+          "title": "CPA22-23 - STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA22-23%20-%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25436&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA22-23 - STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA22-23 - STAFF REPORT.PDF"
+        },
+        {
+          "title": "CPA22-23 - PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA22-23%20-%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25437&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA22-23 - PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA22-23 - PC RESOLUTION.PDF"
+        },
+        {
+          "title": "S-TCC TRANSMITTAL_JAN 2023.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/S-TCC%20TRANSMITTAL_JAN%202023.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25438&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of S-TCC TRANSMITTAL_JAN 2023.PDF in a new tab",
+          "originalText": "S-TCC TRANSMITTAL_JAN 2023.PDF"
+        },
+        {
+          "title": "TA CPA 22-23 TCC PACKET_REVISED_032323.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2022-23%20TCC%20PACKET_REVISED_032323.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25439&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 22-23 TCC PACKET_REVISED_032323.PDF in a new tab",
+          "originalText": "TA CPA 22-23 TCC PACKET_REVISED_032323.PDF"
+        },
+        {
+          "title": "TA CPA 22-23 LEGAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2022-23%20LEGAL.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25440&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 22-23 LEGAL.PDF in a new tab",
+          "originalText": "TA CPA 22-23 LEGAL.PDF"
+        },
+        {
+          "title": "TACPA 22-33 - CONTINUANCE REQUEST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TACPA%2022-33%20-%20CONTINUANCE%20REQUEST.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25441&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TACPA 22-33 - CONTINUANCE REQUEST.PDF in a new tab",
+          "originalText": "TACPA 22-33 - CONTINUANCE REQUEST.PDF"
+        },
+        {
+          "title": "TA CPA 22-23 - WITHDRAWAL LETTER.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2022-23%20-%20WITHDRAWAL%20LETTER.PDF.pdf?documentType=1&meetingId=127&itemId=1515&publishId=25442&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 22-23 - WITHDRAWAL LETTER.PDF in a new tab",
+          "originalText": "TA CPA 22-23 - WITHDRAWAL LETTER.PDF"
+        }
+      ],
+      "folioNumbers": [
+        "191363.0000",
+        "191368.0000",
+        "191369.0000",
+        "1913691.0000",
+        "191370.0000",
+        "191371.0000",
+        "191373.0000",
+        "191374.0000",
+        "191377.0000"
+      ],
+      "location": "2301",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "Hillsborough County City-County Planning Commission.",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "1516",
+      "title": "File No. TA/CPA 23-10\nTransmittal public hearing on a proposed text amendment to the Future Land Use Element, to update the use of Floor Area Ratio (FAR) for Regional Mixed Use-100 (RMU-100) within the Channel District from up to a 7.0 FAR to up to 10.50 FAR if the developer elects to provide affordable housing as the bonus amenity. (Continued from August 31, 2023)\nEmail received from Alex Schaler, applicant's representative, requesting that said agenda item be withdrawn. (To be R/F)",
+      "rawTitle": "File No. TA/CPA 23-10\nTransmittal public hearing on a proposed text amendment to the Future Land Use Element, to update the use of Floor Area Ratio (FAR) for Regional Mixed Use-100 (RMU-100) within the Channel District from up to a 7.0 FAR to up to 10.50 FAR if the developer elects to provide affordable housing as the bonus amenity. (Continued from August 31, 2023)\nEmail received from Alex Schaler, applicant's representative, requesting that said agenda item be withdrawn. (To be R/F)",
+      "fileNumber": "TA/CPA23-10",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA 23-10 STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2023-10%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=127&itemId=1516&publishId=25443&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 23-10 STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA 23-10 STAFF REPORT.PDF"
+        },
+        {
+          "title": "CPA 23-10 - RESO FROM PC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2023-10%20-%20RESO%20FROM%20PC.PDF.pdf?documentType=1&meetingId=127&itemId=1516&publishId=25444&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 23-10 - RESO FROM PC.PDF in a new tab",
+          "originalText": "CPA 23-10 - RESO FROM PC.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_083123..PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_083123..PDF.pdf?documentType=1&meetingId=127&itemId=1516&publishId=25445&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_083123..PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_083123..PDF"
+        },
+        {
+          "title": "TA CPA 23-10 TCC PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2023-10%20TCC%20PACKET.PDF.pdf?documentType=1&meetingId=127&itemId=1516&publishId=25446&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 23-10 TCC PACKET.PDF in a new tab",
+          "originalText": "TA CPA 23-10 TCC PACKET.PDF"
+        },
+        {
+          "title": "TA_CPA 23-10_ WITHDRAWAL REQUEST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA_CPA%2023-10_%20WITHDRAWAL%20REQUEST.PDF.pdf?documentType=1&meetingId=127&itemId=1516&publishId=25447&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA_CPA 23-10_ WITHDRAWAL REQUEST.PDF in a new tab",
+          "originalText": "TA_CPA 23-10_ WITHDRAWAL REQUEST.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "3447",
+      "title": "File No. TA/CPA 23-20\n(Ordinance being presented for first reading consideration) - An ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 8300 North Albany Avenue and 2109 West Juneau Street, from Residential-10 (R-10) to Community Mixed Use-35 (CMU-35); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.\nEmail from Todd Pressman, applicant’s representative, requesting a continuance for said public hearing.  (To be R/F)",
+      "rawTitle": "File No. TA/CPA 23-20\n(Ordinance being presented for first reading consideration) - An ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 8300 North Albany Avenue and 2109 West Juneau Street, from Residential-10 (R-10) to Community Mixed Use-35 (CMU-35); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.\nEmail from Todd Pressman, applicant’s representative, requesting a continuance for said public hearing.  (To be R/F)",
+      "fileNumber": "TA/CPA23-20",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA 23-20_ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2023-20_ORDINANCE.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25448&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 23-20_ORDINANCE.PDF in a new tab",
+          "originalText": "CPA 23-20_ORDINANCE.PDF"
+        },
+        {
+          "title": "STAFF REPORT - CPA 23-20.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/STAFF%20REPORT%20-%20CPA%2023-20.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25449&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of STAFF REPORT - CPA 23-20.PDF in a new tab",
+          "originalText": "STAFF REPORT - CPA 23-20.PDF"
+        },
+        {
+          "title": "PC BRIEFING - CPA 23-20.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/PC%20BRIEFING%20-%20CPA%2023-20.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25450&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of PC BRIEFING - CPA 23-20.PDF in a new tab",
+          "originalText": "PC BRIEFING - CPA 23-20.PDF"
+        },
+        {
+          "title": "PC RESOLUTION - CPA23-20.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/PC%20RESOLUTION%20-%20CPA23-20.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25451&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of PC RESOLUTION - CPA23-20.PDF in a new tab",
+          "originalText": "PC RESOLUTION - CPA23-20.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_022224.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_022224.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25452&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_022224.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_022224.PDF"
+        },
+        {
+          "title": "TA CPA 23-20 TCC PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2023-20%20TCC%20PACKET.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25453&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 23-20 TCC PACKET.PDF in a new tab",
+          "originalText": "TA CPA 23-20 TCC PACKET.PDF"
+        },
+        {
+          "title": "TA CPA 23-20 CONTINUANCE REQUEST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2023-20%20CONTINUANCE%20REQUEST.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25454&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 23-20 CONTINUANCE REQUEST.PDF in a new tab",
+          "originalText": "TA CPA 23-20 CONTINUANCE REQUEST.PDF"
+        },
+        {
+          "title": "FILE NO. TA-CPA 23-20 CONTINUANCE FOR 7.25.24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FILE%20NO.%20TA-CPA%2023-20%20CONTINUANCE%20FOR%207.25.24.PDF.pdf?documentType=1&meetingId=127&itemId=3447&publishId=25455&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FILE NO. TA-CPA 23-20 CONTINUANCE FOR 7.25.24.PDF in a new tab",
+          "originalText": "FILE NO. TA-CPA 23-20 CONTINUANCE FOR 7.25.24.PDF"
+        }
+      ],
+      "folioNumbers": [
+        "101814.0110",
+        "101814.0120"
+      ],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "3448",
+      "title": "File No. TA/CPA 23-21\n(Ordinance being presented for first reading consideration) - An ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 1510 West Hillsborough Avenue, from Community Mixed Use-35 (CMU-35) to Urban Mixed Use-60 (UMU-60); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.\nEmail from Alex Schaler, applicant's representative, requesting that said public hearing be continued to March 21, 2024. (To be R/F)",
+      "rawTitle": "File No. TA/CPA 23-21\n(Ordinance being presented for first reading consideration) - An ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 1510 West Hillsborough Avenue, from Community Mixed Use-35 (CMU-35) to Urban Mixed Use-60 (UMU-60); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.\nEmail from Alex Schaler, applicant's representative, requesting that said public hearing be continued to March 21, 2024. (To be R/F)",
+      "fileNumber": "TA/CPA23-21",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA 23-21_ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2023-21_ORDINANCE.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25456&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 23-21_ORDINANCE.PDF in a new tab",
+          "originalText": "CPA 23-21_ORDINANCE.PDF"
+        },
+        {
+          "title": "STAFF REPORT - CPA 23-21.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/STAFF%20REPORT%20-%20CPA%2023-21.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25457&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of STAFF REPORT - CPA 23-21.PDF in a new tab",
+          "originalText": "STAFF REPORT - CPA 23-21.PDF"
+        },
+        {
+          "title": "PC BRIEFING - CPA 23-21.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/PC%20BRIEFING%20-%20CPA%2023-21.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25458&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of PC BRIEFING - CPA 23-21.PDF in a new tab",
+          "originalText": "PC BRIEFING - CPA 23-21.PDF"
+        },
+        {
+          "title": "PC RESOLUTION - CPA23-21.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/PC%20RESOLUTION%20-%20CPA23-21.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25459&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of PC RESOLUTION - CPA23-21.PDF in a new tab",
+          "originalText": "PC RESOLUTION - CPA23-21.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_022224.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_022224.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25460&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_022224.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_022224.PDF"
+        },
+        {
+          "title": "TA CPA 23-21 TCC PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2023-21%20TCC%20PACKET.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25461&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 23-21 TCC PACKET.PDF in a new tab",
+          "originalText": "TA CPA 23-21 TCC PACKET.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT TACPA 23-21.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20TACPA%2023-21.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25462&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT TACPA 23-21.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT TACPA 23-21.PDF"
+        },
+        {
+          "title": "S-TA-CPA 23-21 EMAIL FROM ALEX SCHALER CONTINUANCE REQUEST (AGENDA ITEM #4).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/S-TA-CPA%2023-21%20EMAIL%20FROM%20ALEX%20SCHALER%20CONTINUANCE%20REQUEST%20(AGENDA%20ITEM%20_4).PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25463&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of S-TA-CPA 23-21 EMAIL FROM ALEX SCHALER CONTINUANCE REQUEST (AGENDA ITEM #4).PDF in a new tab",
+          "originalText": "S-TA-CPA 23-21 EMAIL FROM ALEX SCHALER CONTINUANCE REQUEST (AGENDA ITEM #4).PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENT TACPA 23-21.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENT%20TACPA%2023-21.PDF.pdf?documentType=1&meetingId=127&itemId=3448&publishId=25464&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENT TACPA 23-21.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENT TACPA 23-21.PDF"
+        }
+      ],
+      "folioNumbers": [
+        "105630.0000"
+      ],
+      "location": "1510 West Hillsborough Avenue",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 5,
+      "agendaItemId": "2133",
+      "title": "File No. AB2-23-19\nContinued Public hearing from November 30, 2023 on the application for Grace Yang, requesting a Special Use 2 for a Restaurant; Beer, Wine, and Liquor (Consumption On Premises Only), generally located at 1500 West Swann Avenue. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (S-2) for alcoholic beverages sales - restaurant (consumption on premises only) and making lawful the sale of beverages regardless of alcoholic content - beer, wine and liquor - on that certain lot, plot or tract of land located at 1500 West Swann Avenue, Tampa, Florida, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-22-29; providing an effective date.",
+      "rawTitle": "File No. AB2-23-19\nContinued Public hearing from November 30, 2023 on the application for Grace Yang, requesting a Special Use 2 for a Restaurant; Beer, Wine, and Liquor (Consumption On Premises Only), generally located at 1500 West Swann Avenue. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (S-2) for alcoholic beverages sales - restaurant (consumption on premises only) and making lawful the sale of beverages regardless of alcoholic content - beer, wine and liquor - on that certain lot, plot or tract of land located at 1500 West Swann Avenue, Tampa, Florida, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-22-29; providing an effective date.",
+      "fileNumber": "AB2-23-19",
+      "background": "File No. AB2-23-0000019 - Public hearing on the application for Grace Yang, requesting a Special Use 2 for a Restaurant; Beer, Wine, and Liquor (Consumption On Premises Only), generally located at 1500 West Swann Avenue. Please review document attached.",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-23-19 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25465&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "AB2-23-19 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "AB2-23-19 AFFIDAVIT NOV 30 2023 AT 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20AFFIDAVIT%20NOV%2030%202023%20AT%20501PM.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25466&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 AFFIDAVIT NOV 30 2023 AT 501PM.PDF in a new tab",
+          "originalText": "AB2-23-19 AFFIDAVIT NOV 30 2023 AT 501PM.PDF"
+        },
+        {
+          "title": "AB2-23-19 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25467&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-23-19 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-23-19 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25468&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-23-19 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-23-19_ORDINANCE_BWL_R.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19_ORDINANCE_BWL_R.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25469&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19_ORDINANCE_BWL_R.PDF in a new tab",
+          "originalText": "AB2-23-19_ORDINANCE_BWL_R.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25470&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT AB2-23-19.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25471&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENT AB2-23-19.PDF"
+        },
+        {
+          "title": "3-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25472&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "3-WRITTEN COMMENT AB2-23-19.PDF"
+        },
+        {
+          "title": "4-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/4-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25473&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 4-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "4-WRITTEN COMMENT AB2-23-19.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25474&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-23-19 DOCUMENT FROM GRACE YANG.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20DOCUMENT%20FROM%20GRACE%20YANG.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25475&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 DOCUMENT FROM GRACE YANG.PDF in a new tab",
+          "originalText": "AB2-23-19 DOCUMENT FROM GRACE YANG.PDF"
+        },
+        {
+          "title": "AB2-23-19 DOCUMENT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20DOCUMENT.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25476&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 DOCUMENT.PDF in a new tab",
+          "originalText": "AB2-23-19 DOCUMENT.PDF"
+        },
+        {
+          "title": "AB2-23-19 DOCUMENTS FROM MARYLOU BAILEY.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-19%20DOCUMENTS%20FROM%20MARYLOU%20BAILEY.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25477&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-19 DOCUMENTS FROM MARYLOU BAILEY.PDF in a new tab",
+          "originalText": "AB2-23-19 DOCUMENTS FROM MARYLOU BAILEY.PDF"
+        },
+        {
+          "title": "5-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/5-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25478&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 5-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "5-WRITTEN COMMENT AB2-23-19.PDF"
+        },
+        {
+          "title": "6-WRITTEN COMMENT AB2-23-19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/6-WRITTEN%20COMMENT%20AB2-23-19.PDF.pdf?documentType=1&meetingId=127&itemId=2133&publishId=25479&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 6-WRITTEN COMMENT AB2-23-19.PDF in a new tab",
+          "originalText": "6-WRITTEN COMMENT AB2-23-19.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        11/13/2023\nRequested Meeting Date: 11/30/2023\nType of Request:                                                  Public Hearing\nContactLaChone Dock 8132743365\nSubjectFile No. AB2-23-0000019 - Public hearing on the application for Grace Yang, \nrequesting a Special Use 2 for a Restaurant; Beer, Wine, and Liquor \n(Consumption On Premises Only), generally located at 1500 West Swann \nAvenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-23-0000019 - Public hearing on the application for Grace Yang, \nrequesting a Special Use 2 for a Restaurant; Beer, Wine, and Liquor \n(Consumption On Premises Only), generally located at 1500 West Swann \nAvenue. Proposed AB sales hours: Consistent with Chapter 14.\nBACKGROUND:\nFile No. AB2-23-0000019 - Public hearing on the application for Grace Yang, requesting a \nSpecial Use 2 for a Restaurant; Beer, Wine, and Liquor (Consumption On Premises Only), \ngenerally located at 1500 West Swann Avenue. Please review document attached.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock11/13/2023 3:13:44 PMSubmitter\nLaChone Dock11/13/2023 3:17:41 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "CMU-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 6,
+      "agendaItemId": "2867",
+      "title": "File No. AB2-23-33\nPublic Hearing on application of Ybor Nuccio LLC requesting a Special Use 2 for a Restaurant (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine generally located at 1521 E. 7th Avenue. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Restaurant (Consumption On Premises And Package Sales/Off-Premises Consumption) and making lawful the sale of beer and wine at or from that certain lot, plot or tract of land located at 1523 East 7th Avenue, first floor only, Tampa, Florida, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-23-37; providing an effective date.",
+      "rawTitle": "File No. AB2-23-33\nPublic Hearing on application of Ybor Nuccio LLC requesting a Special Use 2 for a Restaurant (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine generally located at 1521 E. 7th Avenue. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Restaurant (Consumption On Premises And Package Sales/Off-Premises Consumption) and making lawful the sale of beer and wine at or from that certain lot, plot or tract of land located at 1523 East 7th Avenue, first floor only, Tampa, Florida, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-23-37; providing an effective date.",
+      "fileNumber": "AB2-23-33",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-23-33 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-33%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25480&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-33 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "AB2-23-33 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "AB2-23-33 AFFIDAVIT - FEB 22 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-33%20AFFIDAVIT%20-%20FEB%2022%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25481&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-33 AFFIDAVIT - FEB 22 2024  501PM.PDF in a new tab",
+          "originalText": "AB2-23-33 AFFIDAVIT - FEB 22 2024  501PM.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25482&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-23-33 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-33%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25483&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-33 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-23-33 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-23-33 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-23-33%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25484&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-23-33 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-23-33 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT AB2-23-33.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20AB2-23-33.PDF.pdf?documentType=1&meetingId=127&itemId=2867&publishId=25485&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT AB2-23-33.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT AB2-23-33.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        1/22/2024\nRequested Meeting Date: 2/22/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Ybor Nuccio LLC requesting a Special Use 2 for a Restaurant \n(Consumption On Premises/Package Sales Consumption Off Premises) Beer, \nWine generally located at 1512 E. 7th Ave.\nResolution / \nOrdinance \nTitle\nFile No. AB2-23-33\nPublic Hearing on application of Ybor Nuccio LLC requesting a Special Use 2 \nfor a Restaurant (Consumption On Premises/Package Sales Consumption Off \nPremises) Beer, Wine generally located at 1521 E. 7th Avenue. Proposed AB \nsales hours: Consistent with Chapter 14.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock1/24/2024 12:44:49 PMSubmitter\nLaChone Dock1/24/2024 12:44:56 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "UMU-60",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 7,
+      "agendaItemId": "2868",
+      "title": "File No. AB2-24-01\nPublic Hearing on application of Todd Pressman requesting a Special Use 2 for a Bar/Lounge/Night Club (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine, Liquor generally located at 304 E. Davis Blvd. A. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for alcoholic beverage sales – Bar/Lounge/Nightclub (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – Beer, Wine and Liquor – at or from that certain lot, plot or tract of land located at 304 East Davis Boulevard, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing Ordinance No. 2014-76; providing an effective date.",
+      "rawTitle": "File No. AB2-24-01\nPublic Hearing on application of Todd Pressman requesting a Special Use 2 for a Bar/Lounge/Night Club (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine, Liquor generally located at 304 E. Davis Blvd. A. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for alcoholic beverage sales – Bar/Lounge/Nightclub (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – Beer, Wine and Liquor – at or from that certain lot, plot or tract of land located at 304 East Davis Boulevard, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing Ordinance No. 2014-76; providing an effective date.",
+      "fileNumber": "AB2-24-01",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-01 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-01%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25486&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-01 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "AB2-24-01 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-01 AFFIDAVIT - FEB 22 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-01%20AFFIDAVIT%20-%20FEB%2022%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25487&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-01 AFFIDAVIT - FEB 22 2024  501PM.PDF in a new tab",
+          "originalText": "AB2-24-01 AFFIDAVIT - FEB 22 2024  501PM.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25488&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-01 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-01%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25489&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-01 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-01 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-24-01 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-01%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25490&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-01 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-01 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB-24-01 SCHUVER PP.PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB-24-01%20SCHUVER%20PP.PPTX.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25491&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB-24-01 SCHUVER PP.PPTX in a new tab",
+          "originalText": "AB-24-01 SCHUVER PP.PPTX"
+        },
+        {
+          "title": "1-WRITTEN COMMENT AB2-24-01.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20AB2-24-01.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25492&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT AB2-24-01.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT AB2-24-01.PDF"
+        },
+        {
+          "title": "AB-24-01 DICA CORRESPONDENCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB-24-01%20DICA%20CORRESPONDENCE.PDF.pdf?documentType=1&meetingId=127&itemId=2868&publishId=25493&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB-24-01 DICA CORRESPONDENCE.PDF in a new tab",
+          "originalText": "AB-24-01 DICA CORRESPONDENCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        1/22/2024\nRequested Meeting Date: 2/22/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Todd Pressman requesting a Special Use 2 for a \nBar/Lounge/Night Club (Consumption On Premises/Package Sales \nConsumption Off Premises) Beer, Wine, Liquor generally located at 304 E. \nDavis Blvd.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-01 on application of Todd Pressman requesting a Special \nUse 2 for a Bar/Lounge/Night Club (Consumption On Premises/Package \nSales Consumption Off Premises) Beer, Wine, Liquor generally located at 304 \nE. Davis Blvd. A. Proposed AB sales hours: Consistent with Chapter 14.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock1/24/2024 12:45:54 PMSubmitter\nLaChone Dock1/24/2024 12:46:03 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "CMU-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 8,
+      "agendaItemId": "2869",
+      "title": "File No. AB2-24-03\nPublic Hearing on application of Mark Bentley requesting a Special Use 2 for a Small Venue (Consumption On Premises Only) Beer, Wine, Liquor generally located at 253 Westshore Plz. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Small Venue (Consumption On-Premises Only) and making lawful the sale of beer and wine on that certain lot, plot or tract of land located at 253 Westshore Plaza, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-24-03\nPublic Hearing on application of Mark Bentley requesting a Special Use 2 for a Small Venue (Consumption On Premises Only) Beer, Wine, Liquor generally located at 253 Westshore Plz. Proposed AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Small Venue (Consumption On-Premises Only) and making lawful the sale of beer and wine on that certain lot, plot or tract of land located at 253 Westshore Plaza, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-24-03",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-03 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-03%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2869&publishId=25494&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-03 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "AB2-24-03 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-03 AFFIDAVIT - FEB 22 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-03%20AFFIDAVIT%20-%20FEB%2022%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=127&itemId=2869&publishId=25495&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-03 AFFIDAVIT - FEB 22 2024  501PM.PDF in a new tab",
+          "originalText": "AB2-24-03 AFFIDAVIT - FEB 22 2024  501PM.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=127&itemId=2869&publishId=25496&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-03 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-03%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=127&itemId=2869&publishId=25497&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-03 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-03 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-24-03 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-03%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2869&publishId=25498&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-03 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-03 STAFF REPORT FINAL.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        1/22/2024\nRequested Meeting Date: 2/22/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Mark Bentley requesting a Special Use 2 for a Small Venue \n(Consumption On Premises Only) Beer, Wine, Liquor generally located at 253 \nWestshore Plz. Proposed AB sales hours: Consistent with Chapter 14.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-03\nPublic Hearing on application of Mark Bentley requesting a Special Use 2 for a \nSmall Venue (Consumption On Premises Only) Beer, Wine, Liquor generally \nlocated at 253 Westshore Plz. Proposed AB sales hours: Consistent with \nChapter 14.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock1/24/2024 12:45:18 PMSubmitter\nLaChone Dock1/24/2024 12:45:24 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "PD",
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 9,
+      "agendaItemId": "2870",
+      "title": "File No. AB2-24-04\nPublic Hearing on application of Santosh Govindaraju requesting a Special Use 2 Large Venue (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine, Liquor generally located at 601 S. Harbour Island Blvd. AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Large Venue (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – Beer, Wine and Liquor – at or from that certain lot, plot or tract of land located at 601 South Harbour Island Boulevard, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-24-04\nPublic Hearing on application of Santosh Govindaraju requesting a Special Use 2 Large Venue (Consumption On Premises/Package Sales Consumption Off Premises) Beer, Wine, Liquor generally located at 601 S. Harbour Island Blvd. AB sales hours: Consistent with Chapter 14.\n(Ordinance being presented for first reading consideration) - An ordinance approving a Special Use Permit (SU-2) for Alcoholic Beverage Sales – Large Venue (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – Beer, Wine and Liquor – at or from that certain lot, plot or tract of land located at 601 South Harbour Island Boulevard, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-24-04",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-04 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-04%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2870&publishId=25499&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-04 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "AB2-24-04 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "ABS-24-04 AFFIDAVIT - FEB 22 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/ABS-24-04%20AFFIDAVIT%20-%20FEB%2022%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=127&itemId=2870&publishId=25500&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of ABS-24-04 AFFIDAVIT - FEB 22 2024  501PM.PDF in a new tab",
+          "originalText": "ABS-24-04 AFFIDAVIT - FEB 22 2024  501PM.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=127&itemId=2870&publishId=25501&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-04 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-04%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=127&itemId=2870&publishId=25502&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-04 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-04 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-24-04 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-04%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=127&itemId=2870&publishId=25503&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-04 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-04 STAFF REPORT FINAL.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        1/22/2024\nRequested Meeting Date: 2/22/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Santosh Govindaraju requesting a Special Use 2 Large Venue \n(Consumption On Premises/Package Sales Consumption Off Premises) Beer, \nWine, Liquor generally located at 601 S. Harbour Island Blvd. AB sales hours: \nConsistent with Chapter 14.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-04\nPublic Hearing on application of Santosh Govindaraju requesting a Special \nUse 2 Large Venue (Consumption On Premises/Package Sales Consumption \nOff Premises) Beer, Wine, Liquor generally located at 601 S. Harbour Island \nBlvd. AB sales hours: Consistent with Chapter 14.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock1/24/2024 12:45:04 PMSubmitter\nLaChone Dock1/24/2024 12:45:10 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    }
+  ],
+  "formattedDate": "2024-02-22"
+}

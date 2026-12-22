@@ -1,0 +1,345 @@
+{
+  "meetingId": "2413",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "August 29, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2413&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "8184",
+      "title": "File No. TA/CPA 24-03\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 8901 North 13th Street, 8814 North 14th Street and 8813 and 8820 North Brooks Street, from Residential-10 (R-10) to Light Industrial (LI); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "rawTitle": "File No. TA/CPA 24-03\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 8901 North 13th Street, 8814 North 14th Street and 8813 and 8820 North Brooks Street, from Residential-10 (R-10) to Light Industrial (LI); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "fileNumber": "TA/CPA24-03",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA24-03 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA24-03%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74896&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA24-03 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA24-03 - ORDINANCE.PDF"
+        },
+        {
+          "title": "TA CPA 24-03 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-03%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74897&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-03 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-03 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "RESO FROM PC - CPA24-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%20FROM%20PC%20-%20CPA24-03.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74898&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO FROM PC - CPA24-03.PDF in a new tab",
+          "originalText": "RESO FROM PC - CPA24-03.PDF"
+        },
+        {
+          "title": "BUSINESS IMPACT ESTIMATE-CPA24-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/BUSINESS%20IMPACT%20ESTIMATE-CPA24-03.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74899&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of BUSINESS IMPACT ESTIMATE-CPA24-03.PDF in a new tab",
+          "originalText": "BUSINESS IMPACT ESTIMATE-CPA24-03.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_082924.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_082924.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74900&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_082924.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_082924.PDF"
+        },
+        {
+          "title": "TA CPA 24-03 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-03%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74901&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-03 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-03 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "TA CPA 24-03 LEGAL DESCRIPTIONS.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-03%20LEGAL%20DESCRIPTIONS.DOCX.pdf?documentType=1&meetingId=2413&itemId=8184&publishId=74902&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-03 LEGAL DESCRIPTIONS.DOCX in a new tab",
+          "originalText": "TA CPA 24-03 LEGAL DESCRIPTIONS.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "8185",
+      "title": "File No. TA/CPA 24-09\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located northwest of the intersection of North Massachusetts Avenue and West Braddock Street (folio number 182406-0005), from Residential-10 (R-10) to Residential-20 (R-20); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "rawTitle": "File No. TA/CPA 24-09\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located northwest of the intersection of North Massachusetts Avenue and West Braddock Street (folio number 182406-0005), from Residential-10 (R-10) to Residential-20 (R-20); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "fileNumber": "TA/CPA24-09",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA24-09 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA24-09%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74903&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA24-09 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA24-09 - ORDINANCE.PDF"
+        },
+        {
+          "title": "TA CPA 24-09 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-09%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74904&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-09 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-09 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "RESO FROM PC - CPA24-09.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%20FROM%20PC%20-%20CPA24-09.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74905&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO FROM PC - CPA24-09.PDF in a new tab",
+          "originalText": "RESO FROM PC - CPA24-09.PDF"
+        },
+        {
+          "title": "BUSINESS IMPACT ESTIMATE-CPA24-09.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/BUSINESS%20IMPACT%20ESTIMATE-CPA24-09.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74906&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of BUSINESS IMPACT ESTIMATE-CPA24-09.PDF in a new tab",
+          "originalText": "BUSINESS IMPACT ESTIMATE-CPA24-09.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_082924.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_082924.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74907&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_082924.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_082924.PDF"
+        },
+        {
+          "title": "TA CPA 24-09 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-09%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74908&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-09 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-09 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "TA CPA 24-09 LEGAL DESCRIPTION.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-09%20LEGAL%20DESCRIPTION.DOCX.pdf?documentType=1&meetingId=2413&itemId=8185&publishId=74909&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-09 LEGAL DESCRIPTION.DOCX in a new tab",
+          "originalText": "TA CPA 24-09 LEGAL DESCRIPTION.DOCX"
+        }
+      ],
+      "folioNumbers": [
+        "182406-0005"
+      ],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "8186",
+      "title": "File No. TA/CPA 24-10\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 2101 West Main Street, from Community Commercial-35 (CC-35) to Recreational/Open Space (R/OS); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "rawTitle": "File No. TA/CPA 24-10\nOrdinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 2101 West Main Street, from Community Commercial-35 (CC-35) to Recreational/Open Space (R/OS); Providing for repeal of all ordinances in conflict; Providing for severability; Providing an effective date.",
+      "fileNumber": "TA/CPA24-10",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA24-10 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA24-10%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74910&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA24-10 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA24-10 - ORDINANCE.PDF"
+        },
+        {
+          "title": "TA CPA 24-10 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-10%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74911&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-10 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-10 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "RESO FROM PC - CPA24-10.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%20FROM%20PC%20-%20CPA24-10.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74912&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO FROM PC - CPA24-10.PDF in a new tab",
+          "originalText": "RESO FROM PC - CPA24-10.PDF"
+        },
+        {
+          "title": "BUSINESS IMPACT ESTIMATE-CPA24-10.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/BUSINESS%20IMPACT%20ESTIMATE-CPA24-10.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74913&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of BUSINESS IMPACT ESTIMATE-CPA24-10.PDF in a new tab",
+          "originalText": "BUSINESS IMPACT ESTIMATE-CPA24-10.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_082924.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_082924.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74914&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_082924.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_082924.PDF"
+        },
+        {
+          "title": "TA CPA 24-10 STAFF REPORT_TCC.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-10%20STAFF%20REPORT_TCC.PDF.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74915&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-10 STAFF REPORT_TCC.PDF in a new tab",
+          "originalText": "TA CPA 24-10 STAFF REPORT_TCC.PDF"
+        },
+        {
+          "title": "TA CPA 24-10 LEGAL DESCRIPTION.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-10%20LEGAL%20DESCRIPTION.DOCX.pdf?documentType=1&meetingId=2413&itemId=8186&publishId=74916&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-10 LEGAL DESCRIPTION.DOCX in a new tab",
+          "originalText": "TA CPA 24-10 LEGAL DESCRIPTION.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "7542",
+      "title": "File No. TA/CPA 24-08\nPublic hearing on a privately initiated map amendment for property located at 3901 and 3905 North Ola Avenue and 3904 North Dartmouth Avenue, from Residential-10 (R-10) to Residential-20 (R-20).\nLetter from Melissa Zornita, Planning Commission, requesting that said public hearing be removed from the agenda. (To be R/F)",
+      "rawTitle": "File No. TA/CPA 24-08\nPublic hearing on a privately initiated map amendment for property located at 3901 and 3905 North Ola Avenue and 3904 North Dartmouth Avenue, from Residential-10 (R-10) to Residential-20 (R-20).\nLetter from Melissa Zornita, Planning Commission, requesting that said public hearing be removed from the agenda. (To be R/F)",
+      "fileNumber": "TA/CPA24-08",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "TCC TRANSMITTAL_082924.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_082924.PDF.pdf?documentType=1&meetingId=2413&itemId=7542&publishId=74917&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_082924.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_082924.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4) - (Non-Quasi-judicial proceedings)"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "8174",
+      "title": "File No. AB2-24-0000008 (Will not be heard; Mis-Noticed)\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises/Package Sales Consumption Off Premises), generally located at 4703 N. Nebraska Avenue.",
+      "rawTitle": "File No. AB2-24-0000008 (Will not be heard; Mis-Noticed)\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises/Package Sales Consumption Off Premises), generally located at 4703 N. Nebraska Avenue.",
+      "fileNumber": "AB2-24-0000008",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-08 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-08%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2413&itemId=8174&publishId=74918&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-08 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-24-08 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2413&itemId=8174&publishId=74919&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-8 AFFIDAVIT AUG 29 24  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-8%20AFFIDAVIT%20AUG%2029%2024%20%20501PM.PDF.pdf?documentType=1&meetingId=2413&itemId=8174&publishId=74920&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-8 AFFIDAVIT AUG 29 24  501PM.PDF in a new tab",
+          "originalText": "AB2-24-8 AFFIDAVIT AUG 29 24  501PM.PDF"
+        },
+        {
+          "title": "AB2-24-8  U S POSTAGE AUG 29 24  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-8%20%20U%20S%20POSTAGE%20AUG%2029%2024%20%20501PM.PDF.pdf?documentType=1&meetingId=2413&itemId=8174&publishId=74921&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-8  U S POSTAGE AUG 29 24  501PM.PDF in a new tab",
+          "originalText": "AB2-24-8  U S POSTAGE AUG 29 24  501PM.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/12/2024\nRequested Meeting Date: 8/29/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Shelbi Weeks requesting a Special Use 2 for a Small Venue; \nBeer and Wine (Consumption On Premises/Package Sales Consumption Off \nPremises), generally located at 4703 N. Nebraska Avenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000008\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for \na Small Venue; Beer and Wine (Consumption On Premises/Package Sales \nConsumption Off Premises), generally located at 4703 N. Nebraska Avenue.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/12/2024 10:42:59 AMSubmitter\nLaChone Dock8/12/2024 10:43:05 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 6) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)"
+    },
+    {
+      "number": 6,
+      "agendaItemId": "8175",
+      "title": "File No. AB2-24-11\nPublic Hearing on the application of Legacy Property Group LLC, requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises Only), generally located at 3906 S. MacDill Avenue.\nEmail from Alex Schaler, applicant's representative, requesting that said public hearing be continued to September 26, 2024. (To be R/F)",
+      "rawTitle": "File No. AB2-24-11\nPublic Hearing on the application of Legacy Property Group LLC, requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises Only), generally located at 3906 S. MacDill Avenue.\nEmail from Alex Schaler, applicant's representative, requesting that said public hearing be continued to September 26, 2024. (To be R/F)",
+      "fileNumber": "AB2-24-11",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-11 CERT APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20CERT%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=2413&itemId=8175&publishId=74922&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 CERT APP FINAL.PDF in a new tab",
+          "originalText": "AB2-24-11 CERT APP FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2413&itemId=8175&publishId=74923&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20AFFIDAVIT%20-%2008.29.24%20AT%20501%20P.M..PDF.pdf?documentType=1&meetingId=2413&itemId=8175&publishId=74924&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF in a new tab",
+          "originalText": "AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF"
+        },
+        {
+          "title": "EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/EMAIL%20FROM%20ALEX%20SCHALER%20-%20CONTINUANCE%20REQUEST.PDF.pdf?documentType=1&meetingId=2413&itemId=8175&publishId=74925&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF in a new tab",
+          "originalText": "EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT - AB2-24-11.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-%20AB2-24-11.PDF.pdf?documentType=1&meetingId=2413&itemId=8175&publishId=74926&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT - AB2-24-11.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT - AB2-24-11.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/12/2024\nRequested Meeting Date: 8/29/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Legacy Property Group LLC requesting a Special Use 2 for a \nSmall Venue; Beer, Wine, Liquor (Consumption On Premises Only), generally \nlocated at 3906 S. MacDill Avenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000011\nPublic Hearing on the application of Legacy Property Group LLC, requesting a \nSpecial Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On \nPremises Only), generally located at 3906 S. MacDill Avenue.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/12/2024 10:43:15 AMSubmitter\nLaChone Dock8/12/2024 10:43:20 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 6) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)"
+    }
+  ],
+  "formattedDate": "2024-08-29"
+}

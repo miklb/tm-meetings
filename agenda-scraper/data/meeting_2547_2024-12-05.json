@@ -1,0 +1,47 @@
+{
+  "meetingId": "2547",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "12/5/2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2547&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 24,
+      "agendaItemId": "10081",
+      "title": "File No. INF24-10081\nResolution authorizing an Agreement for Consultant Services in the amount of $1,500,000 between the City of Tampa and Black & Veatch Corporation in connection with Contract 24-D-00017 Potable Water System Master Plan; authorizing the Mayor of the City of Tampa to execute same; providing an effective date.\n \nMemorandum from Councilmember Hurtak, requesting that said agenda item be continued to December 19, 2024. (To be R/F)",
+      "rawTitle": "File No. INF24-10081\nResolution authorizing an Agreement for Consultant Services in the amount of $1,500,000 between the City of Tampa and Black & Veatch Corporation in connection with Contract 24-D-00017 Potable Water System Master Plan; authorizing the Mayor of the City of Tampa to execute same; providing an effective date.\n \nMemorandum from Councilmember Hurtak, requesting that said agenda item be continued to December 19, 2024. (To be R/F)",
+      "fileNumber": "INF24-10081",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    },
+    {
+      "number": 79,
+      "agendaItemId": "8733",
+      "title": "File No. CM24-8733\nStaff to report on the closing of Trinity Café on Busch Boulevard, specifically what they are doing for the well-being of clients and  for mobility and clients walking on Busch Boulevard to go to other sites for feeding. (Original motion initiated by Viera-Clendenin on September 5, 2024)(Updated motion to change to written report initiated by Viera-Clendenin on November 21, 2024)\n \nMemorandum from Councilmember Viera, requesting that said agenda item be removed. (To be R/F)",
+      "rawTitle": "File No. CM24-8733\nStaff to report on the closing of Trinity Café on Busch Boulevard, specifically what they are doing for the well-being of clients and  for mobility and clients walking on Busch Boulevard to go to other sites for feeding. (Original motion initiated by Viera-Clendenin on September 5, 2024)(Updated motion to change to written report initiated by Viera-Clendenin on November 21, 2024)\n \nMemorandum from Councilmember Viera, requesting that said agenda item be removed. (To be R/F)",
+      "fileNumber": "CM24-8733",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-12-05"
+}

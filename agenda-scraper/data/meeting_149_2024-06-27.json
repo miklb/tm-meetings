@@ -1,0 +1,356 @@
+{
+  "meetingId": "149",
+  "meetingType": "workshop",
+  "meetingName": "City Council Workshop",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "June 27, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=149&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "3950",
+      "title": "File No. CM22-78126\nAdministration to provide an update on the Capital Improvement Project (CIP). (Original motion initiated by Carlson-Miranda on October 20, 2022)(Rescheduled from May 23, 2024)\nMemorandum from Jean Duncan, Administrator of Infrastructure and Mobility, transmitting PowerPoint presentations for the Capital Improvement Project update for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM22-78126\nAdministration to provide an update on the Capital Improvement Project (CIP). (Original motion initiated by Carlson-Miranda on October 20, 2022)(Rescheduled from May 23, 2024)\nMemorandum from Jean Duncan, Administrator of Infrastructure and Mobility, transmitting PowerPoint presentations for the Capital Improvement Project update for said agenda item. (To be R/F)",
+      "fileNumber": "CM22-78126",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "S-CM22-78126 01262023.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/S-CM22-78126%2001262023.PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60045&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of S-CM22-78126 01262023.PDF in a new tab",
+          "originalText": "S-CM22-78126 01262023.PDF"
+        },
+        {
+          "title": "CAPITAL IMPROVEMENT UPDATE JANUARY 26 2023 FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CAPITAL%20IMPROVEMENT%20UPDATE%20JANUARY%2026%202023%20FINAL.PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60046&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CAPITAL IMPROVEMENT UPDATE JANUARY 26 2023 FINAL.PDF in a new tab",
+          "originalText": "CAPITAL IMPROVEMENT UPDATE JANUARY 26 2023 FINAL.PDF"
+        },
+        {
+          "title": "CAPITAL IMPROVEMENT PROJECT UPDATE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CAPITAL%20IMPROVEMENT%20PROJECT%20UPDATE.PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60047&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CAPITAL IMPROVEMENT PROJECT UPDATE.PDF in a new tab",
+          "originalText": "CAPITAL IMPROVEMENT PROJECT UPDATE.PDF"
+        },
+        {
+          "title": "MEMO.DUNCAN-ROGERO - 042723 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.DUNCAN-ROGERO%20-%20042723%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM22-78126.PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60048&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.DUNCAN-ROGERO - 042723 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF in a new tab",
+          "originalText": "MEMO.DUNCAN-ROGERO - 042723 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF"
+        },
+        {
+          "title": "CAPITAL IMPROVEMENT UPDATE_11-30-23_R1_DV.PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CAPITAL%20IMPROVEMENT%20UPDATE_11-30-23_R1_DV.PPTX.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60049&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CAPITAL IMPROVEMENT UPDATE_11-30-23_R1_DV.PPTX in a new tab",
+          "originalText": "CAPITAL IMPROVEMENT UPDATE_11-30-23_R1_DV.PPTX"
+        },
+        {
+          "title": "MEMO.DUNCAN - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.DUNCAN%20-%20062724%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM22-78126.PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60050&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.DUNCAN - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF in a new tab",
+          "originalText": "MEMO.DUNCAN - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM22-78126.PDF"
+        },
+        {
+          "title": "CAPITAL_IMPROVEMENT_ UPDATE-GREAT8_PROJECTS_REPORT_JUNE 2024-(FINAL).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CAPITAL_IMPROVEMENT_%20UPDATE-GREAT8_PROJECTS_REPORT_JUNE%202024-(FINAL).PDF.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60051&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CAPITAL_IMPROVEMENT_ UPDATE-GREAT8_PROJECTS_REPORT_JUNE 2024-(FINAL).PDF in a new tab",
+          "originalText": "CAPITAL_IMPROVEMENT_ UPDATE-GREAT8_PROJECTS_REPORT_JUNE 2024-(FINAL).PDF"
+        },
+        {
+          "title": "CAPITAL_IMPROVEMENT_UPDATE-GREAT8_CCPRESENTATION_ JUNE 27.2024-(FINAL).PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CAPITAL_IMPROVEMENT_UPDATE-GREAT8_CCPRESENTATION_%20JUNE%2027.2024-(FINAL).PPTX.pdf?documentType=1&meetingId=149&itemId=3950&publishId=60052&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CAPITAL_IMPROVEMENT_UPDATE-GREAT8_CCPRESENTATION_ JUNE 27.2024-(FINAL).PPTX in a new tab",
+          "originalText": "CAPITAL_IMPROVEMENT_UPDATE-GREAT8_CCPRESENTATION_ JUNE 27.2024-(FINAL).PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "4068",
+      "title": "File No. CM24-4068\nPlanning Commission and City Planning staff to provide an update on the 2045 Future Land Use update. (Original motion initiated by Clendenin-Viera on March 21, 2024)\nMemorandum from Melissa Zornitta, Executive Director of the Hillsborough County City-County Planning Commission, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM24-4068\nPlanning Commission and City Planning staff to provide an update on the 2045 Future Land Use update. (Original motion initiated by Clendenin-Viera on March 21, 2024)\nMemorandum from Melissa Zornitta, Executive Director of the Hillsborough County City-County Planning Commission, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CM24-4068",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "JUNE 27 CITY COUNCIL FLU UPDATE MEMO.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/JUNE%2027%20CITY%20COUNCIL%20FLU%20UPDATE%20MEMO.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60053&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of JUNE 27 CITY COUNCIL FLU UPDATE MEMO.PDF in a new tab",
+          "originalText": "JUNE 27 CITY COUNCIL FLU UPDATE MEMO.PDF"
+        },
+        {
+          "title": "2045 PLACE TYPES JUNE19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2045%20PLACE%20TYPES%20JUNE19.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60054&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2045 PLACE TYPES JUNE19.PDF in a new tab",
+          "originalText": "2045 PLACE TYPES JUNE19.PDF"
+        },
+        {
+          "title": "AFFORDABLE HOUSING BONUS JUNE19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AFFORDABLE%20HOUSING%20BONUS%20JUNE19.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60055&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AFFORDABLE HOUSING BONUS JUNE19.PDF in a new tab",
+          "originalText": "AFFORDABLE HOUSING BONUS JUNE19.PDF"
+        },
+        {
+          "title": "ELIGIBLE BONUS AREAS JUNE19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/ELIGIBLE%20BONUS%20AREAS%20JUNE19.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60056&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of ELIGIBLE BONUS AREAS JUNE19.PDF in a new tab",
+          "originalText": "ELIGIBLE BONUS AREAS JUNE19.PDF"
+        },
+        {
+          "title": "TRANSIT BONUSES JUNE19.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TRANSIT%20BONUSES%20JUNE19.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60057&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TRANSIT BONUSES JUNE19.PDF in a new tab",
+          "originalText": "TRANSIT BONUSES JUNE19.PDF"
+        },
+        {
+          "title": "TAMPA_INDUSTRIAL_PRESERVATION_2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TAMPA_INDUSTRIAL_PRESERVATION_2024.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60058&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TAMPA_INDUSTRIAL_PRESERVATION_2024.PDF in a new tab",
+          "originalText": "TAMPA_INDUSTRIAL_PRESERVATION_2024.PDF"
+        },
+        {
+          "title": "DRAFT COASTAL HIGH HAZARD DEVELOPMENT AREAS MAP.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/DRAFT%20COASTAL%20HIGH%20HAZARD%20DEVELOPMENT%20AREAS%20MAP.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60059&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of DRAFT COASTAL HIGH HAZARD DEVELOPMENT AREAS MAP.PDF in a new tab",
+          "originalText": "DRAFT COASTAL HIGH HAZARD DEVELOPMENT AREAS MAP.PDF"
+        },
+        {
+          "title": "STATE OF INDUSTRIAL LANDS 2024 MAP AND BACKGROUND DATA.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/STATE%20OF%20INDUSTRIAL%20LANDS%202024%20MAP%20AND%20BACKGROUND%20DATA.PDF.pdf?documentType=1&meetingId=149&itemId=4068&publishId=60060&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of STATE OF INDUSTRIAL LANDS 2024 MAP AND BACKGROUND DATA.PDF in a new tab",
+          "originalText": "STATE OF INDUSTRIAL LANDS 2024 MAP AND BACKGROUND DATA.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 3,
+      "agendaItemId": "1419",
+      "title": "File No. CM23-83602\nPlanning Commission to report on the 2013 University Square Terrace Park planning study and updates as a city on areas to include traffic, housing, density, code enforcement, pedestrian safety and crime be provided on what was done 10 years ago. (Original motion initiated by Viera-Miranda on August 31, 2023)(Rescheduled from May 2, 2024 on April 18, 2024)\nMemorandum from Melissa Zornitta, Executive Director of the Hillsborough County City-County Planning Commission, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM23-83602\nPlanning Commission to report on the 2013 University Square Terrace Park planning study and updates as a city on areas to include traffic, housing, density, code enforcement, pedestrian safety and crime be provided on what was done 10 years ago. (Original motion initiated by Viera-Miranda on August 31, 2023)(Rescheduled from May 2, 2024 on April 18, 2024)\nMemorandum from Melissa Zornitta, Executive Director of the Hillsborough County City-County Planning Commission, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CM23-83602",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "JUNE2024_MEMO TPUS FOWLER AVE..PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/JUNE2024_MEMO%20TPUS%20FOWLER%20AVE..PDF.pdf?documentType=1&meetingId=149&itemId=1419&publishId=60061&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of JUNE2024_MEMO TPUS FOWLER AVE..PDF in a new tab",
+          "originalText": "JUNE2024_MEMO TPUS FOWLER AVE..PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 4,
+      "agendaItemId": "5219",
+      "title": "File No. CM23-84341\nStaff to discuss how to specifically increase height limit in the Westshore overlay district. (Original motion initiated by Carlson-Clendenin on September 28,2023)(Continued from February 1, 2024)(Continued from March 7, 2024 and May 2, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM23-84341\nStaff to discuss how to specifically increase height limit in the Westshore overlay district. (Original motion initiated by Carlson-Clendenin on September 28,2023)(Continued from February 1, 2024)(Continued from March 7, 2024 and May 2, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CM23-84341",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO.TRAVIS - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20020124%20REGULAR%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-84342%20AND%20FILE%20.pdf?documentType=1&meetingId=149&itemId=5219&publishId=60062&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF"
+        },
+        {
+          "title": "MEMO.DRUMGO - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.DRUMGO%20-%20020124%20REGULAR%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-84342%20AND%20FILE%20.pdf?documentType=1&meetingId=149&itemId=5219&publishId=60063&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.DRUMGO - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF in a new tab",
+          "originalText": "MEMO.DRUMGO - 020124 REGULAR COUNCIL SESSION - FILE NO. CM23-84342 AND FILE NO. CM23-84341.PDF"
+        },
+        {
+          "title": "MEMO.TRAVIS - 030724 REGULAR COUNCIL SESSION - CM23-84342 AND CM23-84341.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20030724%20REGULAR%20COUNCIL%20SESSION%20-%20CM23-84342%20AND%20CM23-84341.PDF.pdf?documentType=1&meetingId=149&itemId=5219&publishId=60064&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 030724 REGULAR COUNCIL SESSION - CM23-84342 AND CM23-84341.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 030724 REGULAR COUNCIL SESSION - CM23-84342 AND CM23-84341.PDF"
+        },
+        {
+          "title": "MEMO.TRAVIS - 050224 REGULAR COUNCIL SESSION - FILE NO. CM23-84341.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20050224%20REGULAR%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-84341.PDF.pdf?documentType=1&meetingId=149&itemId=5219&publishId=60065&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 050224 REGULAR COUNCIL SESSION - FILE NO. CM23-84341.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 050224 REGULAR COUNCIL SESSION - FILE NO. CM23-84341.PDF"
+        },
+        {
+          "title": "2024-JUNE27_WORKSHOP_PRESENTATION-PLANNING.PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2024-JUNE27_WORKSHOP_PRESENTATION-PLANNING.PPTX.pdf?documentType=1&meetingId=149&itemId=5219&publishId=60066&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2024-JUNE27_WORKSHOP_PRESENTATION-PLANNING.PPTX in a new tab",
+          "originalText": "2024-JUNE27_WORKSHOP_PRESENTATION-PLANNING.PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "4658",
+      "title": "File No. CM24-4658\nCouncil to discuss Council salary for the next Council term (effective May 2027). (Original motion initiated by Henderson-Viera on April 11, 2024)",
+      "rawTitle": "File No. CM24-4658\nCouncil to discuss Council salary for the next Council term (effective May 2027). (Original motion initiated by Henderson-Viera on April 11, 2024)",
+      "fileNumber": "CM24-4658",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 6,
+      "agendaItemId": "4657",
+      "title": "File No. CM24-4657\nCouncil to discuss Sulphur Springs. (Original motion initiated by Viera-Miranda on April 11, 2024)\nMemorandum from Javier Marin, Economic Opportunity Director, requesting that said agenda item be continued to March 27, 2025. (To be R/F)",
+      "rawTitle": "File No. CM24-4657\nCouncil to discuss Sulphur Springs. (Original motion initiated by Viera-Miranda on April 11, 2024)\nMemorandum from Javier Marin, Economic Opportunity Director, requesting that said agenda item be continued to March 27, 2025. (To be R/F)",
+      "fileNumber": "CM24-4657",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 7,
+      "agendaItemId": "5531",
+      "title": "File No. CM23-81307\nStaff to provide an update on Indian Rocks Beach’s regulations pertaining to short term rentals.(Original motion initiated by Carlson-Maniscalco on April 13, 2023) (Continued from August 31, 2023, February 22, 2024, and April 25, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Camaria Pettis-Mackle, Assistant City Attorney and Dana Crosby Collier, Assistant City Attorney, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "rawTitle": "File No. CM23-81307\nStaff to provide an update on Indian Rocks Beach’s regulations pertaining to short term rentals.(Original motion initiated by Carlson-Maniscalco on April 13, 2023) (Continued from August 31, 2023, February 22, 2024, and April 25, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Camaria Pettis-Mackle, Assistant City Attorney and Dana Crosby Collier, Assistant City Attorney, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "fileNumber": "CM23-81307",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "2.22.2024 - MEMO RE CONTINUANCE FOR INDIAN ROCKS BEACH - SHORT TERM RENTAL REGULATIONS - FEB 22 COUNCIL WORKSHOP (FILE NO. CM23-81307).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2.22.2024%20-%20MEMO%20RE%20CONTINUANCE%20FOR%20INDIAN%20ROCKS%20BEACH%20-%20SHORT%20TERM%20RENTAL.pdf?documentType=1&meetingId=149&itemId=5531&publishId=60069&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2.22.2024 - MEMO RE CONTINUANCE FOR INDIAN ROCKS BEACH - SHORT TERM RENTAL REGULATIONS - FEB 22 COUNCIL WORKSHOP (FILE NO. CM23-81307).PDF in a new tab",
+          "originalText": "2.22.2024 - MEMO RE CONTINUANCE FOR INDIAN ROCKS BEACH - SHORT TERM RENTAL REGULATIONS - FEB 22 COUNCIL WORKSHOP (FILE NO. CM23-81307).PDF"
+        },
+        {
+          "title": "MEMO RE REQUEST FOR CONTINUANCE ON REPORT FOR INDIAN ROCKS BEACHS SHORT-TERM RENTAL REGULATIONS TO 2-22-2024 COUNCIL WORKSHOP (SIRE ITEM NO. 81307 - FILE NO. CMP23-81307).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20REQUEST%20FOR%20CONTINUANCE%20ON%20REPORT%20FOR%20INDIAN%20ROCKS%20BEACHS%20SHORT-TERM.pdf?documentType=1&meetingId=149&itemId=5531&publishId=60070&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE REQUEST FOR CONTINUANCE ON REPORT FOR INDIAN ROCKS BEACHS SHORT-TERM RENTAL REGULATIONS TO 2-22-2024 COUNCIL WORKSHOP (SIRE ITEM NO. 81307 - FILE NO. CMP23-81307).PDF in a new tab",
+          "originalText": "MEMO RE REQUEST FOR CONTINUANCE ON REPORT FOR INDIAN ROCKS BEACHS SHORT-TERM RENTAL REGULATIONS TO 2-22-2024 COUNCIL WORKSHOP (SIRE ITEM NO. 81307 - FILE NO. CMP23-81307).PDF"
+        },
+        {
+          "title": "04.25.2024 - MEMO RE INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTAL REQUEST FOR CONTINUANCE TO 6-27-2024 -  APRIL 25TH WORKSHOP SESSION (ONBASE ITEM NO. 3600 - CM23-81307).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/04.25.2024%20-%20MEMO%20RE%20INDIAN%20ROCKS%20BEACH%20REGULATION%20ON%20SHORT-TERM%20RENTAL%20REQUES.pdf?documentType=1&meetingId=149&itemId=5531&publishId=60071&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 04.25.2024 - MEMO RE INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTAL REQUEST FOR CONTINUANCE TO 6-27-2024 -  APRIL 25TH WORKSHOP SESSION (ONBASE ITEM NO. 3600 - CM23-81307).PDF in a new tab",
+          "originalText": "04.25.2024 - MEMO RE INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTAL REQUEST FOR CONTINUANCE TO 6-27-2024 -  APRIL 25TH WORKSHOP SESSION (ONBASE ITEM NO. 3600 - CM23-81307).PDF"
+        },
+        {
+          "title": "06.27.2024 - MEMO REQUESTING CONTINUANCE FOR DISCUSSION ON INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTALS TO AUG. 29 COUNCIL WORKSHOP (FILE NO. 23-81307 &AMP;AMP; ONBASE NP. 5531).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.27.2024%20-%20MEMO%20REQUESTING%20CONTINUANCE%20FOR%20DISCUSSION%20ON%20INDIAN%20ROCKS%20BEACH%20.pdf?documentType=1&meetingId=149&itemId=5531&publishId=60072&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.27.2024 - MEMO REQUESTING CONTINUANCE FOR DISCUSSION ON INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTALS TO AUG. 29 COUNCIL WORKSHOP (FILE NO. 23-81307 &AMP;AMP; ONBASE NP. 5531).PDF in a new tab",
+          "originalText": "06.27.2024 - MEMO REQUESTING CONTINUANCE FOR DISCUSSION ON INDIAN ROCKS BEACH REGULATION ON SHORT-TERM RENTALS TO AUG. 29 COUNCIL WORKSHOP (FILE NO. 23-81307 &AMP;AMP; ONBASE NP. 5531).PDF"
+        },
+        {
+          "title": "WORKSHOP829-926.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/WORKSHOP829-926.DOCX.pdf?documentType=1&meetingId=149&itemId=5531&publishId=60073&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of WORKSHOP829-926.DOCX in a new tab",
+          "originalText": "WORKSHOP829-926.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 8,
+      "agendaItemId": "5694",
+      "title": "File No. CM24-3587\nA discussion as to how and why Design Exceptions are made to projects after City Council has approved rezonings. (Original motion initiated by Carlson-Clendenin on February 22, 2024)(Rescheduled from May 23, 2024 on May 16, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Abbye Feeley, Deputy Administrator for Development and Economic Opportunity, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "rawTitle": "File No. CM24-3587\nA discussion as to how and why Design Exceptions are made to projects after City Council has approved rezonings. (Original motion initiated by Carlson-Clendenin on February 22, 2024)(Rescheduled from May 23, 2024 on May 16, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Abbye Feeley, Deputy Administrator for Development and Economic Opportunity, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "fileNumber": "CM24-3587",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM24-3587.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20062724%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM24-3587.PDF.pdf?documentType=1&meetingId=149&itemId=5694&publishId=60074&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM24-3587.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM24-3587.PDF"
+        },
+        {
+          "title": "WORKSHOP829-926.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/WORKSHOP829-926.DOCX.pdf?documentType=1&meetingId=149&itemId=5694&publishId=60075&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of WORKSHOP829-926.DOCX in a new tab",
+          "originalText": "WORKSHOP829-926.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 9,
+      "agendaItemId": "5693",
+      "title": "File No. CM23-84886\nStaff to have City Council approve contract or parking plans with public input for major construction projects. (Original motion initiated by Carlson-Miranda on October 26, 2023)(Continued from April 25, 2024)(Rescheduled from May 23, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Abbye Feeley, Deputy Administrator for Development and Economic Opportunity, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "rawTitle": "File No. CM23-84886\nStaff to have City Council approve contract or parking plans with public input for major construction projects. (Original motion initiated by Carlson-Miranda on October 26, 2023)(Continued from April 25, 2024)(Rescheduled from May 23, 2024)\nMemorandum from Council member Bill Carlson, requesting that said agenda item be continued to September 26, 2024. (To be R/F)\nMemorandum from Abbye Feeley, Deputy Administrator for Development and Economic Opportunity, requesting that said agenda item be continued to August 29, 2024. (To be R/F)",
+      "fileNumber": "CM23-84886",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO.TRAVIS - 042524 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20042524%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-84886.PDF.pdf?documentType=1&meetingId=149&itemId=5693&publishId=60076&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 042524 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 042524 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF"
+        },
+        {
+          "title": "MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.TRAVIS%20-%20062724%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-84886.PDF.pdf?documentType=1&meetingId=149&itemId=5693&publishId=60077&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF in a new tab",
+          "originalText": "MEMO.TRAVIS - 062724 WORKSHOP COUNCIL SESSION - FILE NO. CM23-84886.PDF"
+        },
+        {
+          "title": "WORKSHOP829-926.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/WORKSHOP829-926.DOCX.pdf?documentType=1&meetingId=149&itemId=5693&publishId=60078&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of WORKSHOP829-926.DOCX in a new tab",
+          "originalText": "WORKSHOP829-926.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2024-06-27"
+}

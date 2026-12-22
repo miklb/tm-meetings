@@ -1,0 +1,30 @@
+{
+  "meetingId": "2431",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "April 18, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2431&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 26,
+      "agendaItemId": "4333",
+      "title": "File No. PW24-4333\nResolution of The City of Tampa, Florida authorizing a third amendment of a Grant Agreement between The State of Florida Department of Environmental Protection and The City of Tampa; Authorizing the Mayor to execute said agreement; providing an effective date.\n \nMemorandum received from Brad L. Baird, P.E., Deputy Administrator of Infrastructure, requesting that said agenda item be removed. (To be R/F)",
+      "rawTitle": "File No. PW24-4333\nResolution of The City of Tampa, Florida authorizing a third amendment of a Grant Agreement between The State of Florida Department of Environmental Protection and The City of Tampa; Authorizing the Mayor to execute said agreement; providing an effective date.\n \nMemorandum received from Brad L. Baird, P.E., Deputy Administrator of Infrastructure, requesting that said agenda item be removed. (To be R/F)",
+      "fileNumber": "PW24-4333",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-04-18"
+}

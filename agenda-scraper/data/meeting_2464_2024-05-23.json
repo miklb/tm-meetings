@@ -1,0 +1,30 @@
+{
+  "meetingId": "2464",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening Addendum",
+  "meetingTime": "17:01",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "May 23, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2464&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "5213",
+      "title": "File No. AAP24-4031\nPublic Hearing to consider a Substantial Amendment To The Fiscal Year 2024/Program Year 2023 Annual Action Plan For Housing And Community Development Programs. (Motion adopting resolution to schedule said public hearing initiated by Miranda-Hurtak on May 2, 2024)\n \nMemorandum from Kayon Henderson, Manager for Housing and Community Development, transmitting a resolution for said agenda item. (To be R/F)\n \nResolution approving and adopting the substantial amendment to the Hud Fiscal Year 2024/Program Year 2023 Annual Action Plan for Housing and Community Development Programs; approving the submission to the appropriate agency; providing an effective date.\n \nEmail from Phyllis Ho-Zuhars, Senior Executive Aide, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. AAP24-4031\nPublic Hearing to consider a Substantial Amendment To The Fiscal Year 2024/Program Year 2023 Annual Action Plan For Housing And Community Development Programs. (Motion adopting resolution to schedule said public hearing initiated by Miranda-Hurtak on May 2, 2024)\n \nMemorandum from Kayon Henderson, Manager for Housing and Community Development, transmitting a resolution for said agenda item. (To be R/F)\n \nResolution approving and adopting the substantial amendment to the Hud Fiscal Year 2024/Program Year 2023 Annual Action Plan for Housing and Community Development Programs; approving the submission to the appropriate agency; providing an effective date.\n \nEmail from Phyllis Ho-Zuhars, Senior Executive Aide, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "AAP24-4031",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-05-23"
+}

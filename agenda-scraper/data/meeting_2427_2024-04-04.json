@@ -1,0 +1,47 @@
+{
+  "meetingId": "2427",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "16:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "April 4, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2427&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 45,
+      "agendaItemId": "3197",
+      "title": "File No. CM24-3197\nStaff to present a written report on safety and pedestrian improvements on 22nd Street and Fowler Avenue. (Original motion initiated by Viera-Carlson on February 1, 2024)\n \nWritten report from Emmeth Duran, Florida Department of Transportation, addressing said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM24-3197\nStaff to present a written report on safety and pedestrian improvements on 22nd Street and Fowler Avenue. (Original motion initiated by Viera-Carlson on February 1, 2024)\n \nWritten report from Emmeth Duran, Florida Department of Transportation, addressing said agenda item. (To be R/F)",
+      "fileNumber": "CM24-3197",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": 46,
+      "agendaItemId": "3583",
+      "title": "File No. CM24-3583\nAdministration to report to City Council on the proposal to create a Racial Reconciliation Committee. (Original motion initiated by Viera-Clendenin on February 22, 2024)\n \nMemorandum from Councilmember Viera, transmitting a proposed summary said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM24-3583\nAdministration to report to City Council on the proposal to create a Racial Reconciliation Committee. (Original motion initiated by Viera-Clendenin on February 22, 2024)\n \nMemorandum from Councilmember Viera, transmitting a proposed summary said agenda item. (To be R/F)",
+      "fileNumber": "CM24-3583",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-04-04"
+}

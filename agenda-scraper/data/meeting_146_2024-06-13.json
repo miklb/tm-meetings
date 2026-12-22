@@ -1,0 +1,938 @@
+{
+  "meetingId": "146",
+  "meetingType": "cra",
+  "meetingName": "CRA Regular",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "June 13, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=146&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "5341",
+      "title": "File No. CRA24-2241\nCRA Director's Monthly Report",
+      "rawTitle": "File No. CRA24-2241\nCRA Director's Monthly Report",
+      "fileNumber": "CRA24-2241",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "5338",
+      "title": "File No. CRA24-4918\nDowntown Partnership to appear in person and present a proposal on Revitalization of Franklin Street. (Original motion initiated by Viera-Maniscalco on April 11, 2024)(Continued from May 9, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to July 25, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-4918\nDowntown Partnership to appear in person and present a proposal on Revitalization of Franklin Street. (Original motion initiated by Viera-Maniscalco on April 11, 2024)(Continued from May 9, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to July 25, 2024. (To be R/F)",
+      "fileNumber": "CRA24-4918",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20CONTINUANCE%20REQUEST%20RE%20DOWNTOWN%20PARTNERSHIP%20-%20FRANKLIN%20ST%20TO.pdf?documentType=1&meetingId=146&itemId=5338&publishId=58198&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF"
+        },
+        {
+          "title": "06.13.24_MEMO_TDP_FRANKLIN_STREET_CONTINUANCE.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.24_MEMO_TDP_FRANKLIN_STREET_CONTINUANCE.DOCX.pdf?documentType=1&meetingId=146&itemId=5338&publishId=58199&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.24_MEMO_TDP_FRANKLIN_STREET_CONTINUANCE.DOCX in a new tab",
+          "originalText": "06.13.24_MEMO_TDP_FRANKLIN_STREET_CONTINUANCE.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 3,
+      "agendaItemId": "5340",
+      "title": "File No. CRA24-2242\nCurrent Channel District Chair, Kimberlee Curtis, to appear and provide a verbal report outlining activities and/or concerns of said CAC. - (Original Motion, requesting said monthly report, initiated by Saul-Sena/Miranda on December 11, 2008)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to July 25, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-2242\nCurrent Channel District Chair, Kimberlee Curtis, to appear and provide a verbal report outlining activities and/or concerns of said CAC. - (Original Motion, requesting said monthly report, initiated by Saul-Sena/Miranda on December 11, 2008)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to July 25, 2024. (To be R/F)",
+      "fileNumber": "CRA24-2242",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 4,
+      "agendaItemId": "4070",
+      "title": "File No. CRA24-1540\nCommunity Redevelopment Agency Staff, to provide a bi-monthly report of CRA staff activities. - (Original motion, requesting said monthly report, initiated by Saul-Sena/Mulhern on December 11, 2008.) (Amended motion to change reports to bi-monthly initiated by Maniscalco-Carlson on September 08, 2022.) (Continued from October 12, 2023 and March 21, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to August 8, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-1540\nCommunity Redevelopment Agency Staff, to provide a bi-monthly report of CRA staff activities. - (Original motion, requesting said monthly report, initiated by Saul-Sena/Mulhern on December 11, 2008.) (Amended motion to change reports to bi-monthly initiated by Maniscalco-Carlson on September 08, 2022.) (Continued from October 12, 2023 and March 21, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to August 8, 2024. (To be R/F)",
+      "fileNumber": "CRA24-1540",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR CRA TO PROVIDE BI-MONTHLY REPORT - MARCH 21ST CRA SESSION -.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20CRA%20TO%20PROVIDE%20BI-MONTHLY%20REPORT%20-%20MARCH%2021.pdf?documentType=1&meetingId=146&itemId=4070&publishId=58201&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR CRA TO PROVIDE BI-MONTHLY REPORT - MARCH 21ST CRA SESSION -.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR CRA TO PROVIDE BI-MONTHLY REPORT - MARCH 21ST CRA SESSION -.PDF"
+        },
+        {
+          "title": "06.13.2024 MEMO- CRA MANAGER UPDATE &AMP;AMP; REQUEST FOR CONTINUANCE TO 8-8-2024 (FILE NO. 1540  &AMP;AMP; ONBASE NO. 4070).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.2024%20MEMO-%20CRA%20MANAGER%20UPDATE%20_AMP%3bAMP%3b%20REQUEST%20FOR%20CONTINUANCE%20TO%208-8.pdf?documentType=1&meetingId=146&itemId=4070&publishId=58202&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.2024 MEMO- CRA MANAGER UPDATE &AMP;AMP; REQUEST FOR CONTINUANCE TO 8-8-2024 (FILE NO. 1540  &AMP;AMP; ONBASE NO. 4070).PDF in a new tab",
+          "originalText": "06.13.2024 MEMO- CRA MANAGER UPDATE &AMP;AMP; REQUEST FOR CONTINUANCE TO 8-8-2024 (FILE NO. 1540  &AMP;AMP; ONBASE NO. 4070).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "5339",
+      "title": "File No. CRA24-4919\nStaff to appear in person and present the  CRA Housing Infill Development. (Original motion initiated by Miranda-Maniscalco on April 11, 2024)(Continued from May 9, 2024)\nMemorandum from Belix Parks, CRA Community Development Coordinator, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4919\nStaff to appear in person and present the  CRA Housing Infill Development. (Original motion initiated by Miranda-Maniscalco on April 11, 2024)(Continued from May 9, 2024)\nMemorandum from Belix Parks, CRA Community Development Coordinator, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4919",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20CONTINUANCE%20REQUEST%20RE%20%20HOUSING%20INFILL%20TO%20JUNE%2013TH%20CRA%20.pdf?documentType=1&meetingId=146&itemId=5339&publishId=58203&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF"
+        },
+        {
+          "title": "06.13.2024 MEMO RE CRA REQUEST FOR PROPOSAL HOUSING INFILL DEVELOPMENT (FILE NO. 4919 &AMP;AMP; ONBASE 5339).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.2024%20MEMO%20RE%20CRA%20REQUEST%20FOR%20PROPOSAL%20HOUSING%20INFILL%20DEVELOPMENT%20(FILE%20N.pdf?documentType=1&meetingId=146&itemId=5339&publishId=58204&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.2024 MEMO RE CRA REQUEST FOR PROPOSAL HOUSING INFILL DEVELOPMENT (FILE NO. 4919 &AMP;AMP; ONBASE 5339).PDF in a new tab",
+          "originalText": "06.13.2024 MEMO RE CRA REQUEST FOR PROPOSAL HOUSING INFILL DEVELOPMENT (FILE NO. 4919 &AMP;AMP; ONBASE 5339).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 6,
+      "agendaItemId": "2891",
+      "title": "File No. CRA24-1538\nAlis Drumgo, Deputy Administrator for Development and Economic Opportunity, and CRA Staff to explain how we are going to pay for the streetcar expansion, who owns what part of it, including the different CRAs, HART, and the Mobility Department. (Original motion initiated by Hurtak-Viera on September 14, 2023)(Continued from January 18, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be removed from the CRA agenda and allow Staff to provide a comprehensive update on January 30, 2025 before City Council. (To be R/F)",
+      "rawTitle": "File No. CRA24-1538\nAlis Drumgo, Deputy Administrator for Development and Economic Opportunity, and CRA Staff to explain how we are going to pay for the streetcar expansion, who owns what part of it, including the different CRAs, HART, and the Mobility Department. (Original motion initiated by Hurtak-Viera on September 14, 2023)(Continued from January 18, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be removed from the CRA agenda and allow Staff to provide a comprehensive update on January 30, 2025 before City Council. (To be R/F)",
+      "fileNumber": "CRA24-1538",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "SIGNED MEMO_STREETCAR EXPANSION CONTINUANCE 1.5.2024.AD-EM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%20MEMO_STREETCAR%20EXPANSION%20CONTINUANCE%201.5.2024.AD-EM.PDF.pdf?documentType=1&meetingId=146&itemId=2891&publishId=58205&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED MEMO_STREETCAR EXPANSION CONTINUANCE 1.5.2024.AD-EM.PDF in a new tab",
+          "originalText": "SIGNED MEMO_STREETCAR EXPANSION CONTINUANCE 1.5.2024.AD-EM.PDF"
+        },
+        {
+          "title": "06.13.24 MEMO RE REQUEST TO CONTINUE THE  STREETCAR EXPANSION DISCUSSION TO THE 1-30-2025 COUNCIL SESSION (FILE NO. 1538 &AMP;AMP; ONBASE 2891).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.24%20MEMO%20RE%20REQUEST%20TO%20CONTINUE%20THE%20%20STREETCAR%20EXPANSION%20DISCUSSION%20TO%20.pdf?documentType=1&meetingId=146&itemId=2891&publishId=58206&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.24 MEMO RE REQUEST TO CONTINUE THE  STREETCAR EXPANSION DISCUSSION TO THE 1-30-2025 COUNCIL SESSION (FILE NO. 1538 &AMP;AMP; ONBASE 2891).PDF in a new tab",
+          "originalText": "06.13.24 MEMO RE REQUEST TO CONTINUE THE  STREETCAR EXPANSION DISCUSSION TO THE 1-30-2025 COUNCIL SESSION (FILE NO. 1538 &AMP;AMP; ONBASE 2891).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 7,
+      "agendaItemId": "5929",
+      "title": "File No. CRA24-5929\nCentral Park CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5929\nCentral Park CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5929",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5929&publishId=58207&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5929&publishId=58208&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        },
+        {
+          "title": "SIGNED-6.13.24_CRA_MEMO_CENTRALPARK_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED-6.13.24_CRA_MEMO_CENTRALPARK_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5929&publishId=58209&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED-6.13.24_CRA_MEMO_CENTRALPARK_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED-6.13.24_CRA_MEMO_CENTRALPARK_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactLuz Combe 8132748325\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the CRA Board’s final approval.\n• Commercial Interior Grant\n•Commercial Exterior Grant \n• Pre-Development Grant\n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nCentral Park CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLuz Combe5/30/2024 8:38:48 AMSubmitter\nErica Moody5/30/2024 2:26:03 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 8,
+      "agendaItemId": "5931",
+      "title": "File No. CRA24-5931\nChannel District Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5931\nChannel District Commercial Grants Realignment",
+      "fileNumber": "CRA24-5931",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5931&publishId=58210&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED-6.13.24_CRA_MEMO_CHANNELDISTRICT_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED-6.13.24_CRA_MEMO_CHANNELDISTRICT_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5931&publishId=58211&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED-6.13.24_CRA_MEMO_CHANNELDISTRICT_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED-6.13.24_CRA_MEMO_CHANNELDISTRICT_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5931&publishId=58212&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactLuz Combe 8132748325\nSubjectRequest to reprogram existing funds into the following commercial grants in \nconjunction with the CRA Board’s final approval.• Commercial Interior Grant• \nCommercial Exterior Grant • Pre-Development Grant• Special Projects Grant\nResolution / \nOrdinance \nTitle\nChannel District Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLuz Combe5/31/2024 8:54:54 AMSubmitter\nErica Moody5/31/2024 10:59:15 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 9,
+      "agendaItemId": "5933",
+      "title": "File No. CRA24-5933\nDowntown Non-Core CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5933\nDowntown Non-Core CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5933",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5933&publishId=58213&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED-6.13.24_CRA_MEMO_DOWNTOWN_NON-CORE_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED-6.13.24_CRA_MEMO_DOWNTOWN_NON-CORE_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5933&publishId=58214&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED-6.13.24_CRA_MEMO_DOWNTOWN_NON-CORE_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED-6.13.24_CRA_MEMO_DOWNTOWN_NON-CORE_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5933&publishId=58215&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactLuz Combe 8132748325\nSubjectRequest to reprogram existing funds into the following commercial grants in \nconjunction with the CRA Board’s.• Commercial Interior Grant• Commercial \nExterior Grant • Pre-Development Grant• Special Projects Grant\nResolution / \nOrdinance \nTitle\nDowntown Non-Core CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLuz Combe5/31/2024 8:56:31 AMSubmitter\nErica Moody5/31/2024 11:00:32 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 10,
+      "agendaItemId": "5934",
+      "title": "File No. CRA24-5934\nDrew Park CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5934\nDrew Park CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5934",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5934&publishId=58216&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5934&publishId=58217&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        },
+        {
+          "title": "SIGNED-6.13.24_DREW PARK COMMERCIAL GRANTS PROGRAM CHANGES DRAFT_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED-6.13.24_DREW%20PARK%20COMMERCIAL%20GRANTS%20PROGRAM%20CHANGES%20DRAFT_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5934&publishId=58218&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED-6.13.24_DREW PARK COMMERCIAL GRANTS PROGRAM CHANGES DRAFT_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED-6.13.24_DREW PARK COMMERCIAL GRANTS PROGRAM CHANGES DRAFT_EM_AD.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactLuz Combe 8132748325\nSubjectRequest to reprogram existing funds into the following commercial grants in \nconjunction with the CRA Board’s final approval:  Commercial Interior Grant, \nCommercial Exterior Grant, Pre-Development Gant, and Special Projects \nGrant.\nResolution / \nOrdinance \nTitle\nDrew Park CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLuz Combe5/31/2024 8:55:22 AMSubmitter\nErica Moody5/31/2024 11:00:10 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 11,
+      "agendaItemId": "5927",
+      "title": "File No. CRA24-5927\nTampa Heights Riverfront CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5927\nTampa Heights Riverfront CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5927",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5927&publishId=58219&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED 6.13.24_CRA_MEMO_TAMPAHEIGHTS_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_CRA_MEMO_TAMPAHEIGHTS_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5927&publishId=58220&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_CRA_MEMO_TAMPAHEIGHTS_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_CRA_MEMO_TAMPAHEIGHTS_COMMERCIAL_GRANTS_PROGRAM_CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5927&publishId=58221&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 8132748643\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the CRA Board’s final approval.\n• Commercial Interior Grant\n•Commercial Exterior Grant \n• Pre-Development Grant\n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nTampa Heights Riverfront CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/30/2024 1:35:44 PMSubmitter\nErica Moody5/30/2024 2:26:33 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 12,
+      "agendaItemId": "5926",
+      "title": "File No. CRA24-5926\nEast Tampa CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5926\nEast Tampa CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5926",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5926&publishId=58222&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "6.13.24_EAST TAMPA CRA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/6.13.24_EAST%20TAMPA%20CRA%20COMMERCIAL%20GRANTS%20PROGRAM%20CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5926&publishId=58223&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 6.13.24_EAST TAMPA CRA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "6.13.24_EAST TAMPA CRA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5926&publishId=58224&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 8132748643\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the CRA Board’s final approval.\n• Commercial Interior Grant\n•Commercial Exterior Grant \n• Pre-Development Grant\n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nEast Tampa CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/30/2024 1:36:10 PMSubmitter\nErica Moody5/30/2024 2:27:15 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 13,
+      "agendaItemId": "5924",
+      "title": "File No. CRA24-5924\nWest Tampa CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5924\nWest Tampa CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5924",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5924&publishId=58225&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED 6.13.24_WEST TAMPA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_WEST%20TAMPA%20COMMERCIAL%20GRANTS%20PROGRAM%20CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5924&publishId=58226&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_WEST TAMPA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_WEST TAMPA COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5924&publishId=58227&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 8132748643\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the CRA Board’s final approval.\n• Commercial Interior Grant\n•Commercial Exterior Grant \n• Pre-Development Grant\n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nWest Tampa CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/30/2024 1:36:33 PMSubmitter\nErica Moody5/30/2024 2:27:39 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 14,
+      "agendaItemId": "5923",
+      "title": "File No. CRA24-5923\nYbor I CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5923\nYbor I CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5923",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5923&publishId=58228&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED 6.13.24_YBOR CRA I COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_YBOR%20CRA%20I%20COMMERCIAL%20GRANTS%20PROGRAM%20CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5923&publishId=58229&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_YBOR CRA I COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_YBOR CRA I COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5923&publishId=58230&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 8132748643\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the Board’s final approval.\n• Commercial Interior Grant\n• Commercial Exterior Grant\n•Pre-Development Grant \n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nYbor I CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/30/2024 1:37:38 PMSubmitter\nErica Moody5/30/2024 2:28:02 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 15,
+      "agendaItemId": "5922",
+      "title": "File No. CRA24-5922\nYbor II CRA Commercial Grants Realignment",
+      "rawTitle": "File No. CRA24-5922\nYbor II CRA Commercial Grants Realignment",
+      "fileNumber": "CRA24-5922",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5922&publishId=58231&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANT%20PROGRAM%20CHANGES%20FOR%20REALIGNMENT%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5922&publishId=58232&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANT PROGRAM CHANGES FOR REALIGNMENT - JUNE 2024.PDF"
+        },
+        {
+          "title": "SIGNED 6.13.24_YBOR CRA II COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_YBOR%20CRA%20II%20COMMERCIAL%20GRANTS%20PROGRAM%20CHANGES_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5922&publishId=58233&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_YBOR CRA II COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_YBOR CRA II COMMERCIAL GRANTS PROGRAM CHANGES_EM_AD.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 8132748643\nSubjectStaff requests to reprogram existing funds into the following commercial \ngrants in conjunction with the CRA \nBoard’s final approval.\n• Commercial Interior Grant\n• Commercial Exterior Grant \n• Pre-Development Grant\n• Special Projects Grant\nResolution / \nOrdinance \nTitle\nYbor II CRA Commercial Grants Realignment\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/29/2024 3:08:04 PMSubmitter\nErica Moody5/29/2024 3:48:25 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 16,
+      "agendaItemId": "5918",
+      "title": "File No. CRA24-5918\nProgram Change Requests ADA Parks & Recreation Program",
+      "rawTitle": "File No. CRA24-5918\nProgram Change Requests ADA Parks & Recreation Program",
+      "fileNumber": "CRA24-5918",
+      "background": "On February 9th, 2023, CRA and Parks and Recreation staff reported the projected costs to improve park accessibility in redevelopment areas to comply with ADA Guidelines while also improving accessibility to inclusive play. The CRA Board approved funding to expedite improvements within a 5-year period (FY 23-27). This program change is required to allocate the funding to the appropriate line items for Parks and Recreation to pay towards the contacts.",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5918&publishId=58234&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA PARKS ADA IMPROVEMENTS - MAY 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20PARKS%20ADA%20IMPROVEMENTS%20-%20MAY%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5918&publishId=58235&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA PARKS ADA IMPROVEMENTS - MAY 2024.PDF in a new tab",
+          "originalText": "CRA PARKS ADA IMPROVEMENTS - MAY 2024.PDF"
+        },
+        {
+          "title": "SIGNED 5.9.24_ADA PROGRAMS FUNDS MEMO_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%205.9.24_ADA%20PROGRAMS%20FUNDS%20MEMO_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5918&publishId=58236&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 5.9.24_ADA PROGRAMS FUNDS MEMO_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 5.9.24_ADA PROGRAMS FUNDS MEMO_EM_AD.PDF"
+        },
+        {
+          "title": "PARKS ACCESSIBILITY PRESENTATION - FEB 9 2023.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/PARKS%20ACCESSIBILITY%20PRESENTATION%20-%20FEB%209%202023.PDF.pdf?documentType=1&meetingId=146&itemId=5918&publishId=58237&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of PARKS ACCESSIBILITY PRESENTATION - FEB 9 2023.PDF in a new tab",
+          "originalText": "PARKS ACCESSIBILITY PRESENTATION - FEB 9 2023.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 813-274-8643\nSubjectCRA and Parks and Recreation staff reported the projected costs to improve \npark accessibility in redevelopment areas to comply with ADA Guidelines \nwhile also improving accessibility to inclusive play. Program change is \nrequired to allocate funding.\nResolution / \nOrdinance \nTitle\nProgram Change Requests ADA Parks & Recreation Program\nBACKGROUND:\nOn February 9th, 2023, CRA and Parks and Recreation staff reported the projected costs to \nimprove park accessibility in redevelopment areas to comply with ADA Guidelines while also \nimproving accessibility to inclusive play. The CRA Board approved funding to expedite \nimprovements within a 5-year period (FY 23-27). This program change is required to allocate \nthe funding to the appropriate line items for Parks and Recreation to pay towards the \ncontacts.\nFISCAL IMPACT: Yes\nFISCAL IMPACT STATEMENT:\nCRA DISTRICTSFY23-24 \nFunding\nCentral Park District                 $178,629.00 \nChannel District                 $  30,629.00\nDowntown-Core                $  10,629.00 \nDowntown-Non Core                $  10,629.00 \nEast Tampa                           $315,129.00 \nTampa Heights Riverfront   $  10,629.00 \nWest Tampa                          $396,129.00 \nYbor I                                  $  20,629.00 \nYbor II                                  $  10,629.00\nPROJECTED COSTS: $983,661.00\nApproverTimestampRole\nMia Dorton5/30/2024 3:44:49 PMSubmitter\nErica Moody5/30/2024 3:47:46 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "CRA DISTRICTSFY23-24 Funding Central Park District $178,629.00 Channel District $ 30,629.00 Downtown-Core $ 10,629.00 Downtown-Non Core $ 10,629.00 East Tampa $315,129.00 Tampa Heights Riverfront $ 10,629.00 West Tampa $396,129.00 Ybor I $ 20,629.00 Ybor II $ 10,629.00",
+        "projectedCostsRaw": "$983,661.00",
+        "rows": [],
+        "hasProjectedCosts": true,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 17,
+      "agendaItemId": "5919",
+      "title": "File No. CRA24-5919\nTampa Heights Riverfront Program Changes – Gateway and Wayfinding; Neighborhood Infrastructure",
+      "rawTitle": "File No. CRA24-5919\nTampa Heights Riverfront Program Changes – Gateway and Wayfinding; Neighborhood Infrastructure",
+      "fileNumber": "CRA24-5919",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5919&publishId=58238&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "THR CRA PROGRAM CHANGES - REALIGN FUNDS - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/THR%20CRA%20PROGRAM%20CHANGES%20-%20REALIGN%20FUNDS%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5919&publishId=58239&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of THR CRA PROGRAM CHANGES - REALIGN FUNDS - JUNE 2024.PDF in a new tab",
+          "originalText": "THR CRA PROGRAM CHANGES - REALIGN FUNDS - JUNE 2024.PDF"
+        },
+        {
+          "title": "SIGNED 5.9.24_MEMO_TH_BUDGET_PROGRAM_CHANGES_EM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%205.9.24_MEMO_TH_BUDGET_PROGRAM_CHANGES_EM.PDF.pdf?documentType=1&meetingId=146&itemId=5919&publishId=58240&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 5.9.24_MEMO_TH_BUDGET_PROGRAM_CHANGES_EM.PDF in a new tab",
+          "originalText": "SIGNED 5.9.24_MEMO_TH_BUDGET_PROGRAM_CHANGES_EM.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 813-274-8643\nSubjectRequest to reprogram funds of $50,000 and $75,500 from COVID-19 \nAssistance to Business budget line item to the Neighborhood Infrastructure \nProject budget line item for a total of $125,500 and $140,000 from an \noperating account to a capital account.\nResolution / \nOrdinance \nTitle\nTampa Heights Riverfront Program Changes – Gateway and Wayfinding; \nNeighborhood Infrastructure\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/29/2024 1:42:42 PMSubmitter\nErica Moody5/29/2024 3:46:28 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 18,
+      "agendaItemId": "5920",
+      "title": "File No. CRA24-5920\nYbor City 1 and 2 Gateway and Wayfinding Signage Program Change",
+      "rawTitle": "File No. CRA24-5920\nYbor City 1 and 2 Gateway and Wayfinding Signage Program Change",
+      "fileNumber": "CRA24-5920",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5920&publishId=58241&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "YBOR CRA PROGRAM CHANGE - GATEWAY AND WAYFINDING - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/YBOR%20CRA%20PROGRAM%20CHANGE%20-%20GATEWAY%20AND%20WAYFINDING%20-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5920&publishId=58242&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of YBOR CRA PROGRAM CHANGE - GATEWAY AND WAYFINDING - JUNE 2024.PDF in a new tab",
+          "originalText": "YBOR CRA PROGRAM CHANGE - GATEWAY AND WAYFINDING - JUNE 2024.PDF"
+        },
+        {
+          "title": "SIGNED 6.13.24_MEMO_YB_BUDGET_PROGRAM_CHANGES_YBOR SIGNAGE_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_MEMO_YB_BUDGET_PROGRAM_CHANGES_YBOR%20SIGNAGE_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5920&publishId=58243&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_MEMO_YB_BUDGET_PROGRAM_CHANGES_YBOR SIGNAGE_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_MEMO_YB_BUDGET_PROGRAM_CHANGES_YBOR SIGNAGE_EM_AD.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 813-274-8643\nSubjectThis is a capital project that requires a separate project account. Therefore, a \nprogram change is needed to move FY24 funds from District Improvements in \nYbor CRA 1 and 2 budgets to a new capital project line item for Gateway and \nWayfinding.\nResolution / \nOrdinance \nTitle\nYbor City 1 and 2 Gateway and Wayfinding Signage Program Change\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/29/2024 2:07:08 PMSubmitter\nErica Moody5/29/2024 3:47:57 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 19,
+      "agendaItemId": "5921",
+      "title": "File No. CRA24-5921\nWest Tampa Rey Park Improvement Project Program Change",
+      "rawTitle": "File No. CRA24-5921\nWest Tampa Rey Park Improvement Project Program Change",
+      "fileNumber": "CRA24-5921",
+      "background": "",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5921&publishId=58244&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "SIGNED 6.13.24_MEMO_WT_BUDGET_PROGRAM_CHANGES_REY PARK_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%206.13.24_MEMO_WT_BUDGET_PROGRAM_CHANGES_REY%20PARK_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5921&publishId=58245&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED 6.13.24_MEMO_WT_BUDGET_PROGRAM_CHANGES_REY PARK_EM_AD.PDF in a new tab",
+          "originalText": "SIGNED 6.13.24_MEMO_WT_BUDGET_PROGRAM_CHANGES_REY PARK_EM_AD.PDF"
+        },
+        {
+          "title": "WEST TAMPA PROGRAM CHANGE-REY PARK- JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/WEST%20TAMPA%20PROGRAM%20CHANGE-REY%20PARK-%20JUNE%202024.PDF.pdf?documentType=1&meetingId=146&itemId=5921&publishId=58246&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of WEST TAMPA PROGRAM CHANGE-REY PARK- JUNE 2024.PDF in a new tab",
+          "originalText": "WEST TAMPA PROGRAM CHANGE-REY PARK- JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        5/29/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  Motion\nContactMia Dorton 813-274-8643\nSubjectStaff kindly requests to reallocate funds in the amount of $2,106,000, moving \nfunds from the West Tampa Neighborhood Infrastructure Improvements \nProject to the Rey Park Improvement Project within the West Tampa CRA \nFund.\nResolution / \nOrdinance \nTitle\nWest Tampa Rey Park Improvement Project Program Change\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton5/29/2024 2:22:53 PMSubmitter\nErica Moody5/29/2024 3:48:11 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 20,
+      "agendaItemId": "5958",
+      "title": "File No. CRA24-5958\nDrew Park CRA Program Change for Mobility, Connectivity Improvements and N. Lois and N. Grady Streetscape Improvements",
+      "rawTitle": "File No. CRA24-5958\nDrew Park CRA Program Change for Mobility, Connectivity Improvements and N. Lois and N. Grady Streetscape Improvements",
+      "fileNumber": "CRA24-5958",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "DREW PARK CRA IMPROVEMENTS PROGRAM CHANGE MEMO - 6.13.24_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/DREW%20PARK%20CRA%20IMPROVEMENTS%20PROGRAM%20CHANGE%20MEMO%20-%206.13.24_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5958&publishId=58247&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of DREW PARK CRA IMPROVEMENTS PROGRAM CHANGE MEMO - 6.13.24_EM_AD.PDF in a new tab",
+          "originalText": "DREW PARK CRA IMPROVEMENTS PROGRAM CHANGE MEMO - 6.13.24_EM_AD.PDF"
+        },
+        {
+          "title": "DP CRA PROGRAM CHANGES - MOBILITY IMPROVEMENTS_ LOIS AND GRADY - JUNE 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/DP%20CRA%20PROGRAM%20CHANGES%20-%20MOBILITY%20IMPROVEMENTS_%20LOIS%20AND%20GRADY%20-%20JUNE%202024.P.pdf?documentType=1&meetingId=146&itemId=5958&publishId=58248&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of DP CRA PROGRAM CHANGES - MOBILITY IMPROVEMENTS_ LOIS AND GRADY - JUNE 2024.PDF in a new tab",
+          "originalText": "DP CRA PROGRAM CHANGES - MOBILITY IMPROVEMENTS_ LOIS AND GRADY - JUNE 2024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 21,
+      "agendaItemId": "5932",
+      "title": "File No. CRA24-5932\nDrew Park Community Redevelopment Area CAC Appointment of Erik Carlson as Ex-Officio",
+      "rawTitle": "File No. CRA24-5932\nDrew Park Community Redevelopment Area CAC Appointment of Erik Carlson as Ex-Officio",
+      "fileNumber": "CRA24-5932",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "ERIK CARLSON_CAC APPOINTMENT MEMO_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/ERIK%20CARLSON_CAC%20APPOINTMENT%20MEMO_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5932&publishId=58249&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of ERIK CARLSON_CAC APPOINTMENT MEMO_EM_AD.PDF in a new tab",
+          "originalText": "ERIK CARLSON_CAC APPOINTMENT MEMO_EM_AD.PDF"
+        },
+        {
+          "title": "CRA CAC - HCAA LETTER FINAL - EXECUTED.05022024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20CAC%20-%20HCAA%20LETTER%20FINAL%20-%20EXECUTED.05022024.PDF.pdf?documentType=1&meetingId=146&itemId=5932&publishId=58250&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA CAC - HCAA LETTER FINAL - EXECUTED.05022024.PDF in a new tab",
+          "originalText": "CRA CAC - HCAA LETTER FINAL - EXECUTED.05022024.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 22,
+      "agendaItemId": "5945",
+      "title": "File No. CRA24-5945\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving an Amendment to both the East Tampa Community Redevelopment Area Residential Owner-Occupied Rehabilitation Program and the Funding Agreement for Residential Owner-Occupied Rehabilitation Program in the East Tampa Community Redevelopment Area between the Community Redevelopment Agency of the City of Tampa (“CRA”) and the City of Tampa (“City”), increasing the amount of CRA funding available for the Rehabilitation of a single home located in the East Tampa Community Redevelopment Area from $100,000 to $150,000 in special exceptional circumstances as specifically approved by the CRA board; authorizing the Chair of the CRA to execute the Funding Agreement; providing an effective date.\nMemorandum from Belix Parks, CRA Community Development Coordinator, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-5945\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving an Amendment to both the East Tampa Community Redevelopment Area Residential Owner-Occupied Rehabilitation Program and the Funding Agreement for Residential Owner-Occupied Rehabilitation Program in the East Tampa Community Redevelopment Area between the Community Redevelopment Agency of the City of Tampa (“CRA”) and the City of Tampa (“City”), increasing the amount of CRA funding available for the Rehabilitation of a single home located in the East Tampa Community Redevelopment Area from $100,000 to $150,000 in special exceptional circumstances as specifically approved by the CRA board; authorizing the Chair of the CRA to execute the Funding Agreement; providing an effective date.\nMemorandum from Belix Parks, CRA Community Development Coordinator, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-5945",
+      "background": "As of December 7, 2023, the Community Redevelopment Agency of the City of Tampa, Florida (the “CRA”) and the City of Tampa (the “City”) entered into a Funding Agreement for Owner-Occupied Rehabilitation Program as approved by CRA Resolution No. 2023-32 on November 9, 2023, and City Council Resolution No. 2023-1272 on December 7, 2023 (the “Funding Agreement”). Pursuant to the Funding Agreement, the CRA agreed to allocate a total of $2,550,000 from the East Tampa Community Redevelopment Area Trust Fund to pay for necessary repairs to homes located in the East Tampa Community Redevelopment Area owned by homeowners, who are able to meet certain income restrictions and who are financially unable to make necessary eligible repairs to their homes, up to a maximum amount of $100,000 per home, through the City’s “Owner-Occupied Rehabilitation Program” (“OOR Program”) as administered by the City’s Housing and Community Development Department (“HCD”). The CRA desires to increase the maximum amount of CRA funding available for a single home owned by a homeowner meeting the eligibility requirements for participating in the City’s OOR Program within the East Tampa Community Redevelopment Area from $100,000 to $150,000 in certain special exceptional cases as specifically approved by the CRA Board. This change to the CRA’s East Tampa Community Redevelopment Area Residential Owner-Occupied Rehabilitation Grant Program (the “CRA Grant Program”), and to the Funding Agreement between the City and the CRA has been recommended for approval by the East Tampa Community Redevelopment Area Community Advisory Committee. It is, therefore, necessary for the CRA to amend the CRA Grant Program, and for the CRA and the City to enter into an Amendment to the Funding Agreement to allow for this increase from a maximum amount of $100,000 to $150,000 per eligible home/homeowner within the East Tampa Community Redevelopment Area if said increase is first specifically approved by the CRA Board in special exceptional circumstances in the form of the “Amendment to The Funding Agreement for Owner-Occupied Rehabilitation Program between the City of Tampa and the CRA” attached to this Resolution (the “Amendment”). The attached Amendment neither increases nor decreases the total amount of $2,550,000 in CRA funds originally budgeted from the East Tampa Community Redevelopment Area Trust Fund for utilization in connection with the overall implementation of the CRA Grant Program through the Funding Agreement between the CRA and the City. It is in the best interest of the Community Redevelopment Agency of the City of Tampa, Florida to approve the attached Amendment to the Funding Agreement between the CRA and the City.",
+      "department": "City Attorney",
+      "supportingDocuments": [
+        {
+          "title": "AMENDMENT TO CITY-CRA OOR FUNDING AGREEMENT FOR EAST TAMPA.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AMENDMENT%20TO%20CITY-CRA%20OOR%20FUNDING%20AGREEMENT%20FOR%20EAST%20TAMPA.PDF.pdf?documentType=1&meetingId=146&itemId=5945&publishId=58251&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AMENDMENT TO CITY-CRA OOR FUNDING AGREEMENT FOR EAST TAMPA.PDF in a new tab",
+          "originalText": "AMENDMENT TO CITY-CRA OOR FUNDING AGREEMENT FOR EAST TAMPA.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5945&publishId=58252&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "RESO 2023-1272 AND 2023-32 - OWNER OCCUPIED REHAB FUNDING AGMT - ETCRA OOR.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%202023-1272%20AND%202023-32%20-%20OWNER%20OCCUPIED%20REHAB%20FUNDING%20AGMT%20-%20ETCRA%20OOR.P.pdf?documentType=1&meetingId=146&itemId=5945&publishId=58253&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO 2023-1272 AND 2023-32 - OWNER OCCUPIED REHAB FUNDING AGMT - ETCRA OOR.PDF in a new tab",
+          "originalText": "RESO 2023-1272 AND 2023-32 - OWNER OCCUPIED REHAB FUNDING AGMT - ETCRA OOR.PDF"
+        },
+        {
+          "title": "06.13.2024 - MEMO RE 1308 E. 17TH AVENUE HOME REHABILITATION PROJECT EAST TAMPA RELATED TO ONBASE ITEM NO. 5945 AMENDMENT TO THE OWNER-OCCUPIED REHABILITATION PROGRAM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.2024%20-%20MEMO%20RE%201308%20E.%2017TH%20AVENUE%20HOME%20REHABILITATION%20PROJECT%20EAST%20TA.pdf?documentType=1&meetingId=146&itemId=5945&publishId=58254&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.2024 - MEMO RE 1308 E. 17TH AVENUE HOME REHABILITATION PROJECT EAST TAMPA RELATED TO ONBASE ITEM NO. 5945 AMENDMENT TO THE OWNER-OCCUPIED REHABILITATION PROGRAM.PDF in a new tab",
+          "originalText": "06.13.2024 - MEMO RE 1308 E. 17TH AVENUE HOME REHABILITATION PROJECT EAST TAMPA RELATED TO ONBASE ITEM NO. 5945 AMENDMENT TO THE OWNER-OCCUPIED REHABILITATION PROGRAM.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: City Attorney\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  CRA Resolution\nContactDasha Milton (813)274-8449\nSubjectAmendment to both the East Tampa Community Redevelopment Area \nResidential Owner-Occupied Rehabilitation Program and the Funding \nAgreement for Residential Owner-Occupied Rehabilitation Program.\nResolution / \nOrdinance \nTitle\nA Resolution of the Community Redevelopment Agency of the City of Tampa, \nFlorida, approving an Amendment to both the East Tampa Community \nRedevelopment Area Residential Owner-Occupied Rehabilitation Program \nand the Funding Agreement for Residential Owner-Occupied Rehabilitation \nProgram in the East Tampa Community Redevelopment Area between the \nCommunity Redevelopment Agency of the City of Tampa (“CRA”) and the City \nof Tampa (“City”), increasing the amount of CRA funding available for the \nRehabilitation of a single home located in the East Tampa Community \nRedevelopment Area from $100,000 to $150,000 in special exceptional \ncircumstances as specifically approved by the CRA board; authorizing the \nChair of the CRA to execute the Funding Agreement; providing an effective \ndate.\nBACKGROUND:\nAs of December 7, 2023, the Community Redevelopment Agency of the City of Tampa, \nFlorida (the “CRA”) and the City of Tampa (the “City”) entered into a Funding Agreement for \nOwner-Occupied Rehabilitation Program as approved by CRA Resolution No. 2023-32 on \nNovember 9, 2023, and City Council Resolution No. 2023-1272 on December 7, 2023 (the \n“Funding Agreement”). Pursuant to the Funding Agreement, the CRA agreed to allocate a \ntotal of $2,550,000 from the East Tampa Community Redevelopment Area Trust Fund to pay \nfor necessary repairs to homes located in the East Tampa Community Redevelopment Area \nowned by homeowners, who are able to meet certain income restrictions and who are \nfinancially unable to make necessary eligible repairs to their homes, up to a maximum \namount of $100,000 per home, through the City’s “Owner-Occupied Rehabilitation Program” \n(“OOR Program”) as administered by the City’s Housing and Community Development \nDepartment (“HCD”). The CRA desires to increase the maximum amount of CRA funding \navailable for a single home owned by a homeowner meeting the eligibility requirements for \nparticipating in the City’s OOR Program within the East Tampa Community Redevelopment \nArea from $100,000 to $150,000 in certain special exceptional cases as specifically approved \nby the CRA Board. This change to the CRA’s East Tampa Community Redevelopment Area \nResidential Owner-Occupied Rehabilitation Grant Program (the “CRA Grant Program”), and \nto the Funding Agreement between the City and the CRA has been recommended for \napproval by the East Tampa Community Redevelopment Area Community Advisory \nCommittee. It is, therefore, necessary for the CRA to amend the CRA Grant Program, and for \nthe CRA and the City to enter into an Amendment to the Funding Agreement to allow for this \nincrease from a maximum amount of $100,000 to $150,000 per eligible home/homeowner \nwithin the East Tampa Community Redevelopment Area if said increase is first specifically \n\napproved by the CRA Board in special exceptional circumstances in the form of the \n“Amendment to The Funding Agreement for Owner-Occupied Rehabilitation Program \nbetween the City of Tampa and the CRA” attached to this Resolution (the “Amendment”). The \nattached Amendment neither increases nor decreases the total amount of $2,550,000 in CRA \nfunds originally budgeted from the East Tampa Community Redevelopment Area Trust Fund \nfor utilization in connection with the overall implementation of the CRA Grant Program \nthrough the Funding Agreement between the CRA and the City. It is in the best interest of the \nCommunity Redevelopment Agency of the City of Tampa, Florida to approve the attached \nAmendment to the Funding Agreement between the CRA and the City.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nDasha Milton5/30/2024 3:48:28 PMSubmitter\nAstonah Turner5/30/2024 4:06:54 PMDepartment Head\nErica Moody5/31/2024 8:15:07 AMCommunity and Redevelopment Agency\nAstonah Turner5/31/2024 8:33:26 AMAttorney Coordinator\nMorris Massey5/31/2024 8:47:39 AMAssistant City Attorney\nCate Wells5/31/2024 11:42:00 AMCity Attorney\nSusan Gobble5/31/2024 3:19:50 PMFinance Coordinator\nSusan Gobble5/31/2024 3:26:18 PMFinance Fiscal and Lead Analyst\nKathleen Langevin5/31/2024 3:30:10 PMBudget Operating Manager\nMichael Perry6/7/2024 1:10:48 PMBudget Officer\nDennis Rogero6/7/2024 3:02:42 PMChief Financial Officer\nJOHN BENNETT6/7/2024 3:21:08 PMChief of Staff\nJOHN BENNETT6/7/2024 3:22:05 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 23,
+      "agendaItemId": "5930",
+      "title": "File No. CRA24-5930\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving the purchase of real property in the East Tampa Community Redevelopment area located at 4603 North 19th Street, Tampa, Florida, for community redevelopment purposes at a purchase price of $400,000 together with closing costs in the approximate amount of $20,000, pursuant to a Contract for Sale and Purchase between the City of Tampa, as Purchaser, and Gloria Ruiz n/k/a Gloria Boothe, as Seller; authorizing payment of the purchase price and closing costs associated with the purchase of said parcel of real property with proceeds from the East Tampa Community Redevelopment Area Trust Fund; providing an effective date.",
+      "rawTitle": "File No. CRA24-5930\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving the purchase of real property in the East Tampa Community Redevelopment area located at 4603 North 19th Street, Tampa, Florida, for community redevelopment purposes at a purchase price of $400,000 together with closing costs in the approximate amount of $20,000, pursuant to a Contract for Sale and Purchase between the City of Tampa, as Purchaser, and Gloria Ruiz n/k/a Gloria Boothe, as Seller; authorizing payment of the purchase price and closing costs associated with the purchase of said parcel of real property with proceeds from the East Tampa Community Redevelopment Area Trust Fund; providing an effective date.",
+      "fileNumber": "CRA24-5930",
+      "background": "City desires to purchase the Property for community redevelopment purposes consistent with the East Tampa Community Redevelopment Plan, as amended, the approved Fiscal Year 2024 budget for the East Tampa Community Redevelopment Area, and Section 163.387(6), Florida Statutes. Gloria Ruiz N/K/A Gloria Boothe, has agreed to sell the Property to the City for Four Hundred Thousand and NO/100 Dollars ($400,000) (the “Purchase Price”) together with closing costs in the approximate amount of Twenty Thousand and NO/100 Dollars ($20,000) (“Closing Costs”).",
+      "department": "City Attorney",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5930&publishId=58255&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA RESOLUTION &AMP;AMP; CONTRACT - 4603 N. 19TH STREET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20RESOLUTION%20_AMP%3bAMP%3b%20CONTRACT%20-%204603%20N.%2019TH%20STREET.PDF.pdf?documentType=1&meetingId=146&itemId=5930&publishId=58256&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA RESOLUTION &AMP;AMP; CONTRACT - 4603 N. 19TH STREET.PDF in a new tab",
+          "originalText": "CRA RESOLUTION &AMP;AMP; CONTRACT - 4603 N. 19TH STREET.PDF"
+        },
+        {
+          "title": "MEMO_ACQUISITION OF 4603 N 19TH ST_6.13.24_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO_ACQUISITION%20OF%204603%20N%2019TH%20ST_6.13.24_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5930&publishId=58257&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO_ACQUISITION OF 4603 N 19TH ST_6.13.24_EM_AD.PDF in a new tab",
+          "originalText": "MEMO_ACQUISITION OF 4603 N 19TH ST_6.13.24_EM_AD.PDF"
+        },
+        {
+          "title": "4603 N 19TH ST MAP.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/4603%20N%2019TH%20ST%20MAP.PDF.pdf?documentType=1&meetingId=146&itemId=5930&publishId=58258&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 4603 N 19TH ST MAP.PDF in a new tab",
+          "originalText": "4603 N 19TH ST MAP.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: City Attorney\nCRA Regular\nSubmittal Date:                        5/30/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  CRA Resolution\nContactErin Bradley 47312\nSubjectContract for Sale and Purchase of property located 4603 N. 19th Street - City \nof Tampa and East Tampa CRA\nResolution / \nOrdinance \nTitle\nA Resolution of the Community Redevelopment Agency of the City of Tampa, \nFlorida, approving the purchase of real property in the East Tampa \nCommunity Redevelopment area located at 4603 North 19th Street, Tampa, \nFlorida, for community redevelopment purposes at a purchase price of \n$400,000 together with closing costs in the approximate amount of $20,000, \npursuant to a Contract for Sale and Purchase between the City of Tampa, as \nPurchaser, and Gloria Ruiz n/k/a Gloria Boothe, as Seller; authorizing \npayment of the purchase price and closing costs associated with the purchase \nof said parcel of real property with proceeds from the East Tampa Community \nRedevelopment Area Trust Fund; providing an effective date.\nBACKGROUND:\nCity desires to purchase the Property for community redevelopment purposes consistent with \nthe East Tampa Community Redevelopment Plan, as amended, the approved Fiscal Year \n2024 budget for the East Tampa Community Redevelopment Area, and Section 163.387(6), \nFlorida Statutes. Gloria Ruiz N/K/A Gloria Boothe, has agreed to sell the Property to the City \nfor Four Hundred Thousand and NO/100 Dollars ($400,000) (the “Purchase Price”) together \nwith closing costs in the approximate amount of Twenty Thousand and NO/100 Dollars \n($20,000) (“Closing Costs”).\nFISCAL IMPACT: Yes\nFISCAL IMPACT STATEMENT:\nThis resolution provides for the purchase of real property in the amount of $420,000 for the \nEast Tampa Community Redevelopment Area from the East Tampa Community \nRedevelopment Area Trust Fund\nPROJECTED COSTS: 62400 213823 561000 (Expenditure) $420,000\nApproverTimestampRole\nErin Bradley5/30/2024 9:03:29 AMSubmitter\nAstonah Turner5/30/2024 9:38:09 AMDepartment Head\nErica Moody5/30/2024 2:24:36 PMCommunity and Redevelopment Agency\nAstonah Turner5/30/2024 2:39:19 PMAttorney Coordinator\nMorris Massey5/30/2024 2:48:21 PMAssistant City Attorney\nCate Wells5/31/2024 1:20:29 PMCity Attorney\n\nSusan Gobble5/31/2024 3:24:47 PMFinance Coordinator\nSusan Gobble5/31/2024 3:25:46 PMFinance Fiscal and Lead Analyst\nKathleen Langevin5/31/2024 3:29:22 PMBudget Operating Manager\nMichael Perry6/7/2024 1:05:35 PMBudget Officer\nDennis Rogero6/7/2024 2:59:57 PMChief Financial Officer\nJOHN BENNETT6/7/2024 3:19:37 PMChief of Staff\nJOHN BENNETT6/7/2024 3:21:59 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "This resolution provides for the purchase of real property in the amount of $420,000 for the East Tampa Community Redevelopment Area from the East Tampa Community Redevelopment Area Trust Fund",
+        "projectedCostsRaw": "62400 213823 561000 (Expenditure) $420,000",
+        "rows": [
+          {
+            "accountCode": "62400.213823.561000",
+            "fund": "62400",
+            "department": "213823",
+            "object": "561000",
+            "project": null,
+            "fiscalYear": null,
+            "amount": "$420,000",
+            "value": 420000,
+            "type": "expenditure",
+            "signedValue": 420000,
+            "subjectToAppropriation": false,
+            "marker": "Expenditure",
+            "description": ""
+          }
+        ],
+        "hasProjectedCosts": true,
+        "hasParsedRows": true
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 24,
+      "agendaItemId": "5959",
+      "title": "File No. CRA24-5959\nDowntown CRA Riverwall Plaza – Contract Supplemental Contingency",
+      "rawTitle": "File No. CRA24-5959\nDowntown CRA Riverwall Plaza – Contract Supplemental Contingency",
+      "fileNumber": "CRA24-5959",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "06.13.2024_MEMO_DT_RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.2024_MEMO_DT_RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5959&publishId=58259&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.2024_MEMO_DT_RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF in a new tab",
+          "originalText": "06.13.2024_MEMO_DT_RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF"
+        },
+        {
+          "title": "06.13.2024__RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/06.13.2024__RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF.pdf?documentType=1&meetingId=146&itemId=5959&publishId=58260&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 06.13.2024__RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF in a new tab",
+          "originalText": "06.13.2024__RIVERWALL_PLAZA_BUDGETREPROGRAM_EM_AD.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 25,
+      "agendaItemId": "5966",
+      "title": "File No. CRA24-5966\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida (“CRA”) approving a CRA Commercial Grant Policy, including uniform requirements and procedures for CRA Commercial Exterior Grants, CRA Commercial Interior Grants, CRA Commercial Pre-Development Grants and CRA Special Project Grants, together with a legacy owner credit match and uniform grant  documents including an application form, Owner’s Affidavit, CRA grant Award Letter, CRA Grant Agreement and Declaration of Restrictions and Covenants for CRA grants exceeding $25,000.00 for use in all Community Redevelopment Areas; authorizing, subject to amounts annually budgeted and allocated for each such type or category of CRA Commercial Grants (except special project grants) within each Community Redevelopment Area and compliance with all requirements contained in the attached CRA Commercial Grant Policy documents, the making of said grants to qualified applicants and the execution of any required agreements or documents on behalf of the CRA by the CRA Director without requiring prior CRA Board approval so long as each individual grant is less than $150,000.00; providing an effective date.",
+      "rawTitle": "File No. CRA24-5966\nA Resolution of the Community Redevelopment Agency of the City of Tampa, Florida (“CRA”) approving a CRA Commercial Grant Policy, including uniform requirements and procedures for CRA Commercial Exterior Grants, CRA Commercial Interior Grants, CRA Commercial Pre-Development Grants and CRA Special Project Grants, together with a legacy owner credit match and uniform grant  documents including an application form, Owner’s Affidavit, CRA grant Award Letter, CRA Grant Agreement and Declaration of Restrictions and Covenants for CRA grants exceeding $25,000.00 for use in all Community Redevelopment Areas; authorizing, subject to amounts annually budgeted and allocated for each such type or category of CRA Commercial Grants (except special project grants) within each Community Redevelopment Area and compliance with all requirements contained in the attached CRA Commercial Grant Policy documents, the making of said grants to qualified applicants and the execution of any required agreements or documents on behalf of the CRA by the CRA Director without requiring prior CRA Board approval so long as each individual grant is less than $150,000.00; providing an effective date.",
+      "fileNumber": "CRA24-5966",
+      "background": "The Community Redevelopment Plans for each of the Community Redevelopment Areas in the City of Tampa (the “CRPs”) have all identified programs that provide for the planning and making of improvements to and rehabilitation of certain existing privately-owned commercial buildings and properties located in all of the City’s designated Community Redevelopment Areas (the “Redevelopment Areas”) as permitted community redevelopment activities that alleviate slum and blight conditions in each of the City’s Redevelopment Areas. The CRA, therefore, desires to approve a CRA Commercial Grant Policy (hereinafter “Policy”) in substantially the form attached hereto, providing for uniform policies, procedures, requirements, application form, agreements, restrictions and related documents in connection with all CRA grants given for commercial or special projects located in any of the City’s Redevelopment Areas.  The Policy includes general Policy requirements, together with specific  requirements for CRA Commercial Exterior Grants, CRA Commercial Interior Grants, CRA Commercial Pre-Development Grants and CRA Special Projects Grants (herein “Type(s) of CRA Commercial Grant(s)”), a “Legacy Owner” credit match, and uniform grant documents including, without limitation, a CRA grant application, application checklists for each Type of CRA Commercial Grant, a standard CRA grant award letter, owner’s affidavit, and for CRA grants exceeding $25,000.00, also a uniform CRA Grant Agreement and Declaration of Restrictions and Covenants. The CRA also desires to authorize the making of all the Types of CRA Commercial Grants described in the attached Policy (except for Special Project Grants) without requiring prior review by and recommendation from the applicable Community Advisory Committees (“CAC(s)”) or approval by the CRA Board, so long as: (a) the total grant amount for any one (1) grant does not exceed $150,000.00; (b) sufficient funds for each individual Type of CRA Commercial Grant has been budgeted and allocated by the CRA Board in the applicable Redevelopment Area for that purpose in the applicable fiscal year when the grant will be paid by the CRA; and (c) each grant application meets all applicable Policy requirements for that Type of CRA Commercial Grant.",
+      "department": "City Attorney",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=146&itemId=5966&publishId=58261&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "CRA RESOLUTION - CRA COMMERCIAL GRANT POLICY (FINAL).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20RESOLUTION%20-%20CRA%20COMMERCIAL%20GRANT%20POLICY%20(FINAL).PDF.pdf?documentType=1&meetingId=146&itemId=5966&publishId=58262&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA RESOLUTION - CRA COMMERCIAL GRANT POLICY (FINAL).PDF in a new tab",
+          "originalText": "CRA RESOLUTION - CRA COMMERCIAL GRANT POLICY (FINAL).PDF"
+        },
+        {
+          "title": "CRA COMMERCIAL GRANTS POLICY.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20COMMERCIAL%20GRANTS%20POLICY.PDF.pdf?documentType=1&meetingId=146&itemId=5966&publishId=58263&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA COMMERCIAL GRANTS POLICY.PDF in a new tab",
+          "originalText": "CRA COMMERCIAL GRANTS POLICY.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: City Attorney\nCRA Regular\nSubmittal Date:                        5/31/2024\nRequested Meeting Date: 6/13/2024\nType of Request:                                                  CRA Resolution\nContactErin Bradley 47312\nSubjectCRA Commercial Grant Policy\nResolution / \nOrdinance \nTitle\nA Resolution of the Community Redevelopment Agency of the City of Tampa, \nFlorida (“CRA”) approving a CRA Commercial Grant Policy, including uniform \nrequirements and procedures for CRA Commercial Exterior Grants, CRA \nCommercial Interior Grants, CRA Commercial Pre-Development Grants and \nCRA Special Project Grants, together with a legacy owner credit match and \nuniform grant  documents including an application form, Owner’s Affidavit, \nCRA grant Award Letter, CRA Grant Agreement and Declaration of \nRestrictions and Covenants for CRA grants exceeding $25,000.00 for use in \nall Community Redevelopment Areas; authorizing, subject to amounts \nannually budgeted and allocated for each such type or category of CRA \nCommercial Grants (except special project grants) within each Community \nRedevelopment Area and compliance with all requirements contained in the \nattached CRA Commercial Grant Policy documents, the making of said grants \nto qualified applicants and the execution of any required agreements or \ndocuments on behalf of the CRA by the CRA Director without requiring prior \nCRA Board approval so long as each individual grant is less than \n$150,000.00; providing an effective date.\nBACKGROUND:\nThe Community Redevelopment Plans for each of the Community Redevelopment Areas in \nthe City of Tampa (the “CRPs”) have all identified programs that provide for the planning and \nmaking of improvements to and rehabilitation of certain existing privately-owned commercial \nbuildings and properties located in all of the City’s designated Community Redevelopment \nAreas (the “Redevelopment Areas”) as permitted community redevelopment activities that \nalleviate slum and blight conditions in each of the City’s Redevelopment Areas. The CRA, \ntherefore, desires to approve a CRA Commercial Grant Policy (hereinafter “Policy”) in \nsubstantially the form attached hereto, providing for uniform policies, procedures, \nrequirements, application form, agreements, restrictions and related documents in connection \nwith all CRA grants given for commercial or special projects located in any of the City’s \nRedevelopment Areas.  The Policy includes general Policy requirements, together with \nspecific  requirements for CRA Commercial Exterior Grants, CRA Commercial Interior Grants, \nCRA Commercial Pre-Development Grants and CRA Special Projects Grants (herein \n“Type(s) of CRA Commercial Grant(s)”), a “Legacy Owner” credit match, and uniform grant \ndocuments including, without limitation, a CRA grant application, application checklists for \neach Type of CRA Commercial Grant, a standard CRA grant award letter, owner’s affidavit, \nand for CRA grants exceeding $25,000.00, also a uniform CRA Grant Agreement and \nDeclaration of Restrictions and Covenants. The CRA also desires to authorize the making of \n\nall the Types of CRA Commercial Grants described in the attached Policy (except for Special \nProject Grants) without requiring prior review by and recommendation from the applicable \nCommunity Advisory Committees (“CAC(s)”) or approval by the CRA Board, so long as: (a) \nthe total grant amount for any one (1) grant does not exceed $150,000.00; (b) sufficient funds \nfor each individual Type of CRA Commercial Grant has been budgeted and allocated by the \nCRA Board in the applicable Redevelopment Area for that purpose in the applicable fiscal \nyear when the grant will be paid by the CRA; and (c) each grant application meets all \napplicable Policy requirements for that Type of CRA Commercial Grant.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nErin Bradley5/31/2024 3:19:04 PMSubmitter\nErin Bradley5/31/2024 3:19:34 PMDepartment Head\nErica Moody6/2/2024 9:52:32 PMCommunity and Redevelopment Agency\nAstonah Turner6/3/2024 8:29:46 AMAttorney Coordinator\nMorris Massey6/3/2024 8:54:14 AMAssistant City Attorney\nCate Wells6/3/2024 9:22:28 AMCity Attorney\nSusan Gobble6/3/2024 10:06:49 AMFinance Coordinator\nSusan Gobble6/3/2024 10:10:07 AMFinance Fiscal and Lead Analyst\nKathleen Langevin6/3/2024 10:19:39 AMBudget Operating Manager\nMichael Perry6/7/2024 1:06:05 PMBudget Officer\nDennis Rogero6/7/2024 2:57:01 PMChief Financial Officer\nJOHN BENNETT6/7/2024 3:18:48 PMChief of Staff\nJOHN BENNETT6/7/2024 3:21:53 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    }
+  ],
+  "formattedDate": "2024-06-13"
+}

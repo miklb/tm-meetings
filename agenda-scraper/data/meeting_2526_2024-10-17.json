@@ -1,0 +1,47 @@
+{
+  "meetingId": "2526",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "10/17/2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2526&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 39,
+      "agendaItemId": "8716",
+      "title": "File No. DEO24-8716\nResolution approving a Housing Program Funds Agreement by and between the City of Tampa and Blue Tampa 2, LLC for a loan in the amount of $5,000,000 to provide partial funding for construction of affordable rental housing units in Tampa, Florida; authorizing the Mayor to execute and the City Clerk to attest to said agreement; providing an effective date.\n \nMemorandum from Rebecca Johns, Assistant City Attorney, requesting said agenda item to be placed under Staff Reports. (To be R/F)",
+      "rawTitle": "File No. DEO24-8716\nResolution approving a Housing Program Funds Agreement by and between the City of Tampa and Blue Tampa 2, LLC for a loan in the amount of $5,000,000 to provide partial funding for construction of affordable rental housing units in Tampa, Florida; authorizing the Mayor to execute and the City Clerk to attest to said agreement; providing an effective date.\n \nMemorandum from Rebecca Johns, Assistant City Attorney, requesting said agenda item to be placed under Staff Reports. (To be R/F)",
+      "fileNumber": "DEO24-8716",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "removedFromConsent",
+      "continuedToDate": null
+    },
+    {
+      "number": 40,
+      "agendaItemId": "8717",
+      "title": "File No. DEO24-8717\nResolution approving a Housing Program Funds Agreement by and between the City of Tampa and ALGO-FL, LLC for a loan in the amount of $5,000,000 to provide partial funding for construction of affordable rental housing units located at 103 W. Henry avenue and 5802 and 5804 N. Florida Avenue, Tampa, Florida; authorizing the Mayor to execute and the City Clerk to attest to said agreement; providing an effective date.\n \nMemorandum from Rebecca Johns, Assistant City Attorney, requesting said agenda item to be placed under Staff Reports. (To be R/F)",
+      "rawTitle": "File No. DEO24-8717\nResolution approving a Housing Program Funds Agreement by and between the City of Tampa and ALGO-FL, LLC for a loan in the amount of $5,000,000 to provide partial funding for construction of affordable rental housing units located at 103 W. Henry avenue and 5802 and 5804 N. Florida Avenue, Tampa, Florida; authorizing the Mayor to execute and the City Clerk to attest to said agreement; providing an effective date.\n \nMemorandum from Rebecca Johns, Assistant City Attorney, requesting said agenda item to be placed under Staff Reports. (To be R/F)",
+      "fileNumber": "DEO24-8717",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "removedFromConsent",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-10-17"
+}

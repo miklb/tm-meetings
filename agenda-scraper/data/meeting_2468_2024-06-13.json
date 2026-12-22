@@ -1,0 +1,106 @@
+{
+  "meetingId": "2468",
+  "meetingType": "special",
+  "meetingName": "City Council Special Call",
+  "meetingTime": "11:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "June 13, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2468&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "5978",
+      "title": "File No. PH24-5978\nPublic hearing to solicit citizen comment on the Proposed Project List which will be funded by the proceeds of the half-cent (0.5%) Local Government Surtax for Community Investment for a fifteen (15) year period commencing December 1, 2026, through December 31, 2041. (Motion adopting resolution to schedule said public hearing initiated by Miranda-Henderson on May 23, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. PH24-5978\nPublic hearing to solicit citizen comment on the Proposed Project List which will be funded by the proceeds of the half-cent (0.5%) Local Government Surtax for Community Investment for a fifteen (15) year period commencing December 1, 2026, through December 31, 2041. (Motion adopting resolution to schedule said public hearing initiated by Miranda-Henderson on May 23, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "PH24-5978",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "RESOLUTION 2024-449.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESOLUTION%202024-449.PDF.pdf?documentType=1&meetingId=2468&itemId=5978&publishId=58123&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESOLUTION 2024-449.PDF in a new tab",
+          "originalText": "RESOLUTION 2024-449.PDF"
+        },
+        {
+          "title": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20COMMUNITY%20INVESTMENT%20TAX%20(%E2%80%9CCIT%E2%80%9D)%20RENEWAL%20JUNE%2013%2c%202024.pdf?documentType=1&meetingId=2468&itemId=5978&publishId=58124&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF in a new tab",
+          "originalText": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF"
+        },
+        {
+          "title": "CIT TAMPA 06-13-2024_UPDATED.PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CIT%20TAMPA%2006-13-2024_UPDATED.PPTX.pdf?documentType=1&meetingId=2468&itemId=5978&publishId=58125&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CIT TAMPA 06-13-2024_UPDATED.PPTX in a new tab",
+          "originalText": "CIT TAMPA 06-13-2024_UPDATED.PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "SPECIAL CALL"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "6494",
+      "title": "File No. F24-6494\nResolution adopting a list of specific projects which will be funded by the proceeds of the Half-Cent (0.5%) Local Government Infrastructure Surtax for community investment for an approximate fifteen (15) year period commencing December 1, 2026, through December 31, 2041; providing an effective date.",
+      "rawTitle": "File No. F24-6494\nResolution adopting a list of specific projects which will be funded by the proceeds of the Half-Cent (0.5%) Local Government Infrastructure Surtax for community investment for an approximate fifteen (15) year period commencing December 1, 2026, through December 31, 2041; providing an effective date.",
+      "fileNumber": "F24-6494",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "RESO RE COMMUNITY INVESTMENT TAX (CIT) PROJECT LIST 2026-2041.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%20RE%20COMMUNITY%20INVESTMENT%20TAX%20(CIT)%20PROJECT%20LIST%202026-2041.PDF.pdf?documentType=1&meetingId=2468&itemId=6494&publishId=58126&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO RE COMMUNITY INVESTMENT TAX (CIT) PROJECT LIST 2026-2041.PDF in a new tab",
+          "originalText": "RESO RE COMMUNITY INVESTMENT TAX (CIT) PROJECT LIST 2026-2041.PDF"
+        },
+        {
+          "title": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20COMMUNITY%20INVESTMENT%20TAX%20(%E2%80%9CCIT%E2%80%9D)%20RENEWAL%20JUNE%2013%2c%202024.pdf?documentType=1&meetingId=2468&itemId=6494&publishId=58127&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF in a new tab",
+          "originalText": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "SPECIAL CALL"
+    },
+    {
+      "number": 3,
+      "agendaItemId": "6495",
+      "title": "File No. F24-6495\nResolution approving an interlocal agreement between the City of Tampa, the City of Temple Terrace, the City of Plant City, Hillsborough County School Board, and Hillsborough County regarding the distribution of the proceeds of the Half-Cent (0.5%) Local Infrastructure Surtax to be levied from December 1, 2025, through December 31, 2041; authorizing execution thereof by the Mayor of the City of Tampa; providing an effective date.",
+      "rawTitle": "File No. F24-6495\nResolution approving an interlocal agreement between the City of Tampa, the City of Temple Terrace, the City of Plant City, Hillsborough County School Board, and Hillsborough County regarding the distribution of the proceeds of the Half-Cent (0.5%) Local Infrastructure Surtax to be levied from December 1, 2025, through December 31, 2041; authorizing execution thereof by the Mayor of the City of Tampa; providing an effective date.",
+      "fileNumber": "F24-6495",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "RESO RE COMMUNITY INVESTMENT TAX (CIT) INTERLOCAL 2026-2041.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESO%20RE%20COMMUNITY%20INVESTMENT%20TAX%20(CIT)%20INTERLOCAL%202026-2041.PDF.pdf?documentType=1&meetingId=2468&itemId=6495&publishId=58128&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESO RE COMMUNITY INVESTMENT TAX (CIT) INTERLOCAL 2026-2041.PDF in a new tab",
+          "originalText": "RESO RE COMMUNITY INVESTMENT TAX (CIT) INTERLOCAL 2026-2041.PDF"
+        },
+        {
+          "title": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20COMMUNITY%20INVESTMENT%20TAX%20(%E2%80%9CCIT%E2%80%9D)%20RENEWAL%20JUNE%2013%2c%202024.pdf?documentType=1&meetingId=2468&itemId=6495&publishId=58129&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF in a new tab",
+          "originalText": "MEMO RE COMMUNITY INVESTMENT TAX (“CIT”) RENEWAL JUNE 13, 2024 – SPECIAL CALL MEETING (PROJECT LIST AND INTERLOCAL AGREEMENT).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "SPECIAL CALL"
+    }
+  ],
+  "formattedDate": "2024-06-13"
+}

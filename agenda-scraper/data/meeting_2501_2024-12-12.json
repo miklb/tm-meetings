@@ -1,0 +1,1158 @@
+{
+  "meetingId": "2501",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "December 12, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2501&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "9724",
+      "title": "File No. VAC-23-30\nPublic hearing on application by Cowboys And Pirates LLC (Agent-Isabelle Albert) requesting to vacate the alley lying North of W Amelia Ave, South of W Columbus Dr, East of N Glenwood Dr, and West of North Boulevard.\n(Ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, vacating, closing, discontinuing and abandoning that alleyway/right-of-way located North of Amelia Avenue, South of Columbus Drive, East of Glenwood Drive, and West of North Boulevard, within the Plat of Ridgewood Park Subdivision in the City of Tampa, Hillsborough County, Florida, as more fully described in Section 2 hereof, subject to certain covenants, conditions and restrictions as more particularly set forth herein; providing for enforcement and penalties for violations; providing for definitions, interpretations and repealing conflicts; providing for severability; providing an effective date.",
+      "rawTitle": "File No. VAC-23-30\nPublic hearing on application by Cowboys And Pirates LLC (Agent-Isabelle Albert) requesting to vacate the alley lying North of W Amelia Ave, South of W Columbus Dr, East of N Glenwood Dr, and West of North Boulevard.\n(Ordinance being presented for first reading consideration) - An ordinance of the City of Tampa, Florida, vacating, closing, discontinuing and abandoning that alleyway/right-of-way located North of Amelia Avenue, South of Columbus Drive, East of Glenwood Drive, and West of North Boulevard, within the Plat of Ridgewood Park Subdivision in the City of Tampa, Hillsborough County, Florida, as more fully described in Section 2 hereof, subject to certain covenants, conditions and restrictions as more particularly set forth herein; providing for enforcement and penalties for violations; providing for definitions, interpretations and repealing conflicts; providing for severability; providing an effective date.",
+      "fileNumber": "VAC-23-30",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "APPLICATION VAC-23-30 UPDATE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/APPLICATION%20VAC-23-30%20UPDATE.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92014&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of APPLICATION VAC-23-30 UPDATE.PDF in a new tab",
+          "originalText": "APPLICATION VAC-23-30 UPDATE.PDF"
+        },
+        {
+          "title": "AERIALVAC-23-30.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AERIALVAC-23-30.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92015&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AERIALVAC-23-30.PDF in a new tab",
+          "originalText": "AERIALVAC-23-30.PDF"
+        },
+        {
+          "title": "STAMPED LEGAL VAC-23-30.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/STAMPED%20LEGAL%20VAC-23-30.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92016&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of STAMPED LEGAL VAC-23-30.PDF in a new tab",
+          "originalText": "STAMPED LEGAL VAC-23-30.PDF"
+        },
+        {
+          "title": "REVIEW SUMMARY 11122024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REVIEW%20SUMMARY%2011122024.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92017&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REVIEW SUMMARY 11122024.PDF in a new tab",
+          "originalText": "REVIEW SUMMARY 11122024.PDF"
+        },
+        {
+          "title": "STAFF REPORT VAC-23-0000030.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/STAFF%20REPORT%20VAC-23-0000030.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92018&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of STAFF REPORT VAC-23-0000030.PDF in a new tab",
+          "originalText": "STAFF REPORT VAC-23-0000030.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92019&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "VAC 23-30   AFFIDAVIT  DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/VAC%2023-30%20%20%20AFFIDAVIT%20%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92020&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of VAC 23-30   AFFIDAVIT  DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "VAC 23-30   AFFIDAVIT  DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "VAC 23-30 702 W. COLUMBUS DRIVE FINAL ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/VAC%2023-30%20702%20W.%20COLUMBUS%20DRIVE%20FINAL%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92021&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of VAC 23-30 702 W. COLUMBUS DRIVE FINAL ORDINANCE.PDF in a new tab",
+          "originalText": "VAC 23-30 702 W. COLUMBUS DRIVE FINAL ORDINANCE.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENTS -VAC-23-30.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENTS%20-VAC-23-30.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92022&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENTS -VAC-23-30.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENTS -VAC-23-30.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENTS - VAC-23-30.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENTS%20-%20VAC-23-30.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92023&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENTS - VAC-23-30.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENTS - VAC-23-30.PDF"
+        },
+        {
+          "title": "3-WRITTEN COMMENT -VAC-23-30.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3-WRITTEN%20COMMENT%20-VAC-23-30.PDF.pdf?documentType=1&meetingId=2501&itemId=9724&publishId=92024&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3-WRITTEN COMMENT -VAC-23-30.PDF in a new tab",
+          "originalText": "3-WRITTEN COMMENT -VAC-23-30.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        11/05/2024\nRequested Meeting Date: 12/12/2024\nType of Request:                                                  Public Hearing\nContactPatrick Canavan 813-274-3965\nSubjectVAC-23-0000030 - Vacate the Alley generally located at 702 W Columbus Dr\nResolution / \nOrdinance \nTitle\nPublic hearing on application by Cowboys And Pirates Llc (Agent-Isabelle \nAlbert) requesting to vacate the alley lying North of W Amelia Ave, South of W \nColumbus Dr, East of N Glenwood Dr, and West of North Boulevard\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nPatrick Canavan11/27/2024 8:41:48 AMSubmitter\nEric Cotton11/27/2024 9:03:38 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEM 1) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "VACATION",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": ""
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "10664",
+      "title": "File No. REZ-25-12\nPublic Hearing on application of Cowboys And Pirates LLC request to rezone property generally located at 702 W. Columbus Dr., 2502 and 2504 N. Boulevard from RS-60, CG and PD to PD (Storefront Residential/All CN Uses).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 702 West Columbus Drive, 2502 and 2504 North Boulevard and folio number 183355-0005, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-60 (residential, single-family), CG (commercial general) and PD (planned development) to PD (planned development, storefront residential, all commercial neighborhood uses); providing an effective date.",
+      "rawTitle": "File No. REZ-25-12\nPublic Hearing on application of Cowboys And Pirates LLC request to rezone property generally located at 702 W. Columbus Dr., 2502 and 2504 N. Boulevard from RS-60, CG and PD to PD (Storefront Residential/All CN Uses).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 702 West Columbus Drive, 2502 and 2504 North Boulevard and folio number 183355-0005, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-60 (residential, single-family), CG (commercial general) and PD (planned development) to PD (planned development, storefront residential, all commercial neighborhood uses); providing an effective date.",
+      "fileNumber": "REZ-25-12",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-25-12 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-12%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92025&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-12 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-25-12 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92026&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ 25-12  AFFIDAVIT  DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2025-12%20%20AFFIDAVIT%20%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92027&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 25-12  AFFIDAVIT  DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 25-12  AFFIDAVIT  DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "REZ-25-12 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-12%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92028&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-12 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-25-12 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ 25-12 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2025-12%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92029&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 25-12 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ 25-12 SITE PLAN.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENTS -REZ-25-12.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENTS%20-REZ-25-12.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92030&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENTS -REZ-25-12.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENTS -REZ-25-12.PDF"
+        },
+        {
+          "title": "REZ25-12 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ25-12%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92031&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ25-12 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ25-12 - ORDINANCE.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENTS - REZ-25-12.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENTS%20-%20REZ-25-12.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92032&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENTS - REZ-25-12.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENTS - REZ-25-12.PDF"
+        },
+        {
+          "title": "3-WRITTEN COMMENT -REZ-25-12.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3-WRITTEN%20COMMENT%20-REZ-25-12.PDF.pdf?documentType=1&meetingId=2501&itemId=10664&publishId=92033&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3-WRITTEN COMMENT -REZ-25-12.PDF in a new tab",
+          "originalText": "3-WRITTEN COMMENT -REZ-25-12.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Cowboys And Pirates LLC request to rezone property generally \nlocated at 702 W. Columbus Dr., 2502 and 2504 N. Boulevard from RS-60, \nCG and PD to PD (Storefront Residential/All CN Uses).\nResolution / \nOrdinance \nTitle\nFile No. REZ-25-12\nPublic Hearing on application of Cowboys And Pirates LLC request to rezone \nproperty generally located at 702 W. Columbus Dr., 2502 and 2504 N. \nBoulevard from RS-60, CG and PD to PD (Storefront Residential/All CN \nUses).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:43:14 PMSubmitter\nLaChone Dock12/6/2024 1:43:23 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RS-60",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Ridgewood Park Crime Prevention & Civic Association",
+          "Tampa Heights Civic Association Land Use Committee",
+          "Residents of Adalee Street",
+          "One Laurel Place",
+          "Informed Neighbor",
+          "Tampa Overlook Neighborhood Association",
+          "Bowman Heights",
+          "VM Ybor Neighborhood",
+          "Hampton Terrace Neighborhood Association",
+          "Ybor Heights Neighborhood Association and Watch Group",
+          "Riverside Heights Civic Association",
+          "Old Seminole Heights Neighborhood Association",
+          "Tampa Heights Civic Association"
+        ],
+        "waivers": [
+          "PREVIOUSLY APPROVED WAIVERS (REZ-23-30): 1. Section 27-283.12(J): Request to allow commercial traffic access to a local street (West Amelia Avenue). 2. Section 27-284.3.3.E.(3).4.B: Request to reduce the required 5’ wide landscaping buffer or 6’ tall masonry wall for a residential property across a right of way from a C use to a 3’ wide landscaping buffer to the south along West Amelia Avenue.",
+          "WAIVER(S) REQUESTED: 1. Section 27-284.3.3.C: Request to reduce the required use to use landscape buffer from 15’ with a 6’ masonry wall to 8’ and no wall along the south where the parking lot abuts Folios 183365.0000 and 183366.0000; to 8’ and 6’ tall PVC fence along the west boundary where the property is abutting Folio 183366.0000. 2. Section 27-284.3.3.E(3)(4)(B): Request to reduce the required landscaping buffer from 5’ or a 6’ masonry wall to 1’ along the northwest boundary adjacent to Building 3. 3. Section 27-284.3.3(D): Request to reduce the required 8’ wide VUA buffer to 1’ adjacent to the right of way of the alley along the western boundary. 4. Section 27-284.3.1: Request to reduce the required tree retention for a non-wooded lot over 1 acre from 50% to 33%. 5. Section 27-284.2.2: Request to remove 1 non-hazardous Grand Live Oak (Tree #21 58” DBH rated C-6), as shown on the two reasonable reconfiguration design alternatives. 6. Section 27-283.14: Request to reduce the required number of loading berths from 2 to 0. 7. Section 27-283.7: Request to reduce the required parking from 83 to 63 (25% reduction)."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT see findings from Natural Resources and Transportation starting on page 3. Should it be the pleasure of City Council to approve the waivers as identified in the report above and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "10656",
+      "title": "File No. REZ-24-09\nPublic Hearing on application of Santiago San Martin request to rezone property generally located at 4913 N. MacDill Avenue from RM-24 to PD (Residential Single Family Attached).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 4913 North MacDill Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) to PD (planned development, residential, single-family, attached); providing an effective date.",
+      "rawTitle": "File No. REZ-24-09\nPublic Hearing on application of Santiago San Martin request to rezone property generally located at 4913 N. MacDill Avenue from RM-24 to PD (Residential Single Family Attached).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 4913 North MacDill Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) to PD (planned development, residential, single-family, attached); providing an effective date.",
+      "fileNumber": "REZ-24-09",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-09 CERT APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-09%20CERT%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92034&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-09 CERT APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-09 CERT APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92035&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-24-9  AFIDAVIT  DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-9%20%20AFIDAVIT%20%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92036&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-9  AFIDAVIT  DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ-24-9  AFIDAVIT  DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "REZ-24-09 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-09%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92037&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-09 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-09 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-09 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-09%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92038&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-09 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-09 SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ24-09 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-09%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92039&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-09 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-09 - ORDINANCE.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENTS - REZ-24-09.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENTS%20-%20REZ-24-09.PDF.pdf?documentType=1&meetingId=2501&itemId=10656&publishId=92040&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENTS - REZ-24-09.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENTS - REZ-24-09.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 12/12/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Santiago San Martin request to rezone property generally \nlocated at 4913 N. MacDill Avenue from RM-24 to PD (Residential Single \nFamily Attached).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-09\nPublic Hearing on application of Santiago San Martin request to rezone \nproperty generally located at 4913 N. MacDill Avenue from RM-24 to PD \n(Residential Single Family Attached).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 12:26:49 PMSubmitter\nLaChone Dock12/6/2024 12:26:59 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RM-24",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-20",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Plaza Terrace Neighborhood Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1. Section 27-282.9(c)(2): Request to reduce required enclosed auto storage spaces from 2 to 1 per unit. 2. Section 27-283.7: Request to reduce required parking from 18 to 16 spaces. 3. Section 27-283.12: Request to allow a reduction in drive aisle width from 24’ to 12’. 4. Section 27-284.2.5: Request to remove one non-hazardous grand tree (34\" dbh Live Oak rated C8)."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Should it be the pleasure of City Council to approve the waivers as identified in the report above and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "10658",
+      "title": "File No. REZ-24-77\nPublic Hearing on application of Global Engineering request to rezone property generally located at 4720 N. Clark Avenue from IG to PD (All IG Uses).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 4720 North Clark Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) IG (industrial general) to PD (planned development, all industrial general uses); providing an effective date.",
+      "rawTitle": "File No. REZ-24-77\nPublic Hearing on application of Global Engineering request to rezone property generally located at 4720 N. Clark Avenue from IG to PD (All IG Uses).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 4720 North Clark Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) IG (industrial general) to PD (planned development, all industrial general uses); providing an effective date.",
+      "fileNumber": "REZ-24-77",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-77 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-77%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92041&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-77 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-77 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92042&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ 24-77 AFFIDAVIT DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-77%20AFFIDAVIT%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92043&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-77 AFFIDAVIT DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 24-77 AFFIDAVIT DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "REZ-24-77 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-77%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92044&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-77 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-77 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-77 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-77%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92045&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-77 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-77 SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ24-77 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-77%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10658&publishId=92046&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-77 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-77 - ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Global Engineering request to rezone property generally located \nat 4720 N. Clark Avenue from IG to PD (All IG Uses).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-77\nPublic Hearing on application of Global Engineering request to rezone \nproperty generally located at 4720 N. Clark Avenue from IG to PD (All IG \nUses).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:27:15 PMSubmitter\nLaChone Dock12/6/2024 1:27:25 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "IG",
+        "requestedZoning": "PD",
+        "futureLandUse": "LI",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Drew Park Advisory Committee",
+          "Drew Park CRA Community Advisory Committee",
+          "Bowman Heights",
+          "Grant Park Civic Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1. Section 27-283.14: Request to reduce the required number of loading berths from 2 to 0. 2. Section 27-284.3.3.(A): Request to reduce the required 15’ landscape use to use buffer and 6’ masonry wall to 5’ buffer and 6’ PVC fence to the North and West. 3. Section 27-284.2.5: Request to remove (1) non-hazardous grand live oak (a 34” Live Oak rated C-8); as shown on the two reasonable reconfiguration design alternatives."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations (see findings from Transportation relating to the required loading berths). Should it be the pleasure of City Council to approve the waivers as identified and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 5,
+      "agendaItemId": "10660",
+      "title": "File No. REZ-24-94\nPublic Hearing on application of PV-Spruce Westshore LLC request to rezone property generally located at 4115 and 4107 W. Spruce St. from PD to PD (Residential Multi-Family).\n(Ordinance being presented first reading consideration) - An ordinance rezoning property in the general vicinity of 4107 and 4115 West Spruce Street, in the City of Tampa, Florida, and more particularly described in Section 1, from zoning district classification(s) PD (planned development) to PD (planned development, residential, multi-family); providing an effective date.",
+      "rawTitle": "File No. REZ-24-94\nPublic Hearing on application of PV-Spruce Westshore LLC request to rezone property generally located at 4115 and 4107 W. Spruce St. from PD to PD (Residential Multi-Family).\n(Ordinance being presented first reading consideration) - An ordinance rezoning property in the general vicinity of 4107 and 4115 West Spruce Street, in the City of Tampa, Florida, and more particularly described in Section 1, from zoning district classification(s) PD (planned development) to PD (planned development, residential, multi-family); providing an effective date.",
+      "fileNumber": "REZ-24-94",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-94 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-94%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92047&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-94 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-94 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92048&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ 24-94 AFFIDAVIT  DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-94%20AFFIDAVIT%20%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92049&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-94 AFFIDAVIT  DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 24-94 AFFIDAVIT  DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "REZ-24-94 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-94%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92050&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-94 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-94 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ 24-94 - SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-94%20-%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92051&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-94 - SITE PLAN.PDF in a new tab",
+          "originalText": "REZ 24-94 - SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ24-94 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-94%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92052&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-94 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-94 - ORDINANCE.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENTS -REZ-24-94.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENTS%20-REZ-24-94.PDF.pdf?documentType=1&meetingId=2501&itemId=10660&publishId=92053&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENTS -REZ-24-94.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENTS -REZ-24-94.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of PV-Spruce Westshore LLC request to rezone property generally \nlocated at 4115 and 4107 W. Spruce St. from PD to PD (Residential Multi-\nFamily).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-94\nPublic Hearing on application of PV-Spruce Westshore LLC request to rezone \nproperty generally located at 4115 and 4107 W. Spruce St. from PD to PD \n(Residential Multi-Family).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:28:01 PMSubmitter\nLaChone Dock12/6/2024 1:28:10 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "PD",
+        "requestedZoning": "PD",
+        "futureLandUse": "RMU-100",
+        "overlayDistrict": "Westshore",
+        "neighborhoodAssociations": [
+          "Carver City/Lincoln Gardens Civic Association",
+          "Westshore Alliance",
+          "Bowman Heights",
+          "and Bel Mar Shores Civic Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1. Section 27-283.15: To allow two 12’x30’ loading spaces in lieu of a 12’x60’ loading space. 2. Section 27-284.2.5: Request to remove one non-hazardous Grand Tree (Tree #91 41” DBH Live Oak rated C-7); as shown on the two reasonable reconfiguration design alternatives. 3. Section 27-238(g)(1)(6)(e): Request to reduce the required tree retention from 25% to 0% for the Westshore Overlay. 4. Section 27-238: Request to waive the Bosque Elms Species as Street Trees along West Spruce Street and North Lois Avenue in lieu of a more suitable tree species approved by Natural Resources at the time of permitting. 5. Section 27-238, Table 238.2B: Request to allow periodic tree placement within the northern three feet of proposed eight foot sidewalk along West Spruce Street frontage. 6. Section 27-284.3.3.A: Request to reduce the 15’ wide use to use landscape buffer and 6’ tall masonry wall to 5’ use to use landscape buffer and no wall abutting a commercial use to the north and 3’ use to use buffer and no wall to the west."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Should it be the pleasure of City Council to approve the waivers as identified in the report above and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 6,
+      "agendaItemId": "10662",
+      "title": "File No. REZ-24-107\nPublic Hearing on application of Global Engineering request to rezone property generally located at 203 S. Moody Ave. from RO-1 to PD (Residential Single Family Detached & Semi-Detached).\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 203 South Moody Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RO-1 (residential office) to PD (planned development, residential, single-family, detached and semi-detached); providing an effective date.",
+      "rawTitle": "File No. REZ-24-107\nPublic Hearing on application of Global Engineering request to rezone property generally located at 203 S. Moody Ave. from RO-1 to PD (Residential Single Family Detached & Semi-Detached).\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 203 South Moody Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RO-1 (residential office) to PD (planned development, residential, single-family, detached and semi-detached); providing an effective date.",
+      "fileNumber": "REZ-24-107",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-107 CERT APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-107%20CERT%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92054&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-107 CERT APP FINAL.PDF in a new tab",
+          "originalText": "REZ-24-107 CERT APP FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92055&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ 24-107 AFFIDAVIT  DEC 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-107%20AFFIDAVIT%20%20DEC%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92056&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-107 AFFIDAVIT  DEC 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 24-107 AFFIDAVIT  DEC 12 2024  501PM.PDF"
+        },
+        {
+          "title": "REZ-24-107 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-107%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92057&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-107 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-107 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-107 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-107%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92058&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-107 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-107 SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ24-107 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-107%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10662&publishId=92059&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-107 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-107 - ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Global Engineering request to rezone property generally located \nat 203 S. Moody Ave. from RO-1 to PD (Residential Single Family Detached & \nSemi-Detached).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-107\nPublic Hearing on application of Global Engineering request to rezone \nproperty generally located at 203 S. Moody Ave. from RO-1 to PD (Residential \nSingle Family Detached & Semi-Detached).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:36:38 PMSubmitter\nLaChone Dock12/6/2024 1:36:44 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RO-1",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Palma Ceia Pines",
+          "Westland Park HOA",
+          "SOHO Business Alliance",
+          "Parkland Estates Civic Club, Inc",
+          "Historic Hyde Park Neighborhood Association, Inc",
+          "Armory Gardens Civic Association",
+          "SOHO Neighborhood Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: No waivers requested."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Should it be the pleasure of City Council to approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 7,
+      "agendaItemId": "10663",
+      "title": "File No. REZ-25-11\nPublic Hearing on application of Liana Fuente request to rezone property generally located at 2705 and 2708 N. 18th Street from RS-50 to PD (Storefront Residential/CN Uses).\n(Ordinance being presented for first reading consideration)  -An ordinance rezoning property in the general vicinity of 2705 and 2708 North 18th Street, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-50 (residential, single-family) to PD (planned development, storefront residential, all commercial neighborhood uses); providing an effective date.",
+      "rawTitle": "File No. REZ-25-11\nPublic Hearing on application of Liana Fuente request to rezone property generally located at 2705 and 2708 N. 18th Street from RS-50 to PD (Storefront Residential/CN Uses).\n(Ordinance being presented for first reading consideration)  -An ordinance rezoning property in the general vicinity of 2705 and 2708 North 18th Street, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-50 (residential, single-family) to PD (planned development, storefront residential, all commercial neighborhood uses); providing an effective date.",
+      "fileNumber": "REZ-25-11",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-25-11 CERTIFIED APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-11%20CERTIFIED%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92060&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-11 CERTIFIED APP FINAL.PDF in a new tab",
+          "originalText": "REZ-25-11 CERTIFIED APP FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92061&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-25-11 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-11%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92062&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-11 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-25-11 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-25-11 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-11%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92063&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-11 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-25-11 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ 25-11 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2025-11%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92064&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 25-11 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ 25-11 SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ25-11 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ25-11%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10663&publishId=92065&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ25-11 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ25-11 - ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Liana Fuente request to rezone property generally located at \n2705 and 2708 N. 18th Street from RS-50 to PD (Storefront Residential/CN \nUses).\nResolution / \nOrdinance \nTitle\nFile No. REZ-25-11\nPublic Hearing on application of Liana Fuente request to rezone property \ngenerally located at 2705 and 2708 N. 18th Street from RS-50 to PD \n(Storefront Residential/CN Uses).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:40:07 PMSubmitter\nLaChone Dock12/6/2024 1:40:14 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RS-50",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-20",
+        "overlayDistrict": "East Tampa",
+        "neighborhoodAssociations": [
+          "North Ybor Neighborhood Association",
+          "Historic Ybor Neighborhood Civic Association",
+          "Tampa Overlook Neighborhood Association",
+          "and Jackson Heights Neighborhood Associated & Crime Watch"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1. Section 27-284.3.3.E.3.4.B: Request to reduce the required 5’ wide landscaping buffer or 6’ tall masonry wall for a residential property across a right of way from a C use to a 0’ wide landscaping buffer to the south along the alleyway for Folio 187487.0000. 2. Section 27-284.3.3: Request to reduce the required use to use landscape buffer from 15’ with a 6’ masonry wall to 0’ and no wall to the south of the proposed parking lot on Folio 187483.0000 and to 0’ and no wall to the west of Folio 187487.0000. 3. Section 27-284.3.3.D: Request to reduce the required 8’ VUA landscape buffer to 0’ on Folio 187483.0000 and to 1’ to the south of Folio 187487.0000, adjacent to the alley. 4. Section 27-240(e)(2)(C)(1): Request to waive general building design standards for non-residential buildings in the East Tampa Overlay District. 5. Section 27-240(e)(2)(C)(5): Request to reduce the 10’ – 12’ required front yard setback to 0’."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Should it be the pleasure of City Council to approve the waivers as identified in the report above and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet."
+      }
+    },
+    {
+      "number": 8,
+      "agendaItemId": "10406",
+      "title": "File No. REZ-24-52\nContinued Public Hearing from September 12, 2024 and November 14, 2024 on application of Pawn K. Rattan request to rezone property generally located at 205, 207, 209 E Columbus Dr, 2301, 2303, 2307, 2315 N. Florida Ave & others from RM-24 & CI to PD (Storefront Residential, All CG Uses, Commercial Parking). (Rescheduled from October 10, 2024, pursuant to Tampa City Code of Ordinances, Section 27-149(c)(6)c to November 14, 2024)\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 205, 207 and 209 East Columbus Drive, 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and folio number 191372-0000, in the City Of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) and CI (commercial intensive) to PD (planned development, storefront residential (commercial), all commercial general uses, commercial parking); providing an effective date.\nMemorandum from Cate Wells, Deputy City Attorney, from November 14, 2024, transmitting an updated ordinance for said public hearing. (To be R/F)\n(Substitute ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 205, 207 and 209 East Columbus Drive, 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and folio number 191372-0000, in the City Of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) and CI (commercial intensive) to PD (planned development, storefront residential (commercial), all commercial general uses, commercial parking); providing an effective date.\nResolution approving a Bonus Provision Agreement between Pawan K. Rattan, Rattan Pawan K. Trustee, Framework Group, LLC and the City of Tampa, in relation to REZ-24-52 for the property located at 2315 N. Florida Avenue, 2307 N. Florida Avenue, 2303 N. Florida Avenue, 2301 N. Florida Avenue, 205 E. Columbus Drive, 204 E. Amelia Avenue, 206 E. Amelia Avenue, 207 E. Columbus Drive, and 209 E. Columbus Drive, and an unaddressed parcel along E. Amelia Avenue between N. Florida Avenue and N. Morgan Street, bearing folio number 191373-0000; authorizing the execution thereof by the mayor of the City of Tampa; providing an effective date. (Said resolution to be adopted after second reading and adoption of the ordinance)",
+      "rawTitle": "File No. REZ-24-52\nContinued Public Hearing from September 12, 2024 and November 14, 2024 on application of Pawn K. Rattan request to rezone property generally located at 205, 207, 209 E Columbus Dr, 2301, 2303, 2307, 2315 N. Florida Ave & others from RM-24 & CI to PD (Storefront Residential, All CG Uses, Commercial Parking). (Rescheduled from October 10, 2024, pursuant to Tampa City Code of Ordinances, Section 27-149(c)(6)c to November 14, 2024)\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 205, 207 and 209 East Columbus Drive, 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and folio number 191372-0000, in the City Of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) and CI (commercial intensive) to PD (planned development, storefront residential (commercial), all commercial general uses, commercial parking); providing an effective date.\nMemorandum from Cate Wells, Deputy City Attorney, from November 14, 2024, transmitting an updated ordinance for said public hearing. (To be R/F)\n(Substitute ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 205, 207 and 209 East Columbus Drive, 2301, 2303, 2307 and 2315 North Florida Avenue, 204 and 206 East Amelia Avenue and folio number 191372-0000, in the City Of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RM-24 (residential, multi-family) and CI (commercial intensive) to PD (planned development, storefront residential (commercial), all commercial general uses, commercial parking); providing an effective date.\nResolution approving a Bonus Provision Agreement between Pawan K. Rattan, Rattan Pawan K. Trustee, Framework Group, LLC and the City of Tampa, in relation to REZ-24-52 for the property located at 2315 N. Florida Avenue, 2307 N. Florida Avenue, 2303 N. Florida Avenue, 2301 N. Florida Avenue, 205 E. Columbus Drive, 204 E. Amelia Avenue, 206 E. Amelia Avenue, 207 E. Columbus Drive, and 209 E. Columbus Drive, and an unaddressed parcel along E. Amelia Avenue between N. Florida Avenue and N. Morgan Street, bearing folio number 191373-0000; authorizing the execution thereof by the mayor of the City of Tampa; providing an effective date. (Said resolution to be adopted after second reading and adoption of the ordinance)",
+      "fileNumber": "REZ-24-52",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-52 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92066&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-52 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "REZ 24-52  AFFIDAVIT SEPT 12 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-52%20%20AFFIDAVIT%20SEPT%2012%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92067&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-52  AFFIDAVIT SEPT 12 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 24-52  AFFIDAVIT SEPT 12 2024  501PM.PDF"
+        },
+        {
+          "title": "[EXTERNAL] CONTINUANCE REQUEST_ REZ 24-52 &AMP;AMP; VAC 24-09.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/%5BEXTERNAL%5D%20CONTINUANCE%20REQUEST_%20REZ%2024-52%20_AMP%3bAMP%3b%20VAC%2024-09.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92068&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of [EXTERNAL] CONTINUANCE REQUEST_ REZ 24-52 &AMP;AMP; VAC 24-09.PDF in a new tab",
+          "originalText": "[EXTERNAL] CONTINUANCE REQUEST_ REZ 24-52 &AMP;AMP; VAC 24-09.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92069&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT -REZ-24-52.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT -REZ-24-52.PDF"
+        },
+        {
+          "title": "REZ 24-52 - SUPPORT LETTERS (COMBINED).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-52%20-%20SUPPORT%20LETTERS%20(COMBINED).PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92070&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-52 - SUPPORT LETTERS (COMBINED).PDF in a new tab",
+          "originalText": "REZ 24-52 - SUPPORT LETTERS (COMBINED).PDF"
+        },
+        {
+          "title": "SUPPORT LETTER - LEAH KARIMDADIAN.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SUPPORT%20LETTER%20-%20LEAH%20KARIMDADIAN.DOCX.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92071&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SUPPORT LETTER - LEAH KARIMDADIAN.DOCX in a new tab",
+          "originalText": "SUPPORT LETTER - LEAH KARIMDADIAN.DOCX"
+        },
+        {
+          "title": "SUPPORT LETTER - MARVIN ALKHAFAJI.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SUPPORT%20LETTER%20-%20MARVIN%20ALKHAFAJI.DOCX.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92072&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SUPPORT LETTER - MARVIN ALKHAFAJI.DOCX in a new tab",
+          "originalText": "SUPPORT LETTER - MARVIN ALKHAFAJI.DOCX"
+        },
+        {
+          "title": "SUPPORT LETTER - NIKOO KHOSRAVI.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SUPPORT%20LETTER%20-%20NIKOO%20KHOSRAVI.DOCX.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92073&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SUPPORT LETTER - NIKOO KHOSRAVI.DOCX in a new tab",
+          "originalText": "SUPPORT LETTER - NIKOO KHOSRAVI.DOCX"
+        },
+        {
+          "title": "1-WRITTEN COMMENT -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92074&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT -REZ-24-52.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT -REZ-24-52.PDF"
+        },
+        {
+          "title": "MEMO RE REZ24-52 - SUBSTITUTE RESO AND BONUS PROVISION AGMT - NOVEMBER 14TH EVENING COUNCIL SESSION (ONBASE NO. 9597).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20REZ24-52%20-%20SUBSTITUTE%20RESO%20AND%20BONUS%20PROVISION%20AGMT%20-%20NOVEMBER%2014TH.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92075&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE REZ24-52 - SUBSTITUTE RESO AND BONUS PROVISION AGMT - NOVEMBER 14TH EVENING COUNCIL SESSION (ONBASE NO. 9597).PDF in a new tab",
+          "originalText": "MEMO RE REZ24-52 - SUBSTITUTE RESO AND BONUS PROVISION AGMT - NOVEMBER 14TH EVENING COUNCIL SESSION (ONBASE NO. 9597).PDF"
+        },
+        {
+          "title": "REZ24-52 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-52%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92076&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-52 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-52 - ORDINANCE.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENTS -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENTS%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92077&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENTS -REZ-24-52.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENTS -REZ-24-52.PDF"
+        },
+        {
+          "title": "REZ-24-52 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92078&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-52 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-52 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92079&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-52 SITE PLAN.PDF"
+        },
+        {
+          "title": "3-WRITTEN COMMENT -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3-WRITTEN%20COMMENT%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92080&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3-WRITTEN COMMENT -REZ-24-52.PDF in a new tab",
+          "originalText": "3-WRITTEN COMMENT -REZ-24-52.PDF"
+        },
+        {
+          "title": "4-WRITTEN COMMENTS -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/4-WRITTEN%20COMMENTS%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92081&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 4-WRITTEN COMMENTS -REZ-24-52.PDF in a new tab",
+          "originalText": "4-WRITTEN COMMENTS -REZ-24-52.PDF"
+        },
+        {
+          "title": "REZ-24-52 CERTIFIED APPLICATION FINAL - UPDATED 11-13-24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20CERTIFIED%20APPLICATION%20FINAL%20-%20UPDATED%2011-13-24.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92082&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 CERTIFIED APPLICATION FINAL - UPDATED 11-13-24.PDF in a new tab",
+          "originalText": "REZ-24-52 CERTIFIED APPLICATION FINAL - UPDATED 11-13-24.PDF"
+        },
+        {
+          "title": "5-WRITTEN COMMENTS -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/5-WRITTEN%20COMMENTS%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92083&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 5-WRITTEN COMMENTS -REZ-24-52.PDF in a new tab",
+          "originalText": "5-WRITTEN COMMENTS -REZ-24-52.PDF"
+        },
+        {
+          "title": "DOCUMENT SUBMITTED BY RICK FERNANDEZ - REZ24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/DOCUMENT%20SUBMITTED%20BY%20RICK%20FERNANDEZ%20-%20REZ24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92084&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of DOCUMENT SUBMITTED BY RICK FERNANDEZ - REZ24-52.PDF in a new tab",
+          "originalText": "DOCUMENT SUBMITTED BY RICK FERNANDEZ - REZ24-52.PDF"
+        },
+        {
+          "title": "REVISION SHEET SUBMITTED BY SAM THOMAS - REZ24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REVISION%20SHEET%20SUBMITTED%20BY%20SAM%20THOMAS%20-%20REZ24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92085&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REVISION SHEET SUBMITTED BY SAM THOMAS - REZ24-52.PDF in a new tab",
+          "originalText": "REVISION SHEET SUBMITTED BY SAM THOMAS - REZ24-52.PDF"
+        },
+        {
+          "title": "REZ-24-52 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92086&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-52 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-52 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-52%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92087&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-52 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-52 SITE PLAN.PDF"
+        },
+        {
+          "title": "MEMO RE REZ24-52 - SUBSTITUTE ORDINANCE - NOVEMBER 14TH EVENING COUNCIL SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20RE%20REZ24-52%20-%20SUBSTITUTE%20ORDINANCE%20-%20NOVEMBER%2014TH%20EVENING%20COUNCIL%20SESSIO.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92088&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO RE REZ24-52 - SUBSTITUTE ORDINANCE - NOVEMBER 14TH EVENING COUNCIL SESSION.PDF in a new tab",
+          "originalText": "MEMO RE REZ24-52 - SUBSTITUTE ORDINANCE - NOVEMBER 14TH EVENING COUNCIL SESSION.PDF"
+        },
+        {
+          "title": "6-WRITTEN COMMENTS -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/6-WRITTEN%20COMMENTS%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92089&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 6-WRITTEN COMMENTS -REZ-24-52.PDF in a new tab",
+          "originalText": "6-WRITTEN COMMENTS -REZ-24-52.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92090&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "7-WRITTEN COMMENTS -REZ-24-52.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/7-WRITTEN%20COMMENTS%20-REZ-24-52.PDF.pdf?documentType=1&meetingId=2501&itemId=10406&publishId=92091&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 7-WRITTEN COMMENTS -REZ-24-52.PDF in a new tab",
+          "originalText": "7-WRITTEN COMMENTS -REZ-24-52.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/15/2024\nRequested Meeting Date: 9/12/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Pawn K. Rattan request to rezone property generally located at \n205, 207, 209 E. Columbus Dr, 2301, 2303, 2307, 2315 N. Florida Ave. & \nothers from RM-24 & CI to PD (Storefront Residential All CG Uses, \nCommercial Parking).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-52\nPublic Hearing on application of Pawn K. Rattan request to rezone property \ngenerally located at 205, 207, 209 E Columbus Dr, 2301, 2303, 2307, 2315 N. \nFlorida Ave & others from RM-24 & CI to PD (Storefront Residential, All CG \nUses, Commercial Parking).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/15/2024 4:47:59 PMSubmitter\nLaChone Dock8/15/2024 4:48:04 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RM-24",
+        "requestedZoning": "PD",
+        "futureLandUse": null,
+        "overlayDistrict": "Tampa Heights",
+        "neighborhoodAssociations": [
+          "Tampa Heights Civic Association",
+          "One Laurel Place",
+          "Tampa Overlook Neighborhood Association",
+          "Bowman Heights",
+          "VM Ybor Neigh- borhood Association and Crimewatch",
+          "Hampton Terrace Neighborhood Associa- tion",
+          "Ybor Heights Neighborhood Association and Watch",
+          "and Riverside Heights Civic Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1.Section 27-284.3.1: Request to reduce 50% tree retention for a non-wooded lot to 0%. 2.Section 27-284-284.2.5: Request to remove one non-hazardous Grand Oak Tree. 3.Section 27-284.3.3.E: Request to reduce the required 15' use to use landscape buffer and 6' tall masonry wall to 15' use to use landscape buffer and no wall to the east adjacent to single-family residential use. 4.Section 27-283.14: Request to reduce the required number of loading berths from two to one. 5.Section 27-283.15: Request to allow a 12’ x 30’ loading space in lieu of a 12’ x 60’ loading space."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Notwithstanding staff’s finding of inconsistency, if City Council approves the application, the modifications to the site plan as shown on the submitted revision sheet must be completed between first and second reading. These revisions will not resolve the issues of Natural Resources and Transportations inconsistent findings. 2"
+      }
+    },
+    {
+      "number": 9,
+      "agendaItemId": "10409",
+      "title": "File No. REZ-24-67\nContinued Public Hearing from November 14, 2024 on application of Mark Bentley request to rezone property generally located at 6225 and 6241 South 6th Street and 6322 Selbourne Avenue from RS-60 to PD (Residential, Single Family, Attached and Semi-Detached).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 6225 and 6241 South 6th Street and 6322 South Selbourne Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-60 (residential, single-family) to PD (planned development, residential, single-family, semi-detached and attached); providing an effective date.",
+      "rawTitle": "File No. REZ-24-67\nContinued Public Hearing from November 14, 2024 on application of Mark Bentley request to rezone property generally located at 6225 and 6241 South 6th Street and 6322 Selbourne Avenue from RS-60 to PD (Residential, Single Family, Attached and Semi-Detached).\n(Ordinance being presented for first reading consideration) - An ordinance rezoning property in the general vicinity of 6225 and 6241 South 6th Street and 6322 South Selbourne Avenue, in the City of Tampa, Florida, and more particularly described in section 1, from zoning district classification(s) RS-60 (residential, single-family) to PD (planned development, residential, single-family, semi-detached and attached); providing an effective date.",
+      "fileNumber": "REZ-24-67",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-67 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-67%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92092&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-67 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-67 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "REZ 24-67  AFFIDAVIT  NOV 14 2024  501PM (002).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-67%20%20AFFIDAVIT%20%20NOV%2014%202024%20%20501PM%20(002).PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92093&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-67  AFFIDAVIT  NOV 14 2024  501PM (002).PDF in a new tab",
+          "originalText": "REZ 24-67  AFFIDAVIT  NOV 14 2024  501PM (002).PDF"
+        },
+        {
+          "title": "REZ-24-67 - CONTINUANCE REQUEST LETTER 11.6.24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-67%20-%20CONTINUANCE%20REQUEST%20LETTER%2011.6.24.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92094&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-67 - CONTINUANCE REQUEST LETTER 11.6.24.PDF in a new tab",
+          "originalText": "REZ-24-67 - CONTINUANCE REQUEST LETTER 11.6.24.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92095&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92096&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "3 -WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3%20-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92097&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3 -WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "3 -WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "4-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/4-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92098&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 4-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "4-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "5-WRITTEN COMMENT -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/5-WRITTEN%20COMMENT%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92099&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 5-WRITTEN COMMENT -REZ-24-67.PDF in a new tab",
+          "originalText": "5-WRITTEN COMMENT -REZ-24-67.PDF"
+        },
+        {
+          "title": "6-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/6-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92100&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 6-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "6-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "7-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/7-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92101&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 7-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "7-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "REZ-24-67 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-67%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92102&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-67 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-67 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-24-67 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-67%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92103&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-67 SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-24-67 SITE PLAN.PDF"
+        },
+        {
+          "title": "8-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/8-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92104&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 8-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "8-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "REZ24-67 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ24-67%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92105&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ24-67 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ24-67 - ORDINANCE.PDF"
+        },
+        {
+          "title": "9-WRITTEN COMMENTS - REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/9-WRITTEN%20COMMENTS%20-%20REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92106&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 9-WRITTEN COMMENTS - REZ-24-67.PDF in a new tab",
+          "originalText": "9-WRITTEN COMMENTS - REZ-24-67.PDF"
+        },
+        {
+          "title": "10-WRITTEN COMMENTS - REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/10-WRITTEN%20COMMENTS%20-%20REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92107&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 10-WRITTEN COMMENTS - REZ-24-67.PDF in a new tab",
+          "originalText": "10-WRITTEN COMMENTS - REZ-24-67.PDF"
+        },
+        {
+          "title": "11-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/11-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92108&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 11-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "11-WRITTEN COMMENTS -REZ-24-67.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92109&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "12-WRITTEN COMMENTS -REZ-24-67.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/12-WRITTEN%20COMMENTS%20-REZ-24-67.PDF.pdf?documentType=1&meetingId=2501&itemId=10409&publishId=92110&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 12-WRITTEN COMMENTS -REZ-24-67.PDF in a new tab",
+          "originalText": "12-WRITTEN COMMENTS -REZ-24-67.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        10/25/2024\nRequested Meeting Date: 11/14/2024\nType of Request:                                                  Public Hearing\nContactStephanie Pope 813-274-8274\nSubjectApplication of Mark Bentley request to rezone property generally located at \n6225 and 6241 South 6th Street and 6322 Selbourne Avenue from RS-60 to \nPD (Residential, Single Family, Attached and Semi-Detached).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-67\nPublic Hearing on application of Mark Bentley request to rezone property \ngenerally located at 6225 and 6241 South 6th Street and 6322 Selbourne \nAvenue from RS-60 to PD (Residential, Single Family, Attached and Semi-\nDetached).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nStephanie Pope11/1/2024 11:39:28 AMSubmitter\nLaChone Dock11/1/2024 11:47:20 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RS-60",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-10",
+        "overlayDistrict": "Not Applicable",
+        "neighborhoodAssociations": [
+          "Interbay – South of Gandy Civic Association",
+          "Southtown Park HOA",
+          "Belmar Gardens Neighborhood",
+          "and Ballast Point Neighborhood Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: 1. Section 27-282.8(C)(1): Request to allow front doors to face internal drive aisles. 2. Section 27-282.9(C)(1): Request to allow front doors to face internal drive aisles. 3. Section 27-284.2.5: Request to remove seven non-hazardous Grand Oak Trees (Trees #61, 62, 64, 91, 92, 94, and 196), as shown on the two reasonable reconfiguration design alternatives. 4. Section 27-284.3.1: Request to reduce the required 50% tree retention for a wooded lot over 1 acre to 42% weighted tree retention."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. See findings from Natural Resources, Development Coordination and Hillsborough County City-County Planning Commission in the report below. Should it be the pleasure of City Council to approve the waivers as identified in the report above and approve the application, further modifications to the site plan must be completed by the applicant in between 1st and 2nd Reading of Ordinance as stated on the revision sheet. 2"
+      }
+    },
+    {
+      "number": 10,
+      "agendaItemId": "10671",
+      "title": "File No. REZ-24-47 (Will not be heard; Mis-noticed)\nPublic Hearing on application of Marlon Colindres request to rezone property generally located at 2010 E. Powhatan Avenue from SH-RS to SH-RM.",
+      "rawTitle": "File No. REZ-24-47 (Will not be heard; Mis-noticed)\nPublic Hearing on application of Marlon Colindres request to rezone property generally located at 2010 E. Powhatan Avenue from SH-RS to SH-RM.",
+      "fileNumber": "REZ-24-47",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10671&publishId=92111&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-24-47 CERT APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-47%20CERT%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10671&publishId=92112&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-47 CERT APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-47 CERT APPLICATION FINAL.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Marlon Colindres request to rezone property generally located \nat  E. Powhatan Avenue from SH-RS to SH-RM.\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-47\nPublic Hearing on application of Marlon Colindres request to rezone property \ngenerally located at 2010 E. Powhatan Avenue from SH-RS to SH-RM.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 4:19:30 PMSubmitter\nLaChone Dock12/6/2024 4:19:36 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)"
+    },
+    {
+      "number": 11,
+      "agendaItemId": "10408",
+      "title": "File No. REZ-24-55 (Will not be heard; Request to Withdraw)\nContinued Public Hearing from November 14, 2024 on application of Ismrei LLC request to rezone property in the general vicinity of 2005 Gordon St. from RM-16 to PD (Residential Single Family Semi-Detached). (Rescheduled from October 10, 2024, pursuant to Tampa City Code of Ordinances, Section 27-149(c)(6)c to November 14, 2024)\nEmail from Ralph Schuler, applicant's representative, requesting that said petition be withdrawn. (To be R/F)",
+      "rawTitle": "File No. REZ-24-55 (Will not be heard; Request to Withdraw)\nContinued Public Hearing from November 14, 2024 on application of Ismrei LLC request to rezone property in the general vicinity of 2005 Gordon St. from RM-16 to PD (Residential Single Family Semi-Detached). (Rescheduled from October 10, 2024, pursuant to Tampa City Code of Ordinances, Section 27-149(c)(6)c to November 14, 2024)\nEmail from Ralph Schuler, applicant's representative, requesting that said petition be withdrawn. (To be R/F)",
+      "fileNumber": "REZ-24-55",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "1-WRITTEN COMMENT -REZ-24-55.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-REZ-24-55.PDF.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92113&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT -REZ-24-55.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT -REZ-24-55.PDF"
+        },
+        {
+          "title": "FW_ REZ-24-55_ 2009 GORDON STREET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FW_%20REZ-24-55_%202009%20GORDON%20STREET.PDF.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92114&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FW_ REZ-24-55_ 2009 GORDON STREET.PDF in a new tab",
+          "originalText": "FW_ REZ-24-55_ 2009 GORDON STREET.PDF"
+        },
+        {
+          "title": "REZ-24-55 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-55%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92115&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-55 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-55 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "REZ 24-55  AFFIDAVIT OCT 10 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ%2024-55%20%20AFFIDAVIT%20OCT%2010%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92116&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ 24-55  AFFIDAVIT OCT 10 2024  501PM.PDF in a new tab",
+          "originalText": "REZ 24-55  AFFIDAVIT OCT 10 2024  501PM.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92117&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "FW_ 2005 GORDON STREET_ REZ-24-55.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FW_%202005%20GORDON%20STREET_%20REZ-24-55.PDF.pdf?documentType=1&meetingId=2501&itemId=10408&publishId=92118&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FW_ 2005 GORDON STREET_ REZ-24-55.PDF in a new tab",
+          "originalText": "FW_ 2005 GORDON STREET_ REZ-24-55.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        9/30/2024\nRequested Meeting Date: 10/10/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Ismrei LLC request to rezone property in the general vicinity of \n2005 Gordon St. from RM-16 to PD (Residential Single Family Semi-\nDetached).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-55\nApplication of Ismrei LLC request to rezone property in the general vicinity of \n2005 Gordon St. from RM-16 to PD (Residential Single Family Semi-\nDetached).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock9/30/2024 5:02:04 PMSubmitter\nLaChone Dock9/30/2024 5:02:11 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)"
+    },
+    {
+      "number": 12,
+      "agendaItemId": "10659",
+      "title": "File No. REZ-24-90 (Will not be heard; Mis-noticed)\nPublic Hearing on application of Ray Hajian request to rezone property generally located at 3916 W. Alva St. from CG to PD (Vehicle Sales & Leasing).",
+      "rawTitle": "File No. REZ-24-90 (Will not be heard; Mis-noticed)\nPublic Hearing on application of Ray Hajian request to rezone property generally located at 3916 W. Alva St. from CG to PD (Vehicle Sales & Leasing).",
+      "fileNumber": "REZ-24-90",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10659&publishId=92119&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-24-90 CERT APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-90%20CERT%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10659&publishId=92120&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-90 CERT APP FINAL.PDF in a new tab",
+          "originalText": "REZ-24-90 CERT APP FINAL.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT -REZ-24-90.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-REZ-24-90.PDF.pdf?documentType=1&meetingId=2501&itemId=10659&publishId=92121&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT -REZ-24-90.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT -REZ-24-90.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENT -REZ-24-90.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENT%20-REZ-24-90.PDF.pdf?documentType=1&meetingId=2501&itemId=10659&publishId=92122&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENT -REZ-24-90.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENT -REZ-24-90.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Ray Hajian request to rezone property generally located at 3916 \nW. Alva St. from CG to PD (Vehicle Sales & Leasing).\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-90\nPublic Hearing on application of Ray Hajian request to rezone property \ngenerally located at 3916 W. Alva St. from CG to PD (Vehicle Sales & \nLeasing).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:27:38 PMSubmitter\nLaChone Dock12/6/2024 1:27:50 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)"
+    },
+    {
+      "number": 13,
+      "agendaItemId": "10661",
+      "title": "File No. REZ-24-102 (Will not be heard; Mis-Noticed)\nPublic Hearing on application of Robert G li And Procisa Lawry request to rezone property generally located at 3604 Temple Street from RM-16 to RM-18.",
+      "rawTitle": "File No. REZ-24-102 (Will not be heard; Mis-Noticed)\nPublic Hearing on application of Robert G li And Procisa Lawry request to rezone property generally located at 3604 Temple Street from RM-16 to RM-18.",
+      "fileNumber": "REZ-24-102",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-24-102 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-102%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10661&publishId=92123&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-102 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-24-102 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2501&itemId=10661&publishId=92124&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-24-102 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-24-102%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2501&itemId=10661&publishId=92125&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-24-102 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-24-102 STAFF REPORT FINAL.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        12/06/2024\nRequested Meeting Date: 1/16/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Robert G li And Procisa Lawry request to rezone property \ngenerally located at 3604 Temple Street from RM-16 to RM-18.\nResolution / \nOrdinance \nTitle\nFile No. REZ-24-102\nPublic Hearing on application of Robert G li And Procisa Lawry request to \nrezone property generally located at 3604 Temple Street from RM-16 to RM-\n18.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock12/6/2024 1:36:18 PMSubmitter\nLaChone Dock12/6/2024 1:36:27 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 2 THROUGH 13) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RM-16",
+        "requestedZoning": "RM-18",
+        "futureLandUse": "CMU-35",
+        "overlayDistrict": "East Tampa",
+        "neighborhoodAssociations": [
+          "Highland Pines Community Task Force, Inc",
+          "Jackson Heights Neighborhood Associated & Crime Watch",
+          "and Grant Park Civic Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the application and found the request CONSISTENT with the City of Tampa Code of Ordinances."
+      }
+    }
+  ],
+  "formattedDate": "2024-12-12"
+}

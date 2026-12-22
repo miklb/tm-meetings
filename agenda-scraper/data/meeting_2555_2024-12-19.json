@@ -1,0 +1,47 @@
+{
+  "meetingId": "2555",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "12/19/2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2555&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 47,
+      "agendaItemId": "10462",
+      "title": "File No. DEO24-10462\nResolution approving the execution by the Mayor and attestation by the City Clerk of a Lease Agreement between the City of Tampa, as Tenant, and Ybor Land, LLC and Fox International, LLC, as Landlords, for the Lease of real properties located at 2805, 2709, 2705, 2707, 2703, and 2615 E. 7th Avenue, in Tampa, Florida, for the use a temporary location to store special events equipment and vehicles, providing an effective date.\n \nMemorandum from Vik Bhide, Director of Mobility Department, requesting that said agenda item be continued to February 6, 2025. (To be R/F)",
+      "rawTitle": "File No. DEO24-10462\nResolution approving the execution by the Mayor and attestation by the City Clerk of a Lease Agreement between the City of Tampa, as Tenant, and Ybor Land, LLC and Fox International, LLC, as Landlords, for the Lease of real properties located at 2805, 2709, 2705, 2707, 2703, and 2615 E. 7th Avenue, in Tampa, Florida, for the use a temporary location to store special events equipment and vehicles, providing an effective date.\n \nMemorandum from Vik Bhide, Director of Mobility Department, requesting that said agenda item be continued to February 6, 2025. (To be R/F)",
+      "fileNumber": "DEO24-10462",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    },
+    {
+      "number": 90,
+      "agendaItemId": "9965",
+      "title": "File No. CM24-9965\nStaff to report as to the possibility of finding short term solutions that would immediately prevent rainfall flooding in the areas where it occurred during the recent storms; in addition, to provide an update on stormwater drain maintenance in the City, particularly areas that flooded, and whether the city needs an emergency maintenance budget. (Original motion initiated by Carlson-Clendenin on November 7, 2024)(Amended motion initiated by Carlson-Clendenin on November 14, 2024)\n \nMemorandum from Councilmember Carlson, requesting that said agenda item be continued to January 30, 2025. (To be R/F)",
+      "rawTitle": "File No. CM24-9965\nStaff to report as to the possibility of finding short term solutions that would immediately prevent rainfall flooding in the areas where it occurred during the recent storms; in addition, to provide an update on stormwater drain maintenance in the City, particularly areas that flooded, and whether the city needs an emergency maintenance budget. (Original motion initiated by Carlson-Clendenin on November 7, 2024)(Amended motion initiated by Carlson-Clendenin on November 14, 2024)\n \nMemorandum from Councilmember Carlson, requesting that said agenda item be continued to January 30, 2025. (To be R/F)",
+      "fileNumber": "CM24-9965",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-12-19"
+}

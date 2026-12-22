@@ -1,0 +1,64 @@
+{
+  "meetingId": "2487",
+  "meetingType": "special",
+  "meetingName": "City Council Special Call Budget Workshop",
+  "meetingTime": "13:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "August 5, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2487&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "7070",
+      "title": "File No. B2025-2\nCouncil to discuss the Fiscal Year 2025 Capital Improvement Projects Budget. (Original motion initiated by Miranda-Clendenin on June 27, 2024)",
+      "rawTitle": "File No. B2025-2\nCouncil to discuss the Fiscal Year 2025 Capital Improvement Projects Budget. (Original motion initiated by Miranda-Clendenin on June 27, 2024)",
+      "fileNumber": "B2025-2",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "7923",
+      "title": "File No. E2021-8 CH 11 & 18\nTampa Police Department and Tampa Fire Rescue to provide a written report on what is in the proposed budget for Tampa Police Department and Tampa Fire Rescue as part of the Public Safety Master Plan. Further, that the City of Tampa Fire Chief be requested to be present for questions on the written report. (Original motion initiated by Viera-Clendenin on May 16, 2024)(Updated motion initiated by Viera-Miranda on June 27, 2024)(Continued from August 1, 2024)",
+      "rawTitle": "File No. E2021-8 CH 11 & 18\nTampa Police Department and Tampa Fire Rescue to provide a written report on what is in the proposed budget for Tampa Police Department and Tampa Fire Rescue as part of the Public Safety Master Plan. Further, that the City of Tampa Fire Chief be requested to be present for questions on the written report. (Original motion initiated by Viera-Clendenin on May 16, 2024)(Updated motion initiated by Viera-Miranda on June 27, 2024)(Continued from August 1, 2024)",
+      "fileNumber": "E2021-8",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO.BERCAW - 051624 REGULAR COUNCIL SESSION - FILE NO. CM23-2141 (ONBASE AGENDA ITEM NO. 3601) AND FILE NO. E2021-8 CH 11 AND 18 (ONBASE AGENDA ITEM NO. 3602).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.BERCAW%20-%20051624%20REGULAR%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM23-2141%20(ONBASE%20AGEN.pdf?documentType=1&meetingId=2487&itemId=7923&publishId=69980&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.BERCAW - 051624 REGULAR COUNCIL SESSION - FILE NO. CM23-2141 (ONBASE AGENDA ITEM NO. 3601) AND FILE NO. E2021-8 CH 11 AND 18 (ONBASE AGENDA ITEM NO. 3602).PDF in a new tab",
+          "originalText": "MEMO.BERCAW - 051624 REGULAR COUNCIL SESSION - FILE NO. CM23-2141 (ONBASE AGENDA ITEM NO. 3601) AND FILE NO. E2021-8 CH 11 AND 18 (ONBASE AGENDA ITEM NO. 3602).PDF"
+        },
+        {
+          "title": "COUNCIL PRESENTATION FINAL - EXTERNAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/COUNCIL%20PRESENTATION%20FINAL%20-%20EXTERNAL.PDF.pdf?documentType=1&meetingId=2487&itemId=7923&publishId=69981&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of COUNCIL PRESENTATION FINAL - EXTERNAL.PDF in a new tab",
+          "originalText": "COUNCIL PRESENTATION FINAL - EXTERNAL.PDF"
+        },
+        {
+          "title": "CM VIERA MEMO 7-30-24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CM%20VIERA%20MEMO%207-30-24.PDF.pdf?documentType=1&meetingId=2487&itemId=7923&publishId=69982&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CM VIERA MEMO 7-30-24.PDF in a new tab",
+          "originalText": "CM VIERA MEMO 7-30-24.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2024-08-05"
+}

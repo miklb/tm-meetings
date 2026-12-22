@@ -1,0 +1,548 @@
+{
+  "meetingId": "2451",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "cancelled": true,
+  "isAddendum": false,
+  "meetingDate": "September 26, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2451&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "8472",
+      "title": "File No. BF24-8119\nFirst public hearing on the proposed designation of a brownfield area for rehabilitation pursuant to chapter 376 Florida Statues, upon application from  Richman Hillsborough Apartments Ltd  for properties generally located in the vicinity of 2302 East Hillsborough Avenue consisting of approximately 13.42 Acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "rawTitle": "File No. BF24-8119\nFirst public hearing on the proposed designation of a brownfield area for rehabilitation pursuant to chapter 376 Florida Statues, upon application from  Richman Hillsborough Apartments Ltd  for properties generally located in the vicinity of 2302 East Hillsborough Avenue consisting of approximately 13.42 Acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "fileNumber": "BF24-8119",
+      "background": "Site developers Richman Hillsborough Apartments Ltd and their Legal representative The Goldstein Environmental Law Firm, P.A are in the process of submitting a complete application to the City of Tampa requesting a brownfield area designation of approximately 13.42 acres in East Tampa. City staff has reviewed the application and recommends designation of the area identified as Richman Hillsborough Apartments Green Reuse area as a brownfield. Details of the proposed brownfield area are outlined in the attached Staff Report on Richman Hillsborough Apartments Green Reuse Area dated June 2024.",
+      "department": "Solid Waste",
+      "supportingDocuments": [
+        {
+          "title": "RICHMAN HILLSBOROUGH APARTMENTS GREEN REUSE AREA STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RICHMAN%20HILLSBOROUGH%20APARTMENTS%20GREEN%20REUSE%20AREA%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2451&itemId=8472&publishId=79850&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RICHMAN HILLSBOROUGH APARTMENTS GREEN REUSE AREA STAFF REPORT.PDF in a new tab",
+          "originalText": "RICHMAN HILLSBOROUGH APARTMENTS GREEN REUSE AREA STAFF REPORT.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8472&publishId=79851&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "RESOLUTION NO. 2024-757.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESOLUTION%20NO.%202024-757.PDF.pdf?documentType=1&meetingId=2451&itemId=8472&publishId=79852&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESOLUTION NO. 2024-757.PDF in a new tab",
+          "originalText": "RESOLUTION NO. 2024-757.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Solid Waste\nCouncil Regular\nSubmittal Date:                        8/08/2024\nRequested Meeting Date: 8/22/2024\nType of Request:                                                  Council Resolution\nContactVictor Gresseau 348-1129\nSubjectResolution calling for public hearings on the proposed designation of a \nbrownfield area  for the the property generally located in the vicinity of 2302 \nEast Hillsborough Avenue, Tampa Florida 33610.\nResolution / \nOrdinance \nTitle\nResolution calling for public hearings on the proposed designation of a \nbrownfield area for rehabilitation pursuant to chapter 376 Florida Statues, \nupon application from  Richman Hillsborough Apartments Ltd  for properties \ngenerally located in the vicinity of 2302 East Hillsborough Avenue consisting \nof approximately 13.42 Acres in the City of Tampa, Florida, providing for \nnotice; providing an effective date.\nBACKGROUND:\nSite developers Richman Hillsborough Apartments Ltd and their Legal representative The \nGoldstein Environmental Law Firm, P.A are in the process of submitting a complete \napplication to the City of Tampa requesting a brownfield area designation of approximately \n13.42 acres in East Tampa. City staff has reviewed the application and recommends \ndesignation of the area identified as Richman Hillsborough Apartments Green Reuse area as \na brownfield. Details of the proposed brownfield area are outlined in the attached Staff Report \non Richman Hillsborough Apartments Green Reuse Area dated June 2024.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nVictor Gresseau8/8/2024 12:26:32 PMSubmitter\nRegina Byrd8/8/2024 1:43:05 PMDepartment Head\nAstonah Turner8/8/2024 2:10:47 PMAttorney Coordinator\nMcLane Evans8/8/2024 4:10:35 PMAssistant City Attorney\nCate Wells8/8/2024 5:03:39 PMCity Attorney\nJEAN DUNCAN8/9/2024 8:23:43 AMInfrastructure and Mobility\nABBYE FEELEY8/9/2024 11:24:24 AMDevelopment and Economic Opportunity\nAndy Waitman8/9/2024 1:27:17 PMFinance Coordinator\nAmy Murphy8/13/2024 10:50:48 AMFinance Fiscal and Lead Analyst\nKathleen Langevin8/13/2024 11:15:10 AMBudget Operating Manager\nKathleen Langevin8/13/2024 11:17:58 AMBudget Officer\n\nDennis Rogero8/14/2024 3:43:02 PMChief Financial Officer\nJOHN BENNETT8/15/2024 8:31:18 AMChief of Staff\nJANE CASTOR8/15/2024 12:50:59 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 3) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "OTHER",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "8473",
+      "title": "File No. BF24-8123\nFirst public hearing on the proposed designation for a brownfield area for rehabilitation pursuant to Chapter 376, Florida Statues, for property generally located in the East Ybor Area consisting of approximately 0.51 acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "rawTitle": "File No. BF24-8123\nFirst public hearing on the proposed designation for a brownfield area for rehabilitation pursuant to Chapter 376, Florida Statues, for property generally located in the East Ybor Area consisting of approximately 0.51 acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "fileNumber": "BF24-8123",
+      "background": "The City of Tampa is proposing to designate an area in East Ybor of approximately 0.51 acres for brownfield designation. The details of the is proposed brownfield area designation have been reviewed by staff of the Planning and Development Department, Legal Department, and the Department of Solid Waste and Environmental Program Management.\n\nThis proposed designation meets all requirements that are specified in Florida Statues, known as the \" Brownfields Redevelopment Act\". In an effort to encourage and facilitate cleanup and redevelopment in the East Ybor Area, City Staff recommends the designation of the area identified as East Ybor Redevelopment Area as a brownfield. Details of the proposed brownfield area are outlined in the attached Staff Report on East Ybor Development Area dated June 2024.",
+      "department": "Solid Waste",
+      "supportingDocuments": [
+        {
+          "title": "EAST YBOR STAFF DEVELOPMENT STAFF REPORT 08082024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/EAST%20YBOR%20STAFF%20DEVELOPMENT%20STAFF%20REPORT%2008082024.PDF.pdf?documentType=1&meetingId=2451&itemId=8473&publishId=79853&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of EAST YBOR STAFF DEVELOPMENT STAFF REPORT 08082024.PDF in a new tab",
+          "originalText": "EAST YBOR STAFF DEVELOPMENT STAFF REPORT 08082024.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8473&publishId=79854&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "RESOLUTION NO. 2024-758.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESOLUTION%20NO.%202024-758.PDF.pdf?documentType=1&meetingId=2451&itemId=8473&publishId=79855&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESOLUTION NO. 2024-758.PDF in a new tab",
+          "originalText": "RESOLUTION NO. 2024-758.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Solid Waste\nCouncil Regular\nSubmittal Date:                        8/08/2024\nRequested Meeting Date: 8/22/2024\nType of Request:                                                  Council Resolution\nContactVictor Gresseau 348-1129\nSubjectResolution calling for public hearings on the proposed designation of a \nbrownfield area for the property generally located in East Ybor, Tampa, \nFlorida.\nResolution / \nOrdinance \nTitle\nResolution calling for a public hearings on the proposed designation for a \nbrownfield area for rehabilitation pursuant to Chapter 376, Florida Statues, for \nproperty generally located in the East Ybor Area consisting of approximately \n0.51 acres in the City of Tampa, Florida, providing for notice; providing an \neffective date.\nBACKGROUND:\nThe City of Tampa is proposing to designate an area in East Ybor of approximately 0.51 \nacres for brownfield designation. The details of the is proposed brownfield area designation \nhave been reviewed by staff of the Planning and Development Department, Legal \nDepartment, and the Department of Solid Waste and Environmental Program Management. \nThis proposed designation meets all requirements that are specified in Florida Statues, \nknown as the \" Brownfields Redevelopment Act\". In an effort to encourage and facilitate \ncleanup and redevelopment in the East Ybor Area, City Staff recommends the designation of \nthe area identified as East Ybor Redevelopment Area as a brownfield. Details of the proposed \nbrownfield area are outlined in the attached Staff Report on East Ybor Development Area \ndated June 2024.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nVictor Gresseau8/8/2024 2:21:58 PMSubmitter\nRegina Byrd8/8/2024 2:40:21 PMDepartment Head\nAstonah Turner8/8/2024 4:32:18 PMAttorney Coordinator\nMcLane Evans8/9/2024 7:30:27 AMAssistant City Attorney\nCate Wells8/9/2024 10:53:00 AMCity Attorney\nJEAN DUNCAN8/9/2024 11:42:09 AMInfrastructure and Mobility\nABBYE FEELEY8/9/2024 11:24:12 AMDevelopment and Economic Opportunity\nAndy Waitman8/9/2024 1:26:49 PMFinance Coordinator\nAmy Murphy8/13/2024 10:50:54 AMFinance Fiscal and Lead Analyst\n\nKathleen Langevin8/13/2024 11:15:44 AMBudget Operating Manager\nKathleen Langevin8/13/2024 11:18:31 AMBudget Officer\nDennis Rogero8/14/2024 3:52:27 PMChief Financial Officer\nJOHN BENNETT8/15/2024 8:31:07 AMChief of Staff\nJANE CASTOR8/15/2024 12:47:52 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 3) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "OTHER",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "8474",
+      "title": "File No. BF24-8127\nFirst public hearing on the proposed designation for a brownfield area for rehabilitation pursuant to Chapter 376, Florida Statues for a property generally located in the vicinity of 810 Channelside Drive consisting of approximately 0.49 acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "rawTitle": "File No. BF24-8127\nFirst public hearing on the proposed designation for a brownfield area for rehabilitation pursuant to Chapter 376, Florida Statues for a property generally located in the vicinity of 810 Channelside Drive consisting of approximately 0.49 acres in the City of Tampa, Florida. (Resolution setting public hearing adopted on August 22, 2024)(Second public hearing to be held on October 17, 2024 at 10:30 a.m.)",
+      "fileNumber": "BF24-8127",
+      "background": "The City of Tampa is proposing to designate an area in the vicinity of 810 Channelside Drive Tampa, Florida 33062 for brownfield designation. The details of the is proposed brownfield area designation have been reviewed by staff of the Planning and Development Department, Legal Department, and the Department of Solid Waste and Environmental Program Management. This proposed designation meets all requirements that are specified in Florida Statues, known as the \" Brownfields Redevelopment Act\". In an effort to encourage and facilitate cleanup and redevelopment of 810 Channelside Drive, City Staff recommends the designation of the area identified as Channelside Drive Park Area as a brownfield. Details of the proposed brownfield area are outlined in the attached Staff Report on Channelside Drive Park  dated July 2024.",
+      "department": "Solid Waste",
+      "supportingDocuments": [
+        {
+          "title": "CHANNELSIDE DRIVE PARK-STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CHANNELSIDE%20DRIVE%20PARK-STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2451&itemId=8474&publishId=79856&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CHANNELSIDE DRIVE PARK-STAFF REPORT.PDF in a new tab",
+          "originalText": "CHANNELSIDE DRIVE PARK-STAFF REPORT.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8474&publishId=79857&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "RESOLUTION NO. 2024-759.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESOLUTION%20NO.%202024-759.PDF.pdf?documentType=1&meetingId=2451&itemId=8474&publishId=79858&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESOLUTION NO. 2024-759.PDF in a new tab",
+          "originalText": "RESOLUTION NO. 2024-759.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Solid Waste\nCouncil Regular\nSubmittal Date:                        8/08/2024\nRequested Meeting Date: 8/22/2024\nType of Request:                                                  Council Resolution\nContactVictor Gresseau 348-1129\nSubjectResolution calling for public hearings on the proposed designation of a \nbrownfield area for the property generally located in the vicinity of 810 \nChannelside Drive ,Tampa, Florida 33602.\nResolution / \nOrdinance \nTitle\nResolution calling for public hearings on the proposed designation for a \nbrownfield area for rehabilitation pursuant to Chapter 376, Florida Statues for \na property generally located in the vicinity of 810 Channelside Drive consisting \nof approximately 0.49 acres in the City of Tampa, Florida, providing for notice; \nproviding an effective date.\nBACKGROUND:\nThe City of Tampa is proposing to designate an area in the vicinity of 810 Channelside Drive \nTampa, Florida 33062 for brownfield designation. The details of the is proposed brownfield \narea designation have been reviewed by staff of the Planning and Development Department, \nLegal Department, and the Department of Solid Waste and Environmental Program \nManagement. This proposed designation meets all requirements that are specified in Florida \nStatues, known as the \" Brownfields Redevelopment Act\". In an effort to encourage and \nfacilitate cleanup and redevelopment of 810 Channelside Drive, City Staff recommends the \ndesignation of the area identified as Channelside Drive Park Area as a brownfield. Details of \nthe proposed brownfield area are outlined in the attached Staff Report on Channelside Drive \nPark  dated July 2024.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nVictor Gresseau8/8/2024 12:26:52 PMSubmitter\nRegina Byrd8/8/2024 1:43:20 PMDepartment Head\nAstonah Turner8/8/2024 2:09:54 PMAttorney Coordinator\nMcLane Evans8/8/2024 4:11:55 PMAssistant City Attorney\nCate Wells8/8/2024 5:02:02 PMCity Attorney\nJEAN DUNCAN8/9/2024 8:24:27 AMInfrastructure and Mobility\nABBYE FEELEY8/9/2024 11:23:56 AMDevelopment and Economic Opportunity\nAndy Waitman8/9/2024 1:27:43 PMFinance Coordinator\nAmy Murphy8/13/2024 10:48:58 AMFinance Fiscal and Lead Analyst\n\nKathleen Langevin8/13/2024 11:14:48 AMBudget Operating Manager\nKathleen Langevin8/13/2024 11:16:58 AMBudget Officer\nDennis Rogero8/14/2024 3:53:27 PMChief Financial Officer\nJOHN BENNETT8/15/2024 8:30:58 AMChief of Staff\nJANE CASTOR8/15/2024 12:46:32 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 3) - (Non-Quasi-judicial proceedings)",
+      "staffReport": {
+        "landUseType": "OTHER",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "8845",
+      "title": "File No. AB2-24-11\nContinued Public Hearing from August 29, 2024 on application of Legacy Property Group LLC requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises Only) generally located at 3906 S. MacDill Ave. Unit 3910.",
+      "rawTitle": "File No. AB2-24-11\nContinued Public Hearing from August 29, 2024 on application of Legacy Property Group LLC requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises Only) generally located at 3906 S. MacDill Ave. Unit 3910.",
+      "fileNumber": "AB2-24-11",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-11 CERT APP FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20CERT%20APP%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79859&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 CERT APP FINAL.PDF in a new tab",
+          "originalText": "AB2-24-11 CERT APP FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20AFFIDAVIT%20-%2008.29.24%20AT%20501%20P.M..PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79860&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF in a new tab",
+          "originalText": "AB2-24-11 AFFIDAVIT - 08.29.24 AT 501 P.M..PDF"
+        },
+        {
+          "title": "EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/EMAIL%20FROM%20ALEX%20SCHALER%20-%20CONTINUANCE%20REQUEST.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79861&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF in a new tab",
+          "originalText": "EMAIL FROM ALEX SCHALER - CONTINUANCE REQUEST.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT - AB2-24-11.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20-%20AB2-24-11.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79862&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT - AB2-24-11.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT - AB2-24-11.PDF"
+        },
+        {
+          "title": "SUMMARY SHEET- COVER SHEET - 8520  - FILE NO. AB2-24-11 - APPLICATION OF LEGACY PROPERTY GROUP LLC REQUESTING A SPECIAL USE 2 FOR A SMALL VENUE  BEER AND WINE (CONSUMPTION ON PREMISES ONLY) GENERALLY LOCATED....DOC",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SUMMARY%20SHEET-%20COVER%20SHEET%20-%208520%20%20-%20FILE%20NO.%20AB2-24-11%20-%20APPLICATION%20OF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79863&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SUMMARY SHEET- COVER SHEET - 8520  - FILE NO. AB2-24-11 - APPLICATION OF LEGACY PROPERTY GROUP LLC REQUESTING A SPECIAL USE 2 FOR A SMALL VENUE  BEER AND WINE (CONSUMPTION ON PREMISES ONLY) GENERALLY LOCATED....DOC in a new tab",
+          "originalText": "SUMMARY SHEET- COVER SHEET - 8520  - FILE NO. AB2-24-11 - APPLICATION OF LEGACY PROPERTY GROUP LLC REQUESTING A SPECIAL USE 2 FOR A SMALL VENUE  BEER AND WINE (CONSUMPTION ON PREMISES ONLY) GENERALLY LOCATED....DOC"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79864&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-11  AFFIDAVIT SEPT 26 24  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20%20AFFIDAVIT%20SEPT%2026%2024%20%20501PM.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79865&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11  AFFIDAVIT SEPT 26 24  501PM.PDF in a new tab",
+          "originalText": "AB2-24-11  AFFIDAVIT SEPT 26 24  501PM.PDF"
+        },
+        {
+          "title": "AB2-24-11 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79866&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-11 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-11 SITE 1.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20SITE%201.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79867&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 SITE 1.PDF in a new tab",
+          "originalText": "AB2-24-11 SITE 1.PDF"
+        },
+        {
+          "title": "AB2-24-11 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-11%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2451&itemId=8845&publishId=79868&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-11 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-11 SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/29/2024\nRequested Meeting Date: 9/26/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Legacy Property Group LLC requesting a Special Use 2 for \nSmall Venue; Beer and Wine (Consumption On Premises Only) generally \nlocated at 3906 S. MacDill Ave. Unit 3910.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000011\nPublic Hearing on application of Legacy Property Group LLC requesting a \nSpecial Use 2 for a Small Venue; Beer and Wine (Consumption On Premises \nOnly) generally located at 3906 S. MacDill Ave. Unit 3910.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/29/2024 11:07:54 AMSubmitter\nLaChone Dock8/29/2024 11:08:01 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 4 THROUGH 8) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (CG)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Bayshore Beautiful Neighborhood Association, Inc",
+          "Keep Bayshore Beautiful Inc",
+          "Hawthorne Pond Condominium Association Inc",
+          "Belmar Gardens Neighborhood",
+          "345 Bayshore Condominium Assn",
+          "B allast Point Neighborhood Association",
+          "Parkland Estates Civic Club",
+          "I nc"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 5,
+      "agendaItemId": "8519",
+      "title": "File No. AB2-24-08\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 4703 N. Nebraska Avenue.",
+      "rawTitle": "File No. AB2-24-08\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 4703 N. Nebraska Avenue.",
+      "fileNumber": "AB2-24-08",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-08 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-08%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8519&publishId=79869&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-08 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-24-08 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8519&publishId=79870&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2 24-08  AFFIDAVIT  SEPT 26 2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2%2024-08%20%20AFFIDAVIT%20%20SEPT%2026%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2451&itemId=8519&publishId=79871&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2 24-08  AFFIDAVIT  SEPT 26 2024  501PM.PDF in a new tab",
+          "originalText": "AB2 24-08  AFFIDAVIT  SEPT 26 2024  501PM.PDF"
+        },
+        {
+          "title": "AB2-24-08 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-08%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8519&publishId=79872&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-08 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-08 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-08 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-08%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2451&itemId=8519&publishId=79873&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-08 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-08 SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/29/2024\nRequested Meeting Date: 9/26/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 8132743365\nSubjectApplication of Shelbi Weeks requesting a Special Use 2 for Small Venue; Beer \nand Wine (Consumption On Premises/Package Sales Consumption Off \nPremises), generally located at 4703 N. Nebraska Avenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000008\nPublic Hearing on application of Shelbi Weeks requesting a Special Use 2 for \na Small Venue; Beer and Wine (Consumption On Premises/Package Sales \nConsumption Off Premises) generally located at 4703 N. Nebraska Avenue.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/29/2024 11:07:33 AMSubmitter\nLaChone Dock8/29/2024 11:07:43 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 4 THROUGH 8) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Seminole Heights Commercial General (SH-CG)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Southeast Seminole Heights Civic Association, Inc",
+          "Southeast Seminole Heights Civic Association",
+          "Business Guild of Seminole Heights",
+          "Tampa Overlook Neighborhood Association",
+          "Seminole Heights East Neighborhood Association",
+          "Ybor Heights Neighborhood Association and Watch Group",
+          "VM Ybor Neighborhood",
+          "Hampton Terrace Neighborhood Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the application and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made in between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 6,
+      "agendaItemId": "8521",
+      "title": "File No. AB2-24-13\nPublic Hearing on application of Brm Henderson LLC requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 3636 Henderson Blvd.",
+      "rawTitle": "File No. AB2-24-13\nPublic Hearing on application of Brm Henderson LLC requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 3636 Henderson Blvd.",
+      "fileNumber": "AB2-24-13",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-13 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-13%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8521&publishId=79874&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-13 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-24-13 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8521&publishId=79875&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-24-13 AFFIDAVIT SEPT 26 24  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-13%20AFFIDAVIT%20SEPT%2026%2024%20%20501PM.PDF.pdf?documentType=1&meetingId=2451&itemId=8521&publishId=79876&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-13 AFFIDAVIT SEPT 26 24  501PM.PDF in a new tab",
+          "originalText": "AB2-24-13 AFFIDAVIT SEPT 26 24  501PM.PDF"
+        },
+        {
+          "title": "AB2-24-13 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-13%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8521&publishId=79877&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-13 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-13 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-13 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-13%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2451&itemId=8521&publishId=79878&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-13 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-13 SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/29/2024\nRequested Meeting Date: 9/26/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Brm Henderson LLC requesting a Special Use 2 for a Small \nVenue; Beer, Wine, Liquor (Consumption On Premises/Package Sales \nConsumption Off Premises) generally located at 3636 Henderson Blvd.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000013\nPublic Hearing on application of Brm Henderson LLC requesting a Special \nUse 2 for a Small Venue; Beer, Wine, Liquor (Consumption On \nPremises/Package Sales Consumption Off Premises) generally located at \n3636 Henderson Blvd.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/29/2024 11:08:08 AMSubmitter\nLaChone Dock8/29/2024 11:08:14 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 4 THROUGH 8) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (CG)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use-35",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Golfview Neighborhood Association, Inc",
+          "Parkland Estates Civic Club, Inc"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made in between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 7,
+      "agendaItemId": "8523",
+      "title": "File No. AB2-24-15\nPublic Hearing on application of Stephen Michelini requesting a Special Use 2 for a Large Venue; Beer, Wine, Liquor (Consumption On Premises Only) generally located at 2234 E. 7th Avenue.",
+      "rawTitle": "File No. AB2-24-15\nPublic Hearing on application of Stephen Michelini requesting a Special Use 2 for a Large Venue; Beer, Wine, Liquor (Consumption On Premises Only) generally located at 2234 E. 7th Avenue.",
+      "fileNumber": "AB2-24-15",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-15 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-15%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8523&publishId=79879&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-15 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-24-15 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8523&publishId=79880&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2 24-15 AFFIDAVIT  SEPT 26 2024  501PM (002).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2%2024-15%20AFFIDAVIT%20%20SEPT%2026%202024%20%20501PM%20(002).PDF.pdf?documentType=1&meetingId=2451&itemId=8523&publishId=79881&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2 24-15 AFFIDAVIT  SEPT 26 2024  501PM (002).PDF in a new tab",
+          "originalText": "AB2 24-15 AFFIDAVIT  SEPT 26 2024  501PM (002).PDF"
+        },
+        {
+          "title": "AB2-24-15 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-15%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8523&publishId=79882&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-15 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-15 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-15 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-15%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2451&itemId=8523&publishId=79883&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-15 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-15 SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/29/2024\nRequested Meeting Date: 9/26/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Stephen Michelini requesting a Special Use 2 for Large Venue; \nBeer, Wine, Liquor (Consumption On Premises Only) generally located at \n2234 E. 7th Avenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000015\nPublic Hearing on application of Stephen Michelini requesting a Special Use 2 \nfor a Large Venue; Beer, Wine, Liquor (Consumption On Premises Only) \ngenerally located at 2234 E. 7th Avenue.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/29/2024 11:08:21 AMSubmitter\nLaChone Dock8/29/2024 11:08:26 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 4 THROUGH 8) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Ybor City General Commercial (YC-5)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Commercial",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Historic East Ybor and Gary Neighborhood Association",
+          "Hyde Park Spanishtown Creek Civic Association",
+          "Bowman Heights",
+          "Old Seminole Heights Neighborhood Association, Inc",
+          "Historic Ybor Neighborhood Civic Association, Inc"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 8,
+      "agendaItemId": "8524",
+      "title": "File No. AB2-24-30\nPublic Hearing on application of Amanda Brewer requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 2506 S. MacDill Avenue.",
+      "rawTitle": "File No. AB2-24-30\nPublic Hearing on application of Amanda Brewer requesting a Special Use 2 for a Small Venue; Beer, Wine, Liquor (Consumption On Premises/Package Sales Consumption Off Premises) generally located at 2506 S. MacDill Avenue.",
+      "fileNumber": "AB2-24-30",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-24-30 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-30%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8524&publishId=79884&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-30 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-24-30 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2451&itemId=8524&publishId=79885&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2 24-30  AFFIDAVIT  SEPT 26  2024  501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2%2024-30%20%20AFFIDAVIT%20%20SEPT%2026%20%202024%20%20501PM.PDF.pdf?documentType=1&meetingId=2451&itemId=8524&publishId=79886&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2 24-30  AFFIDAVIT  SEPT 26  2024  501PM.PDF in a new tab",
+          "originalText": "AB2 24-30  AFFIDAVIT  SEPT 26  2024  501PM.PDF"
+        },
+        {
+          "title": "AB2-24-30 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-30%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2451&itemId=8524&publishId=79887&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-30 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-30 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-30 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-30%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2451&itemId=8524&publishId=79888&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-30 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-30 SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        8/29/2024\nRequested Meeting Date: 9/26/2024\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Amanda Brewer requesting a Special Use 2 for a Small Venue; \nBeer, Wine, Liquor (Consumption On Premises/Package Sales Consumption \nOff Premises) generally located at 2506 S. MacDill Avenue.\nResolution / \nOrdinance \nTitle\nFile No. AB2-24-0000030\nPublic Hearing on application of Amanda Brewer requesting a Special Use 2 \nfor a Small Venue; Beer, Wine, Liquor (Consumption On Premises/Package \nSales Consumption Off Premises) generally located at 2506 S. MacDill \nAvenue.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock8/29/2024 11:08:33 AMSubmitter\nLaChone Dock8/29/2024 11:08:37 AMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 4 THROUGH 8) – (Quasi-judicial proceedings require witness to be sworn in prior to testifying pursuant to Resolution No. 2004-667)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial Intensive (CI)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Palma Ceia Neighborhood Association, Inc",
+          "Virginia Park Neighborhood Association, Inc",
+          "Bayshore Gardens Neighborhood Association, Inc",
+          "Palma Ceia West Neighborhood Association, Inc",
+          "Parkland Estates Civic Club, Inc"
+        ],
+        "waivers": [
+          "PREVIOUSLY APPROVED WAIVERS: 1. Section 27-272: Reduce the 250’ required minimum distance separation to 187’ for other AB sells establishments and 2.6’ for residential uses. 2. Section 27-246: Reduce the drive aisle width from required 24’ to 19’. 3. Section 27-246(b)(1): Allow 79% compact parking. 4. Section 27-242: Reduce the required parking spaces from 68 to 28.",
+          "NEW WAIVERS REQUESTED: 1. Section 27-132: Request to reduce the distance separation from other AB sales establishments from the required 250’ to 75’."
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    }
+  ],
+  "formattedDate": "2024-09-26"
+}

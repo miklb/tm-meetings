@@ -1,0 +1,30 @@
+{
+  "meetingId": "2424",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "March 28, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2424&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 81,
+      "agendaItemId": "3896",
+      "title": "File No. REZ-23-93 (Carlson, Maniscalco, & Miranda no; Viera absent at vote)\n(Ordinance being presented for second reading and adoption) – An Ordinance rezoning property in the general vicinity of 3203 West St. John Street, in the City of Tampa, Florida, and more particularly described in Section 1, from zoning district classification(s) RS-50 (Residential, Single-Family) and CG (Commercial General) to PD (Planned Development, Cemetery); providing an effective date. (Original motion to approve said ordinance on first reading was initiated by Viera-Clendenin on February 8, 2024)(Continued from March 7, 2024 pursuant to Council Rules of Procedure, Rule 6(H) due to lack of two-thirds majority vote of 3-3 with Carlson, Maniscalco, and Miranda voting no, and Viera being absent at vote)\n \nEmail from Mark Bentley, Applicant’s Representative, requesting that said agenda item be withdrawn. (To be R/F)",
+      "rawTitle": "File No. REZ-23-93 (Carlson, Maniscalco, & Miranda no; Viera absent at vote)\n(Ordinance being presented for second reading and adoption) – An Ordinance rezoning property in the general vicinity of 3203 West St. John Street, in the City of Tampa, Florida, and more particularly described in Section 1, from zoning district classification(s) RS-50 (Residential, Single-Family) and CG (Commercial General) to PD (Planned Development, Cemetery); providing an effective date. (Original motion to approve said ordinance on first reading was initiated by Viera-Clendenin on February 8, 2024)(Continued from March 7, 2024 pursuant to Council Rules of Procedure, Rule 6(H) due to lack of two-thirds majority vote of 3-3 with Carlson, Maniscalco, and Miranda voting no, and Viera being absent at vote)\n \nEmail from Mark Bentley, Applicant’s Representative, requesting that said agenda item be withdrawn. (To be R/F)",
+      "fileNumber": "REZ-23-93",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-03-28"
+}

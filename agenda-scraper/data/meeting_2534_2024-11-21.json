@@ -1,0 +1,30 @@
+{
+  "meetingId": "2534",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "11/21/2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2534&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 63,
+      "agendaItemId": "9659",
+      "title": "File No. E2023-8 CH 11\nStaff to report on potential locations for the fire maintenance and supply facility and addressing staffing issues for next year’s budget for Station 24; further, that the Real Estate Department to provide a list of city owned properties that are 5 acres or more. (Original motion initiated by Hurtak-Clendenin on September 21, 2023)(Updated motion initiated by Viera-Miranda on December 7, 2023)(Continued from February 1, 2024, August 29, 2024, and October 3, 2024)\n \nMemorandum from Abbye Feeley, Interim Administrator of Development and Economic Opportunity, transmitting a list of city owned properties that are 5 acres or more.",
+      "rawTitle": "File No. E2023-8 CH 11\nStaff to report on potential locations for the fire maintenance and supply facility and addressing staffing issues for next year’s budget for Station 24; further, that the Real Estate Department to provide a list of city owned properties that are 5 acres or more. (Original motion initiated by Hurtak-Clendenin on September 21, 2023)(Updated motion initiated by Viera-Miranda on December 7, 2023)(Continued from February 1, 2024, August 29, 2024, and October 3, 2024)\n \nMemorandum from Abbye Feeley, Interim Administrator of Development and Economic Opportunity, transmitting a list of city owned properties that are 5 acres or more.",
+      "fileNumber": "E2023-8",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-11-21"
+}

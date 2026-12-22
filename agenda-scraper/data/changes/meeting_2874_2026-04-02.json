@@ -1,0 +1,20 @@
+{
+  "meetingId": "2874",
+  "meetingDate": "2026-04-02",
+  "firstSeenAt": null,
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "scrapedAt": "2026-12-22T15:13:53.651Z",
+      "itemsAdded": [
+        {
+          "agendaItemId": "",
+          "number": 16,
+          "fileNumber": "DEO26-22452",
+          "shortTitle": "File No. DEO26-22452 (Part 1 of 2) (See Item 17)\nResolution approving a prope…"
+        }
+      ],
+      "itemsRemoved": []
+    }
+  ]
+}

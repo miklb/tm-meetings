@@ -1,0 +1,30 @@
+{
+  "meetingId": "2411",
+  "meetingType": "evening",
+  "meetingName": "Evening Addendum",
+  "meetingTime": "17:01",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "2/8/2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2411&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 9,
+      "agendaItemId": "3192",
+      "title": "File No. DA24-2854\nPublic Hearing relating to the Development Agreement regarding Congregation Rodeph Sholom, Inc. property and Fred Ball Park between the City of Tampa and Congregation Rodeph Sholom, Inc. relating to the property located at 2713 Bayshore Boulevard and 2621 Bayshore Boulevard, Tampa, Florida. (Second public hearing to be held on March 28, 2024 at 10:30 a.m.)\n \nMemorandum from Tony Mulkey, Director of Parks & Recreation, transmitting a substitute Resolution and Development Agreement for said public hearing. (To be R/F) (Title of said substitute resolution listed below)\n \nSubstitute resolution approving a development agreement regarding Congregation Rodeph Sholom, Inc. Property and Fred Ball Park between the City of Tampa, Congregation Rodeph Sholom, Inc. and PRH 2713 Bayshore Acquisition, LLC; relating to the property located at 2713 Bayshore Boulevard and 2621 Bayshore Boulevard, Tampa, Florida; authorizing the execution thereof by the mayor of the City of Tampa; providing an effective date.",
+      "rawTitle": "File No. DA24-2854\nPublic Hearing relating to the Development Agreement regarding Congregation Rodeph Sholom, Inc. property and Fred Ball Park between the City of Tampa and Congregation Rodeph Sholom, Inc. relating to the property located at 2713 Bayshore Boulevard and 2621 Bayshore Boulevard, Tampa, Florida. (Second public hearing to be held on March 28, 2024 at 10:30 a.m.)\n \nMemorandum from Tony Mulkey, Director of Parks & Recreation, transmitting a substitute Resolution and Development Agreement for said public hearing. (To be R/F) (Title of said substitute resolution listed below)\n \nSubstitute resolution approving a development agreement regarding Congregation Rodeph Sholom, Inc. Property and Fred Ball Park between the City of Tampa, Congregation Rodeph Sholom, Inc. and PRH 2713 Bayshore Acquisition, LLC; relating to the property located at 2713 Bayshore Boulevard and 2621 Bayshore Boulevard, Tampa, Florida; authorizing the execution thereof by the mayor of the City of Tampa; providing an effective date.",
+      "fileNumber": "DA24-2854",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-02-08"
+}

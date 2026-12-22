@@ -1,0 +1,47 @@
+{
+  "meetingId": "2492",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "July 18, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2492&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 10,
+      "agendaItemId": "6817",
+      "title": "File No. PS24-6817\nResolution approving additional expenditures within an existing Services Agreement between the City of Tampa and Adventist Health System/Sunbelt, Inc. dba AdventHealth Centra Care for the provision of Annual Physical Examination Services in the  estimated amount of $225,000 for a cumulative total of $405,000 for use by the City of Tampa Fire Rescue Department; providing an effective date.\n \nMemorandum from DeAnna Faggart, Purchasing Director, requesting that said agenda item be removed from the agenda. (To be R/F)",
+      "rawTitle": "File No. PS24-6817\nResolution approving additional expenditures within an existing Services Agreement between the City of Tampa and Adventist Health System/Sunbelt, Inc. dba AdventHealth Centra Care for the provision of Annual Physical Examination Services in the  estimated amount of $225,000 for a cumulative total of $405,000 for use by the City of Tampa Fire Rescue Department; providing an effective date.\n \nMemorandum from DeAnna Faggart, Purchasing Director, requesting that said agenda item be removed from the agenda. (To be R/F)",
+      "fileNumber": "PS24-6817",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    },
+    {
+      "number": 122,
+      "agendaItemId": "7047",
+      "title": "File No. CM24-7047\nStaff to provide a budget amendment resolution for the Racial Reconciliation Committee facilitator in the amount of $50,000 total for FY24 and FY25. (Original motion initiated by Viera-Hurtak on June 27, 2024)\n \nMemorandum from Michael D. Perry, Budget Officer, transmitting a written response for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM24-7047\nStaff to provide a budget amendment resolution for the Racial Reconciliation Committee facilitator in the amount of $50,000 total for FY24 and FY25. (Original motion initiated by Viera-Hurtak on June 27, 2024)\n \nMemorandum from Michael D. Perry, Budget Officer, transmitting a written response for said agenda item. (To be R/F)",
+      "fileNumber": "CM24-7047",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2024-07-18"
+}

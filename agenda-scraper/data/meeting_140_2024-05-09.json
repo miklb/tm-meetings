@@ -1,0 +1,836 @@
+{
+  "meetingId": "140",
+  "meetingType": "cra",
+  "meetingName": "CRA Regular",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "May 9, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=140&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "5006",
+      "title": "File No. CRA24-2242\nCurrent Tampa Heights CAC member, Chris Ahern, to appear and provide a verbal report outlining activities and/or concerns of said CAC. - (Original Motion, requesting said monthly report, initiated by Saul-Sena/Miranda on December 11, 2008)(Continued from February 9, 2023)",
+      "rawTitle": "File No. CRA24-2242\nCurrent Tampa Heights CAC member, Chris Ahern, to appear and provide a verbal report outlining activities and/or concerns of said CAC. - (Original Motion, requesting said monthly report, initiated by Saul-Sena/Miranda on December 11, 2008)(Continued from February 9, 2023)",
+      "fileNumber": "CRA24-2242",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "5007",
+      "title": "File No. CRA24-2241\nCRA Director's Monthly Report\nMemorandum from Erica Moody, CRA Director, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-2241\nCRA Director's Monthly Report\nMemorandum from Erica Moody, CRA Director, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-2241",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 3,
+      "agendaItemId": "4913",
+      "title": "File No. CRA24-1539\nCRA Staff to return to look into the possibility of putting the CRA Staff in a building with a coffee shop and incubator space in a neighborhood commercial district in East Tampa. (Original motion initiated by Carlson-Miranda on September 14, 2023)(Continued from January 18, 2024, February 8, 2024, April 11, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-1539\nCRA Staff to return to look into the possibility of putting the CRA Staff in a building with a coffee shop and incubator space in a neighborhood commercial district in East Tampa. (Original motion initiated by Carlson-Miranda on September 14, 2023)(Continued from January 18, 2024, February 8, 2024, April 11, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-1539",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "SIGNED MEMO EAST TAMPA NEIGHBORHOOD COMMERCIAL DISTRICTS 1.18.24.AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%20MEMO%20EAST%20TAMPA%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%201.18.24.AD.PDF.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51815&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED MEMO EAST TAMPA NEIGHBORHOOD COMMERCIAL DISTRICTS 1.18.24.AD.PDF in a new tab",
+          "originalText": "SIGNED MEMO EAST TAMPA NEIGHBORHOOD COMMERCIAL DISTRICTS 1.18.24.AD.PDF"
+        },
+        {
+          "title": "2.8.24_MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS  MEMO - CRA 2.8.24 - ONBASE NO. 2885.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2.8.24_MEMO%20RE%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%20%20MEMO%20-%20CRA%202.8.24%20-%20ONBASE.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51816&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2.8.24_MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS  MEMO - CRA 2.8.24 - ONBASE NO. 2885.PDF in a new tab",
+          "originalText": "2.8.24_MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS  MEMO - CRA 2.8.24 - ONBASE NO. 2885.PDF"
+        },
+        {
+          "title": "04.11.24 - MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS - COFFEE SHOP AND INCUBATOR SPACE - APRIL 11TH CRA.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/04.11.24%20-%20MEMO%20RE%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%20-%20COFFEE%20SHOP%20AND%20INCUBAT.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51817&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 04.11.24 - MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS - COFFEE SHOP AND INCUBATOR SPACE - APRIL 11TH CRA.PDF in a new tab",
+          "originalText": "04.11.24 - MEMO RE NEIGHBORHOOD COMMERCIAL DISTRICTS - COFFEE SHOP AND INCUBATOR SPACE - APRIL 11TH CRA.PDF"
+        },
+        {
+          "title": "NEIGHBORHOOD COMMERCIAL DISTRICTS 4.11.24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%204.11.24.PDF.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51818&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of NEIGHBORHOOD COMMERCIAL DISTRICTS 4.11.24.PDF in a new tab",
+          "originalText": "NEIGHBORHOOD COMMERCIAL DISTRICTS 4.11.24.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PDF OF PPT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%20ETCRA%20-%20COFFEE%20SHOP%20.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51819&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PDF OF PPT).PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PDF OF PPT).PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PPT).PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%20ETCRA%20-%20COFFEE%20SHOP%20.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51820&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PPT).PPTX in a new tab",
+          "originalText": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314 (PPT).PPTX"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - MAY 9TH CRA SESSION - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20%20NEIGHBORHOOD%20COMMERCIAL%20DISTRICTS%20ETCRA%20-%20COFFEE%20SHOP%20.pdf?documentType=1&meetingId=140&itemId=4913&publishId=51821&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - MAY 9TH CRA SESSION - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE  NEIGHBORHOOD COMMERCIAL DISTRICTS ETCRA - COFFEE SHOP &AMP;AMP; INCUBATOR SPACE - MAY 9TH CRA SESSION - FILE NO. 1539 &AMP;AMP; ONBASE NO. 3314.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 4,
+      "agendaItemId": "4917",
+      "title": "File No. CRA24-4917\nFlorida Aquarium to appear in person and present their Redevelopment project and CRA funding request. (Original motion initiated by Clendenin-Miranda on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4917\nFlorida Aquarium to appear in person and present their Redevelopment project and CRA funding request. (Original motion initiated by Clendenin-Miranda on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4917",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP;  ONBASE NO. 4917.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20FLORIDA%20AQUARIUM%20CRA%20REQUEST%20-%20MAY%209TH%20CRA%20SESSION%20-.pdf?documentType=1&meetingId=140&itemId=4917&publishId=51822&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP;  ONBASE NO. 4917.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP;  ONBASE NO. 4917.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP; ONBASE NO. 4917 (PPT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20FLORIDA%20AQUARIUM%20CRA%20REQUEST%20-%20MAY%209TH%20CRA%20SESSION%20-.pdf?documentType=1&meetingId=140&itemId=4917&publishId=51823&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP; ONBASE NO. 4917 (PPT).PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE FLORIDA AQUARIUM CRA REQUEST - MAY 9TH CRA SESSION - FILE NO. 4917 &AMP;AMP; ONBASE NO. 4917 (PPT).PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "4918",
+      "title": "File No. CRA24-4918\nDowntown Partnership to appear in person and present a proposal on Revitalization of Franklin Street. (Original motion initiated by Viera-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to June 13, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-4918\nDowntown Partnership to appear in person and present a proposal on Revitalization of Franklin Street. (Original motion initiated by Viera-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to June 13, 2024. (To be R/F)",
+      "fileNumber": "CRA24-4918",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20CONTINUANCE%20REQUEST%20RE%20DOWNTOWN%20PARTNERSHIP%20-%20FRANKLIN%20ST%20TO.pdf?documentType=1&meetingId=140&itemId=4918&publishId=51824&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO CONTINUANCE REQUEST RE DOWNTOWN PARTNERSHIP - FRANKLIN ST TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4918 &AMP;AMP; ONBASE NO. 4918.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 6,
+      "agendaItemId": "4916",
+      "title": "File No. CRA24-4916\nStaff and Consultant to appear in person and present the Washington Street Park Conceptual Plan. (Original motion initiated by Hurtak-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4916\nStaff and Consultant to appear in person and present the Washington Street Park Conceptual Plan. (Original motion initiated by Hurtak-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4916",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO RE WASHINGTON STREET PARK CONCEPTUAL PLAN - MAY 9TH CRA SESSION - ONBASE NO. 4916.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20WASHINGTON%20STREET%20PARK%20CONCEPTUAL%20PLAN%20-%20MAY%209TH%20CRA%20.pdf?documentType=1&meetingId=140&itemId=4916&publishId=51825&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE WASHINGTON STREET PARK CONCEPTUAL PLAN - MAY 9TH CRA SESSION - ONBASE NO. 4916.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE WASHINGTON STREET PARK CONCEPTUAL PLAN - MAY 9TH CRA SESSION - ONBASE NO. 4916.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 7,
+      "agendaItemId": "2888",
+      "title": "File No. CRA24-1537\nCRA staff to provide an update on Tampa Theater’s renovation. (Original motion initiated by Carlson-Maniscalco on March 9, 2023) (Continued from January 18, 2024 and March 21, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-1537\nCRA staff to provide an update on Tampa Theater’s renovation. (Original motion initiated by Carlson-Maniscalco on March 9, 2023) (Continued from January 18, 2024 and March 21, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-1537",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO_TAMPA THEATRE UPDATE_9142023 (001).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO_TAMPA%20THEATRE%20UPDATE_9142023%20(001).PDF.pdf?documentType=1&meetingId=140&itemId=2888&publishId=51826&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO_TAMPA THEATRE UPDATE_9142023 (001).PDF in a new tab",
+          "originalText": "MEMO_TAMPA THEATRE UPDATE_9142023 (001).PDF"
+        },
+        {
+          "title": "SIGNED MEMO 1.18.24_MEMO_DT_TAMPA_THEATRE.AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%20MEMO%201.18.24_MEMO_DT_TAMPA_THEATRE.AD.PDF.pdf?documentType=1&meetingId=140&itemId=2888&publishId=51827&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED MEMO 1.18.24_MEMO_DT_TAMPA_THEATRE.AD.PDF in a new tab",
+          "originalText": "SIGNED MEMO 1.18.24_MEMO_DT_TAMPA_THEATRE.AD.PDF"
+        },
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA THEATRE&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20UPDATE%20ON%20TAMPA%20THEATRE_AMP%3b_X27%3bS%20RENOVATION.pdf?documentType=1&meetingId=140&itemId=2888&publishId=51828&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA THEATRE&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA THEATRE&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20TAMPA%20THEATRE%20UPDATE%20_AMP%3bAMP%3b%20FILM%20CAMP%20UPDATE%20-%20M.pdf?documentType=1&meetingId=140&itemId=2888&publishId=51829&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20TAMPA%20THEATRE%20UPDATE%20_AMP%3bAMP%3b%20FILM%20CAMP%20UPDATE%20-%20M.pdf?documentType=1&meetingId=140&itemId=2888&publishId=51830&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 8,
+      "agendaItemId": "4086",
+      "title": "File No. CRA24-1523\nStaff to provide an update and plans on the Film Camp in the Tampa Theatre for communities. (Original motion initiated by Viera-Maniscalco on March 9, 2023)(Continued from March 21, 2023)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-1523\nStaff to provide an update and plans on the Film Camp in the Tampa Theatre for communities. (Original motion initiated by Viera-Maniscalco on March 9, 2023)(Continued from March 21, 2023)\nMemorandum from Courtney Orr, CRA Development Manager, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-1523",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE AND PLANS ON FILM CAMP AT TAMPA THEATRE - MARCH 21ST CRA SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20UPDATE%20AND%20PLANS%20ON%20FILM%20CAMP%20AT%20TAMPA%20TH.pdf?documentType=1&meetingId=140&itemId=4086&publishId=51831&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR UPDATE AND PLANS ON FILM CAMP AT TAMPA THEATRE - MARCH 21ST CRA SESSION.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE AND PLANS ON FILM CAMP AT TAMPA THEATRE - MARCH 21ST CRA SESSION.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20TAMPA%20THEATRE%20UPDATE%20_AMP%3bAMP%3b%20FILM%20CAMP%20UPDATE%20-%20M.pdf?documentType=1&meetingId=140&itemId=4086&publishId=51832&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086 (PDF OF PPT).PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20TAMPA%20THEATRE%20UPDATE%20_AMP%3bAMP%3b%20FILM%20CAMP%20UPDATE%20-%20M.pdf?documentType=1&meetingId=140&itemId=4086&publishId=51833&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE TAMPA THEATRE UPDATE &AMP;AMP; FILM CAMP UPDATE - MAY 9TH CRA SESSION - FILE NO. 1527 &AMP;AMP; 1523 &AMP;AMP; ONBASE NOS. 4087 &AMP;AMP; 4086.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 9,
+      "agendaItemId": "4912",
+      "title": "File No. CRA24- 3914\nStaff to appear and give a comprehensive update on the operations and finances of the ferry service. (Original motion initiated by Dingfelder-Viera on August 5, 2021.) (Next yearly update on April 2025) (Continued from April 11, 2024)\nMemorandum from Erica Moody, CRA Director, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24- 3914\nStaff to appear and give a comprehensive update on the operations and finances of the ferry service. (Original motion initiated by Dingfelder-Viera on August 5, 2021.) (Next yearly update on April 2025) (Continued from April 11, 2024)\nMemorandum from Erica Moody, CRA Director, transmitting a written report and PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-3914",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "04.11.24 - MEMO RE CONTINUANCE REQ FOR HMS CROSS BAY  FERRY SERVICE - APRIL 11TH CRA - ONBASE ITEM NO. 3914.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/04.11.24%20-%20MEMO%20RE%20CONTINUANCE%20REQ%20FOR%20HMS%20CROSS%20BAY%20%20FERRY%20SERVICE%20-%20AP.pdf?documentType=1&meetingId=140&itemId=4912&publishId=51834&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 04.11.24 - MEMO RE CONTINUANCE REQ FOR HMS CROSS BAY  FERRY SERVICE - APRIL 11TH CRA - ONBASE ITEM NO. 3914.PDF in a new tab",
+          "originalText": "04.11.24 - MEMO RE CONTINUANCE REQ FOR HMS CROSS BAY  FERRY SERVICE - APRIL 11TH CRA - ONBASE ITEM NO. 3914.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP;  ONBASE NO. 4912.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20HMS%20CROSS%20BAY%20FERRY%20-%20MAY%209TH%20CRA%20SESSION%20-%20FILE%20.pdf?documentType=1&meetingId=140&itemId=4912&publishId=51835&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP;  ONBASE NO. 4912.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP;  ONBASE NO. 4912.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PDF OF PPT).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20HMS%20CROSS%20BAY%20FERRY%20-%20MAY%209TH%20CRA%20SESSION%20-%20FILE%20.pdf?documentType=1&meetingId=140&itemId=4912&publishId=51836&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PDF OF PPT).PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PDF OF PPT).PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PPT).PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20HMS%20CROSS%20BAY%20FERRY%20-%20MAY%209TH%20CRA%20SESSION%20-%20FILE%20.pdf?documentType=1&meetingId=140&itemId=4912&publishId=51837&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PPT).PPTX in a new tab",
+          "originalText": "05.09.2024 - MEMO RE HMS CROSS BAY FERRY - MAY 9TH CRA SESSION - FILE NO. 3914 &AMP;AMP; ONBASE NO. 4912 (PPT).PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 10,
+      "agendaItemId": "4071",
+      "title": "File No. CRA24-2194\nCRA Staff to present the Community and CAC feedback on the proposed Riverwalk extension from the Aquarium to Adamo Drive. (Original motion initiated by Carlson-Hurtak on September 14, 2023) (Continued from December 14, 2023 and March 21, 2024)\nMemorandum from Courtney Orr, Interim Downtown Core Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-2194\nCRA Staff to present the Community and CAC feedback on the proposed Riverwalk extension from the Aquarium to Adamo Drive. (Original motion initiated by Carlson-Hurtak on September 14, 2023) (Continued from December 14, 2023 and March 21, 2024)\nMemorandum from Courtney Orr, Interim Downtown Core Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-2194",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO - RIVERWALK EXTENSION - CHANNEL - 12.14.23 - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20-%20RIVERWALK%20EXTENSION%20-%20CHANNEL%20-%2012.14.23%20-%20FINAL.PDF.pdf?documentType=1&meetingId=140&itemId=4071&publishId=51838&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO - RIVERWALK EXTENSION - CHANNEL - 12.14.23 - FINAL.PDF in a new tab",
+          "originalText": "MEMO - RIVERWALK EXTENSION - CHANNEL - 12.14.23 - FINAL.PDF"
+        },
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR PROPOSED RIVERWALK EXTENSION(AQUARIUM_TO_ADAMO) - MARCH 21ST CRA SESSION -.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20PROPOSED%20RIVERWALK%20EXTENSION(AQUARIUM_TO_ADAMO)%20-.pdf?documentType=1&meetingId=140&itemId=4071&publishId=51839&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR PROPOSED RIVERWALK EXTENSION(AQUARIUM_TO_ADAMO) - MARCH 21ST CRA SESSION -.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR PROPOSED RIVERWALK EXTENSION(AQUARIUM_TO_ADAMO) - MARCH 21ST CRA SESSION -.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE RIVERWALK EXTENSION CD-CAC - MAY 9TH CRA SESSION -FILE NO. 2194 &AMP;AMP;  ONBASE NO. 4071.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20RIVERWALK%20EXTENSION%20CD-CAC%20-%20MAY%209TH%20CRA%20SESSION%20-FILE.pdf?documentType=1&meetingId=140&itemId=4071&publishId=51840&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE RIVERWALK EXTENSION CD-CAC - MAY 9TH CRA SESSION -FILE NO. 2194 &AMP;AMP;  ONBASE NO. 4071.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE RIVERWALK EXTENSION CD-CAC - MAY 9TH CRA SESSION -FILE NO. 2194 &AMP;AMP;  ONBASE NO. 4071.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 11,
+      "agendaItemId": "4914",
+      "title": "File No. CRA24-3339\nLegal Staff to return with an amendment  to the outsource agreement between the CRA and the City to add a paragraph that clarifies that CRA funded Staff report to and are reviewed by the CRA Executive Director while meeting CRA and City guidelines and promoting collaboration with City Staff. (Original motion initiated by Carlson-Maniscalco on February 8, 2024)(Continued from April 11, 2024)\nMemorandum from Morris Massey, Deputy City Attorney, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-3339\nLegal Staff to return with an amendment  to the outsource agreement between the CRA and the City to add a paragraph that clarifies that CRA funded Staff report to and are reviewed by the CRA Executive Director while meeting CRA and City guidelines and promoting collaboration with City Staff. (Original motion initiated by Carlson-Maniscalco on February 8, 2024)(Continued from April 11, 2024)\nMemorandum from Morris Massey, Deputy City Attorney, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-3339",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "04.11.24 - MEMO - RE REQUEST FOR CONTINUANCE POSSIBLE AMENDMENT TO CITY CRA SERVICES AGREEMENT - APRIL 11TH CRA - ONBASE AGENDA ITEM NO. 3339.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/04.11.24%20-%20MEMO%20-%20RE%20REQUEST%20FOR%20CONTINUANCE%20POSSIBLE%20AMENDMENT%20TO%20CITY%20CRA.pdf?documentType=1&meetingId=140&itemId=4914&publishId=51841&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 04.11.24 - MEMO - RE REQUEST FOR CONTINUANCE POSSIBLE AMENDMENT TO CITY CRA SERVICES AGREEMENT - APRIL 11TH CRA - ONBASE AGENDA ITEM NO. 3339.PDF in a new tab",
+          "originalText": "04.11.24 - MEMO - RE REQUEST FOR CONTINUANCE POSSIBLE AMENDMENT TO CITY CRA SERVICES AGREEMENT - APRIL 11TH CRA - ONBASE AGENDA ITEM NO. 3339.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE CRA FUNDED FTE STAFF - MAY 9TH CRA SESSION - FILE NO. 3339 &AMP;AMP; ONBASE NO. 4914.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20CRA%20FUNDED%20FTE%20STAFF%20-%20MAY%209TH%20CRA%20SESSION%20-%20FILE.pdf?documentType=1&meetingId=140&itemId=4914&publishId=51842&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE CRA FUNDED FTE STAFF - MAY 9TH CRA SESSION - FILE NO. 3339 &AMP;AMP; ONBASE NO. 4914.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE CRA FUNDED FTE STAFF - MAY 9TH CRA SESSION - FILE NO. 3339 &AMP;AMP; ONBASE NO. 4914.PDF"
+        },
+        {
+          "title": "CRA MEMO - CRA FUNDED FTES - REVISED - 5.9.24.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20MEMO%20-%20CRA%20FUNDED%20FTES%20-%20REVISED%20-%205.9.24.PDF.pdf?documentType=1&meetingId=140&itemId=4914&publishId=51843&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA MEMO - CRA FUNDED FTES - REVISED - 5.9.24.PDF in a new tab",
+          "originalText": "CRA MEMO - CRA FUNDED FTES - REVISED - 5.9.24.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 12,
+      "agendaItemId": "4919",
+      "title": "File No. CRA24-4919\nStaff to appear in person and present the  CRA Housing Infill Development. (Original motion initiated by Miranda-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to June 13, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-4919\nStaff to appear in person and present the  CRA Housing Infill Development. (Original motion initiated by Miranda-Maniscalco on April 11, 2024)\nMemorandum from Courtney Orr, CRA Development Manager, requesting that said agenda item be continued to June 13, 2024. (To be R/F)",
+      "fileNumber": "CRA24-4919",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20CONTINUANCE%20REQUEST%20RE%20%20HOUSING%20INFILL%20TO%20JUNE%2013TH%20CRA%20.pdf?documentType=1&meetingId=140&itemId=4919&publishId=51844&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO CONTINUANCE REQUEST RE  HOUSING INFILL TO JUNE 13TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 4919 &AMP;AMP; ONBASE NO. 4919.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 13,
+      "agendaItemId": "4314",
+      "title": "File No. CRA24-1526\nCRA staff to provide an update on Tampa Union Station’s renovation and activation of co-workspace. (Original motion initiated by Carlson-Maniscalco on March 9, 2023)(Continued from March 21, 2024)\nMemorandum from Alis Drumgo, Deputy Administrator Development and Economic Opportunity, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-1526\nCRA staff to provide an update on Tampa Union Station’s renovation and activation of co-workspace. (Original motion initiated by Carlson-Maniscalco on March 9, 2023)(Continued from March 21, 2024)\nMemorandum from Alis Drumgo, Deputy Administrator Development and Economic Opportunity, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-1526",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA UNION STATION&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20UPDATE%20ON%20TAMPA%20UNION%20STATION_AMP%3b_X27%3bS%20RE.pdf?documentType=1&meetingId=140&itemId=4314&publishId=51845&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA UNION STATION&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR UPDATE ON TAMPA UNION STATION&AMP;#X27;S RENOVATION - MARCH 21ST CRA SESSION.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE UPDATE TAMPA UNION STATION RENOVATION - MAY 9TH CRA SESSION - FILE NO. 1526 &AMP;AMP; ONBASE NO. 4314.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20UPDATE%20TAMPA%20UNION%20STATION%20RENOVATION%20-%20MAY%209TH%20CRA%20S.pdf?documentType=1&meetingId=140&itemId=4314&publishId=51846&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE UPDATE TAMPA UNION STATION RENOVATION - MAY 9TH CRA SESSION - FILE NO. 1526 &AMP;AMP; ONBASE NO. 4314.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE UPDATE TAMPA UNION STATION RENOVATION - MAY 9TH CRA SESSION - FILE NO. 1526 &AMP;AMP; ONBASE NO. 4314.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 14,
+      "agendaItemId": "3341",
+      "title": "File No. CRA24-3341\nCRA Staff to report on the status of disability park improvements. (Original motion initiated by Viera-Maniscalco on August 17, 2023)\nMemorandum from Erica Moody, CRA Director, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-3341\nCRA Staff to report on the status of disability park improvements. (Original motion initiated by Viera-Maniscalco on August 17, 2023)\nMemorandum from Erica Moody, CRA Director, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-3341",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO RE PARK ACCESSIBILITY PROJECT UPDATE (ADA) - MAY 9TH CRA SESSION - FILE NO. 3341 &AMP;AMP; ONBASE NO. 3341.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20PARK%20ACCESSIBILITY%20PROJECT%20UPDATE%20(ADA)%20-%20MAY%209TH%20CRA.pdf?documentType=1&meetingId=140&itemId=3341&publishId=51847&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE PARK ACCESSIBILITY PROJECT UPDATE (ADA) - MAY 9TH CRA SESSION - FILE NO. 3341 &AMP;AMP; ONBASE NO. 3341.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE PARK ACCESSIBILITY PROJECT UPDATE (ADA) - MAY 9TH CRA SESSION - FILE NO. 3341 &AMP;AMP; ONBASE NO. 3341.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 15,
+      "agendaItemId": "4315",
+      "title": "File No. CRA24-2231\nCRA Staff to discuss with VM Ybor regarding the possibility of having a clean-up crew. (Original motion initiated by Viera-Maniscalco on December 14, 2024)(Continued from March 21, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-2231\nCRA Staff to discuss with VM Ybor regarding the possibility of having a clean-up crew. (Original motion initiated by Viera-Maniscalco on December 14, 2024)(Continued from March 21, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-2231",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "03.21.24 MEMO RE CONTINUANCE FOR DISCUSSION WITH VM YBOR ON CLEAN-UP CREW - MARCH 21ST CRA SESSION -ONBASE AGENDA ITEM NO. 2231.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/03.21.24%20MEMO%20RE%20CONTINUANCE%20FOR%20DISCUSSION%20WITH%20VM%20YBOR%20ON%20CLEAN-UP%20CREW%20-.pdf?documentType=1&meetingId=140&itemId=4315&publishId=51848&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 03.21.24 MEMO RE CONTINUANCE FOR DISCUSSION WITH VM YBOR ON CLEAN-UP CREW - MARCH 21ST CRA SESSION -ONBASE AGENDA ITEM NO. 2231.PDF in a new tab",
+          "originalText": "03.21.24 MEMO RE CONTINUANCE FOR DISCUSSION WITH VM YBOR ON CLEAN-UP CREW - MARCH 21ST CRA SESSION -ONBASE AGENDA ITEM NO. 2231.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE  VM YBOR NEBRASKA AVENUE - MAY 9TH CRA SESSION - FILE NO. 2231&AMP;AMP; ONBASE NO. 4315.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20%20VM%20YBOR%20NEBRASKA%20AVENUE%20-%20MAY%209TH%20CRA%20SESSION%20-%20.pdf?documentType=1&meetingId=140&itemId=4315&publishId=51849&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE  VM YBOR NEBRASKA AVENUE - MAY 9TH CRA SESSION - FILE NO. 2231&AMP;AMP; ONBASE NO. 4315.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE  VM YBOR NEBRASKA AVENUE - MAY 9TH CRA SESSION - FILE NO. 2231&AMP;AMP; ONBASE NO. 4315.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 16,
+      "agendaItemId": "3342",
+      "title": "File No. CRA24-3342\nCRA Staff to report on the feasibility of grant funding by the CRA to support disability equipment for King’s Kids Learning in East Tampa. (Original motion initiated by Viera-Maniscalco on August 17, 2023) (Continued from December 14, 2023)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-3342\nCRA Staff to report on the feasibility of grant funding by the CRA to support disability equipment for King’s Kids Learning in East Tampa. (Original motion initiated by Viera-Maniscalco on August 17, 2023) (Continued from December 14, 2023)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting a written report for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-3342",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "05.09.2024 - MEMO RE KINGS KIDS CHRISTIAN ACADEMY - MAY 9TH CRA SESSION - FILE NO. 3342 &AMP;AMP; ONBASE NO. 3342.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20KINGS%20KIDS%20CHRISTIAN%20ACADEMY%20-%20MAY%209TH%20CRA%20SESSION%20-.pdf?documentType=1&meetingId=140&itemId=3342&publishId=51850&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE KINGS KIDS CHRISTIAN ACADEMY - MAY 9TH CRA SESSION - FILE NO. 3342 &AMP;AMP; ONBASE NO. 3342.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE KINGS KIDS CHRISTIAN ACADEMY - MAY 9TH CRA SESSION - FILE NO. 3342 &AMP;AMP; ONBASE NO. 3342.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 17,
+      "agendaItemId": "2896",
+      "title": "File No. CRA24-2197\nCRA Staff to present an action plan to build affordable housing for Veterans. (Original motion initiated by Viera-Miranda on January 18, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to August 8, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-2197\nCRA Staff to present an action plan to build affordable housing for Veterans. (Original motion initiated by Viera-Miranda on January 18, 2024)\nMemorandum from Erica Moody, CRA Director, requesting that said agenda item be continued to August 8, 2024. (To be R/F)",
+      "fileNumber": "CRA24-2197",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 18,
+      "agendaItemId": "2887",
+      "title": "File No. CRA24-1541\nCRA Staff to collaborate with stakeholders to build or renovate a grocery store in East Tampa, and to develop an action plan and a proposed timeline. (Original motion initiated by Viera-Hurtak on October 12, 2023)(Continued from January 18, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, requesting that said agenda item be continued to July 17, 2024. (To be R/F)",
+      "rawTitle": "File No. CRA24-1541\nCRA Staff to collaborate with stakeholders to build or renovate a grocery store in East Tampa, and to develop an action plan and a proposed timeline. (Original motion initiated by Viera-Hurtak on October 12, 2023)(Continued from January 18, 2024)\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, requesting that said agenda item be continued to July 17, 2024. (To be R/F)",
+      "fileNumber": "CRA24-1541",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "SIGNED MEMO EAST TAMPA GROCERY STORE  1.18.24.AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%20MEMO%20EAST%20TAMPA%20GROCERY%20STORE%20%201.18.24.AD.PDF.pdf?documentType=1&meetingId=140&itemId=2887&publishId=51852&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED MEMO EAST TAMPA GROCERY STORE  1.18.24.AD.PDF in a new tab",
+          "originalText": "SIGNED MEMO EAST TAMPA GROCERY STORE  1.18.24.AD.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO CONTINUANCE REQUEST RE EAST TAMPA GROCERY STORE TO JULY 25TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 1541 &AMP;AMP; ONBASE NO. 2887.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20CONTINUANCE%20REQUEST%20RE%20EAST%20TAMPA%20GROCERY%20STORE%20TO%20JULY%2025.pdf?documentType=1&meetingId=140&itemId=2887&publishId=51853&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO CONTINUANCE REQUEST RE EAST TAMPA GROCERY STORE TO JULY 25TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 1541 &AMP;AMP; ONBASE NO. 2887.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO CONTINUANCE REQUEST RE EAST TAMPA GROCERY STORE TO JULY 25TH CRA SESSION - MAY 9TH CRA SESSION - FILE NO. 1541 &AMP;AMP; ONBASE NO. 2887.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "II. STAFF REPORTS:"
+    },
+    {
+      "number": 19,
+      "agendaItemId": "5000",
+      "title": "File No. CRA24-5000\nProgram Modification , Emergency Roof Repairs, East Tampa CRA",
+      "rawTitle": "File No. CRA24-5000\nProgram Modification , Emergency Roof Repairs, East Tampa CRA",
+      "fileNumber": "CRA24-5000",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "MEMO PROGRAM MODIFICATION EMERGENCY ROOF REPAIRS EAST TAMPA CRA - MAY 9TH CRA SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20PROGRAM%20MODIFICATION%20EMERGENCY%20ROOF%20REPAIRS%20EAST%20TAMPA%20CRA%20-%20MAY%209TH%20CR.pdf?documentType=1&meetingId=140&itemId=5000&publishId=51854&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO PROGRAM MODIFICATION EMERGENCY ROOF REPAIRS EAST TAMPA CRA - MAY 9TH CRA SESSION.PDF in a new tab",
+          "originalText": "MEMO PROGRAM MODIFICATION EMERGENCY ROOF REPAIRS EAST TAMPA CRA - MAY 9TH CRA SESSION.PDF"
+        },
+        {
+          "title": "MEMO FOR ORG. ROOF GRANT CHANGES- MEMO - JAN 18TH 2024 CRA SESSION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%20FOR%20ORG.%20ROOF%20GRANT%20CHANGES-%20MEMO%20-%20JAN%2018TH%202024%20CRA%20SESSION.PDF.pdf?documentType=1&meetingId=140&itemId=5000&publishId=51855&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO FOR ORG. ROOF GRANT CHANGES- MEMO - JAN 18TH 2024 CRA SESSION.PDF in a new tab",
+          "originalText": "MEMO FOR ORG. ROOF GRANT CHANGES- MEMO - JAN 18TH 2024 CRA SESSION.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 20,
+      "agendaItemId": "4882",
+      "title": "File No. CRA24-4882\nResolution approving a Facade Grant not to exceed $50,000.00, and execution of a Façade Grant Agreement including a Notice of Façade Grant Agreement and Owner’s Restrictive Covenants between the Community Redevelopment Agency of the City of Tampa, Florida, and 2101 N. 22nd, LLC, to fund façade improvements on property located at 2101 North 22nd Street, Tampa, Florida; approving the subordination of the Notice of Façade Grant Agreement and Restrictive Covenants created thereby under specified circumstances; providing an effective date.\nMemorandum from Brenda Thrower, Ybor CRA Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4882\nResolution approving a Facade Grant not to exceed $50,000.00, and execution of a Façade Grant Agreement including a Notice of Façade Grant Agreement and Owner’s Restrictive Covenants between the Community Redevelopment Agency of the City of Tampa, Florida, and 2101 N. 22nd, LLC, to fund façade improvements on property located at 2101 North 22nd Street, Tampa, Florida; approving the subordination of the Notice of Façade Grant Agreement and Restrictive Covenants created thereby under specified circumstances; providing an effective date.\nMemorandum from Brenda Thrower, Ybor CRA Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4882",
+      "background": "On April 4, 2024, the Façade Grant Underwriting Committee recommended approval for a grant to 2101 N 22nd LLC, to improve the vacant structure, built in 1938, located at 2101 North 22nd Street. The proposed grant of $50,000 must be expended on façade construction costs associated with the rehabilitation of the existing commercial structure. The owner provided a property improvement plan that included a scope of work and project budget deemed to follow all program policies and requirements, including the State and City Building Codes and Standards. The owner’s investment is $1,202,594 which constitutes a $24 to $1 private to public investment ratio.",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "FACADE GRANT RESOLUTIOM AND AGREEMENT 2101 N 22ND ST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FACADE%20GRANT%20RESOLUTIOM%20AND%20AGREEMENT%202101%20N%2022ND%20ST.PDF.pdf?documentType=1&meetingId=140&itemId=4882&publishId=51856&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FACADE GRANT RESOLUTIOM AND AGREEMENT 2101 N 22ND ST.PDF in a new tab",
+          "originalText": "FACADE GRANT RESOLUTIOM AND AGREEMENT 2101 N 22ND ST.PDF"
+        },
+        {
+          "title": "FACADE GRANT SUMMARY SHEET_2101 N 22ND ST.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FACADE%20GRANT%20SUMMARY%20SHEET_2101%20N%2022ND%20ST.PDF.pdf?documentType=1&meetingId=140&itemId=4882&publishId=51857&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FACADE GRANT SUMMARY SHEET_2101 N 22ND ST.PDF in a new tab",
+          "originalText": "FACADE GRANT SUMMARY SHEET_2101 N 22ND ST.PDF"
+        },
+        {
+          "title": "MEMO, FACADE GRANT, 2101 N 22ND ST, YBOR II CRA.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO%2c%20FACADE%20GRANT%2c%202101%20N%2022ND%20ST%2c%20YBOR%20II%20CRA.DOCX.pdf?documentType=1&meetingId=140&itemId=4882&publishId=51858&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO, FACADE GRANT, 2101 N 22ND ST, YBOR II CRA.DOCX in a new tab",
+          "originalText": "MEMO, FACADE GRANT, 2101 N 22ND ST, YBOR II CRA.DOCX"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=140&itemId=4882&publishId=51859&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE FACADE GRANT 2101 N 22ND ST YBOR II CRA - MAY 9TH CRA SESSION - FILE NO. 4882 &AMP;AMP; ONBASE NO. 4882.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20FACADE%20GRANT%202101%20N%2022ND%20ST%20YBOR%20II%20CRA%20-%20MAY%209TH.pdf?documentType=1&meetingId=140&itemId=4882&publishId=51860&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE FACADE GRANT 2101 N 22ND ST YBOR II CRA - MAY 9TH CRA SESSION - FILE NO. 4882 &AMP;AMP; ONBASE NO. 4882.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE FACADE GRANT 2101 N 22ND ST YBOR II CRA - MAY 9TH CRA SESSION - FILE NO. 4882 &AMP;AMP; ONBASE NO. 4882.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        4/23/2024\nRequested Meeting Date: 5/09/2024\nType of Request:                                                  CRA Resolution\nContactMia Dorton 813-274-8643\nSubjectFacade Grant Request for 2101 N. 22nd St.\nResolution / \nOrdinance \nTitle\nA Resolution approving a Facade Grant not to exceed $50,000.00, and \nexecution of a Façade Grant Agreement including a Notice of Façade Grant \nAgreement and Owner’s Restrictive Covenants between the Community \nRedevelopment Agency of the City of Tampa, Florida, and 2101 N. 22nd, LLC, \nto fund façade improvements on property located at 2101 North 22nd Street, \nTampa, Florida; approving the subordination of the Notice of Façade Grant \nAgreement and Restrictive Covenants created thereby under specified \ncircumstances; providing an effective date.\nBACKGROUND:\nOn April 4, 2024, the Façade Grant Underwriting Committee recommended approval for a \ngrant to 2101 N 22nd LLC, to improve the vacant structure, built in 1938, located at 2101 \nNorth 22nd Street. The proposed grant of $50,000 must be expended on façade construction \ncosts associated with the rehabilitation of the existing commercial structure. The owner \nprovided a property improvement plan that included a scope of work and project budget \ndeemed to follow all program policies and requirements, including the State and City Building \nCodes and Standards. The owner’s investment is $1,202,594 which constitutes a $24 to $1 \nprivate to public investment ratio.\nFISCAL IMPACT: Yes\nFISCAL IMPACT STATEMENT:\nThis resolution provides for a facade grant not to exceed $50,000 for 2101 N. 22nd Street for \nthe Ybor II Community Redevelopment Agency (CRA) within the Ybor II CRA Fund.\nPROJECTED COSTS: 62700.213808.531002 $50,000 (Expenditure)\nApproverTimestampRole\nMia Dorton4/25/2024 10:20:04 AMSubmitter\nErica Moody4/25/2024 12:24:36 PMDepartment Head\nAstonah Turner4/25/2024 12:36:41 PMAttorney Coordinator\nMorris Massey4/26/2024 11:12:41 AMAssistant City Attorney\nAndrea Zelman4/26/2024 11:33:37 AMCity Attorney\nSusan Gobble4/26/2024 3:14:45 PMFinance Coordinator\nSusan Gobble4/26/2024 3:16:09 PMFinance Fiscal and Lead Analyst\nKathleen Langevin4/26/2024 4:34:43 PMBudget Operating Manager\n\nMichael Perry4/30/2024 1:53:57 PMBudget Officer\nDennis Rogero5/1/2024 10:38:24 AMChief Financial Officer\nJOHN BENNETT5/1/2024 2:37:31 PMChief of Staff\nJANE CASTOR5/1/2024 4:39:14 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "This resolution provides for a facade grant not to exceed $50,000 for 2101 N. 22nd Street for the Ybor II Community Redevelopment Agency (CRA) within the Ybor II CRA Fund.",
+        "projectedCostsRaw": "62700.213808.531002 $50,000 (Expenditure)",
+        "rows": [
+          {
+            "accountCode": "62700.213808.531002",
+            "fund": "62700",
+            "department": "213808",
+            "object": "531002",
+            "project": null,
+            "fiscalYear": null,
+            "amount": "$50,000",
+            "value": 50000,
+            "type": "expenditure",
+            "signedValue": 50000,
+            "subjectToAppropriation": false,
+            "marker": "Expenditure",
+            "description": ""
+          }
+        ],
+        "hasProjectedCosts": true,
+        "hasParsedRows": true
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 21,
+      "agendaItemId": "4884",
+      "title": "File No. CRA24-4884\nResolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving the purchase of real property in the East Tampa Community Redevelopment Area located at 1911 East Osborne Avenue, Tampa, Florida, for Community Redevelopment Purposes at a purchase price of $617,500 together with closing costs in the approximate amount of $20,000, pursuant to a contract for sale and purchase between the City of Tampa, as purchaser, and Willie C. Taylor, as seller; authorizing payment of the purchase price and closing costs associated with the purchase of said parcel of real property with proceeds from the East Tampa Affordable Housing Initiatives Land Fund; providing an effective date.\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4884\nResolution of the Community Redevelopment Agency of the City of Tampa, Florida, approving the purchase of real property in the East Tampa Community Redevelopment Area located at 1911 East Osborne Avenue, Tampa, Florida, for Community Redevelopment Purposes at a purchase price of $617,500 together with closing costs in the approximate amount of $20,000, pursuant to a contract for sale and purchase between the City of Tampa, as purchaser, and Willie C. Taylor, as seller; authorizing payment of the purchase price and closing costs associated with the purchase of said parcel of real property with proceeds from the East Tampa Affordable Housing Initiatives Land Fund; providing an effective date.\nMemorandum from Cedric McCray, East Tampa Urban Development Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4884",
+      "background": "The East Tampa Community Advisory Committee has discussed the potential acquisition of this property, and the purchase and sale agreement for 1911 E. Osborne Avenue was officially presented at the May 7th,2024 meeting. Since the meeting date was after the OnBase deadline, the CRA Manager will provide the CAC vote and corresponding motion recommending the acquisition during the CRA Board meeting on May 9th, 2024. Staff respectfully requests the approval to utilize funds from East Tampa Affordable Housing Land Assemblage line item, totaling in the amount of $637,500. The cost of the parcel is $617,500.\n\nAn additional $20,000 is being requested to cover closing costs and any additional fees necessary to complete this transaction.",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=140&itemId=4884&publishId=51861&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "MAP LOCATION OF PALIFOX PROPERTIES.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MAP%20LOCATION%20OF%20PALIFOX%20PROPERTIES.PDF.pdf?documentType=1&meetingId=140&itemId=4884&publishId=51862&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MAP LOCATION OF PALIFOX PROPERTIES.PDF in a new tab",
+          "originalText": "MAP LOCATION OF PALIFOX PROPERTIES.PDF"
+        },
+        {
+          "title": "1911 E. OSBORNE AVENUE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1911%20E.%20OSBORNE%20AVENUE.PDF.pdf?documentType=1&meetingId=140&itemId=4884&publishId=51863&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1911 E. OSBORNE AVENUE.PDF in a new tab",
+          "originalText": "1911 E. OSBORNE AVENUE.PDF"
+        },
+        {
+          "title": "1911 E OSBORNE AVE CRA RESOLUTION AND AGREEMENT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1911%20E%20OSBORNE%20AVE%20CRA%20RESOLUTION%20AND%20AGREEMENT.PDF.pdf?documentType=1&meetingId=140&itemId=4884&publishId=51864&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1911 E OSBORNE AVE CRA RESOLUTION AND AGREEMENT.PDF in a new tab",
+          "originalText": "1911 E OSBORNE AVE CRA RESOLUTION AND AGREEMENT.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE ACQUISITION OF 1911 E. OSBORNE - MAY 9TH CRA SESSION - FILE NO. 4884 &AMP;AMP; ONBASE NO. 4884.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20ACQUISITION%20OF%201911%20E.%20OSBORNE%20-%20MAY%209TH%20CRA%20SESSION.pdf?documentType=1&meetingId=140&itemId=4884&publishId=51865&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE ACQUISITION OF 1911 E. OSBORNE - MAY 9TH CRA SESSION - FILE NO. 4884 &AMP;AMP; ONBASE NO. 4884.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE ACQUISITION OF 1911 E. OSBORNE - MAY 9TH CRA SESSION - FILE NO. 4884 &AMP;AMP; ONBASE NO. 4884.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        4/23/2024\nRequested Meeting Date: 5/09/2024\nType of Request:                                                  CRA Resolution\nContactMia Dorton 813-274-8643\nSubjectThe East Tampa Community Advisory Committee has discussed the potential \nacquisition of this property, and the purchase and sale agreement for 1911 E. \nOsborne Avenue was officially presented May 7th, 2024.\nResolution / \nOrdinance \nTitle\nA Resolution of the Community Redevelopment Agency of the City of Tampa, \nFlorida, approving the purchase of real property in the East Tampa \nCommunity Redevelopment Area located at 1911 East Osborne Avenue, \nTampa, Florida, for Community Redevelopment Purposes at a purchase price \nof $617,500 together with closing costs in the approximate amount of $20,000, \npursuant to a contract for sale and purchase between the City of Tampa, as \npurchaser, and Willie C. Taylor, as seller; authorizing payment of the purchase \nprice and closing costs associated with the purchase of said parcel of real \nproperty with proceeds from the East Tampa Affordable Housing Initiatives \nLand Fund; providing an effective date.\nBACKGROUND:\nThe East Tampa Community Advisory Committee has discussed the potential acquisition of \nthis property, and the purchase and sale agreement for 1911 E. Osborne Avenue was \nofficially presented at the May 7th,2024 meeting. Since the meeting date was after the \nOnBase deadline, the CRA Manager will provide the CAC vote and corresponding motion \nrecommending the acquisition during the CRA Board meeting on May 9th, 2024. Staff \nrespectfully requests the approval to utilize funds from East Tampa Affordable Housing Land \nAssemblage line item, totaling in the amount of $637,500. The cost of the parcel is $617,500. \nAn additional $20,000 is being requested to cover closing costs and any additional fees \nnecessary to complete this transaction.\nFISCAL IMPACT: Yes\nFISCAL IMPACT STATEMENT:\nThis resolution authorizes the payment of $637,500 required for both the purchase price of \n$617,500 for the property located at 1911 East Osborne Avenue and related closing costs in \nthe approximate amount of $20,000 for the East Tampa CRA within the East Tampa CRA \nFund.\nPROJECTED COSTS: 62400 213823 561000 $637,500 (Expenditure)\nApproverTimestampRole\nMia Dorton4/25/2024 11:53:58 AMSubmitter\nErica Moody4/25/2024 12:24:47 PMDepartment Head\nAstonah Turner4/25/2024 12:42:20 PMAttorney Coordinator\n\nMorris Massey4/26/2024 4:33:53 PMAssistant City Attorney\nAndrea Zelman4/26/2024 4:53:15 PMCity Attorney\nSusan Gobble4/28/2024 5:56:35 PMFinance Coordinator\nSusan Gobble4/29/2024 8:58:54 AMFinance Fiscal and Lead Analyst\nKathleen Langevin4/30/2024 8:08:59 AMBudget Operating Manager\nMichael Perry4/30/2024 1:59:36 PMBudget Officer\nDennis Rogero5/1/2024 1:20:39 PMChief Financial Officer\nJOHN BENNETT5/1/2024 2:46:59 PMChief of Staff\nJANE CASTOR5/1/2024 4:39:06 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "This resolution authorizes the payment of $637,500 required for both the purchase price of $617,500 for the property located at 1911 East Osborne Avenue and related closing costs in the approximate amount of $20,000 for the East Tampa CRA within the East Tampa CRA Fund.",
+        "projectedCostsRaw": "62400 213823 561000 $637,500 (Expenditure)",
+        "rows": [
+          {
+            "accountCode": "62400.213823.561000",
+            "fund": "62400",
+            "department": "213823",
+            "object": "561000",
+            "project": null,
+            "fiscalYear": null,
+            "amount": "$637,500",
+            "value": 637500,
+            "type": "expenditure",
+            "signedValue": 637500,
+            "subjectToAppropriation": false,
+            "marker": "Expenditure",
+            "description": ""
+          }
+        ],
+        "hasProjectedCosts": true,
+        "hasParsedRows": true
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 22,
+      "agendaItemId": "4886",
+      "title": "File No. CRA24-4886\nProgram Change – Downtown Non-Core CRA $1,200,000 for Jackson House Roadway Improvements\nMemorandum from Alis Drumgo, Deputy Administrator Development and Economic Opportunity, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4886\nProgram Change – Downtown Non-Core CRA $1,200,000 for Jackson House Roadway Improvements\nMemorandum from Alis Drumgo, Deputy Administrator Development and Economic Opportunity, transmitting additional information for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4886",
+      "background": "Staff requests the Board support funding the reconfiguration of Nebraska Avenue at Twiggs Street which will allow Staff to enter into the necessary Agreements to acquire property which will facilitate the Jackson House restoration.",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=140&itemId=4886&publishId=51866&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "DT CRA PROGRAM CHANGE - JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 2024.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/DT%20CRA%20PROGRAM%20CHANGE%20-%20JACKSON%20HOUSE%20ROADWAY%20IMPROVEMENTS%20-%20MAY%202024.PDF.pdf?documentType=1&meetingId=140&itemId=4886&publishId=51867&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of DT CRA PROGRAM CHANGE - JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 2024.PDF in a new tab",
+          "originalText": "DT CRA PROGRAM CHANGE - JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 2024.PDF"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 9TH CRA SESSION - FILE NO. 4886 &AMP;AMP;  ONBASE NO. 4886.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20JACKSON%20HOUSE%20ROADWAY%20IMPROVEMENTS%20-%20MAY%209TH%20CRA%20SESSIO.pdf?documentType=1&meetingId=140&itemId=4886&publishId=51868&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 9TH CRA SESSION - FILE NO. 4886 &AMP;AMP;  ONBASE NO. 4886.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE JACKSON HOUSE ROADWAY IMPROVEMENTS - MAY 9TH CRA SESSION - FILE NO. 4886 &AMP;AMP;  ONBASE NO. 4886.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        4/23/2024\nRequested Meeting Date: 5/09/2024\nType of Request:                                                  CRA Resolution\nContactMia Dorton 813-274-8643\nSubjectJackson House Roadway Improvements (DT-CRA)\nResolution / \nOrdinance \nTitle\nProgram Change – Downtown Non-Core CRA $1,200,000 for Jackson House \nRoadway Improvements\nBACKGROUND:\nStaff requests the Board support funding the reconfiguration of Nebraska Avenue at Twiggs \nStreet which will allow Staff to enter into the necessary Agreements to acquire property which \nwill \nfacilitate the Jackson House restoration.\nFISCAL IMPACT: Yes\nFISCAL IMPACT STATEMENT:\nThis program change realigns funds from the Downtown Non-Core CRA Neighborhood \nInfrastructure Project to the Downtown Non-Core Jackson House Roadway Improvements \nProject within the Downtown Non-Core CRA Fund.\nPROJECTED COSTS: 62200 213800 563001 0000489 ($1,200,000) (Expenditure decrease)     \n62200 213800 563001 TBD $1,200,000 (Expenditure)\n(P) TBD (O) CRA Dept (E) CTPA Improv Other than Bldg (T) 30 (A) 100202\nApproverTimestampRole\nMia Dorton4/26/2024 3:03:25 PMSubmitter\nErin Bradley4/26/2024 3:04:04 PMDepartment Head\nErin Bradley4/26/2024 3:04:25 PMAttorney Coordinator\nMorris Massey4/26/2024 3:51:31 PMAssistant City Attorney\nAndrea Zelman4/26/2024 3:58:41 PMCity Attorney\nSusan Gobble4/28/2024 5:56:09 PMFinance Coordinator\nSusan Gobble4/29/2024 9:01:31 AMFinance Fiscal and Lead Analyst\nKathleen Langevin4/29/2024 4:36:07 PMBudget Operating Manager\nMichael Perry4/30/2024 1:55:10 PMBudget Officer\nDennis Rogero5/1/2024 1:22:35 PMChief Financial Officer\nJOHN BENNETT5/1/2024 3:02:21 PMChief of Staff\nJANE CASTOR5/1/2024 4:39:21 PMMayor\n\n",
+      "projectedCosts": {
+        "fiscalImpactStatement": "This program change realigns funds from the Downtown Non-Core CRA Neighborhood Infrastructure Project to the Downtown Non-Core Jackson House Roadway Improvements Project within the Downtown Non-Core CRA Fund.",
+        "projectedCostsRaw": "62200 213800 563001 0000489 ($1,200,000) (Expenditure decrease)     \n62200 213800 563001 TBD $1,200,000 (Expenditure)\n(P) TBD (O) CRA Dept (E) CTPA Improv Other than Bldg (T) 30 (A) 100202",
+        "rows": [
+          {
+            "accountCode": "62200.213800.563001.0000489",
+            "fund": "62200",
+            "department": "213800",
+            "object": "563001",
+            "project": "0000489",
+            "fiscalYear": null,
+            "amount": "$1,200,000",
+            "value": 1200000,
+            "type": "expenditure_decrease",
+            "signedValue": -1200000,
+            "subjectToAppropriation": false,
+            "marker": "Expenditure decrease",
+            "description": ""
+          },
+          {
+            "accountCode": "62200.213800.563001",
+            "fund": "62200",
+            "department": "213800",
+            "object": "563001",
+            "project": null,
+            "fiscalYear": null,
+            "amount": "$1,200,000",
+            "value": 1200000,
+            "type": "expenditure",
+            "signedValue": 1200000,
+            "subjectToAppropriation": false,
+            "marker": "Expenditure",
+            "description": "(P) TBD (O) CRA Dept (E) CTPA Improv Other than Bldg (T) 30 (A) 100202"
+          }
+        ],
+        "hasProjectedCosts": true,
+        "hasParsedRows": true
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    },
+    {
+      "number": 23,
+      "agendaItemId": "4943",
+      "title": "File No. CRA24-4943\nYbor Community Redevelopment Area CAC Appointment\nMemorandum from Brenda Thrower, Ybor CRA Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CRA24-4943\nYbor Community Redevelopment Area CAC Appointment\nMemorandum from Brenda Thrower, Ybor CRA Manager, transmitting additional information for said agenda item. (To be R/F)",
+      "fileNumber": "CRA24-4943",
+      "background": "The City of Tampa’s Community Redevelopment Agency advertised recruitment for candidates to fill an At Large seat on the Ybor City Community Redevelopment Area Community Advisory Committee (CAC). Rich McIntyre’s candidate application has been received and is attached for Community Redevelopment Agency Board consideration. The Candidate has completed the required questionnaire and acknowledgement forms included in the attachment.",
+      "department": "Community and Redevelopment Agency",
+      "supportingDocuments": [
+        {
+          "title": "CRA CAC APP_RICH MCINTYRE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CRA%20CAC%20APP_RICH%20MCINTYRE.PDF.pdf?documentType=1&meetingId=140&itemId=4943&publishId=51869&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CRA CAC APP_RICH MCINTYRE.PDF in a new tab",
+          "originalText": "CRA CAC APP_RICH MCINTYRE.PDF"
+        },
+        {
+          "title": "RICH MCINTYRE_CAC APPOINTMENT MEMO - AT LARGE.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RICH%20MCINTYRE_CAC%20APPOINTMENT%20MEMO%20-%20AT%20LARGE.DOCX.pdf?documentType=1&meetingId=140&itemId=4943&publishId=51870&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RICH MCINTYRE_CAC APPOINTMENT MEMO - AT LARGE.DOCX in a new tab",
+          "originalText": "RICH MCINTYRE_CAC APPOINTMENT MEMO - AT LARGE.DOCX"
+        },
+        {
+          "title": "SIGNED MEMO - RICH MCINTYRE_CAC APPOINTMENT - AT LARGE.AD.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/SIGNED%20MEMO%20-%20RICH%20MCINTYRE_CAC%20APPOINTMENT%20-%20AT%20LARGE.AD.PDF.pdf?documentType=1&meetingId=140&itemId=4943&publishId=51871&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of SIGNED MEMO - RICH MCINTYRE_CAC APPOINTMENT - AT LARGE.AD.PDF in a new tab",
+          "originalText": "SIGNED MEMO - RICH MCINTYRE_CAC APPOINTMENT - AT LARGE.AD.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=140&itemId=4943&publishId=51872&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "05.09.2024 - MEMO RE RICH MCINTYRE YBOR CAC APPOINTMENT - AT-LARGE - MAY 9TH CRA SESSION - FILE NO. 4943 &AMP;AMP; ONBASE NO. 4943.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/05.09.2024%20-%20MEMO%20RE%20RICH%20MCINTYRE%20YBOR%20CAC%20APPOINTMENT%20-%20AT-LARGE%20-%20MAY%209.pdf?documentType=1&meetingId=140&itemId=4943&publishId=51873&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 05.09.2024 - MEMO RE RICH MCINTYRE YBOR CAC APPOINTMENT - AT-LARGE - MAY 9TH CRA SESSION - FILE NO. 4943 &AMP;AMP; ONBASE NO. 4943.PDF in a new tab",
+          "originalText": "05.09.2024 - MEMO RE RICH MCINTYRE YBOR CAC APPOINTMENT - AT-LARGE - MAY 9TH CRA SESSION - FILE NO. 4943 &AMP;AMP; ONBASE NO. 4943.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Community and Redevelopment Agency\nCRA Regular\nSubmittal Date:                        4/25/2024\nRequested Meeting Date: 5/09/2024\nType of Request:                                                  CRA Resolution\nContactMia Dorton 813-274-8643\nSubjectYbor CAC At-Large Appointment - Rich McIntyre\nResolution / \nOrdinance \nTitle\nYbor Community Redevelopment Area CAC Appointment\nBACKGROUND:\nThe City of Tampa’s Community Redevelopment Agency advertised recruitment for \ncandidates to fill an At Large seat on the Ybor City Community Redevelopment Area \nCommunity Advisory Committee (CAC). Rich McIntyre’s candidate application has been \nreceived and is attached for Community Redevelopment Agency Board consideration. The \nCandidate has completed the required questionnaire and acknowledgement forms included in \nthe attachment.\nFISCAL IMPACT: No\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nMia Dorton4/25/2024 9:46:46 AMSubmitter\nErica Moody4/25/2024 12:24:29 PMDepartment Head\nAstonah Turner4/25/2024 12:31:32 PMAttorney Coordinator\nMorris Massey4/25/2024 2:25:14 PMAssistant City Attorney\nAndrea Zelman4/25/2024 2:29:31 PMCity Attorney\nSusan Gobble4/25/2024 2:34:41 PMFinance Coordinator\nSusan Gobble4/25/2024 4:22:13 PMFinance Fiscal and Lead Analyst\nKathleen Langevin4/26/2024 7:58:22 AMBudget Operating Manager\nMichael Perry4/29/2024 5:53:02 PMBudget Officer\nDennis Rogero5/1/2024 1:22:46 PMChief Financial Officer\nJOHN BENNETT5/1/2024 2:37:28 PMChief of Staff\nJANE CASTOR5/1/2024 4:38:52 PMMayor",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "III. REQUIRED APPROVALS:"
+    }
+  ],
+  "formattedDate": "2024-05-09"
+}

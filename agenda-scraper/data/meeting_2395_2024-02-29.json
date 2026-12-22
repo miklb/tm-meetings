@@ -1,0 +1,52 @@
+{
+  "meetingId": "2395",
+  "meetingType": "workshop",
+  "meetingName": "City Council Workshop",
+  "meetingTime": "09:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "February 29, 2024",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2395&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "3584",
+      "title": "File No. CM24-3584\nCity Council Chair to lead a discussion and build consensus as to the outcome goals that Council has related to Housing; in addition, that each councilmember be requested to provide 3 goals relating to Housing.(Original motion initiated by Carlson-Viera on February 22, 2024)",
+      "rawTitle": "File No. CM24-3584\nCity Council Chair to lead a discussion and build consensus as to the outcome goals that Council has related to Housing; in addition, that each councilmember be requested to provide 3 goals relating to Housing.(Original motion initiated by Carlson-Viera on February 22, 2024)",
+      "fileNumber": "CM24-3584",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    },
+    {
+      "number": 2,
+      "agendaItemId": "1407",
+      "title": "File No. CM23-84135\nStaff to compile and provide a comprehensive housing report detailing the City of Tampa, including CRA’s, commitments and expenditures for short term, midterm, and long-term housing; further, staff to report on a comprehensive report that includes housing needs assessment, quarterly housing updates, and the road map to address housing. (Original motion initiated by Clendenin-Carlson on September 21, 2023)(Motion to reschedule from January 25, 2024 to said date initiated by Hurtak-Carlson on January 11, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM23-84135\nStaff to compile and provide a comprehensive housing report detailing the City of Tampa, including CRA’s, commitments and expenditures for short term, midterm, and long-term housing; further, staff to report on a comprehensive report that includes housing needs assessment, quarterly housing updates, and the road map to address housing. (Original motion initiated by Clendenin-Carlson on September 21, 2023)(Motion to reschedule from January 25, 2024 to said date initiated by Hurtak-Carlson on January 11, 2024)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CM23-84135",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "022924 HOUSING WORKSHOP PP (002).PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/022924%20HOUSING%20WORKSHOP%20PP%20(002).PPTX.pdf?documentType=1&meetingId=2395&itemId=1407&publishId=25773&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 022924 HOUSING WORKSHOP PP (002).PPTX in a new tab",
+          "originalText": "022924 HOUSING WORKSHOP PP (002).PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "WORKSHOPS"
+    }
+  ],
+  "formattedDate": "2024-02-29"
+}
