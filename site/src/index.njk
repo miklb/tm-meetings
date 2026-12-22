@@ -24,7 +24,7 @@
                             <h3 class="featured-title">{{ meeting.title }}</h3>
                             <time class="featured-date" datetime="{{ meeting.date }}">{{ meeting.date | readableDate }}</time>
                             {% if meeting.item_count > 0 %}
-                                <span class="featured-meta">{{ meeting.item_count }}
+                                <span class="featured-meta">{{ "Cancelled · " if meeting.agenda_type == "CANCELLED" }}{{ meeting.item_count }}
                                     agenda item{{ "s" if meeting.item_count != 1 }}</span>
                             {% endif %}
                         </div>
@@ -73,7 +73,7 @@
                                             <span class="meeting-type-label">{{ meeting.meeting_type | meetingTypeLabel }}</span>
                                             <span class="meeting-row-title">{{ meeting.title }}</span>
                                             {% if meeting.item_count > 0 %}
-                                                <span class="meeting-row-meta">{{ meeting.item_count }}
+                                                <span class="meeting-row-meta">{{ "Cancelled · " if meeting.agenda_type == "CANCELLED" }}{{ meeting.item_count }}
                                                     item{{ "s" if meeting.item_count != 1 }}</span>
                                             {% endif %}
                                         </div>

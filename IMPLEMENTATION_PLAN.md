@@ -82,12 +82,12 @@ CREATE TABLE meetings (
   meeting_type TEXT NOT NULL,      -- 'regular', 'evening', 'cra', 'workshop', 'special'
   title TEXT,                      -- synthetic "<label> — <date>" (clerk_title for 'special')
   clerk_title TEXT,                -- clerk's own name, e.g. 'CRA Special Call' (NULL on pre-2026-08 scrapes)
-  agenda_type TEXT,                -- 'DRAFT' or 'FINAL'
+  agenda_type TEXT,                -- 'DRAFT', 'FINAL', 'ADDENDUM' or 'CANCELLED'
   source_url TEXT,
   item_count INTEGER DEFAULT 0,    -- own items + folded addendum items
   transcript_source_id TEXT,       -- tampagov transcript pkey once matched
   addendum_ids TEXT,               -- JSON array of OnBase ids folded into this meeting
-  agenda_note TEXT                 -- caveat shown on the page (pre-Nov. 16, 2023 agendas have no documents)
+  agenda_note TEXT                 -- caveat shown on the page (no documents before Nov. 16, 2023; cancelled meetings)
 );
 
 CREATE TABLE agenda_items (

@@ -724,6 +724,9 @@ function findParent(addendum, meetingsOnDate) {
  * @param {number} [addendumItems]  items folded in from its addenda
  */
 function agendaNote({ data, items }, addendumItems = 0) {
+  if (data.cancelled) {
+    return 'The City cancelled this meeting. Its agenda is listed for reference; nothing on it was heard that day.';
+  }
   if (data.postedAgendaDate) {
     const d = new Date(data.postedAgendaDate + 'T12:00:00');
     const posted = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -792,7 +795,7 @@ function importMeetings(db, meetings, addenda) {
     }
   }
 
-  function insertMeetingRecord(rec, { agendaType = rec.data.agendaType || null } = {}) {
+  function insertMeetingRecord(rec, { agendaType = rec.data.cancelled ? 'CANCELLED' : rec.data.agendaType || null } = {}) {
     insertMeeting.run({
       id: rec.meetingId,
       date: rec.date,

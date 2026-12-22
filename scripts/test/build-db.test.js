@@ -436,3 +436,22 @@ test('the note about a wrong agenda says so when addendum items are listed', () 
   db.close();
   fs.rmSync(f.root, { recursive: true, force: true });
 });
+
+test('a cancelled meeting says so, whatever its agenda was labelled', () => {
+  const f = makeFixture();
+  f.meeting({ id: 2449, date: '2024-09-26', items: [f.item(1, 'CM24-1')] });
+  f.meeting({ id: 2437, date: '2024-10-03', items: [f.item(2, 'CM24-2')] });
+  const p = path.join(f.dataDir, 'meeting_2449_2024-09-26.json');
+  fs.writeFileSync(p, JSON.stringify({ ...JSON.parse(fs.readFileSync(p, 'utf8')), agendaType: 'FINAL', cancelled: true }));
+
+  buildDatabase({ dataDir: f.dataDir, transcriptDir: f.transcriptDir, output: f.output, log: { info() {}, warn() {} } });
+  const db = new Database(f.output, { readonly: true });
+  const get = (id) => db.prepare('SELECT agenda_type, agenda_note, item_count FROM meetings WHERE id = ?').get(id);
+  assert.equal(get(2449).agenda_type, 'CANCELLED');
+  assert.match(get(2449).agenda_note, /cancelled this meeting/);
+  assert.equal(get(2449).item_count, 1);
+  assert.notEqual(get(2437).agenda_type, 'CANCELLED');
+  assert.equal(get(2437).agenda_note, null);
+  db.close();
+  fs.rmSync(f.root, { recursive: true, force: true });
+});

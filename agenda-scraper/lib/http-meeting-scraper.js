@@ -28,6 +28,7 @@ const {
   isPreSwitchAgenda,
   titleDates,
   wrongAgendaDate,
+  isCancelledAgenda,
   extractPreSwitchAgendaType,
   parsePreSwitchAgendaItems,
   parseSupportingDocuments
@@ -588,6 +589,7 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
     agendaType,
     // Set only on agendas that never had item links or documents in OnBase
     ...(preSwitch && { preSwitch }),
+    ...(isCancelledAgenda(agendaHtml) && { cancelled: true }),
     isAddendum,
     meetingDate,
     sourceUrl: `${AGENDA_BASE}/Documents/ViewAgenda?meetingId=${meetingId}&type=agenda&doctype=1`,

@@ -551,6 +551,20 @@ function wrongAgendaDate(html, meetingDates) {
 }
 
 /**
+ * Whether the clerk headed the agenda CANCELLED. The word sits in a plain
+ * block above "WORKSHOP FINAL AGENDA", run together with the lines around it.
+ * Every agenda also mentions cancelled sessions in its notes, so only the
+ * heading counts.
+ * @param {string} html - Agenda HTML
+ * @returns {boolean}
+ */
+function isCancelledAgenda(html) {
+  const cheerio = require('cheerio');
+  const text = cheerio.load(html)('body').text().replace(/\s+/g, ' ');
+  return /^.{0,200}CANCELL?ED.{0,40}AGENDA/.test(text);
+}
+
+/**
  * FINAL or DRAFT for a pre-switch agenda. The label sits in a plain block
  * there, not the <h1> current agendas use. Null when the page has neither
  * (a CRA retreat notice).
@@ -631,6 +645,7 @@ module.exports = {
   isPreSwitchAgenda,
   titleDates,
   wrongAgendaDate,
+  isCancelledAgenda,
   extractPreSwitchAgendaType,
   parsePreSwitchAgendaItems,
   parseSupportingDocuments
