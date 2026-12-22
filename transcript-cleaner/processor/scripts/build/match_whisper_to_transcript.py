@@ -40,6 +40,10 @@ PROCESSOR_DIR = Path(__file__).resolve().parents[2]
 WHISPER_CACHE_DIR = PROCESSOR_DIR / 'data' / 'whisper_cache'
 TRANSCRIBE_SCRIPT = Path(__file__).resolve().with_name('transcribe_with_whisper.py')
 
+if str(PROCESSOR_DIR) not in sys.path:  # standalone runs
+    sys.path.insert(0, str(PROCESSOR_DIR))
+from src.stream_start import expected_offset  # noqa: E402
+
 SECONDS_PER_DAY = 24 * 3600
 
 
@@ -183,6 +187,13 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     that actually contains speech.  This dramatically reduces both download
     and Whisper processing time.
 
+    Stream start logic (backfilled meetings, any part):
+        A video that carries `stream_started_at` says where its first transcript
+        line should be, filler included, so listen around that spot only:
+            start  = expected - STREAM_START_LEAD
+            duration = STREAM_START_LEAD + STREAM_START_TAIL
+        The rest of the rules are for videos without one.
+
     Part 1 logic (transcript-based):
         estimated_speech_time = PRE_ROLL + speech_delay, capped at chapter[1]
         (speech has started *by* the first agenda-item marker — call to order,
@@ -222,6 +233,12 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     PRE_ROLL = 300                        # 5 min — video starts before scheduled time
     MATCH_BUFFER = 180                    # 3 min — enough speech for Whisper matching
 
+    # Around the spot the stream's start time gives. Replayed on 2026-12-22 over
+    # the saved Whisper output of 66 synced videos: all came out within 3 s of
+    # the full window. With a 2- or 3-minute tail a few went wrong by up to 16 min.
+    STREAM_START_LEAD = 60
+    STREAM_START_TAIL = 240
+
     # Schedule windows (seconds from midnight)
     MORNING_WINDOW_START = 8 * 3600       # 8:00 AM
     MORNING_WINDOW_END = 12 * 3600        # 12:00 PM (noon)
@@ -232,6 +249,8 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     # --- Load video mapping and find the target video entry ---
     part = 1
     chapters = []
+    target = {}
+    meeting_date = None
     try:
         with open(video_mapping_file, 'r') as f:
             mapping = json.load(f)
@@ -239,6 +258,8 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
             if video.get('video_id') == video_id:
                 part = video.get('part', 1)
                 chapters = video.get('chapters', [])
+                target = video
+                meeting_date = mapping.get('meeting_date')
                 break
         else:
             logger.warning("  ⚠️  Video '%s' not found in mapping — using defaults", video_id)
@@ -247,6 +268,7 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
 
     # --- Read first segment timestamp from transcript ---
     first_speech_seconds = None
+    first_ts = ''
     try:
         with open(transcript_file, 'r') as f:
             transcript = json.load(f)
@@ -261,7 +283,18 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     # --- Apply duration rules ---
     start = 0
 
-    if part == 1:
+    expected = None
+    if target.get('stream_started_at') and meeting_date:
+        expected = expected_offset(target, meeting_date, target.get('transcript_start_time') or first_ts)
+
+    if expected is not None:
+        # Below zero when the stream started after the first line was said
+        speech_at = max(0, int(expected))
+        start = max(0, speech_at - STREAM_START_LEAD)
+        duration = speech_at + STREAM_START_TAIL - start
+        reason = (f"Part {part} — first line expected at {expected:.0f}s "
+                  f"from the time the stream started")
+    elif part == 1:
         if first_speech_seconds is not None:
             # Determine assumed schedule start based on time window
             if MORNING_WINDOW_START <= first_speech_seconds < MORNING_WINDOW_END:

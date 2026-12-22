@@ -8,6 +8,7 @@ from pathlib import Path
 
 from scripts.build import process_video
 from scripts.build.choose_backfill_videos import choose_range, describe
+from scripts.build.match_whisper_to_transcript import calculate_smart_duration
 from src.stream_start import (
     choose_videos, disagreement, duration_seconds, expected_offset, is_council_title,
     seconds_into_stream,
@@ -141,6 +142,30 @@ def test_dry_run_writes_nothing_and_an_existing_mapping_is_left_alone(tmp_path):
     counts = choose_range("2023-05-01", "2023-05-31", [MAY18_1], data_dir=data)
     assert counts["already"] == 1
     assert (data / "video_mapping_2477.json").read_text() == '{"mine": true}'
+
+
+def _window(tmp_path, video, first="9:03:10AM", date="2023-05-18"):
+    data = _data_dir(tmp_path, date=date, lines=[first, "9:40:00AM"])
+    mapping = data / "video_mapping_2477.json"
+    mapping.write_text(json.dumps({"meeting_id": 2477, "meeting_date": date, "videos": [video]}))
+    transcript = data / "processed" / f"processed_transcript_2477_{date}.json"
+    return tuple(calculate_smart_duration(str(mapping), str(transcript), video["video_id"]))
+
+
+def test_whisper_listens_around_the_expected_spot(tmp_path):
+    # 11/2/23 part 2: live at 1:56:05, first line 2:05:50, so 9:45 in plus the usual 9 s
+    part2 = upload("UN6W83Je8y4", "TCC 11/2/23 PT. 2", "2023-11-02T17:56:05Z", "PT4H7M24S",
+                   part=2, transcript_start_time="2:05:50PM")
+    assert _window(tmp_path, part2, date="2023-11-02") == (594 - 60, 300)
+
+
+def test_window_starts_at_zero_when_the_stream_started_late(tmp_path):
+    late = upload("late", "TCC 5/18/23", "2023-05-18T13:10:00Z", "PT3H", part=1)
+    assert _window(tmp_path, late) == (0, 240)
+
+
+def test_without_a_start_time_the_window_is_the_usual_one(tmp_path):
+    assert _window(tmp_path, {"video_id": "new", "part": 1}) == (0, 300 + 190 + 180)
 
 
 def _run_with_stubbed_whisper(monkeypatch, data, offsets):

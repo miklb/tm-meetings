@@ -184,6 +184,31 @@ python scripts/build/process_video.py 2645 2025-11-13 --skip-fetch
 
 **Prerequisite:** Transcript must already be scraped and capitalized (WORKFLOW.md steps 1-2).
 
+### Older meetings: choosing videos by stream start time
+
+**Files:** `src/stream_start.py`, `scripts/build/choose_backfill_videos.py`
+
+The title search in Step 2 doesn't fit the 2023-2024 titles ("TCC Pt. 2  6/15/23", "TCCPM 7/20/23", "CRA11/9/23"). In a dry run over May 2023 to July 2025 it got 48 of 137 meetings wrong: the evening council video for the morning CRA meeting, or part 2 ahead of part 1.
+
+YouTube records when each live stream started (`liveStreamingDetails.actualStartTime`, returned only when that part is asked for). That is 0:00 on the video, not the start of the meeting: the filler before the gavel is part of the stream, so it is counted however long it runs. The transcript stamps each line with the time of day. The difference says which video a line is in and roughly where. Don't use `publishedAt` for this; it is hours later.
+
+```bash
+# See the choices, then save them
+python scripts/build/choose_backfill_videos.py --from 2023-11-01 --to 2023-12-31 --dry-run
+python scripts/build/choose_backfill_videos.py --from 2023-11-01 --to 2023-12-31
+
+# Then sync and check each one as usual, from the repo root
+pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
+```
+
+- It writes `video_mapping_<ID>.json` with the parts in the order they ran, `stream_started_at` on each, and `transcript_start_time` on part 2 on. It leaves an existing mapping alone.
+- It prints `LOOK` for lines no video holds and for videos the City uploaded afterward. Those have no start time, so they are never chosen; add one by hand if it fills a hole.
+- `calculate_smart_duration` listens to five minutes around the expected spot, from one minute before it to four after, instead of the first 10 to 25 minutes. Most of those were filler.
+- Whisper still sets every offset. A stream can lose time partway through (1/23/25 slips about 50 seconds by noon), and only the audio shows that.
+- `scripts/audit-video-offsets.py` compares each offset with the start time and flags a difference over 30 seconds, allowing for the usual 9. The archive pipeline then records the meeting as failed and its videos stay off the site until someone looks.
+- `scripts/build-db.js` also leaves out a chosen meeting's videos until all of them have an offset.
+- New meetings don't use any of this. They have no `stream_started_at`, so both checks skip them.
+
 ---
 
 ## Data Schema
@@ -224,7 +249,8 @@ python scripts/build/process_video.py 2645 2025-11-13 --skip-fetch
 
 - `offset_seconds` — seconds of dead time (intro/music) before speech starts **in that video**
 - `transcript_start_time` — the official transcript timestamp where this video's content begins (Step 3)
-- `meeting_type` — canonical label, added by Step 1
+- `meeting_type` — canonical label, added by Step 1. Left out of backfilled mappings on purpose: `build-db.js` takes it over the transcript's own title when it matches transcripts to agendas
+- `stream_started_at` — when the live stream started, UTC; that moment is 0:00 on the video (backfilled meetings only)
 
 ---
 
@@ -241,8 +267,11 @@ python scripts/build/process_video.py 2645 2025-11-13 --skip-fetch
 | `tests/test_transcript_gap_detector.py`        | ✅ Done      | Tests for gap detection + mapping save               |
 | `scripts/build/process_video.py`               | ✅ Done      | Unified video pipeline command                       |
 | `tests/test_process_video.py`                  | ✅ Done      | Tests for unified pipeline                           |
+| `src/stream_start.py`                          | ✅ Done      | Stream start times: choosing videos, checking offsets |
+| `scripts/build/choose_backfill_videos.py`      | ✅ Done      | Saves mappings for older meetings                    |
+| `tests/test_stream_start.py`                   | ✅ Done      | Tests for both                                       |
 | `docs/VIDEO_PIPELINE.md`                       | ✅ This file | Plan and reference                                   |
 
 ---
 
-_Last updated: February 11, 2026_
+_Last updated: December 22, 2026_
