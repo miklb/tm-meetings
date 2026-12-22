@@ -322,6 +322,28 @@ test('passing, skipped and unrecorded verifications all import videos', (t) => {
   db.close();
 });
 
+test('videos chosen by stream start stay off the site until every one is synced', (t) => {
+  const f = makeFixture(); t.after(() => f.cleanup());
+  const video = (part, offset) => ({
+    video_id: `vid${part}`, title: `TCC 11/2/23 PT. ${part}`, part,
+    stream_started_at: '2023-11-02T12:55:00Z', ...(offset === undefined ? {} : { offset_seconds: offset }),
+  });
+  f.meeting({ id: 840, date: '2023-11-02', items: [f.item(840, 'CM23-1')] });
+  f.transcript({ id: 8400, date: '2023-11-02' });
+  const file = path.join(f.transcriptDir, 'video_mapping_8400.json');
+  const save = (videos) => fs.writeFileSync(file, JSON.stringify({ meeting_id: 8400, meeting_date: '2023-11-02', videos }));
+  const count = () => { const db = f.open(); const { n } = one(db, 'SELECT COUNT(*) AS n FROM videos'); db.close(); return n; };
+
+  save([video(1, 400), video(2)]);
+  f.build();
+  assert.equal(count(), 0);
+  assert.ok(f.logs.some((l) => /1 mapping\(s\) skipped \(not synced yet\)/.test(l)));
+
+  save([video(1, 400), video(2, 0)]); // a measured 0 is an offset
+  f.build();
+  assert.equal(count(), 2);
+});
+
 // ---------------------------------------------------------------------------
 // Year filter, atomic output, how the site opens it
 // ---------------------------------------------------------------------------

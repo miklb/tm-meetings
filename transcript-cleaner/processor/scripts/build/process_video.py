@@ -375,7 +375,13 @@ def run_pipeline(
     # pause ≥ the floor is a candidate; the videos' lengths decide which one
     # is the boundary (a fixed 60-min threshold missed the 34-min lunch on
     # 9/17/26 and the offset gate refused the meeting).
-    if videos and len(videos) > 1:
+    # Videos chosen by stream start (choose_backfill_videos.py) already have
+    # their boundaries: the first line said after each stream went live.
+    if len(videos) > 1 and all(
+        v.get("stream_started_at") and v.get("transcript_start_time") for v in videos[1:]
+    ):
+        logger.info("\nStep 3: Gap detection — skipped (boundaries set from the stream start times)")
+    elif videos and len(videos) > 1:
         logger.info("\nStep 3: Detect transcript gaps (multi-part meeting)")
 
         if dry_run:

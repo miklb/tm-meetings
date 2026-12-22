@@ -21,6 +21,7 @@
  * Videos: a video_mapping_<id>.json whose `verification.status` is "fail"
  * (written by scripts/record-offset-verification.py from the archive
  * pipeline's Step 3b) is skipped, so a known-bad offset never reaches the site.
+ * So is a backfilled meeting whose videos are chosen but not synced yet.
  */
 
 const fs = require('fs');
@@ -503,6 +504,7 @@ function importVideos(db, opts) {
   let totalVideos = 0;
   let totalChapters = 0;
   let failedVerification = 0;
+  let notSynced = 0;
 
   const doInsert = db.transaction(() => {
     for (const f of mappingFiles) {
@@ -531,6 +533,13 @@ function importVideos(db, opts) {
           `offset verification failed${data.verification.checked_at ? ` on ${data.verification.checked_at}` : ''}`
         );
         failedVerification++;
+        continue;
+      }
+
+      // Backfilled meetings get their videos chosen first and synced later.
+      // Without an offset a video would go up as if speech began at 0:00.
+      if (data.videos.some((v) => v.stream_started_at && v.offset_seconds == null)) {
+        notSynced++;
         continue;
       }
 
@@ -567,7 +576,8 @@ function importVideos(db, opts) {
 
   log.info(
     `  Videos: ${totalVideos} inserted, ${totalChapters} chapters` +
-    (failedVerification ? `, ${failedVerification} mapping(s) skipped (failed verification)` : '')
+    (failedVerification ? `, ${failedVerification} mapping(s) skipped (failed verification)` : '') +
+    (notSynced ? `, ${notSynced} mapping(s) skipped (not synced yet)` : '')
   );
 }
 

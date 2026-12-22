@@ -5,7 +5,9 @@ Audit video_mapping_<TID>.json offset_seconds values for plausibility.
 For every video part, computes the transcript span assigned to that part and
 checks it against offset_seconds + video duration, flags large/zero offsets,
 missing transcript_start_time on multi-part videos, and mismatches against
-the offset_seconds/transcript_start_time stored in data/meetings.db.
+the offset_seconds/transcript_start_time stored in data/meetings.db. A video
+that carries the time its stream went live (backfilled meetings) is also checked
+against that: see transcript-cleaner/processor/src/stream_start.py.
 
 Read-only. Prints a table sorted by severity. Does not modify any files.
 
@@ -28,6 +30,9 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAPPING_DIR = os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor', 'data')
 PROCESSED_DIR = os.path.join(MAPPING_DIR, 'processed')
 DB_PATH = os.path.join(REPO_ROOT, 'data', 'meetings.db')
+
+sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
+from src.stream_start import MAX_DISAGREEMENT_SECONDS, disagreement  # noqa: E402
 
 OVERSHOOT_SLACK = 300      # seconds — how far past video end the span may run
 LARGE_OFFSET_THRESHOLD = 1800  # seconds
@@ -193,6 +198,14 @@ def audit(tid=None, check_db=True):
             # (iv) multi-part video missing transcript_start_time
             if len(videos_sorted) > 1 and part > 1 and not tst:
                 flags.append(f'MULTI-PART part {part} missing transcript_start_time')
+                severity += 3
+
+            # (v) the stream's start time puts the first line somewhere else
+            baseline_ts = tst or (segments[0][0] if segments else None)
+            off_by = disagreement(v, meeting_date, baseline_ts)
+            if off_by is not None and abs(off_by) > MAX_DISAGREEMENT_SECONDS:
+                flags.append(f'START TIME DISAGREES: offset={offset}s is {off_by:+.0f}s from where '
+                             f'the stream start ({v["stream_started_at"]}) puts {baseline_ts}')
                 severity += 3
 
             # No transcript found at all for this meeting

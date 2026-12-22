@@ -1,0 +1,198 @@
+"""Stream start times: choosing an older meeting's videos by the hours they
+cover, and checking Whisper's offsets against them. Times and titles are real
+ones from the City's channel; transcripts are cut down to a few lines.
+"""
+import importlib.util
+import json
+from pathlib import Path
+
+from scripts.build import process_video
+from scripts.build.choose_backfill_videos import choose_range, describe
+from src.stream_start import (
+    choose_videos, disagreement, duration_seconds, expected_offset, is_council_title,
+    seconds_into_stream,
+)
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+
+
+def upload(video_id, title, started, duration, **extra):
+    return {"video_id": video_id, "title": title, "session": None, "published_at": started,
+            "duration": duration, "stream_started_at": started, "chapters": [], **extra}
+
+
+# 5/18/23: titles sort part 2 first, and neither says "City Council"
+MAY18_1 = upload("aYx4HqoV16g", "TCC 5/18/23", "2023-05-18T12:55:00Z", "PT3H10M")
+MAY18_2 = upload("Jk3FjnyMk1M", "TCC pt.2 5/18/23", "2023-05-18T17:30:00Z", "PT2H20M")
+MAY18_LINES = ["9:03:10AM", "9:40:00AM", "10:20:00AM", "11:53:09AM",
+               "1:36:05PM", "2:00:13PM", "3:30:45PM"]
+
+
+def test_filler_is_counted_however_long_it_runs():
+    """12/10/26 CRA: live at 8:56:15, gaveled in at 9:05:34; Whisper found the line at 568s."""
+    video = upload("KCuTJIwkIJI", "Community Redevelopment Agency - 12/10/26",
+                   "2026-12-10T13:56:15Z", "PT1H54M20S", offset_seconds=568)
+    assert seconds_into_stream(video["stream_started_at"], "2026-12-10", "9:05:34AM") == 559
+    assert disagreement(video, "2026-12-10", "9:05:34AM") == 0
+    # Gaveling in a quarter hour later moves the line, not the start of the video
+    assert expected_offset(video, "2026-12-10", "9:20:34AM") == 568 + 900
+
+
+def test_summer_and_winter_hours():
+    assert seconds_into_stream("2023-07-13T13:00:00Z", "2023-07-13", "9:00:00AM") == 0
+    assert seconds_into_stream("2023-12-07T14:00:00Z", "2023-12-07", "9:00:00AM") == 0
+
+
+def test_past_midnight_belongs_to_the_same_stream():
+    assert seconds_into_stream("2025-01-28T21:56:00Z", "2025-01-28", "12:10:00AM") == (7 * 60 + 14) * 60
+
+
+def test_line_before_the_stream_is_negative_and_junk_is_none():
+    assert seconds_into_stream("2024-11-14T22:13:00Z", "2024-11-14", "05:05:00PM") == -480
+    assert seconds_into_stream("2024-11-14T22:13:00Z", "2024-11-14", "[music]") is None
+
+
+def test_parts_follow_the_clock_not_the_titles():
+    choice = choose_videos(MAY18_LINES, "2023-05-18", [MAY18_2, MAY18_1])
+    assert [(v["part"], v["video_id"], v["lines"]) for v in choice["videos"]] == [
+        (1, "aYx4HqoV16g", 4), (2, "Jk3FjnyMk1M", 3)]
+    assert "transcript_start_time" not in choice["videos"][0]
+    assert choice["videos"][1]["transcript_start_time"] == "1:36:05PM"
+    assert describe(choice) == []
+
+
+def test_cra_and_evening_meeting_on_one_day_get_their_own_videos():
+    """5/11/23: today's title search hands the CRA the evening council video."""
+    cra = upload("cra", "CRA 5/11/23", "2023-05-11T12:55:00Z", "PT3H")
+    pm = upload("pm", "TCC PM 5/11/23", "2023-05-11T20:55:00Z", "PT4H")
+    morning = choose_videos(["9:02:00AM", "10:00:00AM", "11:00:00AM"], "2023-05-11", [pm, cra])
+    evening = choose_videos(["5:02:00PM", "6:00:00PM", "7:00:00PM"], "2023-05-11", [pm, cra])
+    assert [v["video_id"] for v in morning["videos"]] == ["cra"]
+    assert [v["video_id"] for v in evening["videos"]] == ["pm"]
+
+
+def test_other_boards_and_other_days_are_left_out():
+    vrb = upload("vrb", "Variance Review Board 5/18/23", "2023-05-18T12:50:00Z", "PT5H")
+    next_day = upload("next", "TCC 5/19/23", "2023-05-19T12:55:00Z", "PT5H")
+    choice = choose_videos(MAY18_LINES, "2023-05-18", [vrb, next_day, MAY18_1, MAY18_2])
+    assert [v["video_id"] for v in choice["videos"]] == ["aYx4HqoV16g", "Jk3FjnyMk1M"]
+    assert is_council_title("TCCPM 7/20/23") and is_council_title("CRA11/9/23")
+    assert not is_council_title("Architectural Review Commission 1/4/27")
+
+
+def test_a_stray_stamp_does_not_pull_in_a_video():
+    """1/28/25: one line of an evening meeting is stamped 05:09:34AM."""
+    pm = upload("pm", "Tampa City Council PM - 01/28/25", "2025-01-28T21:56:00Z", "PT6H20M")
+    lines = ["05:09:22PM", "05:09:34PM", "05:09:34AM", "05:09:40PM", "9:00:00PM"]
+    choice = choose_videos(lines, "2025-01-28", [pm])
+    assert [v["lines"] for v in choice["videos"]] == [4]
+    assert choice["uncovered"] == [{"first": "05:09:34AM", "last": "05:09:34AM", "lines": 1}]
+
+
+def test_missing_stretch_and_uploaded_replacement_are_reported():
+    """8/24/23: the stream dropped at 10:48 and the City uploaded the rest without a start time."""
+    one = upload("one", "TCC 8/24/23", "2023-08-24T12:56:00Z", "PT1H52M")
+    two = upload("two", "TCC 8/24/23 part 2", "2023-08-24T15:41:00Z", "PT48M")
+    extra = upload("1osdVI8YFT4", "TCC 8-24-23 part 1a", None, "PT57M29S")
+    lines = ["9:04:00AM", "10:00:00AM", "10:40:00AM", "10:51:00AM", "11:39:00AM",
+             "11:50:48AM", "12:00:00PM", "12:26:38PM"]
+    choice = choose_videos(lines, "2023-08-24", [extra, two, one])
+    assert [v["video_id"] for v in choice["videos"]] == ["one", "two"]
+    assert describe(choice) == [
+        "no video for 2 line(s), 10:51:00AM to 11:39:00AM",
+        "uploaded afterward, no start time: TCC 8-24-23 part 1a (PT57M29S, 1osdVI8YFT4)"]
+
+
+def test_no_live_stream_says_so():
+    choice = choose_videos(["9:00:00AM", "9:10:00AM", "9:20:00AM"], "2024-09-17", [])
+    assert choice["videos"] == [] and describe(choice) == ["no live stream covers this transcript"]
+
+
+def test_a_stream_that_has_not_run_has_no_length():
+    assert duration_seconds("P0D") == 0
+    assert duration_seconds(None) == 0
+    assert duration_seconds("PT3H1M45S") == 10905
+
+
+def _data_dir(tmp_path, date="2023-05-18", lines=MAY18_LINES, meeting_id=2477):
+    (tmp_path / "processed").mkdir()
+    (tmp_path / "processed" / f"processed_transcript_{meeting_id}_{date}.json").write_text(json.dumps({
+        "meeting_id": str(meeting_id),
+        "segments": [{"timestamp": t, "speaker": "Chair", "text": "Good morning."} for t in lines]}))
+    return tmp_path
+
+
+def test_saved_mapping_carries_start_times_and_no_offset_or_type(tmp_path):
+    data = _data_dir(tmp_path)
+    counts = choose_range("2023-05-01", "2023-05-31", [MAY18_2, MAY18_1], data_dir=data)
+    assert counts == {"saved": 1, "already": 0, "none": 0, "look": 0}
+    mapping = json.loads((data / "video_mapping_2477.json").read_text())
+    assert "meeting_type" not in mapping
+    assert [v["stream_started_at"] for v in mapping["videos"]] == [
+        "2023-05-18T12:55:00Z", "2023-05-18T17:30:00Z"]
+    assert all("offset_seconds" not in v and "lines" not in v for v in mapping["videos"])
+
+
+def test_dry_run_writes_nothing_and_an_existing_mapping_is_left_alone(tmp_path):
+    data = _data_dir(tmp_path)
+    choose_range("2023-05-01", "2023-05-31", [MAY18_1], data_dir=data, dry_run=True)
+    assert not (data / "video_mapping_2477.json").exists()
+    (data / "video_mapping_2477.json").write_text('{"mine": true}')
+    counts = choose_range("2023-05-01", "2023-05-31", [MAY18_1], data_dir=data)
+    assert counts["already"] == 1
+    assert (data / "video_mapping_2477.json").read_text() == '{"mine": true}'
+
+
+def _run_with_stubbed_whisper(monkeypatch, data, offsets):
+    """process_video end to end, with Whisper's answers supplied."""
+    def fake(video, transcript_path, mapping_path, *args, **kwargs):
+        process_video.save_offset_to_mapping(str(mapping_path), video["video_id"], offsets[video["video_id"]])
+        return {}
+    monkeypatch.setattr(process_video, "process_single_video", fake)
+    monkeypatch.setattr(process_video, "setup_logging", lambda *a, **k: None)
+    monkeypatch.setattr(process_video.time, "sleep", lambda *a: None)
+    return process_video.run_pipeline(2477, "2023-05-18", data_dir=data, skip_fetch=True)
+
+
+def test_sync_keeps_the_chosen_boundaries(monkeypatch, tmp_path):
+    data = _data_dir(tmp_path)
+    choose_range("2023-05-01", "2023-05-31", [MAY18_2, MAY18_1], data_dir=data)
+    monkeypatch.setattr(process_video, "detect_gaps",
+                        lambda *a, **k: (_ for _ in ()).throw(AssertionError("gap detection ran")))
+    assert _run_with_stubbed_whisper(monkeypatch, data, {"aYx4HqoV16g": 499, "Jk3FjnyMk1M": 374})
+    videos = json.loads((data / "video_mapping_2477.json").read_text())["videos"]
+    assert videos[1]["transcript_start_time"] == "1:36:05PM"
+
+
+def _audit(monkeypatch, data):
+    spec = importlib.util.spec_from_file_location("audit_offsets", REPO_ROOT / "scripts" / "audit-video-offsets.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    monkeypatch.setattr(module, "MAPPING_DIR", str(data))
+    monkeypatch.setattr(module, "PROCESSED_DIR", str(data / "processed"))
+    return module.audit(tid=2477, check_db=False)
+
+
+def test_audit_holds_a_meeting_when_whisper_and_the_start_time_disagree(monkeypatch, tmp_path, capsys):
+    data = _data_dir(tmp_path)
+    choose_range("2023-05-01", "2023-05-31", [MAY18_2, MAY18_1], data_dir=data)
+    path = data / "video_mapping_2477.json"
+    mapping = json.loads(path.read_text())
+    # 9:03:10 is 490s after 8:55:00, 1:36:05 is 365s after 1:30:00; plus the usual 9s
+    mapping["videos"][0]["offset_seconds"], mapping["videos"][1]["offset_seconds"] = 499, 374 + 30
+    path.write_text(json.dumps(mapping))
+    assert _audit(monkeypatch, data) == 0
+    mapping["videos"][1]["offset_seconds"] = 374 + 31
+    path.write_text(json.dumps(mapping))
+    capsys.readouterr()
+    assert _audit(monkeypatch, data) == 1
+    assert "START TIME DISAGREES: offset=405s is +31s" in capsys.readouterr().out
+
+
+def test_audit_ignores_videos_without_a_start_time(monkeypatch, tmp_path):
+    """New meetings: the title search doesn't record one, so nothing changes for them."""
+    data = _data_dir(tmp_path)
+    videos = [{"video_id": "a", "part": 1, "duration": "PT8H", "offset_seconds": 1200}]
+    (data / "video_mapping_2477.json").write_text(json.dumps(
+        {"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": videos}))
+    assert _audit(monkeypatch, data) == 0
