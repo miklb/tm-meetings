@@ -352,18 +352,16 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
   // Parse agenda table
   let agendaItems = parseAgendaTable(agendaHtml, extractFileNumber);
   console.log(`[HTTP] Found ${agendaItems.length} agenda items`);
-
-  // Detect if this is an addendum agenda
-  const isAddendum = isAddendumAgenda(agendaHtml);
-
-  // Items the table parser missed, on a main agenda with links
-  if (agendaItems.length > 0 && !isAddendum) {
+  if (agendaItems.length > 0) {
     const found = agendaItems.length;
     agendaItems = addSkippedItems(agendaHtml, agendaItems, extractFileNumber);
     if (agendaItems.length > found) {
       console.log(`[HTTP] Added ${agendaItems.length - found} item(s) laid out differently`);
     }
   }
+
+  // Detect if this is an addendum agenda
+  const isAddendum = isAddendumAgenda(agendaHtml);
 
   // Some addenda (e.g. CRA) are static Word-converted documents with no
   // loadAgendaItem links, so the structural parse finds nothing. Fall back

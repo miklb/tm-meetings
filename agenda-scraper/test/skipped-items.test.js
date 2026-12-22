@@ -35,11 +35,15 @@ test('items after a blank cell, or lower in a shared table, keep their id and nu
     [[1, '1569', 'CM25-15691'], [2, '1815', 'CM25-18153'], [3, '1410', 'CM24-4657']]);
 });
 
+test('an addendum lists only the numbers it changes', () => {
+  const { all } = parse(table(row('29.', link(1, 'File No. PW24-4852'))), table(row('72.', '<p>File No. DE1-23-235-C (Will not be heard; Mis-noticed)</p>')));
+  assert.deepEqual(all.map((i) => [i.number, i.agendaItemId]), [[29, '1'], [72, null]]);
+});
+
 test('an agenda with every number is returned as it was', () => {
   const { found, all } = parse(
-    table(row('1.', link(1, 'File No. CM24-1') + table(row('2.', 'a step inside the item')))),
+    table(row('1.', link(1, 'File No. CM24-1') + table(row('3.', 'a step inside the item')))),
     table(row('2.', link(2, 'File No. CM24-2'))),
-    table(row('40.', 'a numbered notice further down')),
   );
   assert.equal(all, found);
   assert.deepEqual(all.map((i) => i.number), [1, 2]);

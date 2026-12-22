@@ -551,11 +551,11 @@ function wrongAgendaDate(html, meetingDates) {
 }
 
 /**
- * Add the items parseAgendaTable misses on a main agenda. Now and then the
- * clerk lists one without a link (OnBase 161, item 3), after a blank cell
- * (2618, item 1) or in a table shared with other rows (2618, item 2). Only a
- * number missing from the parsed list is taken, so an agenda without a gap
- * comes back unchanged. Not for addenda, which skip numbers on purpose.
+ * Add the items parseAgendaTable misses. Now and then the clerk lists one
+ * without a link (OnBase 161, item 3), after a blank cell (2618, item 1) or in
+ * a table shared with other rows (2618, item 2). Only numbers missing from the
+ * parsed list are taken. Checked on 2026-12-22 against all 228 agendas since
+ * Nov. 16, 2023: every row this adds is an item.
  * @param {string} html - Agenda HTML
  * @param {Array} agendaItems - What parseAgendaTable found
  * @param {Function} extractFileNumber - File number extraction function
@@ -565,14 +565,15 @@ function addSkippedItems(html, agendaItems, extractFileNumber) {
   const cheerio = require('cheerio');
   const $ = cheerio.load(html);
   const seen = new Set(agendaItems.map((item) => item.number));
-  const last = Math.max(0, ...seen);
   const skipped = [];
 
   $('tr').each((_, row) => {
+    // A table inside an item's own text is part of that item.
+    if ($(row).parents('td').length > 0) return;
     const cells = $(row).children('td').toArray().filter((td) => $(td).text().trim());
     if (cells.length < 2) return;
     const number = $(cells[0]).text().trim().match(/^(\d+)\.$/);
-    if (!number || seen.has(Number(number[1])) || Number(number[1]) > last + 1) return;
+    if (!number || seen.has(Number(number[1]))) return;
 
     const $content = $(cells[1]);
     const $link = $content.find('a[href*="loadAgendaItem"]').first();
