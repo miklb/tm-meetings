@@ -1,0 +1,30 @@
+{
+  "meetingId": "2615",
+  "meetingType": "regular",
+  "meetingName": "City Council Addendum",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "April 17, 2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2615&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 31,
+      "agendaItemId": "13522",
+      "title": "File No. F25-13522\nResolution approving a Settlement Agreement in the lawsuit OE Alloy Paris, LLC v. City of Tampa and JC Hudgison, in his official capacity as the Building Official for the City of Tampa et al, Case No. 24-CA-002791; Authorizing execution thereof by the Mayor of the City of Tampa; And providing for an effective date.\n \nMemorandum from Councilmember Carlson, requesting that said agenda item be pulled for discussion. (To be R/F)",
+      "rawTitle": "File No. F25-13522\nResolution approving a Settlement Agreement in the lawsuit OE Alloy Paris, LLC v. City of Tampa and JC Hudgison, in his official capacity as the Building Official for the City of Tampa et al, Case No. 24-CA-002791; Authorizing execution thereof by the Mayor of the City of Tampa; And providing for an effective date.\n \nMemorandum from Councilmember Carlson, requesting that said agenda item be pulled for discussion. (To be R/F)",
+      "fileNumber": "F25-13522",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "removedFromConsent",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2025-04-17"
+}

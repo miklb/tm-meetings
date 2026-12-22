@@ -1,0 +1,417 @@
+{
+  "meetingId": "2567",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "April 24, 2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2567&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "13529",
+      "title": "File No. TA/CPA24-19\nPublic hearing on a privately initiated map amendment for property located at 706 South Moody Avenue, from Residential-10 (R-10) to Community Mixed Use-35(CMU-35).\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 706 South Moody Avenue, from Residential-10 (R-10) to Community Mixed Use-35 (CMU-35); providing for repeal of all ordinances in conflict; providing for severability; providing an effective date.",
+      "rawTitle": "File No. TA/CPA24-19\nPublic hearing on a privately initiated map amendment for property located at 706 South Moody Avenue, from Residential-10 (R-10) to Community Mixed Use-35(CMU-35).\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Tampa Comprehensive Plan, Future Land Use Element, Future Land Use Map, for the property located at 706 South Moody Avenue, from Residential-10 (R-10) to Community Mixed Use-35 (CMU-35); providing for repeal of all ordinances in conflict; providing for severability; providing an effective date.",
+      "fileNumber": "TA/CPA24-19",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA 24-19 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-19%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113581&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-19 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA 24-19 - ORDINANCE.PDF"
+        },
+        {
+          "title": "CPA 24-19 PC BRIEFING.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-19%20PC%20BRIEFING.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113582&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-19 PC BRIEFING.PDF in a new tab",
+          "originalText": "CPA 24-19 PC BRIEFING.PDF"
+        },
+        {
+          "title": "CPA 24-19 PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-19%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113583&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-19 PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA 24-19 PC RESOLUTION.PDF"
+        },
+        {
+          "title": "CPA 24-19 PC STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-19%20PC%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113584&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-19 PC STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA 24-19 PC STAFF REPORT.PDF"
+        },
+        {
+          "title": "TA CPA 24-19 TCC HEARING PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-19%20TCC%20HEARING%20PACKET.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113585&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-19 TCC HEARING PACKET.PDF in a new tab",
+          "originalText": "TA CPA 24-19 TCC HEARING PACKET.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_04242025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_04242025.PDF.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113586&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_04242025.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_04242025.PDF"
+        },
+        {
+          "title": "TA CPA 24-19 LEGAL DESCRIPTION.DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-19%20LEGAL%20DESCRIPTION.DOCX.pdf?documentType=1&meetingId=2567&itemId=13529&publishId=113587&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-19 LEGAL DESCRIPTION.DOCX in a new tab",
+          "originalText": "TA CPA 24-19 LEGAL DESCRIPTION.DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 2)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "13530",
+      "title": "File No. TA/CPA24-20\nPublic hearing on a publicly initiated map amendment for property located at 701 South Howard Avenue, from Residential-10 (R-10) and Community Mixed Use-35 (CMU-35).\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Tampa Comprehensive Plan,  Future Land Use Element, Future Land Use Map, for the property located at 701 South Howard Avenue, from Residential-10 (R-10) and Community Mixed Use-35 (CMU-35) to Community Mixed Use-35 (CMU-35); providing for repeal of all ordinances in conflict; providing for severability; providing an effective date..",
+      "rawTitle": "File No. TA/CPA24-20\nPublic hearing on a publicly initiated map amendment for property located at 701 South Howard Avenue, from Residential-10 (R-10) and Community Mixed Use-35 (CMU-35).\n(Ordinance being presented for first reading consideration) - An Ordinance amending the Tampa Comprehensive Plan,  Future Land Use Element, Future Land Use Map, for the property located at 701 South Howard Avenue, from Residential-10 (R-10) and Community Mixed Use-35 (CMU-35) to Community Mixed Use-35 (CMU-35); providing for repeal of all ordinances in conflict; providing for severability; providing an effective date..",
+      "fileNumber": "TA/CPA24-20",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "CPA 24-20 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-20%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113588&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-20 - ORDINANCE.PDF in a new tab",
+          "originalText": "CPA 24-20 - ORDINANCE.PDF"
+        },
+        {
+          "title": "CPA 24-20 PC BRIEFING.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-20%20PC%20BRIEFING.PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113589&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-20 PC BRIEFING.PDF in a new tab",
+          "originalText": "CPA 24-20 PC BRIEFING.PDF"
+        },
+        {
+          "title": "CPA 24-20 PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-20%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113590&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-20 PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA 24-20 PC RESOLUTION.PDF"
+        },
+        {
+          "title": "CPA 24-20 PC STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-20%20PC%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113591&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-20 PC STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA 24-20 PC STAFF REPORT.PDF"
+        },
+        {
+          "title": "TA CPA 24-20 TCC  HEARING PACKET (3).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-20%20TCC%20%20HEARING%20PACKET%20(3).PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113592&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-20 TCC  HEARING PACKET (3).PDF in a new tab",
+          "originalText": "TA CPA 24-20 TCC  HEARING PACKET (3).PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_04242025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_04242025.PDF.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113593&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_04242025.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_04242025.PDF"
+        },
+        {
+          "title": "TA CPA 24-20 LEGAL DESCRIPTION (1).DOCX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-20%20LEGAL%20DESCRIPTION%20(1).DOCX.pdf?documentType=1&meetingId=2567&itemId=13530&publishId=113594&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-20 LEGAL DESCRIPTION (1).DOCX in a new tab",
+          "originalText": "TA CPA 24-20 LEGAL DESCRIPTION (1).DOCX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 2)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "13189",
+      "title": "File No. AB2-24-33\nPublic Hearing on application of Heavyset Holdings LLC requesting a Special Use 2 for a Large Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales Off Premises Consumption) generally located at 3003 West Cypress Street.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – large venue (consumption on-premises and package sales/off-premises consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 3003 West Cypress Street, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-24-33\nPublic Hearing on application of Heavyset Holdings LLC requesting a Special Use 2 for a Large Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales Off Premises Consumption) generally located at 3003 West Cypress Street.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – large venue (consumption on-premises and package sales/off-premises consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 3003 West Cypress Street, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-24-33",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-33 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-33%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13189&publishId=113595&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-33 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "AB2-25-33 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-33 AFFIDAVIT APRIL 24 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-33%20AFFIDAVIT%20APRIL%2024%202025%20501PM.PDF.pdf?documentType=1&meetingId=2567&itemId=13189&publishId=113596&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-33 AFFIDAVIT APRIL 24 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-24-33 AFFIDAVIT APRIL 24 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-24-33 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-33%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2567&itemId=13189&publishId=113597&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-33 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-24-33 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-24-33 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-33%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13189&publishId=113598&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-33 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-24-33 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-24-33 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-24-33%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2567&itemId=13189&publishId=113599&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-24-33 - ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-24-33 - ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 3 THROUGH 6 )",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "13188",
+      "title": "File No. AB2-25-01\nPublic Hearing on application of Jade Apartments LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales Off Premises Consumption) generally located at 608 North Willow Avenue.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (consumption on-premises and package sales/off-premises consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 608 North Willow Avenue, Unit A100, first floor only, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-24-17; providing an effective date.",
+      "rawTitle": "File No. AB2-25-01\nPublic Hearing on application of Jade Apartments LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales Off Premises Consumption) generally located at 608 North Willow Avenue.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (consumption on-premises and package sales/off-premises consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 608 North Willow Avenue, Unit A100, first floor only, as more particularly described in Section 3; providing that all ordinances or parts of ordinances in conflict are repealed; repealing AB1-24-17; providing an effective date.",
+      "fileNumber": "AB2-25-01",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-01 CERTIFIED APPLICATION - FINAL V3.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20CERTIFIED%20APPLICATION%20-%20FINAL%20V3.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113600&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 CERTIFIED APPLICATION - FINAL V3.PDF in a new tab",
+          "originalText": "AB2-25-01 CERTIFIED APPLICATION - FINAL V3.PDF"
+        },
+        {
+          "title": "AB2-25-01 AFFIDAVIT APRIL 24 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20AFFIDAVIT%20APRIL%2024%202025%20501PM.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113601&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 AFFIDAVIT APRIL 24 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-01 AFFIDAVIT APRIL 24 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-01 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113602&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-25-01 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-25-01 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113603&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-01 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-01 -UPDATED CERTIFIED APPLICATION - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20-UPDATED%20CERTIFIED%20APPLICATION%20-%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113604&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 -UPDATED CERTIFIED APPLICATION - FINAL.PDF in a new tab",
+          "originalText": "AB2-25-01 -UPDATED CERTIFIED APPLICATION - FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-01 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-01%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113605&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-01 - ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-01 - ORDINANCE.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT AB2-25-01.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20AB2-25-01.PDF.pdf?documentType=1&meetingId=2567&itemId=13188&publishId=113606&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT AB2-25-01.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT AB2-25-01.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 3 THROUGH 6 )",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 5,
+      "agendaItemId": "13389",
+      "title": "File No. REZ-25-06\nPublic Hearing on application of Alex Rios request to rezone property generally located at 118 Bosphorous Avenue A & B from RS-60 to RS-50.\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 118 Bosphorous Avenue, in the city of Tampa, Florida, and more particularly described in Section 1, from Zoning District Classification(s) RS-60 (Residential, Single-Family) to RS-50 (Residential, Single-Family); providing an effective date.",
+      "rawTitle": "File No. REZ-25-06\nPublic Hearing on application of Alex Rios request to rezone property generally located at 118 Bosphorous Avenue A & B from RS-60 to RS-50.\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 118 Bosphorous Avenue, in the city of Tampa, Florida, and more particularly described in Section 1, from Zoning District Classification(s) RS-60 (Residential, Single-Family) to RS-50 (Residential, Single-Family); providing an effective date.",
+      "fileNumber": "REZ-25-06",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-25-06 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-06%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13389&publishId=113607&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-06 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-25-06 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2567&itemId=13389&publishId=113608&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-25-06 AFFIDAVIT APRIL 24 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-06%20AFFIDAVIT%20APRIL%2024%202025%20501PM.PDF.pdf?documentType=1&meetingId=2567&itemId=13389&publishId=113609&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-06 AFFIDAVIT APRIL 24 2025 501PM.PDF in a new tab",
+          "originalText": "REZ-25-06 AFFIDAVIT APRIL 24 2025 501PM.PDF"
+        },
+        {
+          "title": "REZ-25-06 STAFF REPORT_FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-06%20STAFF%20REPORT_FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13389&publishId=113610&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-06 STAFF REPORT_FINAL.PDF in a new tab",
+          "originalText": "REZ-25-06 STAFF REPORT_FINAL.PDF"
+        },
+        {
+          "title": "REZ25-06 - ORDINANCE-NO SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ25-06%20-%20ORDINANCE-NO%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2567&itemId=13389&publishId=113611&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ25-06 - ORDINANCE-NO SITE PLAN.PDF in a new tab",
+          "originalText": "REZ25-06 - ORDINANCE-NO SITE PLAN.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        3/27/2025\nRequested Meeting Date: 4/24/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Alex Rios request to rezone property generally located at 118 \nBosphorous Avenue A & B from RS-60 to RS-50.\nResolution / \nOrdinance \nTitle\nFile No. REZ-25-06\nPublic Hearing on application of Alex Rios request to rezone property \ngenerally located at 118 Bosphorous Avenue A & B from RS-60 to RS-50.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock3/27/2025 4:25:24 PMSubmitter\nLaChone Dock3/27/2025 4:25:30 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 3 THROUGH 6 )",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "R-10",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Davis Islands Civic Association, Inc",
+          "Hyde Park Spanishtown Creek Civic Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the application and finds the request INCONSISTENT with the City of Tampa Code of Ordinances. See analysis from Development Coordination in report below."
+      }
+    },
+    {
+      "number": 6,
+      "agendaItemId": "13390",
+      "title": "File No. REZ-25-14\nPublic Hearing on application of Ali Mansour request to rezone property generally located at 8414 N. 18th Street from RS-50 to PD (Residential Single Family Detached).\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 8414 North 18th Street, in the city of Tampa, Florida, and more particularly described in Section 1, from Zoning District Classification(s) RS-50 (Residential, Single-Family) to PD (Planned Development, Residential, Single-Family, Detached); providing an effective date.",
+      "rawTitle": "File No. REZ-25-14\nPublic Hearing on application of Ali Mansour request to rezone property generally located at 8414 N. 18th Street from RS-50 to PD (Residential Single Family Detached).\n(Ordinance being presented for first reading consideration) -An ordinance rezoning property in the general vicinity of 8414 North 18th Street, in the city of Tampa, Florida, and more particularly described in Section 1, from Zoning District Classification(s) RS-50 (Residential, Single-Family) to PD (Planned Development, Residential, Single-Family, Detached); providing an effective date.",
+      "fileNumber": "REZ-25-14",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "REZ-25-14 CERTIFIED APPLICATION FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-14%20CERTIFIED%20APPLICATION%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113612&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-14 CERTIFIED APPLICATION FINAL.PDF in a new tab",
+          "originalText": "REZ-25-14 CERTIFIED APPLICATION FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113613&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "REZ-25-14 AFFIDAVIT APRIL 24 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-14%20AFFIDAVIT%20APRIL%2024%202025%20501PM.PDF.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113614&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-14 AFFIDAVIT APRIL 24 2025 501PM.PDF in a new tab",
+          "originalText": "REZ-25-14 AFFIDAVIT APRIL 24 2025 501PM.PDF"
+        },
+        {
+          "title": "REZ-25-14 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-14%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113615&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-14 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "REZ-25-14 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "REZ-25-14_8414 N 18TH ST_SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ-25-14_8414%20N%2018TH%20ST_SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113616&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ-25-14_8414 N 18TH ST_SITE PLAN.PDF in a new tab",
+          "originalText": "REZ-25-14_8414 N 18TH ST_SITE PLAN.PDF"
+        },
+        {
+          "title": "REZ25-14 - ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REZ25-14%20-%20ORDINANCE.PDF.pdf?documentType=1&meetingId=2567&itemId=13390&publishId=113617&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REZ25-14 - ORDINANCE.PDF in a new tab",
+          "originalText": "REZ25-14 - ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        3/27/2025\nRequested Meeting Date: 4/24/2025\nType of Request:                                                  Public Hearing\nContactLaChone Dock 274-3365\nSubjectApplication of Ali Mansour request to rezone property generally located at \n8414 N. 18th Street from RS-50 to PD (Residential Single Family Detached).\nResolution / \nOrdinance \nTitle\nFile No. REZ-25-14\nPublic Hearing on application of Ali Mansour request to rezone property \ngenerally located at 8414 N. 18th Street from RS-50 to PD (Residential Single \nFamily Detached).\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLaChone Dock3/27/2025 4:27:18 PMSubmitter\nLaChone Dock3/27/2025 4:27:22 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 3 THROUGH 6 )",
+      "staffReport": {
+        "landUseType": "REZONING",
+        "currentZoning": "RS-50",
+        "requestedZoning": "PD",
+        "futureLandUse": "R-10",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Sulphur Springs Action League, Inc",
+          "Hyde Park Spanishtown Creek Civic Association"
+        ],
+        "waivers": [
+          "WAIVER(S) REQUESTED: None"
+        ],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations."
+      }
+    }
+  ],
+  "formattedDate": "2025-04-24"
+}

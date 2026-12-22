@@ -1,0 +1,29 @@
+{
+  "meetingId": "2635",
+  "meetingType": "special",
+  "meetingName": "City Council Special Call Discussion",
+  "meetingTime": "10:00",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "May 8, 2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2635&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "14513",
+      "title": "Discussion of decorum and efficiency of Tampa City Council meetings.",
+      "rawTitle": "Discussion of decorum and efficiency of Tampa City Council meetings.",
+      "fileNumber": null,
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "Roll Call"
+    }
+  ],
+  "formattedDate": "2025-05-08"
+}

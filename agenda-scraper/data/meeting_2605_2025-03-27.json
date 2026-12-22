@@ -1,0 +1,30 @@
+{
+  "meetingId": "2605",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "3/27/2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2605&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 98,
+      "agendaItemId": "12734",
+      "title": "File No. CM25-12734\nStaff to provide an update on a federal grant that is coming to Hillsborough County and potentially part of it to the City of Tampa. (Original motion initiated by Viera-Clendenin on February 27, 2025)\n \nMemorandum from Councilmember Viera requesting that said agenda item be continued to a future date. (To be R/F)",
+      "rawTitle": "File No. CM25-12734\nStaff to provide an update on a federal grant that is coming to Hillsborough County and potentially part of it to the City of Tampa. (Original motion initiated by Viera-Clendenin on February 27, 2025)\n \nMemorandum from Councilmember Viera requesting that said agenda item be continued to a future date. (To be R/F)",
+      "fileNumber": "CM25-12734",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "continuances",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2025-03-27"
+}

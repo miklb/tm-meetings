@@ -1,0 +1,30 @@
+{
+  "meetingId": "2570",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "1/28/2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2570&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "9635",
+      "title": "File No. REZ-24-06 (PH24-8893)\nPublic hearing for consideration of a Special Magistrate proceeding pursuant to Section 70.51, Florida Statutes, with respect to a mediated settlement for the property located at 2713 Bayshore Boulevard. (Resolution setting said public hearing adopted on October 17, 2024)\n \nMemorandum from Cate Wells, Deputy City Attorney, transmitting an ordinance for said public hearing. (To be R/F)(Title of said ordinance listed below)\n \n(Ordinance being presented for first reading consideration) – An ordinance approving a mediated settlement resulting from a special magistrate proceeding pursuant to Section 70.51, Florida Statutes; rezoning property in the general vicinity of 2713 Bayshore Boulevard, in the City of Tampa, Florida, and more particularly described in Section 2, from zoning district classification(s) PD (Planned Development) to PD (Planned Development, Place of Religious Assembly and Residential, Multi-Family); providing an effective date.",
+      "rawTitle": "File No. REZ-24-06 (PH24-8893)\nPublic hearing for consideration of a Special Magistrate proceeding pursuant to Section 70.51, Florida Statutes, with respect to a mediated settlement for the property located at 2713 Bayshore Boulevard. (Resolution setting said public hearing adopted on October 17, 2024)\n \nMemorandum from Cate Wells, Deputy City Attorney, transmitting an ordinance for said public hearing. (To be R/F)(Title of said ordinance listed below)\n \n(Ordinance being presented for first reading consideration) – An ordinance approving a mediated settlement resulting from a special magistrate proceeding pursuant to Section 70.51, Florida Statutes; rezoning property in the general vicinity of 2713 Bayshore Boulevard, in the City of Tampa, Florida, and more particularly described in Section 2, from zoning district classification(s) PD (Planned Development) to PD (Planned Development, Place of Religious Assembly and Residential, Multi-Family); providing an effective date.",
+      "fileNumber": "REZ-24-06",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2025-01-28"
+}

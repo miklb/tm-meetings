@@ -1,0 +1,603 @@
+{
+  "meetingId": "2609",
+  "meetingType": "evening",
+  "meetingName": "City Council Evening",
+  "meetingTime": "17:01",
+  "agendaType": "FINAL",
+  "isAddendum": false,
+  "meetingDate": "May 22, 2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2609&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "13620",
+      "title": "File No. TA/CPA24-04\nPublic hearing on a text amendment to update and modernize the land use related language and maps which includes seven goals including language on the following topics: citizen participation in the planning process, proposed “Place Types” to support Tampa’s existing and future urban form, a revised bonus structure to plan for increased density/intensity with a public benefit, pedestrian-oriented design standards and development within the Coastal High Hazard Area.",
+      "rawTitle": "File No. TA/CPA24-04\nPublic hearing on a text amendment to update and modernize the land use related language and maps which includes seven goals including language on the following topics: citizen participation in the planning process, proposed “Place Types” to support Tampa’s existing and future urban form, a revised bonus structure to plan for increased density/intensity with a public benefit, pedestrian-oriented design standards and development within the Coastal High Hazard Area.",
+      "fileNumber": "TA/CPA24-04",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "TA CPA 24-04 TCC STAFF PACKET...PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-04%20TCC%20STAFF%20PACKET...PDF.pdf?documentType=1&meetingId=2609&itemId=13620&publishId=121437&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-04 TCC STAFF PACKET...PDF in a new tab",
+          "originalText": "TA CPA 24-04 TCC STAFF PACKET...PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_0522025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_0522025.PDF.pdf?documentType=1&meetingId=2609&itemId=13620&publishId=121438&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_0522025.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_0522025.PDF"
+        },
+        {
+          "title": "CPA 24-04 PC BRIEFING.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-04%20PC%20BRIEFING.PDF.pdf?documentType=1&meetingId=2609&itemId=13620&publishId=121439&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-04 PC BRIEFING.PDF in a new tab",
+          "originalText": "CPA 24-04 PC BRIEFING.PDF"
+        },
+        {
+          "title": "CPA 24-04 PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-04%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=2609&itemId=13620&publishId=121440&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-04 PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA 24-04 PC RESOLUTION.PDF"
+        },
+        {
+          "title": "CPA 24-04 STAFF REPORT...PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-04%20STAFF%20REPORT...PDF.pdf?documentType=1&meetingId=2609&itemId=13620&publishId=121441&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-04 STAFF REPORT...PDF in a new tab",
+          "originalText": "CPA 24-04 STAFF REPORT...PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": "Hillsborough County City-County Planning Commission. Jurisdictional areas",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 2,
+      "agendaItemId": "13621",
+      "title": "File No. TA/CPA24-05\nPublic hearing on a text amendment to update the Housing Section with revisions through the 2045 horizon year, to update and modernize the housing-related language which includes one goal and five objectives on the following topics: housing affordability, stability, resilience and sustainability; healthy communities; supply; and access.",
+      "rawTitle": "File No. TA/CPA24-05\nPublic hearing on a text amendment to update the Housing Section with revisions through the 2045 horizon year, to update and modernize the housing-related language which includes one goal and five objectives on the following topics: housing affordability, stability, resilience and sustainability; healthy communities; supply; and access.",
+      "fileNumber": "TA/CPA24-05",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "TA CPA 24-05 TCC STAFF PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-05%20TCC%20STAFF%20PACKET.PDF.pdf?documentType=1&meetingId=2609&itemId=13621&publishId=121442&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-05 TCC STAFF PACKET.PDF in a new tab",
+          "originalText": "TA CPA 24-05 TCC STAFF PACKET.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_0522025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_0522025.PDF.pdf?documentType=1&meetingId=2609&itemId=13621&publishId=121443&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_0522025.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_0522025.PDF"
+        },
+        {
+          "title": "CPA 24-05 PC BRIEFING.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-05%20PC%20BRIEFING.PDF.pdf?documentType=1&meetingId=2609&itemId=13621&publishId=121444&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-05 PC BRIEFING.PDF in a new tab",
+          "originalText": "CPA 24-05 PC BRIEFING.PDF"
+        },
+        {
+          "title": "CPA 24-05 PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-05%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=2609&itemId=13621&publishId=121445&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-05 PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA 24-05 PC RESOLUTION.PDF"
+        },
+        {
+          "title": "CPA 24-05 STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-05%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2609&itemId=13621&publishId=121446&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-05 STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA 24-05 STAFF REPORT.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 3,
+      "agendaItemId": "13622",
+      "title": "File No. TA/CPA 24-06\nPublic hearing on a text amendment to update and modernize the Coastal Management Section with revisions through the 2045 horizon year, which includes three goals and five objectives on the following topics: living marine resources, beaches and shorelines, hazard mitigation, climate change and resiliency, hurricane evacuation and shelter, and coastal uses/marinas/dredge and fill.",
+      "rawTitle": "File No. TA/CPA 24-06\nPublic hearing on a text amendment to update and modernize the Coastal Management Section with revisions through the 2045 horizon year, which includes three goals and five objectives on the following topics: living marine resources, beaches and shorelines, hazard mitigation, climate change and resiliency, hurricane evacuation and shelter, and coastal uses/marinas/dredge and fill.",
+      "fileNumber": "TA/CPA24-06",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "TA CPA 24-06 TCC STAFF PACKET.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TA%20CPA%2024-06%20TCC%20STAFF%20PACKET.PDF.pdf?documentType=1&meetingId=2609&itemId=13622&publishId=121447&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TA CPA 24-06 TCC STAFF PACKET.PDF in a new tab",
+          "originalText": "TA CPA 24-06 TCC STAFF PACKET.PDF"
+        },
+        {
+          "title": "TCC TRANSMITTAL_0522025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TCC%20TRANSMITTAL_0522025.PDF.pdf?documentType=1&meetingId=2609&itemId=13622&publishId=121448&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TCC TRANSMITTAL_0522025.PDF in a new tab",
+          "originalText": "TCC TRANSMITTAL_0522025.PDF"
+        },
+        {
+          "title": "CPA 24-06 PC BRIEFING.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-06%20PC%20BRIEFING.PDF.pdf?documentType=1&meetingId=2609&itemId=13622&publishId=121449&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-06 PC BRIEFING.PDF in a new tab",
+          "originalText": "CPA 24-06 PC BRIEFING.PDF"
+        },
+        {
+          "title": "CPA 24-06 PC RESOLUTION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-06%20PC%20RESOLUTION.PDF.pdf?documentType=1&meetingId=2609&itemId=13622&publishId=121450&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-06 PC RESOLUTION.PDF in a new tab",
+          "originalText": "CPA 24-06 PC RESOLUTION.PDF"
+        },
+        {
+          "title": "CPA 24-06 STAFF REPORT.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/CPA%2024-06%20STAFF%20REPORT.PDF.pdf?documentType=1&meetingId=2609&itemId=13622&publishId=121451&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of CPA 24-06 STAFF REPORT.PDF in a new tab",
+          "originalText": "CPA 24-06 STAFF REPORT.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4)",
+      "staffReport": {
+        "landUseType": "TEXT_AMENDMENT_COMP_PLAN",
+        "currentZoning": null,
+        "requestedZoning": null,
+        "futureLandUse": null,
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [],
+        "waivers": [],
+        "findings": null
+      }
+    },
+    {
+      "number": 4,
+      "agendaItemId": "14529",
+      "title": "File No. TA/CPA25-03\nPublic hearing on a text amendment to offer an additional bonus for projects located within the Channel District Community Redevelopment Area (CRA) boundaries as of January 1, 2025. Developments within this area could qualify for up to a 200% increase in density/intensity above the current maximums.",
+      "rawTitle": "File No. TA/CPA25-03\nPublic hearing on a text amendment to offer an additional bonus for projects located within the Channel District Community Redevelopment Area (CRA) boundaries as of January 1, 2025. Developments within this area could qualify for up to a 200% increase in density/intensity above the current maximums.",
+      "fileNumber": "TA/CPA25-03",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 1 THROUGH 4)"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "14061",
+      "title": "File No. AB2-25-03\nPublic Hearing on application of BCI Soho LLC requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption on Premises - Only) generally located at 2330 West Horatio Street.\n(Ordinance being presented for first reading consideration) -An ordinance approving a Special Use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 2330 West Horatio Street, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-25-03\nPublic Hearing on application of BCI Soho LLC requesting a Special Use 2 for a Small Venue; Beer and Wine (Consumption on Premises - Only) generally located at 2330 West Horatio Street.\n(Ordinance being presented for first reading consideration) -An ordinance approving a Special Use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 2330 West Horatio Street, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-25-03",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-03 - CERTIFIED APPLICATION - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03%20-%20CERTIFIED%20APPLICATION%20-%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121457&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03 - CERTIFIED APPLICATION - FINAL.PDF in a new tab",
+          "originalText": "AB2-25-03 - CERTIFIED APPLICATION - FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121458&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-25-03 AFFIDAVIT MAY 22 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03%20AFFIDAVIT%20MAY%2022%202025%20501PM.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121459&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03 AFFIDAVIT MAY 22 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-03 AFFIDAVIT MAY 22 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-03 SITE PLAN (1).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03%20SITE%20PLAN%20(1).PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121460&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03 SITE PLAN (1).PDF in a new tab",
+          "originalText": "AB2-25-03 SITE PLAN (1).PDF"
+        },
+        {
+          "title": "AB2-25-03 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121461&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-03 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "1-WRITTEN COMMENT AB2-25-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/1-WRITTEN%20COMMENT%20AB2-25-03.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121462&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 1-WRITTEN COMMENT AB2-25-03.PDF in a new tab",
+          "originalText": "1-WRITTEN COMMENT AB2-25-03.PDF"
+        },
+        {
+          "title": "AB2-25-03 - CERTIFIED APPLICATION - FINAL V2.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03%20-%20CERTIFIED%20APPLICATION%20-%20FINAL%20V2.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121463&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03 - CERTIFIED APPLICATION - FINAL V2.PDF in a new tab",
+          "originalText": "AB2-25-03 - CERTIFIED APPLICATION - FINAL V2.PDF"
+        },
+        {
+          "title": "AB2-25-03-ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-03-ORDINANCE.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121464&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-03-ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-03-ORDINANCE.PDF"
+        },
+        {
+          "title": "2-WRITTEN COMMENT AB2-25-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/2-WRITTEN%20COMMENT%20AB2-25-03.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121465&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 2-WRITTEN COMMENT AB2-25-03.PDF in a new tab",
+          "originalText": "2-WRITTEN COMMENT AB2-25-03.PDF"
+        },
+        {
+          "title": "3-WRITTEN COMMENT AB2-25-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/3-WRITTEN%20COMMENT%20AB2-25-03.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121466&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 3-WRITTEN COMMENT AB2-25-03.PDF in a new tab",
+          "originalText": "3-WRITTEN COMMENT AB2-25-03.PDF"
+        },
+        {
+          "title": "4-WRITTEN COMMENT AB2-25-03.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/4-WRITTEN%20COMMENT%20AB2-25-03.PDF.pdf?documentType=1&meetingId=2609&itemId=14061&publishId=121467&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of 4-WRITTEN COMMENT AB2-25-03.PDF in a new tab",
+          "originalText": "4-WRITTEN COMMENT AB2-25-03.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        4/28/2025\nRequested Meeting Date: 5/22/2025\nType of Request:                                                  Public Hearing\nContactLeo Debardeleben 813-307-5563\nSubjectApplication of BCI Soho LLC requesting a Special Use 2 for a Small Venue; \nBeer and Wine (Consumption on Premises - Only) generally located at 2330 \nWest Horatio Street.\nResolution / \nOrdinance \nTitle\nFile No. AB2-25-03\nPublic Hearing on application of BCI Soho LLC requesting a Special Use 2 for \na Small Venue; Beer and Wine (Consumption on Premises - Only) generally \nlocated at 2330 West Horatio Street.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLeo Debardeleben4/28/2025 2:54:04 PMSubmitter\nLaChone Dock4/28/2025 4:33:40 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (CG)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Commercial",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "SoHo Neighborhood Association, Inc",
+          "Westland Park HOA",
+          "SOHO Business Alliance",
+          "Parkland Estates Civic Club, Inc",
+          "Historic Hyde Park Neighborhood Association, Inc"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 6,
+      "agendaItemId": "14062",
+      "title": "File No. AB2-25-05\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC requesting a Special Use 2 for a Large Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales, Off Premises Consumption) generally located at 1601 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 1601 East Columbus Drive, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-25-05\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC requesting a Special Use 2 for a Large Venue; Beer, Wine and Liquor (Consumption on Premises and Package Sales, Off Premises Consumption) generally located at 1601 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises and Package Sales/Off-Premises Consumption) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – at or from that certain lot, plot or tract of land located at 1601 East Columbus Drive, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-25-05",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-05 - CERTIFIED APPLICATION.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05%20-%20CERTIFIED%20APPLICATION.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121468&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05 - CERTIFIED APPLICATION.PDF in a new tab",
+          "originalText": "AB2-25-05 - CERTIFIED APPLICATION.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121469&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-25-05 AFFIDAVIT MAY 22 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05%20AFFIDAVIT%20MAY%2022%202025%20501PM.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121470&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05 AFFIDAVIT MAY 22 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-05 AFFIDAVIT MAY 22 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-05 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121471&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-25-05 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-25-05 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121472&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-05 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-05 - CERTIFIED APPLICATION V2 FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05%20-%20CERTIFIED%20APPLICATION%20V2%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121473&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05 - CERTIFIED APPLICATION V2 FINAL.PDF in a new tab",
+          "originalText": "AB2-25-05 - CERTIFIED APPLICATION V2 FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-05-ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-05-ORDINANCE.PDF.pdf?documentType=1&meetingId=2609&itemId=14062&publishId=121474&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-05-ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-05-ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        4/28/2025\nRequested Meeting Date: 5/22/2025\nType of Request:                                                  Public Hearing\nContactLeo Debardeleben 813-307-5563\nSubjectApplication of Sanchez Y Haya Real Estate Company LLC requesting a \nSpecial Use 2 for a Large Venue; Beer, Wine and Liquor (Consumption on \nPremises and Package Sales, Off Premises Consumption) generally located \nat 1601 East Columbus Drive.\nResolution / \nOrdinance \nTitle\nFile No. AB2-25-05\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC \nrequesting a Special Use 2 for a Large Venue; Beer, Wine and Liquor \n(Consumption on Premises and Package Sales, Off Premises Consumption) \ngenerally located at 1601 East Columbus Drive.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLeo Debardeleben4/28/2025 3:11:51 PMSubmitter\nLaChone Dock4/28/2025 4:34:48 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (YC-5)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Jackson Heights Neighborhood Associated & Crime Watch",
+          "Ybor City Management LLC",
+          "Tampa Overlook Neighborhood Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 7,
+      "agendaItemId": "14064",
+      "title": "File No. AB2-25-08\nPublic Hearing on application of Serco Company of Tampa LTD requesting a Special Use 2 for a Small Venue, Beer, Wine and Liquor (Consumption on Premise - Only) generally located at 2701 North 16th Street.\n(Ordinance being presented for first reading consideration) - An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 2701 North 16th Street, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-25-08\nPublic Hearing on application of Serco Company of Tampa LTD requesting a Special Use 2 for a Small Venue, Beer, Wine and Liquor (Consumption on Premise - Only) generally located at 2701 North 16th Street.\n(Ordinance being presented for first reading consideration) - An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 2701 North 16th Street, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-25-08",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-08 CERTIFIED APPLICATION - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-08%20CERTIFIED%20APPLICATION%20-%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121475&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-08 CERTIFIED APPLICATION - FINAL.PDF in a new tab",
+          "originalText": "AB2-25-08 CERTIFIED APPLICATION - FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121476&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-25-08 AFFIDAVIT MAY 22 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-08%20AFFIDAVIT%20MAY%2022%202025%20501PM.PDF.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121477&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-08 AFFIDAVIT MAY 22 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-08 AFFIDAVIT MAY 22 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-08 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-08%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121478&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-08 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-25-08 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-25-08 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-08%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121479&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-08 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-08 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-08-ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-08-ORDINANCE.PDF.pdf?documentType=1&meetingId=2609&itemId=14064&publishId=121480&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-08-ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-08-ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        4/28/2025\nRequested Meeting Date: 5/22/2025\nType of Request:                                                  Public Hearing\nContactLeo Debardeleben 813-307-5563\nSubjectApplication of Serco Company of Tampa LTD requesting a Special Use 2 for a \nSmall Venue, Beer, Wine and Liquor (Consumption on Premise - Only) \ngenerally located at 2701 North 16th Street.\nResolution / \nOrdinance \nTitle\nFile No. AB2-25-08\nPublic Hearing on application of Serco Company of Tampa LTD requesting a \nSpecial Use 2 for a Small Venue, Beer, Wine and Liquor (Consumption on \nPremise - Only) generally located at 2701 North 16th Street.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLeo Debardeleben4/28/2025 4:19:41 PMSubmitter\nLaChone Dock4/28/2025 4:35:32 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "General Commercial (YC-5)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Jackson Heights Neighborhood & Crime Watch",
+          "Ybor City Management LLC",
+          "Tampa Overlook Neighborhood Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 8,
+      "agendaItemId": "14065",
+      "title": "File No. AB2-25-09\nPublic Hearing on application of Sanchez Y Haya Real Estate Co LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption On Premise - Only) generally located at 1530 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 1530 East Columbus Drive, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-25-09\nPublic Hearing on application of Sanchez Y Haya Real Estate Co LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption On Premise - Only) generally located at 1530 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 1530 East Columbus Drive, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-25-09",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-09 CERTIFIED APPLICATION - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-09%20CERTIFIED%20APPLICATION%20-%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121481&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-09 CERTIFIED APPLICATION - FINAL.PDF in a new tab",
+          "originalText": "AB2-25-09 CERTIFIED APPLICATION - FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121482&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-25-09 AFFIDAVIT MAY 22 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-09%20AFFIDAVIT%20MAY%2022%202025%20501PM.PDF.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121483&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-09 AFFIDAVIT MAY 22 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-09 AFFIDAVIT MAY 22 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-09 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-09%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121484&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-09 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-25-09 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-25-09 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-09%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121485&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-09 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-09 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-09-ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-09-ORDINANCE.PDF.pdf?documentType=1&meetingId=2609&itemId=14065&publishId=121486&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-09-ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-09-ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        4/28/2025\nRequested Meeting Date: 5/22/2025\nType of Request:                                                  Public Hearing\nContactLeo Debardeleben 813-307-5563\nSubjectApplication of Sanchez Y Haya Real Estate Co LLC requesting a Special Use \n2 for a Small Venue; Beer, Wine and Liquor (Consumption On Premise - Only) \ngenerally located at 1530 East Columbus Drive.\nResolution / \nOrdinance \nTitle\nFile No. AB2-25-09\nPublic Hearing on application of Sanchez Y Haya Real Estate Co LLC \nrequesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor \n(Consumption On Premise - Only) generally located at 1530 East Columbus \nDrive.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLeo Debardeleben4/28/2025 4:19:07 PMSubmitter\nLaChone Dock4/28/2025 4:35:11 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (YC-5)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Jackson Heights Neighborhood & Crime Watch",
+          "Ybor City Management LLC",
+          "Tampa Overlook Neighborhood Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request INCONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    },
+    {
+      "number": 9,
+      "agendaItemId": "14066",
+      "title": "File No. AB2-25-10\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption on Premises - Only) generally located at 1509 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 1509 East Columbus Drive, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "rawTitle": "File No. AB2-25-10\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC requesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption on Premises - Only) generally located at 1509 East Columbus Drive.\n(Ordinance being presented for first reading consideration) -An ordinance approving a special use permit (SU-2) for alcoholic beverage sales – small venue (Consumption On-Premises Only) and making lawful the sale of beverages regardless of alcoholic content – beer, wine and liquor – on that certain lot, plot or tract of land located at 1509 East Columbus Drive, Tampa, Florida, as more particularly described in Section 2; providing that all ordinances or parts of ordinances in conflict are repealed; providing an effective date.",
+      "fileNumber": "AB2-25-10",
+      "background": "",
+      "department": "Development Coordination",
+      "supportingDocuments": [
+        {
+          "title": "AB2-25-10 - CERTIFIED APPLICATION - FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-10%20-%20CERTIFIED%20APPLICATION%20-%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121487&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-10 - CERTIFIED APPLICATION - FINAL.PDF in a new tab",
+          "originalText": "AB2-25-10 - CERTIFIED APPLICATION - FINAL.PDF"
+        },
+        {
+          "title": "Summary Sheet- COVER SHEET",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/Summary%20Sheet-%20COVER%20SHEET.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121488&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of Summary Sheet- COVER SHEET in a new tab",
+          "originalText": "Summary Sheet- COVER SHEET"
+        },
+        {
+          "title": "AB2-25-10 AFFIDAVIT MAY 22 2025 501PM.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-10%20AFFIDAVIT%20MAY%2022%202025%20501PM.PDF.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121489&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-10 AFFIDAVIT MAY 22 2025 501PM.PDF in a new tab",
+          "originalText": "AB2-25-10 AFFIDAVIT MAY 22 2025 501PM.PDF"
+        },
+        {
+          "title": "AB2-25-10 SITE PLAN.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-10%20SITE%20PLAN.PDF.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121490&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-10 SITE PLAN.PDF in a new tab",
+          "originalText": "AB2-25-10 SITE PLAN.PDF"
+        },
+        {
+          "title": "AB2-25-10 STAFF REPORT FINAL.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-10%20STAFF%20REPORT%20FINAL.PDF.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121491&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-10 STAFF REPORT FINAL.PDF in a new tab",
+          "originalText": "AB2-25-10 STAFF REPORT FINAL.PDF"
+        },
+        {
+          "title": "AB2-25-10-ORDINANCE.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/AB2-25-10-ORDINANCE.PDF.pdf?documentType=1&meetingId=2609&itemId=14066&publishId=121492&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of AB2-25-10-ORDINANCE.PDF in a new tab",
+          "originalText": "AB2-25-10-ORDINANCE.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "\n\nCity of Tampa\nAgenda Item Request\nDepartment: Development Coordination\nCouncil Evening\nSubmittal Date:                        4/28/2025\nRequested Meeting Date: 5/22/2025\nType of Request:                                                  Public Hearing\nContactLeo Debardeleben 813-307-5563\nSubjectApplication of Sanchez Y Haya Real Estate Company LLC requesting a \nSpecial Use 2 for a Small Venue; Beer, Wine and Liquor (Consumption on \nPremises - Only) generally located at 1509 East Columbus Drive.\nResolution / \nOrdinance \nTitle\nFile No. AB2-25-10\nPublic Hearing on application of Sanchez Y Haya Real Estate Company LLC \nrequesting a Special Use 2 for a Small Venue; Beer, Wine and Liquor \n(Consumption on Premises - Only) generally located at 1509 East Columbus \nDrive.\nBACKGROUND:\nFISCAL IMPACT:\nFISCAL IMPACT STATEMENT:\nPROJECTED COSTS:\nApproverTimestampRole\nLeo Debardeleben4/28/2025 4:19:48 PMSubmitter\nLaChone Dock4/28/2025 4:35:57 PMDepartment Head",
+      "projectedCosts": {
+        "fiscalImpactStatement": "",
+        "projectedCostsRaw": "",
+        "rows": [],
+        "hasProjectedCosts": false,
+        "hasParsedRows": false
+      },
+      "section": "5:01 P.M. – PUBLIC HEARINGS - (ITEMS 5 THROUGH 9)",
+      "staffReport": {
+        "landUseType": "ALCOHOL_BEVERAGE",
+        "currentZoning": "Commercial General (YC-5)",
+        "requestedZoning": null,
+        "futureLandUse": "Community Mixed Use",
+        "overlayDistrict": null,
+        "neighborhoodAssociations": [
+          "Jackson Heights Neighborhood Associated & Crime Watch",
+          "Ybor City Management LLC",
+          "Tampa Overlook Neighborhood Association"
+        ],
+        "waivers": [],
+        "findings": "The Development Review and Compliance staff has reviewed the petition and finds the request CONSISTENT with the applicable City of Tampa Land Development Regulations. Minor site plan modifications are required to be made between first and second reading should it be the pleasure of City Council to approve this application."
+      }
+    }
+  ],
+  "formattedDate": "2025-05-22"
+}

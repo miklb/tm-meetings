@@ -1,0 +1,30 @@
+{
+  "meetingId": "2563",
+  "meetingType": "regular",
+  "meetingName": "City Council Regular",
+  "meetingTime": "09:00",
+  "agendaType": "DRAFT",
+  "isAddendum": true,
+  "meetingDate": "1/23/2025",
+  "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2563&type=agenda&doctype=1",
+  "agendaItems": [
+    {
+      "number": 67,
+      "agendaItemId": "10668",
+      "title": "File No. CM24-10668\nCity Council Budget Analyst and Purchasing Department to provide a written report with a detail spreadsheet on RFPs sitting in the purchasing queue by department. (Original motion initiated by Henderson-Hurtak on December 5, 2024)\n \nMemorandum from DeAnna Faggart, Purchasing Director, transmitting a hyperlink to OpenGov offers Request for Proposals (RFP) by user department and current RFP status. (To be R/F)",
+      "rawTitle": "File No. CM24-10668\nCity Council Budget Analyst and Purchasing Department to provide a written report with a detail spreadsheet on RFPs sitting in the purchasing queue by department. (Original motion initiated by Henderson-Hurtak on December 5, 2024)\n \nMemorandum from DeAnna Faggart, Purchasing Director, transmitting a hyperlink to OpenGov offers Request for Proposals (RFP) by user department and current RFP status. (To be R/F)",
+      "fileNumber": "CM24-10668",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    }
+  ],
+  "formattedDate": "2025-01-23"
+}
