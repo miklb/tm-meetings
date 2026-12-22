@@ -51,6 +51,31 @@ def meeting(length, lost):
     return {"meeting_id": 1, "videos": [video]}, segments, video, listen, calls
 
 
+def test_a_repeated_run_does_not_download_the_same_stretch_again(monkeypatch, tmp_path):
+    import scripts.build.transcribe_with_whisper as tw
+    mapping, segments, video, listen, _ = meeting(3600, lambda t: 0)
+    downloads = []
+
+    def download(video_id, duration, start):
+        downloads.append((start, duration))
+        clip = tmp_path / "clip.mp3"
+        clip.write_text(f"{start} {duration}")
+        return str(clip)
+
+    def transcribe(path):
+        start, duration = map(int, Path(path).read_text().split())
+        return [(w, at - start) for w, at in listen(start, start + duration)]
+
+    monkeypatch.setattr(tw, "download_audio_sample", download)
+    monkeypatch.setattr(drift.vo, "transcribe", transcribe)
+    monkeypatch.setattr(drift.time, "sleep", lambda s: None)
+    monkeypatch.setattr(drift, "HEARD_DIR", str(tmp_path / "heard"))
+    first = drift.check_part(mapping, segments, video, late_first=True)
+    again = drift.check_part(mapping, segments, video, late_first=True)
+    assert first == again and first[1] == [] and len(downloads) == 1
+    assert not (tmp_path / "clip.mp3").exists()
+
+
 def test_late_first_stops_after_one_listen_when_the_end_holds():
     mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
     samples, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)

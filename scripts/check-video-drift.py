@@ -46,6 +46,7 @@ _spec = importlib.util.spec_from_file_location(
 vo = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(vo)
 
+HEARD_DIR = os.path.join(vo.MAPPING_DIR, 'whisper_cache')  # not in git
 PAUSE_SECONDS = 20        # between downloads
 HALF_WINDOW = 90          # seconds of audio either side of the spot
 WIDE_HALF_WINDOW = 300    # tried once when nothing matches: the video may be minutes out
@@ -100,16 +101,28 @@ def make_measure(video, part_segments, baseline, listen=None):
     def listen_online(start, end):
         from scripts.build.transcribe_with_whisper import download_audio_sample
         start = int(start)
+        # What was heard is kept (words and times, not audio), so a run that is
+        # stopped or repeated doesn't ask YouTube for the same stretch again.
+        kept = os.path.join(HEARD_DIR, f"{video['video_id']}_heard_{start}s_{int(end) - start}s.json")
+        if os.path.exists(kept):
+            with open(kept) as f:
+                return [tuple(w) for w in json.load(f)]
+        print(f"  listening at {start // 3600}:{start % 3600 // 60:02d}:{start % 60:02d} "
+              f"for {int(end) - start}s", file=sys.stderr, flush=True)
         time.sleep(PAUSE_SECONDS)
         try:
             path = download_audio_sample(video['video_id'], int(end) - start, start)
         except (RuntimeError, subprocess.CalledProcessError) as e:
             raise DownloadFailed(str(e)) from e
         try:
-            return [(w, t + start) for w, t in vo.transcribe(path)]
+            words = [(w, round(float(t) + start, 2)) for w, t in vo.transcribe(path)]
         finally:
             if os.path.exists(path):
                 os.remove(path)
+        os.makedirs(HEARD_DIR, exist_ok=True)
+        with open(kept, 'w') as f:
+            json.dump(words, f)
+        return words
 
     listen = listen or listen_online
 
