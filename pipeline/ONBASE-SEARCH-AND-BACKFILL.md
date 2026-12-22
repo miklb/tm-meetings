@@ -27,8 +27,9 @@ transcripts are done; agendas are done through 2023. What's left is in issue
   signed resolutions and ordinances from 2019 on, by number or meeting date, as
   scans. Nothing here reads it.
 - **No agenda for 2023-07-27** (OnBase 1812): the City posted the Aug. 3 draft
-  there. The scraper compares the printed date with the meeting's and leaves a
-  mismatch out (`postedAgendaDate`).
+  there. The scraper compares the date a main agenda prints with the meeting's,
+  in both formats, and leaves a mismatch out (`postedAgendaDate`). Checked on
+  2026-12-21 against all 265 main agendas since May 2023: this is the only one.
 - **Smaller holes in 2023:** OnBase has no agenda for the Nov. 9 CRA meeting. The
   June 8 CRA retreat (2373) posts a schedule with no numbered items. Neither the
   retreat nor the Dec. 7 special discussion (2381) has a City transcript here.

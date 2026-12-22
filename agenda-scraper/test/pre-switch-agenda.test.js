@@ -6,7 +6,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
-  isPreSwitchAgenda, wrongAgendaDate, extractPreSwitchAgendaType, preSwitchFileNumber, parsePreSwitchAgendaItems,
+  isPreSwitchAgenda, titleDates, wrongAgendaDate, extractPreSwitchAgendaType, preSwitchFileNumber, parsePreSwitchAgendaItems,
 } = require('../lib/http-utils');
 const { extractFileNumber } = require('../json-scraper');
 
@@ -76,7 +76,17 @@ test('the final or draft label is read outside the heading', () => {
 });
 
 test('an agenda printed with another date is caught', () => {
-  assert.equal(wrongAgendaDate(page(), '9/7/2023'), null);
-  assert.equal(wrongAgendaDate(page().replace('09/07/2023', '08/03/2023'), '7/27/2023'), '2023-08-03');
-  assert.equal(wrongAgendaDate('<body>No date here</body>', '6/8/2023'), null);
+  assert.equal(wrongAgendaDate(page(), ['2023-09-07']), null);
+  assert.equal(wrongAgendaDate(page().replace('AGENDA</p><p>DATE: 09/07/2023', 'AGENDADATE: 08/03/2023'), ['2023-07-27']), '2023-08-03');
+  assert.equal(wrongAgendaDate('<body>No date here</body>', ['2023-06-08']), null);
+});
+
+test('the date check reads current agendas too, and trusts either date in the title', () => {
+  const current = '<body><p>CITY OF TAMPA</p><p>Council Regular</p><p>Thursday, October 3, 2024</p><p>9:00 AM</p><p>Minutes of September 19, 2024</p></body>';
+  assert.equal(wrongAgendaDate(current, ['2024-10-03']), null);
+  assert.equal(wrongAgendaDate(current, ['2024-10-17']), '2024-10-03');
+  const dates = titleDates('<title>City Council Regular - October 13, 2024 - 10/3/2024 9:00:00 AM - OnBase Agenda Online</title>');
+  assert.deepEqual(dates, ['2024-10-13', '2024-10-03']);
+  assert.equal(wrongAgendaDate(current, dates), null, 'a mistyped name does not lose the agenda');
+  assert.equal(wrongAgendaDate(current, titleDates('<title>View Meeting</title>')), null, 'no title date, no verdict');
 });

@@ -515,21 +515,39 @@ function toIsoDate(text) {
     .map((n) => String(n).padStart(2, '0')).join('-');
 }
 
+const MONTH_DAY_YEAR = String.raw`(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}\s*,\s*\d{4}`;
+
 /**
- * The date a pre-switch agenda prints in its own header ("DATE: 08/03/2023"),
- * when it is not the meeting's date. The City posted the Aug. 3, 2023 draft
- * under the July 27 meeting; taking its items would file them on the wrong day.
+ * Every date in the meeting page's <title>: the one in the clerk's name for
+ * the meeting and OnBase's own. They can differ ("April 4, 2024 - 4/3/2024").
+ * @param {string} html - Meeting page HTML
+ * @returns {string[]} YYYY-MM-DD
+ */
+function titleDates(html) {
+  const title = (String(html || '').match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+  const found = title.match(new RegExp(`${MONTH_DAY_YEAR}|\\d{1,2}/\\d{1,2}/\\d{4}`, 'gi')) || [];
+  return found.map(toIsoDate).filter(Boolean);
+}
+
+/**
+ * The date a main agenda prints in its header, when it is none of its
+ * meeting's dates. The City posted the Aug. 3, 2023 draft under the July 27
+ * meeting; taking its items would file them on the wrong day.
+ * Headers read "DATE: 08/03/2023" before Nov. 16, 2023 and "Thursday,
+ * October 3, 2024" since. Not for addenda, whose dates are typed by hand (the
+ * Nov. 5, 2026 one says 2025).
  * @param {string} html - Agenda HTML
- * @param {string} meetingDate - Date of the meeting the agenda is posted under
+ * @param {string[]} meetingDates - The meeting's dates, YYYY-MM-DD
  * @returns {string|null} - YYYY-MM-DD of the other meeting, or null
  */
-function wrongAgendaDate(html, meetingDate) {
+function wrongAgendaDate(html, meetingDates) {
   const cheerio = require('cheerio');
   const text = cheerio.load(html)('body').text().replace(/\s+/g, ' ');
-  // No \b: the header's own lines run together ("REGULAR DRAFT AGENDADATE: 08/03/2023").
-  const printed = text.match(/DATE:\s*(\d{1,2}\/\d{1,2}\/\d{4}|[A-Z][a-z]+ \d{1,2}, \d{4})/);
+  // The header's lines run together ("AGENDADATE: 08/03/2023"), so no \b.
+  const printed = text.match(new RegExp(
+    `(?:DATE:|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,)\\s*(\\d{1,2}/\\d{1,2}/\\d{4}|${MONTH_DAY_YEAR})`, 'i'));
   const iso = printed && toIsoDate(printed[1]);
-  return iso && iso !== toIsoDate(meetingDate) ? iso : null;
+  return iso && meetingDates.length > 0 && !meetingDates.includes(iso) ? iso : null;
 }
 
 /**
@@ -624,6 +642,7 @@ module.exports = {
   parseStaticAddendumItems,
   ITEM_LINKS_SINCE,
   isPreSwitchAgenda,
+  titleDates,
   wrongAgendaDate,
   extractPreSwitchAgendaType,
   preSwitchFileNumber,

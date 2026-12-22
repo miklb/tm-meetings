@@ -26,6 +26,7 @@ const {
   parseAddendumSections,
   parseStaticAddendumItems,
   isPreSwitchAgenda,
+  titleDates,
   wrongAgendaDate,
   extractPreSwitchAgendaType,
   preSwitchFileNumber,
@@ -365,8 +366,9 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
     console.log(`[HTTP] Static addendum fallback found ${agendaItems.length} item(s)`);
   }
 
-  const postedAgendaDate = preSwitch && !isAddendum ? wrongAgendaDate(agendaHtml, meetingDate) : null;
+  const postedAgendaDate = isAddendum ? null : wrongAgendaDate(agendaHtml, titleDates(html));
   if (postedAgendaDate) {
+    agendaItems = [];
     console.warn(`[HTTP] The agenda posted for meeting ${meetingId} (${meetingDate}) is dated ${postedAgendaDate} — its items were not taken.`);
   } else if (agendaItems.length === 0 && preSwitch && !isAddendum) {
     agendaItems = parsePreSwitchAgendaItems(agendaHtml, extractFileNumber);
