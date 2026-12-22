@@ -7,6 +7,21 @@
   "isAddendum": true,
   "meetingDate": "June 26, 2025",
   "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2652&type=agenda&doctype=1",
-  "agendaItems": [],
+  "agendaItems": [
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "Memorandum from Chair Clendenin, requesting to add to the agenda, the nomination and election for the City Council Chair Pro Tem and CRA Chair. (To be R/F)",
+      "rawTitle": "Memorandum from Chair Clendenin, requesting to add to the agenda, the nomination and election for the City Council Chair Pro Tem and CRA Chair. (To be R/F)",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "walkons",
+      "continuedToDate": null
+    }
+  ],
   "formattedDate": "2025-06-26"
 }

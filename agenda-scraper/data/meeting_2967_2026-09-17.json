@@ -7,6 +7,21 @@
   "isAddendum": true,
   "meetingDate": "September 17, 2026",
   "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2967&type=agenda&doctype=1",
-  "agendaItems": [],
+  "agendaItems": [
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "File No. E2026-48\nEmail from Martin Shelby, Council Attorney, transmitting the Final Report of the Charter Review Advisory Commission. (To be R/F)",
+      "rawTitle": "File No. E2026-48\nEmail from Martin Shelby, Council Attorney, transmitting the Final Report of the Charter Review Advisory Commission. (To be R/F)",
+      "fileNumber": "E2026-48",
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "walkons",
+      "continuedToDate": null
+    }
+  ],
   "formattedDate": "2026-09-17"
 }

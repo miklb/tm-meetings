@@ -7,6 +7,21 @@
   "isAddendum": true,
   "meetingDate": "May 1, 2025",
   "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2633&type=agenda&doctype=1",
-  "agendaItems": [],
+  "agendaItems": [
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "Resolution approving, ratifying and confirming the appointment by the City Council of Gregory Halstead, Stephanie Hopkins, Allan Nunez, Lawrence Passetti, Frank Pyrtle, Yanina Rosario, and Kerrick Williams to the Equal Business Opportunity Advisory Committee of the City of Tampa to fill vacant positions classified as Citizens At-Large, Hispanic American, Caucasian Male, African American, Caucasian Female, and Ethnic Minority; to serve three-year, two-year or eighteen month terms commencing nunc pro tunc to April 17, 2025, and ending on the respective date of the term of each appointment; providing an effective date.",
+      "rawTitle": "Resolution approving, ratifying and confirming the appointment by the City Council of Gregory Halstead, Stephanie Hopkins, Allan Nunez, Lawrence Passetti, Frank Pyrtle, Yanina Rosario, and Kerrick Williams to the Equal Business Opportunity Advisory Committee of the City of Tampa to fill vacant positions classified as Citizens At-Large, Hispanic American, Caucasian Male, African American, Caucasian Female, and Ethnic Minority; to serve three-year, two-year or eighteen month terms commencing nunc pro tunc to April 17, 2025, and ending on the respective date of the term of each appointment; providing an effective date.",
+      "fileNumber": null,
+      "background": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "addendumSection": "walkons",
+      "continuedToDate": null
+    }
+  ],
   "formattedDate": "2025-05-01"
 }

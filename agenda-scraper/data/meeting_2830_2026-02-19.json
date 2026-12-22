@@ -1,6 +1,8 @@
 {
   "meetingId": "2830",
   "meetingType": "regular",
+  "meetingName": "City Council Regular Addendum",
+  "meetingTime": "09:00",
   "agendaType": "DRAFT",
   "isAddendum": true,
   "meetingDate": "February 19, 2026",
@@ -9,23 +11,33 @@
     {
       "number": 10,
       "agendaItemId": "21127",
-      "title": "File No. PS26-21127Resolution approving the Piggyback Agreement for Automated School Zone Enforcement Program between the City of Tampa and RedSpeed Florida, LLC for implementation of a School Zone Speed Photo Enforcement Program (\"Program\"); authorizing execution thereof by the Mayor of the City of Tampa and attestation by the City Clerk; providing an effective date. Memorandum from Chief Lee Bercaw, Tampa Police Department, transmitting additional information for said agenda item. (To be R/F)",
-      "rawTitle": "File No. PS26-21127Resolution approving the Piggyback Agreement for Automated School Zone Enforcement Program between the City of Tampa and RedSpeed Florida, LLC for implementation of a School Zone Speed Photo Enforcement Program (\"Program\"); authorizing execution thereof by the Mayor of the City of Tampa and attestation by the City Clerk; providing an effective date. Memorandum from Chief Lee Bercaw, Tampa Police Department, transmitting additional information for said agenda item. (To be R/F)",
+      "title": "File No. PS26-21127\nResolution approving the Piggyback Agreement for Automated School Zone Enforcement Program between the City of Tampa and RedSpeed Florida, LLC for implementation of a School Zone Speed Photo Enforcement Program (\"Program\"); authorizing execution thereof by the Mayor of the City of Tampa and attestation by the City Clerk; providing an effective date.\n \nMemorandum from Chief Lee Bercaw, Tampa Police Department, transmitting additional information for said agenda item. (To be R/F)",
+      "rawTitle": "File No. PS26-21127\nResolution approving the Piggyback Agreement for Automated School Zone Enforcement Program between the City of Tampa and RedSpeed Florida, LLC for implementation of a School Zone Speed Photo Enforcement Program (\"Program\"); authorizing execution thereof by the Mayor of the City of Tampa and attestation by the City Clerk; providing an effective date.\n \nMemorandum from Chief Lee Bercaw, Tampa Police Department, transmitting additional information for said agenda item. (To be R/F)",
       "fileNumber": "PS26-21127",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "addendumSection": "otherChanges",
+      "continuedToDate": null
+    },
+    {
+      "number": null,
+      "agendaItemId": null,
+      "title": "File No. E2026-48\nMemorandum from Toyin K Aina-Hargrett, Sr. Assistant City Attorney, transmitting a resolution as a walk-on item for Council’s approval. (To be R/F)(Title of said resolution listed below)\n \nResolution authorizing a compromise settlement by the City of Tampa in the amount of three hundred fifty thousand ($350.000.00) of the Federal Lawsuit Lopez v. City of Tampa, Case No. 8:23-CV-02548-KKG-LSG, and providing for an effective date.",
+      "rawTitle": "File No. E2026-48\nMemorandum from Toyin K Aina-Hargrett, Sr. Assistant City Attorney, transmitting a resolution as a walk-on item for Council’s approval. (To be R/F)(Title of said resolution listed below)\n \nResolution authorizing a compromise settlement by the City of Tampa in the amount of three hundred fifty thousand ($350.000.00) of the Federal Lawsuit Lopez v. City of Tampa, Case No. 8:23-CV-02548-KKG-LSG, and providing for an effective date.",
+      "fileNumber": "E2026-48",
       "background": "",
       "supportingDocuments": [],
       "folioNumbers": [],
       "location": "",
       "coordinates": null,
-      "dollarAmounts": [],
-      "financialDetails": [],
-      "financialTotals": {
-        "expenditures": 0,
-        "decreases": 0,
-        "revenues": 0,
-        "other": 0,
-        "net": 0
-      }
+      "addendumSection": "walkons",
+      "continuedToDate": null
     }
   ],
   "formattedDate": "2026-02-19"
