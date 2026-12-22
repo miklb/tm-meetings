@@ -10,8 +10,20 @@
       "session": null,
       "published_at": "2026-12-18T05:05:08Z",
       "duration": "PT3H1M45S",
+      "stream_started_at": "2026-12-17T13:56:58Z",
+      "stream_ended_at": "2026-12-17T16:58:31Z",
       "chapters": [],
-      "offset_seconds": 630
+      "offset_seconds": 630,
+      "drift_check": {
+        "checked_at": "2026-12-22T19:54:08Z",
+        "samples": [
+          {
+            "at": "11:54:39AM",
+            "off_by": 1.5,
+            "lines": 2
+          }
+        ]
+      }
     },
     {
       "video_id": "x7H5cCRyz0o",
@@ -20,15 +32,31 @@
       "session": null,
       "published_at": "2026-12-18T09:37:21Z",
       "duration": "PT3H3M41S",
+      "stream_started_at": "2026-12-17T17:56:57Z",
+      "stream_ended_at": "2026-12-17T21:00:23Z",
       "chapters": [],
       "transcript_start_time": "12:57:15PM",
-      "offset_seconds": 27
+      "offset_seconds": 28,
+      "drift_check": {
+        "checked_at": "2026-12-22T19:54:43Z",
+        "samples": [
+          {
+            "at": "3:56:44PM",
+            "off_by": -0.4,
+            "lines": 7
+          }
+        ]
+      },
+      "sync_points": [
+        {
+          "from": "12:57:15PM",
+          "offset_seconds": 410
+        },
+        {
+          "from": "1:03:53PM",
+          "offset_seconds": 28
+        }
+      ]
     }
-  ],
-  "verification": {
-    "status": "pass",
-    "checked_at": "2026-12-22T18:38:18Z",
-    "audit_rc": 0,
-    "verify_rc": 0
-  }
+  ]
 }

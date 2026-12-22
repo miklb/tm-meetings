@@ -10,6 +10,8 @@
       "session": "evening",
       "published_at": "2025-08-01T13:02:56Z",
       "duration": "PT3H26M35S",
+      "stream_started_at": "2025-07-31T20:55:51Z",
+      "stream_ended_at": "2025-08-01T00:22:13Z",
       "chapters": [
         {
           "title": "Start of Meeting",
@@ -47,7 +49,71 @@
           "seconds": 11505
         }
       ],
-      "offset_seconds": 559
+      "offset_seconds": 525,
+      "sync_points": [
+        {
+          "from": "05:04:00PM",
+          "offset_seconds": 557
+        },
+        {
+          "from": "05:04:39PM",
+          "offset_seconds": 525
+        },
+        {
+          "from": "7:59:28PM",
+          "offset_seconds": 498
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-22T19:46:58Z",
+        "samples": [
+          {
+            "at": "05:04:55PM",
+            "off_by": -2.7,
+            "lines": 4
+          },
+          {
+            "at": "06:43:24PM",
+            "off_by": -1.0,
+            "lines": 3
+          },
+          {
+            "at": "07:29:53PM",
+            "off_by": -2.0,
+            "lines": 3
+          },
+          {
+            "at": "07:52:25PM",
+            "off_by": -1.4,
+            "lines": 4
+          },
+          {
+            "at": "07:54:32PM",
+            "off_by": -0.6,
+            "lines": 7
+          },
+          {
+            "at": "07:55:46PM",
+            "off_by": -2.1,
+            "lines": 4
+          },
+          {
+            "at": "7:59:28PM",
+            "off_by": -29.0,
+            "lines": 3
+          },
+          {
+            "at": "8:04:33PM",
+            "off_by": -26.8,
+            "lines": 9
+          },
+          {
+            "at": "8:18:42PM",
+            "off_by": -26.5,
+            "lines": 4
+          }
+        ]
+      }
     }
   ]
 }
