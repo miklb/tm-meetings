@@ -2,11 +2,69 @@
   "meetingId": "2618",
   "meetingType": "workshop",
   "meetingName": "City Council Workshop",
+  "meetingTime": "09:00",
   "agendaType": "FINAL",
   "isAddendum": false,
   "meetingDate": "October 30, 2025",
   "sourceUrl": "https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2618&type=agenda&doctype=1",
   "agendaItems": [
+    {
+      "number": 1,
+      "agendaItemId": "15691",
+      "title": "File No. CM25-15691\nGeneral Remo Butler and Roy Caldwood to speak to City Council in honor of Veteran’s Day. (Original motion initiated by Viera-Maniscalco on June 26, 2025)(Motion to reschedule from November 6, 2025 to October 30, 2025 initiated by Viera-Hurtak on October 23, 2025)",
+      "rawTitle": "File No. CM25-15691\nGeneral Remo Butler and Roy Caldwood to speak to City Council in honor of Veteran’s Day. (Original motion initiated by Viera-Maniscalco on June 26, 2025)(Motion to reschedule from November 6, 2025 to October 30, 2025 initiated by Viera-Hurtak on October 23, 2025)",
+      "fileNumber": "CM25-15691",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": null
+    },
+    {
+      "number": 2,
+      "agendaItemId": "18153",
+      "title": "File No. CM25-17656\nSecond workshop on a proposed increase to the Multi-Modal Transportation Impact fee. (Resolution scheduled said workshop adopted on September 11, 2025)(first workshop held on September 25, 2025)\nMemorandum from Brandon Campbell, P.E., Interim Director of Mobility, transmitting a written response and a PowerPoint presentation for said agenda item. (To be R/F)",
+      "rawTitle": "File No. CM25-17656\nSecond workshop on a proposed increase to the Multi-Modal Transportation Impact fee. (Resolution scheduled said workshop adopted on September 11, 2025)(first workshop held on September 25, 2025)\nMemorandum from Brandon Campbell, P.E., Interim Director of Mobility, transmitting a written response and a PowerPoint presentation for said agenda item. (To be R/F)",
+      "fileNumber": "CM25-17656",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "RESOLUTION NO. 2025-812.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/RESOLUTION%20NO.%202025-812.PDF.pdf?documentType=1&meetingId=2618&itemId=18153&publishId=152127&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of RESOLUTION NO. 2025-812.PDF in a new tab",
+          "originalText": "RESOLUTION NO. 2025-812.PDF"
+        },
+        {
+          "title": "FINAL_TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_9-25-2025.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/FINAL_TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_9-25-2025.PDF.pdf?documentType=1&meetingId=2618&itemId=18153&publishId=152128&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of FINAL_TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_9-25-2025.PDF in a new tab",
+          "originalText": "FINAL_TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_9-25-2025.PDF"
+        },
+        {
+          "title": "MEMO.DUNCAN - 103025 WORKSHOP COUNCIL SESSION - FILE NO. CM25-17656.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.DUNCAN%20-%20103025%20WORKSHOP%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM25-17656.PDF.pdf?documentType=1&meetingId=2618&itemId=18153&publishId=152129&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.DUNCAN - 103025 WORKSHOP COUNCIL SESSION - FILE NO. CM25-17656.PDF in a new tab",
+          "originalText": "MEMO.DUNCAN - 103025 WORKSHOP COUNCIL SESSION - FILE NO. CM25-17656.PDF"
+        },
+        {
+          "title": "TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_10-30-2025.PPTX",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_10-30-2025.PPTX.pdf?documentType=1&meetingId=2618&itemId=18153&publishId=152130&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_10-30-2025.PPTX in a new tab",
+          "originalText": "TAMPA_MULTIMODAL_FEE_DEMONSTRATED_NEED_10-30-2025.PPTX"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": null
+    },
     {
       "number": 3,
       "agendaItemId": "14104",
@@ -14,6 +72,7 @@
       "rawTitle": "File No. CM24-4657\nDiscussion on the development of the Sulphur Springs' Neighborhood Action Plan. (Original motion initiated by Viera-Miranda on April 11, 2024)(Continued from June 27, 2024 and April 24, 2025)\nEmail from Phyllis Ho-Zuhars, Senior Executive Aide to Chief of Staff, transmitting a PowerPoint presentation for said agenda item. (To be R/F)",
       "fileNumber": "CM24-4657",
       "background": "",
+      "department": "",
       "supportingDocuments": [
         {
           "title": "MEMO.FEELEY - 042425 WORKSHOP COUNCIL SESSION - FILE NO. CM24-4657.PDF",
@@ -51,6 +110,7 @@
       "rawTitle": "File No. CM25-13045\nStaff to present the Downtown Partnership Draft Design Standards and a draft ordinance for large format digital media for the Central Business District. (Original Motion initiated by Henderson-Viera on March 13, 2025)(Motion to reschedule from May 22, 2025 to said that initiated by Henderson-Hurtak on April 3, 2025)(Motion to reschedule from September 25, 2025 to October 30, 2025 initiated by Hurtak-Maniscalco on July 31, 2025)",
       "fileNumber": "CM25-13045",
       "background": "",
+      "department": "",
       "supportingDocuments": [
         {
           "title": "CITY CLERK FILE NO. CM25-12908 DIGITAL MEDIA WORKSHOP.PDF",
@@ -66,6 +126,35 @@
       "summaryText": "",
       "projectedCosts": null,
       "section": "WORKSHOPS"
+    },
+    {
+      "number": 5,
+      "agendaItemId": "13541",
+      "title": "File No. CM24-9967\nLegal Department to appear and discuss the possibility of creating an ordinance that would prohibit the commercial usage of seawalls or docks in residential areas, except in locations specifically designated for commercial use; further, any possible ordinance would also regulate the type of usage, hours of operation, sound requirements, and any need for a permit. (Original motion initiated by Carlson-Hurtak on November 7, 2024)(Continued from December 19, 2024 and March 27, 2025)(Motion to rescheduled from September 25, 2025 to October 30, 2025 initiated by Carlson-Hurtak on September 4, 2025)",
+      "rawTitle": "File No. CM24-9967\nLegal Department to appear and discuss the possibility of creating an ordinance that would prohibit the commercial usage of seawalls or docks in residential areas, except in locations specifically designated for commercial use; further, any possible ordinance would also regulate the type of usage, hours of operation, sound requirements, and any need for a permit. (Original motion initiated by Carlson-Hurtak on November 7, 2024)(Continued from December 19, 2024 and March 27, 2025)(Motion to rescheduled from September 25, 2025 to October 30, 2025 initiated by Carlson-Hurtak on September 4, 2025)",
+      "fileNumber": "CM24-9967",
+      "background": "",
+      "department": "",
+      "supportingDocuments": [
+        {
+          "title": "REQUEST FOR CONTINUANCE OF ITEM NO. 91 ON THE DECEMBER 19, 2024 REGULAR AGENDA (FILE NO. CM24-9967).PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/REQUEST%20FOR%20CONTINUANCE%20OF%20ITEM%20NO.%2091%20ON%20THE%20DECEMBER%2019%2c%202024%20REGULAR%20.pdf?documentType=1&meetingId=2618&itemId=13541&publishId=152135&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of REQUEST FOR CONTINUANCE OF ITEM NO. 91 ON THE DECEMBER 19, 2024 REGULAR AGENDA (FILE NO. CM24-9967).PDF in a new tab",
+          "originalText": "REQUEST FOR CONTINUANCE OF ITEM NO. 91 ON THE DECEMBER 19, 2024 REGULAR AGENDA (FILE NO. CM24-9967).PDF"
+        },
+        {
+          "title": "MEMO.WIGGINTON - 032725 REGULAR COUNCIL SESSION - FILE NO. CM24-9967.PDF",
+          "url": "https://tampagov.hylandcloud.com/251agendaonline/Documents/DownloadFileBytes/MEMO.WIGGINTON%20-%20032725%20REGULAR%20COUNCIL%20SESSION%20-%20FILE%20NO.%20CM24-9967.PDF.pdf?documentType=1&meetingId=2618&itemId=13541&publishId=152136&isSection=False&isAttachment=True",
+          "originalTitle": "View PDF of MEMO.WIGGINTON - 032725 REGULAR COUNCIL SESSION - FILE NO. CM24-9967.PDF in a new tab",
+          "originalText": "MEMO.WIGGINTON - 032725 REGULAR COUNCIL SESSION - FILE NO. CM24-9967.PDF"
+        }
+      ],
+      "folioNumbers": [],
+      "location": "",
+      "coordinates": null,
+      "summaryText": "",
+      "projectedCosts": null,
+      "section": null
     }
   ],
   "formattedDate": "2025-10-30"
