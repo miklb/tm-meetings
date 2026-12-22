@@ -9,16 +9,16 @@ If that changes partway, the stream dropped time or the transcript's clock was
 corrected; it listens again between the two samples until it has the spot, and
 records a sync point there (see transcript-cleaner/processor/src/sync_points.py).
 
-Every sample is a request to YouTube, five or more per video, and YouTube has
-blocked this address before. So the archive pipeline does not run this: use it by
-hand, on a meeting there is a reason to doubt.
+Every sample is a request to YouTube, and YouTube has blocked this address before.
+The archive pipeline runs this with --late-first: one listen near the end, and
+more only when that is out. Without it, expect five or more per video.
 
 Usage (pipeline venv):
     python3 scripts/check-video-drift.py --tid <TID>           # measure and print
     python3 scripts/check-video-drift.py --tid <TID> --write   # and save sync points
     python3 scripts/check-video-drift.py --tid <TID> --part 2 --late-first --window 900 --write
 
-The last form is for older videos whose recording came out short
+The last form is also for older videos whose recording came out short
 (choose_backfill_videos.py --sync lists them). They have no offset yet, so it
 starts from the one their stream's start time gives. It listens near the end, and
 only if that is out does it look for where, to within `--window` seconds.

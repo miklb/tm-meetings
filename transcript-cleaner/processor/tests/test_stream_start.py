@@ -9,6 +9,7 @@ from pathlib import Path
 from scripts.build import process_video
 from scripts.build.choose_backfill_videos import choose_range, describe, sync_range
 from scripts.build.match_whisper_to_transcript import calculate_smart_duration
+from src.youtube_fetcher import YouTubeFetcher
 from src.stream_start import (
     choose_videos, disagreement, duration_seconds, expected_offset, is_council_title,
     lost_seconds, seconds_into_stream,
@@ -264,8 +265,81 @@ def test_audit_holds_a_meeting_when_whisper_and_the_start_time_disagree(monkeypa
     assert "START TIME DISAGREES: offset=405s is +31s" in capsys.readouterr().out
 
 
+def test_audit_accepts_an_offset_the_late_listen_has_settled(monkeypatch, tmp_path):
+    """7/31/25: the transcript's clock opens a minute out, so Whisper's opening offset
+    is right there and the start time's is right later. Sync points carry both."""
+    data = _data_dir(tmp_path)
+    video = {**upload("a", "TCC 5/18/23", "2023-05-18T12:55:00Z", "PT8H"), "part": 1, "offset_seconds": 560}
+    path = data / "video_mapping_2477.json"
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
+    assert _audit(monkeypatch, data) == 1
+    video["sync_points"] = [{"from": "9:40:00AM", "offset_seconds": 499}]
+    video["drift_check"] = {"samples": []}
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
+    assert _audit(monkeypatch, data) == 0
+
+
+def _fetcher(live):
+    class Reply:
+        def __init__(self, value): self.value = value
+        def execute(self): return self.value
+
+    class Api:
+        asked = []
+        def search(self): return self
+        def videos(self): return Videos()
+        def list(self, **kwargs):
+            return Reply({"items": [{"id": {"videoId": "v"}, "snippet": {
+                "title": "Tampa City Council - 12/17/26", "publishedAt": "2026-12-18T05:05:08Z"}}]})
+
+    class Videos:
+        def list(self, **kwargs):
+            Api.asked.append(kwargs["part"])
+            return Reply({"items": [{"contentDetails": {"duration": "PT3H1M45S"},
+                                     "snippet": {"description": ""}, **live}]})
+
+    fetcher = YouTubeFetcher.__new__(YouTubeFetcher)
+    fetcher.youtube = Api()
+    return fetcher, Api
+
+
+def test_new_meetings_record_when_the_stream_ran_without_another_request():
+    fetcher, api = _fetcher({"liveStreamingDetails": {
+        "actualStartTime": "2026-12-17T13:56:58Z", "actualEndTime": "2026-12-17T16:58:32Z"}})
+    (video,) = fetcher.find_videos_for_meeting("2026-12-17", "City Council")
+    assert (video["stream_started_at"], video["stream_ended_at"]) == ("2026-12-17T13:56:58Z", "2026-12-17T16:58:32Z")
+    assert len(api.asked) == 1
+
+
+def test_an_uploaded_video_has_no_stream_times():
+    fetcher, _ = _fetcher({})
+    (video,) = fetcher.find_videos_for_meeting("2026-12-17", "City Council")
+    assert "stream_started_at" not in video
+
+
+def test_no_match_near_the_expected_spot_tries_the_longer_window(monkeypatch, tmp_path):
+    data = _data_dir(tmp_path)
+    video = {**MAY18_1, "part": 1}
+    mapping = data / "video_mapping_2477.json"
+    mapping.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
+    windows = []
+
+    def cache(video_id, model, start, duration):
+        windows.append((start, duration))
+        path = tmp_path / f"{start}_{duration}.json"
+        path.write_text(json.dumps({"segments": [{"start": 0}]}))
+        return path
+    monkeypatch.setattr(process_video, "whisper_cache_path", cache)
+    monkeypatch.setattr(process_video.time, "sleep", lambda *a: None)
+    monkeypatch.setattr(process_video, "calculate_offset", lambda path, *a, **k: 497 if "0_670" in path else None)
+    transcript = data / "processed" / "processed_transcript_2477_2023-05-18.json"
+    result = process_video.process_single_video(video, transcript, mapping, "small", "2023-05-18")
+    assert windows == [(439, 300), (0, 670)]
+    assert (result["status"], result["offset"]) == ("success", 497)
+
+
 def test_audit_ignores_videos_without_a_start_time(monkeypatch, tmp_path):
-    """New meetings: the title search doesn't record one, so nothing changes for them."""
+    """An uploaded video, or one synced before start times were recorded."""
     data = _data_dir(tmp_path)
     videos = [{"video_id": "a", "part": 1, "duration": "PT8H", "offset_seconds": 1200}]
     (data / "video_mapping_2477.json").write_text(json.dumps(

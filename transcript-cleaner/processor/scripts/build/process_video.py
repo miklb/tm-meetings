@@ -171,6 +171,7 @@ def process_single_video(
     meeting_date: str,
     dry_run: bool = False,
     window=None,
+    use_stream_start: bool = True,
 ) -> dict:
     """
     Steps 3a-3c for a single video part: adaptive duration → transcribe → match → save offset.
@@ -213,7 +214,8 @@ def process_single_video(
 
     # 3a: Calculate adaptive audio window (start offset + duration)
     if window is None:
-        window = calculate_smart_duration(str(mapping_path), str(transcript_path), video_id)
+        window = calculate_smart_duration(str(mapping_path), str(transcript_path), video_id,
+                                          use_stream_start=use_stream_start)
     audio_start = window.start
     duration = window.duration
     result["duration_used"] = duration
@@ -278,6 +280,12 @@ def process_single_video(
         save_offset_to_mapping(str(mapping_path), video_id, offset)
         result["offset"] = int(round(offset))
         result["status"] = "success"
+    elif video.get("stream_started_at") and use_stream_start:
+        logger.warning("  ⚠️  Part %d: no match in the %d minutes around the expected spot; "
+                       "trying the longer window", part, duration // 60)
+        time.sleep(YTDLP_DELAY_SECONDS)
+        return process_single_video(video, transcript_path, mapping_path, model, meeting_date,
+                                    use_stream_start=False)
     else:
         logger.error("  ❌ Part %d: could not match Whisper output to transcript", part)
         result["status"] = "match_failed"

@@ -384,6 +384,7 @@ The transcript processor includes a video pipeline that matches YouTube recordin
 | `src/youtube_fetcher.py`                       | Searches YouTube Data API, saves `video_mapping_<ID>.json`                       |
 | `scripts/build/choose_backfill_videos.py`      | Older meetings only: chooses videos by when they were streamed, not by title     |
 | `src/stream_start.py`                          | Stream start time against transcript time; a second check on Whisper's offsets   |
+| `scripts/check-video-drift.py` (repo root)     | Listens near the end of each video; saves sync points where the offset slips     |
 | `scripts/build/match_whisper_to_transcript.py` | Whisper-based offset calculation, auto-saves to mapping                          |
 | `scripts/build/transcribe_with_whisper.py`     | Standalone Whisper transcription                                                 |
 | `src/transcript_gap_detector.py`               | Detects multi-part boundaries from timestamp gaps, saves `transcript_start_time` |

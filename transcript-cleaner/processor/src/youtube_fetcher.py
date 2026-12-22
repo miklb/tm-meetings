@@ -184,13 +184,20 @@ class YouTubeFetcher:
                         
                         # Get video duration and description (for chapters)
                         video_details = self.youtube.videos().list(
-                            part='contentDetails,snippet',
+                            part='contentDetails,snippet,liveStreamingDetails',
                             id=video_id
                         ).execute()
                         
                         duration = None
                         chapters = []
+                        stream = {}
                         if video_details['items']:
+                            # When the live stream ran: a second measure of the
+                            # sync (src/stream_start.py). Absent on an upload.
+                            live = video_details['items'][0].get('liveStreamingDetails', {})
+                            if live.get('actualStartTime'):
+                                stream = {'stream_started_at': live['actualStartTime'],
+                                          'stream_ended_at': live.get('actualEndTime')}
                             duration = video_details['items'][0]['contentDetails']['duration']
                             description = video_details['items'][0]['snippet'].get('description', '')
                             chapters = self._parse_chapters_from_description(description)
@@ -210,6 +217,7 @@ class YouTubeFetcher:
                             'session': part_info['session'],
                             'published_at': item['snippet']['publishedAt'],
                             'duration': duration,
+                            **stream,
                             'chapters': chapters
                         })
             

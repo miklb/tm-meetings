@@ -340,7 +340,8 @@ fi
 # ── Step 3b: Verify offsets (structural audit + empirical audio check) ────────
 # The Whisper matcher can lock onto the wrong phrase and save a confidently
 # wrong offset (2026-08-26: seven archived meetings were off by 2–140 min).
-# Check its output before it reaches the DB: audit-video-offsets.py catches
+# Check its output before it reaches the DB: check-video-drift.py listens near
+# the end of each video for a slip; audit-video-offsets.py catches
 # overshoot / missing part boundaries; verify-offset.py transcribes a
 # mid-meeting window and measures actual drift for every video part.
 # The verdict is recorded in the mapping file (verification.status) so that
@@ -356,6 +357,12 @@ else
     STEP_START=$(date +%s)
     AUDIT_RC=0
     VERIFY_RC=0
+    # One short listen near the end of each video. If the offset no longer holds
+    # there it finds where it stopped and saves a sync point, which the checks
+    # below then measure against. Not being able to listen is only reported: the
+    # start-time comparison and the mid-meeting listen are the gate.
+    run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/check-video-drift.py" --tid "$PKEY" --late-first --write ||
+        echo "WARNING: could not check the end of every video of $PKEY"
     run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/audit-video-offsets.py" --tid "$PKEY" --strict || AUDIT_RC=$?
     run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/verify-offset.py" --tid "$PKEY" --strict || VERIFY_RC=$?
     echo "Done ($(elapsed "$STEP_START"))"

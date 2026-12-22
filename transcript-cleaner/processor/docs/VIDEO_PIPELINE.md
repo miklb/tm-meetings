@@ -204,10 +204,20 @@ pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
 - It writes `video_mapping_<ID>.json` with the parts in the order they ran, `stream_started_at` on each, and `transcript_start_time` on part 2 on. It leaves an existing mapping alone.
 - It prints `LOOK` for lines no video holds and for videos the City uploaded afterward. Those have no start time, so they are never chosen; add one by hand if it fills a hole.
 - `calculate_smart_duration` listens to five minutes around the expected spot, from one minute before it to four after, instead of the first 10 to 25 minutes. Most of those were filler.
-- Whisper still sets every offset. A stream can lose time partway through (1/23/25 slips about 50 seconds by noon), and only the audio shows that.
+- A stream can lose time partway through (1/23/25 slips about 50 seconds by noon), and only the audio shows that.
 - `scripts/audit-video-offsets.py` compares each offset with the start time and flags a difference over 30 seconds, allowing for the usual 9. The archive pipeline then records the meeting as failed and its videos stay off the site until someone looks.
 - `scripts/build-db.js` also leaves out a chosen meeting's videos until all of them have an offset.
-- New meetings don't use any of this. They have no `stream_started_at`, so both checks skip them.
+- `--sync` estimates each offset from the start time, with no audio, when the recording is as long as the stream was live. One that came out short lost time somewhere, or had its end cut off, and is listed as `NEEDS AUDIO`: run `scripts/check-video-drift.py --tid <ID> --part <N> --late-first --window 900 --write` on those, a few a day. An estimate says `offset_source: "stream_start"`, and a Whisper sync replaces it.
+
+### New meetings: what the start time adds
+
+Videos are still found by title, and Whisper still sets the offset. `youtube_fetcher.py` also saves when the stream started and ended, which takes no extra request, and with that:
+
+1. The opening listen is five minutes around the expected spot, not the first 10 to 25. If nothing matches there, it falls back to the longer window.
+2. `archive-meeting.sh` listens to three minutes near the end of each video (`check-video-drift.py --late-first`). If the offset still holds, that is all. If not, it finds where it stopped and saves a sync point.
+3. The audit compares the offset with the start time, unless step 2 has settled it against the audio.
+
+With the mid-meeting check that is about 11 minutes of audio per video, where the opening alone used to take 10 to 25. Clips are deleted once they are read.
 
 ### Links: lead-in and sync points
 
@@ -217,7 +227,7 @@ A link should start just before the person speaks. Measured on 625 lines in 95 s
 
 One offset holds for a whole video only if the stream never lost time and the transcript's clock was right throughout. Where it stops holding, the video carries `sync_points`, each a transcript time and the offset to use from then on. `build-db.js` stores them and `seek-math.js` applies them.
 
-`scripts/check-video-drift.py --tid <ID> [--write]` finds them by listening at several places in each video. Every place is a request to YouTube, which has blocked this address before, so the pipeline doesn't run it.
+`scripts/check-video-drift.py` finds them. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, and more only when that is out. Without the flag it listens at least every 45 minutes along each video.
 
 ---
 
@@ -260,7 +270,7 @@ One offset holds for a whole video only if the stream never lost time and the tr
 - `offset_seconds` — seconds of dead time (intro/music) before speech starts **in that video**
 - `transcript_start_time` — the official transcript timestamp where this video's content begins (Step 3)
 - `meeting_type` — canonical label, added by Step 1. Left out of backfilled mappings on purpose: `build-db.js` takes it over the transcript's own title when it matches transcripts to agendas
-- `stream_started_at` — when the live stream started, UTC; that moment is 0:00 on the video (backfilled meetings only)
+- `stream_started_at` — when the live stream started, UTC; that moment is 0:00 on the video (absent on uploads and on meetings synced before 2026-12-22)
 
 ---
 

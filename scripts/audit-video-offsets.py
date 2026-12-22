@@ -6,8 +6,9 @@ For every video part, computes the transcript span assigned to that part and
 checks it against offset_seconds + video duration, flags large/zero offsets,
 missing transcript_start_time on multi-part videos, and mismatches against
 the offset_seconds/transcript_start_time stored in data/meetings.db. A video
-that carries the time its stream went live (backfilled meetings) is also checked
-against that: see transcript-cleaner/processor/src/stream_start.py.
+that carries the time its stream went live is also checked against that (see
+transcript-cleaner/processor/src/stream_start.py), unless check-video-drift.py
+has already compared it with the audio near the end.
 
 Read-only. Prints a table sorted by severity. Does not modify any files.
 
@@ -203,7 +204,7 @@ def audit(tid=None, check_db=True):
             # (v) the stream's start time puts the first line somewhere else
             baseline_ts = tst or (segments[0][0] if segments else None)
             off_by = disagreement(v, meeting_date, baseline_ts)
-            if off_by is not None and abs(off_by) > MAX_DISAGREEMENT_SECONDS:
+            if off_by is not None and abs(off_by) > MAX_DISAGREEMENT_SECONDS and not v.get('drift_check'):
                 flags.append(f'START TIME DISAGREES: offset={offset}s is {off_by:+.0f}s from where '
                              f'the stream start ({v["stream_started_at"]}) puts {baseline_ts}')
                 severity += 3

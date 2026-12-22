@@ -181,7 +181,8 @@ def seconds_since(baseline_secs, secs):
     return elapsed
 
 
-def calculate_smart_duration(video_mapping_file: str, transcript_file: str, video_id: str) -> 'AudioWindow':
+def calculate_smart_duration(video_mapping_file: str, transcript_file: str, video_id: str,
+                             use_stream_start: bool = True) -> 'AudioWindow':
     """
     Calculate optimal Whisper audio extraction window using the transcript's
     first segment timestamp to estimate where speech begins in the video.
@@ -192,7 +193,7 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     that actually contains speech.  This dramatically reduces both download
     and Whisper processing time.
 
-    Stream start logic (backfilled meetings, any part):
+    Stream start logic (any part, unless use_stream_start is False):
         A video that carries `stream_started_at` says where its first transcript
         line should be, filler included, so listen around that spot only:
             start  = expected - STREAM_START_LEAD
@@ -289,7 +290,7 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     start = 0
 
     expected = None
-    if target.get('stream_started_at') and meeting_date:
+    if use_stream_start and target.get('stream_started_at') and meeting_date:
         expected = expected_offset(target, meeting_date, target.get('transcript_start_time') or first_ts)
 
     if expected is not None:
