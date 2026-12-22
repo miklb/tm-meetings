@@ -455,3 +455,20 @@ test('a cancelled meeting says so, whatever its agenda was labelled', () => {
   db.close();
   fs.rmSync(f.root, { recursive: true, force: true });
 });
+
+test('links stored with an old City address point to the current one', () => {
+  const f = makeFixture();
+  const doc = (n) => ({ title: 'PLANS.PDF', url: `https://tampagov.hylandcloud.com/${n}agendaonline/Documents/DownloadFileBytes/PLANS.PDF.pdf?meetingId=2608&itemId=1&publishId=9` });
+  f.meeting({ id: 2608, date: '2025-10-09', items: [f.item(1, 'NCA25-17568', { supportingDocuments: [doc(221), { ...doc(251), title: 'NEW.PDF' }] })] });
+  const p = path.join(f.dataDir, 'meeting_2608_2025-10-09.json');
+  fs.writeFileSync(p, JSON.stringify({ ...JSON.parse(fs.readFileSync(p, 'utf8')), sourceUrl: 'https://tampagov.hylandcloud.com/221agendaonline/Documents/ViewAgenda?meetingId=2608&type=agenda&doctype=1' }));
+
+  buildDatabase({ dataDir: f.dataDir, transcriptDir: f.transcriptDir, output: f.output, log: { info() {}, warn() {} } });
+  const db = new Database(f.output, { readonly: true });
+  assert.equal(db.prepare('SELECT source_url FROM meetings WHERE id = 2608').get().source_url,
+    'https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2608&type=agenda&doctype=1');
+  const urls = db.prepare('SELECT source_url FROM documents ORDER BY id').all().map((r) => r.source_url);
+  assert.deepEqual(urls, [doc(251).url, doc(251).url]);
+  db.close();
+  fs.rmSync(f.root, { recursive: true, force: true });
+});

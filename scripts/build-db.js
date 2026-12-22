@@ -28,6 +28,7 @@ const path = require('path');
 const Database = require('better-sqlite3');
 const glob = require('glob');
 const { applyWithdrawals, loadWithdrawn } = require('../agenda-scraper/lib/withdrawn-documents');
+const { ONBASE_PATH } = require('../agenda-scraper/lib/http-utils');
 
 const DEFAULTS = {
   dataDir: path.resolve(__dirname, '..', 'agenda-scraper', 'data'),
@@ -718,6 +719,15 @@ function findParent(addendum, meetingsOnDate) {
 }
 
 /**
+ * A stored OnBase link at the City's current address. The path carries the
+ * software version (221agendaonline, then 251agendaonline) and the old one
+ * stops working at each upgrade; the rest of the link stays good.
+ */
+function currentCityUrl(url) {
+  return url ? url.replace(/\/\d+agendaonline\//, `/${ONBASE_PATH}/`) : null;
+}
+
+/**
  * What a reader should know about a meeting's agenda before relying on it.
  * Null for agendas with item links and documents (Nov. 16, 2023 on).
  * @param {object} rec        the meeting's record
@@ -786,7 +796,7 @@ function importMeetings(db, meetings, addenda) {
         insertDoc.run({
           agenda_item_id: result.lastInsertRowid,
           title: doc.title || doc.originalText || 'Document',
-          source_url: doc.url || null,
+          source_url: currentCityUrl(doc.url),
           mirrored_url: doc.mirroredUrl || null,
           original_text: doc.originalText || null,
         });
@@ -803,7 +813,7 @@ function importMeetings(db, meetings, addenda) {
       title: buildTitle(rec.meetingType, rec.date, rec.data.meetingName),
       clerk_title: rec.data.meetingName || null,
       agenda_type: agendaType,
-      source_url: rec.data.sourceUrl || null,
+      source_url: currentCityUrl(rec.data.sourceUrl),
       item_count: rec.items.length,
       addendum_ids: null,
       agenda_note: agendaNote(rec),
