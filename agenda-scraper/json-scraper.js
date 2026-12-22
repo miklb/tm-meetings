@@ -137,8 +137,9 @@ const FILE_NUMBER = String.raw`[A-Z]{1,5}\d?[\s-]*\d{2,4}\s*-\s*\d{1,7}(?!\d)(?:
 const FILE_NUMBER_RE = new RegExp(String.raw`^\W*(?:${FILE_NUMBER_LABEL})?(${FILE_NUMBER}(?:\s*/\s*${FILE_NUMBER})*)`);
 // "TA/CPA25-19", "TA/CPA 26-05", "TA/CPA-23-01", "TA-CPA 23-05", "TA/CPA 26-11A"
 const PLAN_AMENDMENT_RE = new RegExp(String.raw`^\W*(?:${FILE_NUMBER_LABEL})?TA\s*[/-]\s*CPA[\s-]*(\d{2,4})\s*-\s*(\d{1,6}(?:[A-Z](?![A-Za-z]))?)(?!\d)`);
-// The clerk's label where there is no number: "File No. CIP-CIS FY26-30".
-const FILE_LABEL_RE = new RegExp(String.raw`^\W*${FILE_NUMBER_LABEL}([A-Z]{2,5}(?:[/-][A-Z]{2,5})?\d{0,4})(?![A-Za-z\d])`);
+// The clerk's label where there is no such number: "File No. CIP-CIS FY26-30",
+// "File No. CO2-26".
+const FILE_LABEL_RE = new RegExp(String.raw`^\W*${FILE_NUMBER_LABEL}([A-Z]{2,5}(?:[/-][A-Z]{2,5})?\d{0,4}(?:-\d{1,6})?)(?![A-Za-z\d])`);
 
 /**
  * File number of an agenda item, read from the head of its text only. Items

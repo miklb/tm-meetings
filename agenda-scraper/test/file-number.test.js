@@ -54,6 +54,8 @@ test('less common shapes', () => {
   assert.equal(extractFileNumber('0BFile No. CM24-5717/CM25-20837 – See Item 80'), 'CM24-5717/CM25-20837');
   assert.equal(extractFileNumber('File NO. F26-22365 (Part 1 of 2)'), 'F26-22365');
   assert.equal(extractFileNumber('File No. CIP-CIS FY26-30\nPublic hearing'), 'CIP-CIS', 'the clerk gave a label, not a number');
+  assert.equal(extractFileNumber('File No. CO2-26 (UNAN; Hurtak absent at vote)'), 'CO2-26');
+  assert.equal(extractFileNumber('File No. BA26-\nResolution'), 'BA26');
 });
 
 test('everything else extracts as before', () => {
