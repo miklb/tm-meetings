@@ -18,6 +18,27 @@ test('cleanTitle drops the file number line', () => {
   assert.equal(cleanTitle(null), '');
 });
 
+test('cleanTitle drops the whole file number and nothing else', () => {
+  const cases = {
+    'File No. TA/CPA25-18(UNAN; Viera absent)\nOrdinance': '(UNAN; Viera absent)\nOrdinance',
+    'File No. TA/CPA 23-19\nOrdinance': 'Ordinance',
+    'File No. TA-CPA 23-05\nOrdinance': 'Ordinance',
+    'File No. CM26-21834 / CM26-21835\nCode Enforcement': 'Code Enforcement',
+    'File No. BLC 23-122-C\nReview Hearing': 'Review Hearing',
+    'File No. CRA25 - 14616\nCRA Staff': 'CRA Staff',
+    'File No. CRA25-17037 - East Tampa Advisory': 'East Tampa Advisory',
+    'File No. INF25-15877Resolution making changes': 'Resolution making changes',
+    'File No. CM25-19259\n10-minute presentation': '10-minute presentation',
+    'File No. E2023-8 CH 27\nFirst public hearing': 'CH 27\nFirst public hearing',
+    'File No. HPC 2023-03 & HPC 2023-04 (UNAN)\nOrdinance': 'HPC 2023-03 & HPC 2023-04 (UNAN)\nOrdinance',
+    'File No. CIP & CIS 2024-2028\nOrdinance': 'CIP & CIS 2024-2028\nOrdinance',
+    '**File No. AB2-25-04** Public Hearing': 'Public Hearing',
+    'File No F26-23862\nResolution': 'Resolution',
+    'Election of Chair': 'Election of Chair',
+  };
+  for (const [title, want] of Object.entries(cases)) assert.equal(cleanTitle(title), want, title);
+});
+
 test('front matter, item, mirrored document and supporter line', () => {
   const md = meetingMarkdown(base, site);
   assert.ok(md.startsWith('---\ntitle: "City Council — December 3, 2026"\nurl: "https://meetings.example/meetings/7/"\n'));

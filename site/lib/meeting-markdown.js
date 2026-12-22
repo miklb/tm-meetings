@@ -6,10 +6,20 @@ const { seekPosition } = require('./seek-math.js');
 
 const yaml = (s) => JSON.stringify(String(s ?? '')); // a JSON string is valid YAML
 
-/** Strip the "File No. XX-XXXX" line the clerk's titles start with. */
+// One file number as the clerk writes it: "CM26-26209", "REZ-26-12",
+// "SU1-26-08-C", "TA/CPA 23-19", "BLC 23-122-C", "CRA25 - 14616". Capitals and
+// digits only, so text run onto it ("INF25-15877Resolution") keeps its word.
+const FILE_NUMBER = String.raw`(?:TA\s*[/-]\s*CPA|[A-Z]{1,5}\d?)[\s-]*\d{1,6}(?:\s*-\s*\d{1,6}){0,2}(?:-[A-Z](?![A-Za-z]))?(?!\d|\s*-\s*\d)`;
+const FILE_NUMBER_HEAD = new RegExp(
+  String.raw`^\W*[Ff]ile\s+[Nn]o\b\.?\s*(?:${FILE_NUMBER}(?:\s*/\s*${FILE_NUMBER})*(?!\s*&)(?:\**\s*[-–]\s+(?=[A-Z(]))?)?\**\s*`);
+
+/**
+ * Strip the "File No. XX-XXXX" the clerk's titles start with; the page prints
+ * the number itself. Without a number it can recognize, only "File No." goes.
+ */
 function cleanTitle(title) {
   if (!title) return '';
-  return title.replace(/^File No\.\s*[A-Z0-9-]+\s*\n?/i, '').trim();
+  return title.replace(FILE_NUMBER_HEAD, '').trim();
 }
 
 const oneLine = (s) => String(s || '').replace(/\s+/g, ' ').trim();
