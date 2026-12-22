@@ -720,14 +720,18 @@ function findParent(addendum, meetingsOnDate) {
 /**
  * What a reader should know about a meeting's agenda before relying on it.
  * Null for agendas with item links and documents (Nov. 16, 2023 on).
+ * @param {object} rec        the meeting's record
+ * @param {number} [addendumItems]  items folded in from its addenda
  */
-function agendaNote(data) {
+function agendaNote({ data, items }, addendumItems = 0) {
   if (data.postedAgendaDate) {
     const d = new Date(data.postedAgendaDate + 'T12:00:00');
     const posted = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-    return `The agenda the City has posted for this meeting is dated ${posted}, so its items are not listed here.`;
+    return `The agenda the City has posted for this meeting is dated ${posted}, so ` +
+      (addendumItems > 0 ? 'only items from the addendum are listed here.' : 'its items are not listed here.');
   }
   if (!data.preSwitch) return null;
+  if (items.length + addendumItems === 0) return 'The agenda the City has posted for this meeting has no numbered items.';
   return 'The City changed agenda systems in November 2023. For meetings before Nov. 16, 2023, ' +
     'its current system has item numbers and descriptions but no supporting documents.';
 }
@@ -752,7 +756,7 @@ function importMeetings(db, meetings, addenda) {
     VALUES (@agenda_item_id, @title, @source_url, @mirrored_url, @original_text)
   `);
   const attachAddendum = db.prepare(`
-    UPDATE meetings SET item_count = item_count + @added, addendum_ids = @addendum_ids WHERE id = @id
+    UPDATE meetings SET item_count = item_count + @added, addendum_ids = @addendum_ids, agenda_note = @agenda_note WHERE id = @id
   `);
 
   const stats = { meetings: 0, items: 0, documents: 0, addendaFolded: 0, addendaStandalone: 0 };
@@ -799,7 +803,7 @@ function importMeetings(db, meetings, addenda) {
       source_url: rec.data.sourceUrl || null,
       item_count: rec.items.length,
       addendum_ids: null,
-      agenda_note: agendaNote(rec.data),
+      agenda_note: agendaNote(rec),
     });
     stats.meetings++;
     insertItems(rec.meetingId, rec.items);
@@ -813,6 +817,7 @@ function importMeetings(db, meetings, addenda) {
     }
 
     const foldedInto = {};
+    const foldedItems = {};
     for (const a of [...addenda].sort((x, y) => x.meetingId - y.meetingId)) {
       const parent = findParent(a, byDate[a.date] || []);
       if (!parent) {
@@ -826,10 +831,12 @@ function importMeetings(db, meetings, addenda) {
       }
       insertItems(parent.meetingId, a.items, a);
       (foldedInto[parent.meetingId] ||= []).push(a.meetingId);
+      foldedItems[parent.meetingId] = (foldedItems[parent.meetingId] || 0) + a.items.length;
       attachAddendum.run({
         id: parent.meetingId,
         added: a.items.length,
         addendum_ids: JSON.stringify(foldedInto[parent.meetingId]),
+        agenda_note: agendaNote(parent, foldedItems[parent.meetingId]),
       });
       stats.addendaFolded++;
       log.info(`  Addendum ${a.meetingId} → meeting ${parent.meetingId} (${a.date}, ${a.items.length} items)`);
