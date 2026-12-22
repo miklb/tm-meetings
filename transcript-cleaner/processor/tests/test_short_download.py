@@ -125,7 +125,7 @@ def test_an_empty_transcription_is_not_saved(monkeypatch, tmp_path):
                                       '--model', 'small', '--output', str(out), '--', 'ToqvR52RiyI'])
     with pytest.raises(SystemExit) as exc:
         tw.main()
-    assert exc.value.code == 1
+    assert exc.value.code == tw.NO_SPEECH_EXIT  # not 1: the download was fine
     assert not out.exists()
 
 

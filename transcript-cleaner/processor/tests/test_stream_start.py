@@ -215,6 +215,48 @@ def test_window_starts_at_zero_when_the_stream_started_late(tmp_path):
     assert _window(tmp_path, late) == (0, 240)
 
 
+def _dec17(tmp_path):
+    """12/17/26 part 2: the opening line is stamped 6.5 minutes before it was said."""
+    part2 = upload("x7H5cCRyz0o", "TCC PM 12/17/26", "2026-12-17T17:56:57Z", "PT3H3M41S",
+                   part=2, transcript_start_time="12:57:15PM")
+    data = _data_dir(tmp_path, meeting_id=2724, date="2026-12-17", lines=[
+        "9:07:20AM", "11:58:04AM", "12:57:15PM", "1:03:53PM", "1:03:55PM", "1:03:56PM", "1:03:58PM"])
+    mapping = data / "video_mapping_2724.json"
+    mapping.write_text(json.dumps({"meeting_id": 2724, "meeting_date": "2026-12-17", "videos": [part2]}))
+    return part2, mapping, data / "processed" / "processed_transcript_2724_2026-12-17.json"
+
+
+def test_window_reaches_the_lines_after_an_opening_stamped_too_early(tmp_path):
+    part2, mapping, transcript = _dec17(tmp_path)
+    # stream start + 27 s, then 401 s to the fourth line and a minute more
+    assert tuple(calculate_smart_duration(str(mapping), str(transcript), part2["video_id"])) == (0, 27 + 401 + 60)
+
+
+def _run_one(monkeypatch, tmp_path, exit_codes):
+    """process_single_video with the transcriber's exit codes supplied; returns its result and the lengths asked for."""
+    part2, mapping, transcript = _dec17(tmp_path)
+    asked = []
+
+    def run(cmd, **kwargs):
+        asked.append(int(cmd[cmd.index("--duration") + 1]))
+        return process_video.subprocess.CompletedProcess(cmd, exit_codes[len(asked) - 1], stderr="")
+    monkeypatch.setattr(process_video.subprocess, "run", run)
+    monkeypatch.setattr(process_video.time, "sleep", lambda *a: None)
+    monkeypatch.setattr(process_video, "whisper_cache_path", lambda *a: tmp_path / "cache" / "none.json")
+    monkeypatch.setattr(process_video, "calculate_offset", lambda *a, **k: 27)
+    return process_video.process_single_video(part2, transcript, mapping, "small", "2026-12-17"), asked
+
+
+def test_silence_in_the_short_window_tries_the_longer_one(monkeypatch, tmp_path):
+    result, asked = _run_one(monkeypatch, tmp_path, [process_video.NO_SPEECH_EXIT, 0])
+    assert (result["status"], result["offset"], asked) == ("success", 27, [488, 900])
+
+
+def test_a_refused_download_is_not_asked_for_again(monkeypatch, tmp_path):
+    result, asked = _run_one(monkeypatch, tmp_path, [1])
+    assert (result["status"], len(asked)) == ("transcription_failed", 1)
+
+
 def test_without_a_start_time_the_window_is_the_usual_one(tmp_path):
     assert _window(tmp_path, {"video_id": "new", "part": 1}) == (0, 300 + 190 + 180)
 

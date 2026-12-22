@@ -231,6 +231,9 @@ def transcribe_video(video_id, duration=300, model_name='base', start=0):
     return segments
 
 
+NO_SPEECH_EXIT = 4  # the audio came through and nobody spoke in it: listen elsewhere
+
+
 def main():
     import argparse
     # Import here to avoid circular imports when used as a library
@@ -268,7 +271,7 @@ def main():
     # every re-run instead of transcribing again.
     if not segments:
         logger.error("No speech in the Whisper output for %s; not saving %s", video_id, output_file)
-        sys.exit(1)
+        sys.exit(NO_SPEECH_EXIT)
 
     # Save to JSON
     output_data = {

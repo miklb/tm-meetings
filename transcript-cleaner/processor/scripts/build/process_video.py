@@ -44,6 +44,7 @@ from src.stream_start import ESTIMATE
 from src.transcript_gap_detector import (
     BOUNDARY_FLOOR_MINUTES, detect_gaps, save_gaps_to_mapping, select_part_boundaries,
 )
+from scripts.build.transcribe_with_whisper import NO_SPEECH_EXIT
 from scripts.build.match_whisper_to_transcript import (
     calculate_offset,
     calculate_smart_duration,
@@ -220,6 +221,13 @@ def process_single_video(
     duration = window.duration
     result["duration_used"] = duration
 
+    def listen_longer(why: str) -> dict:
+        logger.warning("  ⚠️  Part %d: %s in the %d minutes around the expected spot; "
+                       "trying the longer window", part, why, duration // 60)
+        time.sleep(YTDLP_DELAY_SECONDS)
+        return process_single_video(video, transcript_path, mapping_path, model, meeting_date,
+                                    use_stream_start=False)
+
     # 3b: Transcribe with Whisper (cached)
     cache_file = whisper_cache_path(video_id, model, audio_start, duration)
     cache_file.parent.mkdir(parents=True, exist_ok=True)
@@ -262,6 +270,9 @@ def process_single_video(
             env=_SUBPROCESS_ENV,
         )
         logger.debug("--- transcribe_with_whisper exited (rc=%d) ---", transcribe_result.returncode)
+        if (transcribe_result.returncode == NO_SPEECH_EXIT
+                and video.get("stream_started_at") and use_stream_start):
+            return listen_longer("nobody spoke")
         if transcribe_result.returncode != 0:
             logger.error("  ❌ Whisper transcription failed for Part %d", part)
             for line in transcribe_result.stderr.strip().splitlines():
@@ -281,11 +292,7 @@ def process_single_video(
         result["offset"] = int(round(offset))
         result["status"] = "success"
     elif video.get("stream_started_at") and use_stream_start:
-        logger.warning("  ⚠️  Part %d: no match in the %d minutes around the expected spot; "
-                       "trying the longer window", part, duration // 60)
-        time.sleep(YTDLP_DELAY_SECONDS)
-        return process_single_video(video, transcript_path, mapping_path, model, meeting_date,
-                                    use_stream_start=False)
+        return listen_longer("no match")
     else:
         logger.error("  ❌ Part %d: could not match Whisper output to transcript", part)
         result["status"] = "match_failed"

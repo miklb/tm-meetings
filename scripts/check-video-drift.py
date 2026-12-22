@@ -50,8 +50,15 @@ HEARD_DIR = os.path.join(vo.MAPPING_DIR, 'whisper_cache')  # not in git
 PAUSE_SECONDS = 20        # between downloads
 HALF_WINDOW = 90          # seconds of audio either side of the spot
 WIDE_HALF_WINDOW = 300    # tried once when nothing matches: the video may be minutes out
-OPENING_WORDS = 8
-MIN_RATIO = 0.85
+# How much of a line has to be heard. Checked 2026-12-22 against 1,095 lines whose
+# place was known: 24 words at .65 finds 80% of them, 8 words at .85 found 50%
+# (Whisper garbles names), and as few land in the wrong place (2%).
+LINE_WORDS = 24
+MIN_RATIO = 0.65
+LEAD_WORDS = 4            # one of the first few has to be there: that is the moment we want
+SECONDS_PER_WORD = 0.35
+ENOUGH_LINES = 5          # a stretch with this many is as good as any
+SPOT_ROOM_SECONDS = 300   # how far to move from the spot asked for to get them
 AGREE_SECONDS = 4         # lines this close to each other back one measurement
 MIN_LINES = 2
 
@@ -60,22 +67,49 @@ class DownloadFailed(Exception):
     """YouTube would not give the audio. Stop, rather than keep asking."""
 
 
+def opening(text):
+    """The words of a line to listen for, or None when they could be anywhere
+    ("Thank you. Thank you very much.")."""
+    target = vo.normalize_words(text)[:LINE_WORDS]
+    return target if len(target) >= 7 and len(set(target)) >= 6 else None
+
+
+def busy_spot(openings, at, room, width):
+    """Middle of the stretch, up to `width` seconds long, with the most lines to
+    listen for, within `room` seconds of `at`; the nearest one when several have
+    enough. A three-minute public comment has one line in it, so the exact spot
+    asked for may have nothing to match. None when there is nothing in reach.
+    `openings` is sorted."""
+    best = None
+    for i, first in enumerate(openings):
+        group = [t for t in openings[i:] if t - first <= width]
+        middle = (group[0] + group[-1]) / 2
+        if abs(middle - at) <= room:
+            rank = (min(len(group), ENOUGH_LINES), -abs(middle - at))
+            if best is None or rank > best[0]:
+                best = rank, middle
+    return best and best[1]
+
+
 def line_drifts(lines, words, half_window):
-    """For each transcript line, how far its opening words are from where they
-    should be. `lines` is [(predicted_seconds, text)], `words` [(WORD, seconds)]."""
+    """For each transcript line, how far its first word is from where it should be.
+    `lines` is [(predicted_seconds, text)], `words` [(WORD, seconds)]."""
     out = []
     for index, (predicted, text) in enumerate(lines):
-        target = vo.normalize_words(text)[:OPENING_WORDS]
-        if len(target) < 7 or len(set(target)) < 6:
-            continue  # "Thank you. Thank you very much." matches anywhere
+        target = opening(text)
+        if target is None:
+            continue
+        lead = {w: k for k, w in reversed(list(enumerate(target[:LEAD_WORDS])))}
         near = [(w, t) for w, t in words if abs(t - predicted) <= half_window]
         best, heard = 0.0, None
-        for i in range(len(near) - len(target) + 1):
-            if near[i][0] != target[0]:
-                continue  # its first word has to be there: that is the moment we want
-            ratio = SequenceMatcher(None, target, [w for w, _ in near[i:i + len(target)]]).ratio()
+        for i, (word, t) in enumerate(near):
+            if word not in lead:
+                continue
+            k = lead[word]
+            said = [w for w, _ in near[max(0, i - k):max(0, i - k) + len(target)]]
+            ratio = SequenceMatcher(None, target, said, autojunk=False).ratio()
             if ratio > best:
-                best, heard = ratio, near[i][1]
+                best, heard = ratio, t - SECONDS_PER_WORD * k
         if best >= MIN_RATIO:
             out.append((index, heard - predicted))
     return out
@@ -94,9 +128,10 @@ def agreed_drift(drifts):
 
 
 def make_measure(video, part_segments, baseline, listen=None):
-    """measure(at) for sync_points.survey. `listen(start, end)` returns the words
-    heard in that stretch of video, timed from the start of the video."""
+    """measure(at, room) for sync_points.survey. `listen(start, end)` returns the
+    words heard in that stretch of video, timed from the start of the video."""
     duration = vo.parse_iso_duration(video.get('duration')) or 0
+    openings = sorted(since(baseline, s['secs']) for s in part_segments if opening(s['text']))
 
     def listen_online(start, end):
         from scripts.build.transcribe_with_whisper import download_audio_sample
@@ -126,7 +161,10 @@ def make_measure(video, part_segments, baseline, listen=None):
 
     listen = listen or listen_online
 
-    def measure(at):
+    def measure(at, room=SPOT_ROOM_SECONDS):
+        at = busy_spot(openings, at, room, 2 * HALF_WINDOW - 30)
+        if at is None:
+            return None  # nobody starts a line there that could be recognized
         for half in (HALF_WINDOW, WIDE_HALF_WINDOW):
             centre = video['offset_seconds'] + at
             start, end = max(0, centre - half), centre + half

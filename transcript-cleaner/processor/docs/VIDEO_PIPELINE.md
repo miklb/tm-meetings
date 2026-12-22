@@ -203,7 +203,7 @@ pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
 
 - It writes `video_mapping_<ID>.json` with the parts in the order they ran, `stream_started_at` on each, and `transcript_start_time` on part 2 on. It leaves an existing mapping alone.
 - It prints `LOOK` for lines no video holds and for videos the City uploaded afterward. Those have no start time, so they are never chosen; add one by hand if it fills a hole.
-- `calculate_smart_duration` listens to five minutes around the expected spot, from one minute before it to four after, instead of the first 10 to 25 minutes. Most of those were filler.
+- `calculate_smart_duration` listens to five minutes around the expected spot, from one minute before it to four after, instead of the first 10 to 25 minutes. Most of those were filler. It goes on longer, up to 15 minutes, until the fourth line is due: the opening line is sometimes stamped minutes before anyone speaks (12/17/26 part 2, by six and a half).
 - A stream can lose time partway through (1/23/25 slips about 50 seconds by noon), and only the audio shows that.
 - `scripts/audit-video-offsets.py` compares each offset with the start time and flags a difference over 30 seconds, allowing for the usual 9. The archive pipeline then records the meeting as failed and its videos stay off the site until someone looks.
 - `scripts/build-db.js` also leaves out a chosen meeting's videos until all of them have an offset.
@@ -213,8 +213,8 @@ pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
 
 Videos are still found by title, and Whisper still sets the offset. `youtube_fetcher.py` also saves when the stream started and ended, which takes no extra request, and with that:
 
-1. The opening listen is five minutes around the expected spot, not the first 10 to 25. If nothing matches there, it falls back to the longer window.
-2. `archive-meeting.sh` listens to three minutes near the end of each video (`check-video-drift.py --late-first`). If the offset still holds, that is all. If not, it finds where it stopped and saves a sync point.
+1. The opening listen is five minutes around the expected spot, not the first 10 to 25. If nobody speaks or nothing matches there, it falls back to the longer window.
+2. `archive-meeting.sh` listens to three minutes near the end of each video (`check-video-drift.py --late-first`), picking a stretch where several people start speaking, since one long public comment gives it nothing to match. If the offset still holds, that is all. If not, it finds where it stopped and saves a sync point.
 3. The audit compares the offset with the start time, unless step 2 has settled it against the audio.
 
 With the mid-meeting check that is about 11 minutes of audio per video, where the opening alone used to take 10 to 25. Clips are deleted once they are read.

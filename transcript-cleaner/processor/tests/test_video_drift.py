@@ -101,6 +101,42 @@ def test_late_first_looks_for_the_slip_when_the_end_is_out():
     assert len(calls) <= 6
 
 
+def test_it_moves_off_a_long_public_comment():
+    """12/17/26 part 1: the minutes asked for held one speaker, so nothing could match."""
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
+    end = 3 * 3600
+    segments = [s for s in segments if not end - 280 < s["secs"] - START < end - 20]
+    samples, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert len(calls) == 1 and points == [] and samples[0]["lines"] >= drift.ENOUGH_LINES
+    assert samples[0]["at"] > end - 500
+
+
+def test_it_does_not_listen_where_no_line_starts():
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
+    segments = [s for s in segments if s["secs"] - START < 3 * 3600 - 700] + segments[-1:]
+    segments[-1]["text"] = "Thank you."
+    samples, _, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert len(calls) == len(samples) == 1
+
+
+def test_busy_spot():
+    assert drift.busy_spot([], 1000, 300, 150) is None
+    assert drift.busy_spot([100], 1000, 300, 150) is None
+    assert drift.busy_spot([800, 990, 1000, 1010], 900, 300, 150) == 1000
+    enough = [700, 710, 720, 730, 740, 1000, 1010, 1020, 1030, 1040, 1050]
+    assert drift.busy_spot(enough, 1025, 400, 150) == 1025  # nearest of those with enough
+
+
+def test_a_line_is_found_with_its_names_garbled():
+    text = "Yes. I am roxie lackman. Roxie lackman, speaking as a City of Tampa resident and member of the board"
+    said = "YES I M ROXY LACHMAN ROXY LACHMAN SPEAKING AS A CITY OF TAMPA RESIDENT AND MEMBER OF THE BOARD".split()
+    words = [(w, 500 + 0.35 * i) for i, w in enumerate(said)]
+    assert drift.line_drifts([(501.0, text)], words, 90) == [(0, -1.0)]
+    # its opening words cut off: placed from the first one that was heard
+    (_, late), = drift.line_drifts([(501.0, text)], words[1:], 90)
+    assert abs(late + 1.0) < 0.01
+
+
 def test_a_short_video_starts_from_its_stream_time():
     mapping, segments, video, listen, _ = meeting(3600, lambda t: 0)
     mapping["meeting_date"] = "2025-01-23"
@@ -181,7 +217,7 @@ def test_it_listens_near_both_ends_and_every_45_minutes():
 def test_a_noisy_measure_cannot_run_forever():
     seen = []
 
-    def measure(at):
+    def measure(at, room=None):
         seen.append(at)
         return {"at": at, "from": stamp(START + int(at)), "drift": 50 * (len(seen) % 2), "lines": 2}
 

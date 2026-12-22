@@ -181,6 +181,16 @@ def seconds_since(baseline_secs, secs):
     return elapsed
 
 
+def _seconds_after_first(segments, first_ts):
+    """When each line from `first_ts` on was said, in seconds after it."""
+    times = [s.get('timestamp', '') for s in segments]
+    if first_ts not in times:
+        return []
+    baseline = parse_timestamp_to_seconds(first_ts)
+    return [seconds_since(baseline, parse_timestamp_to_seconds(t))
+            for t in times[times.index(first_ts):] if t]
+
+
 def calculate_smart_duration(video_mapping_file: str, transcript_file: str, video_id: str,
                              use_stream_start: bool = True) -> 'AudioWindow':
     """
@@ -198,6 +208,7 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
         line should be, filler included, so listen around that spot only:
             start  = expected - STREAM_START_LEAD
             duration = STREAM_START_LEAD + STREAM_START_TAIL
+        and on to the fourth line when that comes later still.
         The rest of the rules are for videos without one.
 
     Part 1 logic (transcript-based):
@@ -244,6 +255,12 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     # the full window. With a 2- or 3-minute tail a few went wrong by up to 16 min.
     STREAM_START_LEAD = 60
     STREAM_START_TAIL = 240
+    # The first line is sometimes stamped minutes before anyone speaks (12/17/26
+    # part 2: stamped 12:57:15, said around 1:03:40, seconds before the roll
+    # call), so go on until a few lines after it are due.
+    STREAM_START_LINES = 4
+    STREAM_START_LINES_TAIL = 60
+    STREAM_START_MAX_TAIL = 900
 
     # Schedule windows (seconds from midnight)
     MORNING_WINDOW_START = 8 * 3600       # 8:00 AM
@@ -275,6 +292,7 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
     # --- Read first segment timestamp from transcript ---
     first_speech_seconds = None
     first_ts = ''
+    segments = []
     try:
         with open(transcript_file, 'r') as f:
             transcript = json.load(f)
@@ -297,7 +315,10 @@ def calculate_smart_duration(video_mapping_file: str, transcript_file: str, vide
         # Below zero when the stream started after the first line was said
         speech_at = max(0, int(expected))
         start = max(0, speech_at - STREAM_START_LEAD)
-        duration = speech_at + STREAM_START_TAIL - start
+        due = _seconds_after_first(segments, target.get('transcript_start_time') or first_ts)
+        reach = [t + STREAM_START_LINES_TAIL for t in due[:STREAM_START_LINES]]
+        tail = max([STREAM_START_TAIL] + [t for t in reach if t <= STREAM_START_MAX_TAIL])
+        duration = speech_at + tail - start
         reason = (f"Part {part} — first line expected at {expected:.0f}s "
                   f"from the time the stream started")
     elif part == 1:
