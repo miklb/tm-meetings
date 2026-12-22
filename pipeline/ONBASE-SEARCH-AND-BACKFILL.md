@@ -46,10 +46,6 @@ transcripts are done; agendas are done through 2023. What's left is in issue
   about 26 GB going by a sample. Run
   `mirror-documents.js <id> ...` where `agenda-scraper/.env` is. It skips what is
   already stored, so it can be stopped and restarted.
-- **Walk-ons missing from some addenda.** The static addendum parser wants a
-  "Walk-on:" label or an item number. Plain ones are dropped. Checked against
-  55 addenda on 2026-12-22: 2558, 2633, 2652, 2758, 2823, 2830, 2967, 2984 and
-  3013 each have one that is not stored.
 - **After a pull,** compare item numbers and file numbers with the minutes, and
   pull again under the transcript's type if a transcript is left at a temporary id.
 - **Pull past meetings with `json-scraper.js <id> --type <type>`,** not
