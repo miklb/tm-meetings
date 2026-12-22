@@ -202,6 +202,42 @@ def test_a_drop_away_from_the_change_of_clocks_is_still_found():
     assert 0 <= clock_seconds(points[0]["from"]) - START - 2000 <= 200
 
 
+def _opening(first_said, second_at):
+    """An opening line heard at `first_said`, stamped at the offset, with the next line `second_at` after it."""
+    chair = "Welcome to Tampa City Council. We would like to call this evening's meeting to order"
+    segments = [{"ts": stamp(START), "secs": START, "text": chair},
+                {"ts": stamp(START + second_at), "secs": START + second_at, "text": "Here."},
+                {"ts": stamp(START + second_at + 3), "secs": START + second_at + 3, "text": "Here."}]
+    words = [(w, first_said + 0.35 * i) for i, w in enumerate(drift.vo.normalize_words(chair))]
+    return segments, words
+
+
+def test_an_opening_line_stamped_early_gets_its_own_place():
+    video = {"offset_seconds": 28}
+    segments, words = _opening(410, 398)
+    points = drift.pin_first_line([], video, segments, START, words)
+    assert points == [{"from": "9:07:00AM", "offset_seconds": 410}, {"from": stamp(START + 398), "offset_seconds": 28}]
+    video["sync_points"] = points
+    assert [offset_at(video, START, s["secs"]) for s in segments] == [410, 28, 28]
+    # 7/31/25: said just before the roll call, so some of it runs past the next line's stamp
+    # and Whisper missed how it began
+    segments, words = _opening(559, 39)
+    for heard in (words, words[7:]):
+        pinned = drift.pin_first_line([], {"offset_seconds": 525}, segments, START, heard)[0]["offset_seconds"]
+        assert abs(pinned - 559) <= 2
+    assert drift.pin_first_line([], {"offset_seconds": 525}, segments, START, words[-6:]) == []
+    segments, words = _opening(410, 398)
+    later = [{"from": "9:40:00AM", "offset_seconds": 1}]
+    assert drift.pin_first_line(later, {"offset_seconds": 28}, segments, START, words) == points + later
+
+
+def test_an_opening_line_in_its_place_is_left_alone():
+    for said, second in ((29, 398), (435, 398), (20, 398), (32, 3)):  # right; after the next line; early; no gap
+        segments, words = _opening(said, second)
+        assert drift.pin_first_line([], {"offset_seconds": 28}, segments, START, words) == []
+    assert drift.pin_first_line([], {"offset_seconds": 28}, segments, START, []) == []
+
+
 def test_two_drops_are_found_and_placed():
     """The shape of 1/23/25: 32 s lost after two hours, 20 more half an hour later."""
     mapping, segments, video, listen, _ = meeting(

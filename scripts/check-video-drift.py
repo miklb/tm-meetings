@@ -27,6 +27,7 @@ only if that is out does it look for where, to within `--window` seconds.
 Without --write nothing is changed. Exits 1 when a part could not be measured.
 """
 import argparse
+import glob
 import importlib.util
 import json
 import os
@@ -40,7 +41,8 @@ from statistics import median
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
 from src.stream_start import ESTIMATE, expected_offset  # noqa: E402
-from src.sync_points import STEP_WINDOW_SECONDS, clock_changes, points_from, since, survey  # noqa: E402
+from src.sync_points import (STEP_SECONDS, STEP_WINDOW_SECONDS, clock_changes, offset_at,  # noqa: E402
+                             points_from, since, survey)
 
 _spec = importlib.util.spec_from_file_location(
     'verify_offset', os.path.join(REPO_ROOT, 'scripts', 'verify-offset.py'))
@@ -56,6 +58,7 @@ WIDE_HALF_WINDOW = 300    # tried once when nothing matches: the video may be mi
 # (Whisper garbles names), and as few land in the wrong place (2%).
 LINE_WORDS = 24
 MIN_RATIO = 0.65
+RUN_WORDS = 7             # or this many in a row, when an opening line's start was missed
 LEAD_WORDS = 4            # one of the first few has to be there: that is the moment we want
 SECONDS_PER_WORD = 0.35
 ENOUGH_LINES = 5          # a stretch with this many is as good as any
@@ -191,6 +194,51 @@ def make_measure(video, part_segments, baseline, listen=None, changes=()):
     return measure
 
 
+def opening_words(video):
+    """What Whisper heard at the start when the video was synced, or [] if it wasn't kept."""
+    saved = glob.glob(os.path.join(HEARD_DIR, f"{glob.escape(video['video_id'])}_*min.json"))
+    saved += glob.glob(os.path.join(HEARD_DIR, f"{glob.escape(video['video_id'])}_*_skip*s_*s.json"))
+    words = []
+    for path in saved:
+        with open(path) as f:
+            heard = [(w, x['start']) for s in json.load(f).get('segments') or []
+                     for x in s.get('words') or [] for w in vo.normalize_words(x['word'])[:1]]
+        words = max(words, heard, key=len)
+    return words
+
+
+def run_drift(predicted, text, words, half_window):
+    """How far a line is from where it should be, from its longest run of words
+    heard in a row, or None. For one whose start Whisper missed: a microphone
+    coming on after the chair has begun."""
+    target = opening(text) or []
+    near = [(w, t) for w, t in words if abs(t - predicted) <= half_window]
+    run = SequenceMatcher(None, target, [w for w, _ in near], autojunk=False).find_longest_match()
+    if run.size < RUN_WORDS:
+        return None
+    return near[run.b][1] - SECONDS_PER_WORD * run.a - predicted
+
+
+def pin_first_line(points, video, part_segments, baseline, words):
+    """The chair's opening line is sometimes stamped well before it was said: 37
+    seconds on 7/31/25, six minutes on 12/17/26. When the words from the start
+    have it, give that one line its own place and leave the rest alone."""
+    if len(part_segments) < 2 or not words:
+        return points
+    first, second = part_segments[:2]
+    rest = offset_at({**video, 'sync_points': points}, baseline, second['secs'])
+    gap = since(baseline, second['secs'])
+    room = gap + 15  # to hear all of it
+    found = line_drifts([(rest, first['text'])], words, room)
+    late = found[0][1] if found else run_drift(rest, first['text'], words, room)
+    # Said later than its stamp, and before the line after it
+    if late is None or not STEP_SECONDS < late <= gap + STEP_SECONDS:
+        return points
+    return [{'from': first['ts'], 'offset_seconds': int(round(rest + late))},
+            {'from': second['ts'], 'offset_seconds': rest}] + [
+                p for p in points if p['from'] not in (first['ts'], second['ts'])]
+
+
 def check_part(mapping, segments, video, listen=None, window=STEP_WINDOW_SECONDS, late_first=False):
     """Samples and sync points for one video, or a reason it couldn't be measured."""
     context = vo.part_context(mapping, segments, video.get('part', 1))
@@ -215,7 +263,8 @@ def check_part(mapping, segments, video, listen=None, window=STEP_WINDOW_SECONDS
                      length, window, late_first, changes)
     if not samples:
         return None, None, 'no lines matched the audio'
-    return samples, points_from(samples, video['offset_seconds'], part_segments[0]['ts'], changes), None
+    points = points_from(samples, video['offset_seconds'], part_segments[0]['ts'], changes)
+    return samples, pin_first_line(points, video, part_segments, baseline, opening_words(video)), None
 
 
 def main():

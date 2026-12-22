@@ -229,7 +229,9 @@ One offset holds for a whole video only if the stream never lost time and the tr
 
 About half the transcripts stamp part of a meeting `07:58:51PM` and the rest `7:59:28PM`. Those look like two captioning computers trading off, each with its own clock. On 7/31/25 every line from 7:59:28PM on is 27 seconds off from the lines before it. `clock_changes()` in `src/sync_points.py` finds those lines, so a step there needs no hunting. Hours 10 to 12 look the same on both, so a change in late morning doesn't show.
 
-`scripts/check-video-drift.py` finds them. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, one for each change of clocks, and more only when one of those is out. Without the flag it listens at least every 45 minutes along each video.
+The chair's opening line is sometimes stamped well before it was said, by six minutes on 12/17/26 part 2. When the words Whisper heard at the start have it, that line gets a sync point of its own and the next line goes back to the video's offset.
+
+`scripts/check-video-drift.py` finds where a sync stops holding. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, one for each change of clocks, and more only when one of those is out. Without the flag it listens at least every 45 minutes along each video.
 
 ---
 
