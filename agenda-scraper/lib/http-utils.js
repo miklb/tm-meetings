@@ -427,10 +427,10 @@ function parseAddendumSections(html) {
  * Fallback parser for static addendum documents (Word-converted HTML with no
  * loadAgendaItem links). Some addenda — e.g. CRA addenda — are published as
  * plain documents where items sit in two-column tables: a numbered first cell
- * ("4.") for existing agenda items, or an underlined "Walk-on:" label for
- * new business. Returns the same item shape as parseAgendaTable, with
- * agendaItemId null and addendumSection already assigned from the
- * surrounding section headers.
+ * ("4.") for existing agenda items, or a "Walk-on:" label for new business.
+ * Any other table under the walk-ons heading is new business too. Returns the
+ * same item shape as parseAgendaTable, with addendumSection already assigned
+ * from the surrounding section headers and agendaItemId null unless linked.
  * @param {string} html - Agenda HTML
  * @param {Function} extractFileNumber - File number extraction function
  * @returns {Array} - Array of agenda item objects
@@ -473,11 +473,15 @@ function parseStaticAddendumItems(html, extractFileNumber) {
 
     const numberMatch = label.match(/^(\d+)\./);
     const isWalkon = /^walk[-\s]?ons?\b/i.test(label);
-    if (!numberMatch && !isWalkon) return;
+    // Under the walk-ons heading the label is optional: the cell can be blank
+    // or say something else ("Unfinished Business").
+    const isUnlabelled = currentSection === 'walkons' && $el.parents('table').length === 0;
+    if (!numberMatch && !isWalkon && !isUnlabelled) return;
+    const itemLink = ($cells.eq(1).find('a[href*="loadAgendaItem"]').attr('href') || '').match(/loadAgendaItem\((\d+)/);
 
     items.push({
       number: numberMatch ? parseInt(numberMatch[1], 10) : null,
-      agendaItemId: null,
+      agendaItemId: itemLink ? itemLink[1] : null,
       rawText: contentText,
       linkId: null,
       extractedFileNumber: extractFileNumber ? extractFileNumber(contentText) : null,
@@ -486,6 +490,20 @@ function parseStaticAddendumItems(html, extractFileNumber) {
   });
 
   return items;
+}
+
+/**
+ * Add an addendum's walk-ons to the items read from its links. They have no
+ * number, and often no link, so neither parseAgendaTable nor addSkippedItems
+ * sees them (OnBase 2558, 2758, 2823, 2984, 3013).
+ * @param {string} html - Agenda HTML
+ * @param {Array} agendaItems - Items found so far
+ * @param {Function} extractFileNumber - File number extraction function
+ * @returns {Array} - The items, walk-ons last
+ */
+function addWalkOnItems(html, agendaItems, extractFileNumber) {
+  const walkOns = parseStaticAddendumItems(html, extractFileNumber).filter((item) => item.number === null);
+  return walkOns.length ? [...agendaItems, ...walkOns] : agendaItems;
 }
 
 /**
@@ -684,6 +702,7 @@ module.exports = {
   parseAgendaSections,
   parseAddendumSections,
   parseStaticAddendumItems,
+  addWalkOnItems,
   ITEM_LINKS_SINCE,
   isPreSwitchAgenda,
   titleDates,

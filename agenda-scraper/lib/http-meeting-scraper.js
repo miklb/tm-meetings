@@ -26,6 +26,7 @@ const {
   parseAgendaSections,
   parseAddendumSections,
   parseStaticAddendumItems,
+  addWalkOnItems,
   isPreSwitchAgenda,
   titleDates,
   wrongAgendaDate,
@@ -372,6 +373,8 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
       extractFileNumber
     );
     console.log(`[HTTP] Static addendum fallback found ${agendaItems.length} item(s)`);
+  } else if (isAddendum) {
+    agendaItems = addWalkOnItems(agendaHtml, agendaItems, extractFileNumber);
   }
 
   const postedAgendaDate = isAddendum ? null : wrongAgendaDate(agendaHtml, titleDates(html));
