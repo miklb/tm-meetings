@@ -22,7 +22,17 @@
       "duration": "PT1H2M55S",
       "chapters": [],
       "transcript_start_time": "01:35:34PM",
-      "offset_seconds": 338
+      "offset_seconds": 338,
+      "drift_check": {
+        "checked_at": "2026-12-22T20:29:45Z",
+        "samples": [
+          {
+            "at": "02:29:33PM",
+            "off_by": 0.3,
+            "lines": 9
+          }
+        ]
+      }
     }
   ]
 }

@@ -157,7 +157,28 @@
           "seconds": 21070
         }
       ],
-      "offset_seconds": 550
+      "offset_seconds": 550,
+      "sync_points": [
+        {
+          "from": "9:05:10AM",
+          "offset_seconds": 565
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-22T20:27:21Z",
+        "samples": [
+          {
+            "at": "9:08:47AM",
+            "off_by": 14.5,
+            "lines": 5
+          },
+          {
+            "at": "3:06:16PM",
+            "off_by": 15.0,
+            "lines": 6
+          }
+        ]
+      }
     }
   ]
 }
