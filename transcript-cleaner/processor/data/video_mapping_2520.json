@@ -1,0 +1,35 @@
+{
+  "meeting_id": 2520,
+  "meeting_date": "2023-11-30",
+  "videos": [
+    {
+      "video_id": "jytldGEl9u8",
+      "title": "TCC 11/30/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-12-01T05:38:15Z",
+      "duration": "PT3H6M42S",
+      "stream_started_at": "2023-11-30T13:56:19Z",
+      "chapters": [],
+      "offset_seconds": 632
+    },
+    {
+      "video_id": "CkyEruJtPdM",
+      "title": "TCC Pt.2 11/30/23",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-12-01T09:59:49Z",
+      "duration": "PT3H1M29S",
+      "stream_started_at": "2023-11-30T18:26:59Z",
+      "transcript_start_time": "01:33:25PM",
+      "chapters": [],
+      "offset_seconds": 393
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-22T17:23:36Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}

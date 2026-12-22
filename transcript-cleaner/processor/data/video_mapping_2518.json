@@ -1,0 +1,27 @@
+{
+  "meeting_id": 2518,
+  "meeting_date": "2023-12-14",
+  "videos": [
+    {
+      "video_id": "5XbCOMONSFA",
+      "title": "CRA 12/14/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-12-14T18:31:07Z",
+      "duration": "PT4H23M7S",
+      "stream_started_at": "2023-12-14T13:56:24Z",
+      "chapters": []
+    },
+    {
+      "video_id": "yIdVeSJq6tg",
+      "title": "CRA  Pt.2 12/14/23",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-12-15T13:21:37Z",
+      "duration": "PT3H8M40S",
+      "stream_started_at": "2023-12-14T18:32:48Z",
+      "transcript_start_time": "01:42:33PM",
+      "chapters": []
+    }
+  ]
+}

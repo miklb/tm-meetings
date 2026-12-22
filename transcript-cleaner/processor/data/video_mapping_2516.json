@@ -1,0 +1,28 @@
+{
+  "meeting_id": 2516,
+  "meeting_date": "2023-11-16",
+  "videos": [
+    {
+      "video_id": "7nQ5oSXEVt4",
+      "title": "TCC 11/16/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-11-17T05:24:25Z",
+      "duration": "PT3H6M7S",
+      "stream_started_at": "2023-11-16T13:55:34Z",
+      "chapters": [],
+      "offset_seconds": 588
+    },
+    {
+      "video_id": "IZWs7MwasCo",
+      "title": "TCC 11/16/23 PT. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-11-17T09:34:44Z",
+      "duration": "PT2H59M4S",
+      "stream_started_at": "2023-11-16T18:24:59Z",
+      "transcript_start_time": "1:35:45PM",
+      "chapters": []
+    }
+  ]
+}
