@@ -10,8 +10,9 @@ corrected; it listens again between the two samples until it has the spot, and
 records a sync point there (see transcript-cleaner/processor/src/sync_points.py).
 
 Every sample is a request to YouTube, and YouTube has blocked this address before.
-The archive pipeline runs this with --late-first: one listen near the end, and
-more only when that is out. Without it, expect five or more per video.
+The archive pipeline runs this with --late-first: one listen near the end, one
+more for each time the captions change computers (sync_points.clock_changes), and
+the rest only when one of those is out. Without it, expect five or more per video.
 
 Usage (pipeline venv):
     python3 scripts/check-video-drift.py --tid <TID>           # measure and print
@@ -39,7 +40,7 @@ from statistics import median
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
 from src.stream_start import ESTIMATE, expected_offset  # noqa: E402
-from src.sync_points import STEP_WINDOW_SECONDS, points_from, since, survey  # noqa: E402
+from src.sync_points import STEP_WINDOW_SECONDS, clock_changes, points_from, since, survey  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location(
     'verify_offset', os.path.join(REPO_ROOT, 'scripts', 'verify-offset.py'))
@@ -127,11 +128,13 @@ def agreed_drift(drifts):
     return median(x for _, x in best), min(i for i, _ in best), len(best)
 
 
-def make_measure(video, part_segments, baseline, listen=None):
+def make_measure(video, part_segments, baseline, listen=None, changes=()):
     """measure(at, room) for sync_points.survey. `listen(start, end)` returns the
     words heard in that stretch of video, timed from the start of the video."""
     duration = vo.parse_iso_duration(video.get('duration')) or 0
-    openings = sorted(since(baseline, s['secs']) for s in part_segments if opening(s['text']))
+    timed = [(since(baseline, s['secs']), s) for s in part_segments]
+    openings = sorted(t for t, s in timed if opening(s['text']))
+    starts = [c['first'] for c in changes]
 
     def listen_online(start, end):
         from scripts.build.transcribe_with_whisper import download_audio_sample
@@ -162,7 +165,10 @@ def make_measure(video, part_segments, baseline, listen=None):
     listen = listen or listen_online
 
     def measure(at, room=SPOT_ROOM_SECONDS):
-        at = busy_spot(openings, at, room, 2 * HALF_WINDOW - 30)
+        # Only lines stamped by the same clock as the one at `at`
+        low = max((t for t in starts if t <= at), default=float('-inf'))
+        high = min((t for t in starts if t > at), default=float('inf'))
+        at = busy_spot([t for t in openings if low <= t < high], at, room, 2 * HALF_WINDOW - 30)
         if at is None:
             return None  # nobody starts a line there that could be recognized
         for half in (HALF_WINDOW, WIDE_HALF_WINDOW):
@@ -172,7 +178,7 @@ def make_measure(video, part_segments, baseline, listen=None):
                 end = min(end, duration)
             if end - start < 20:
                 return None
-            lines = [(video['offset_seconds'] + since(baseline, s['secs']), s) for s in part_segments]
+            lines = [(video['offset_seconds'] + t, s) for t, s in timed if low <= t < high]
             lines = [(p, s) for p, s in lines if start <= p <= end]
             found = agreed_drift(line_drifts([(p, s['text']) for p, s in lines], listen(start, end), half))
             if found:
@@ -202,10 +208,14 @@ def check_part(mapping, segments, video, listen=None, window=STEP_WINDOW_SECONDS
     length = max(since(baseline, s['secs']) for s in part_segments)
     if duration:
         length = min(length, max(0, duration - video['offset_seconds']))
-    samples = survey(make_measure(video, part_segments, baseline, listen), length, window, late_first)
+    changes = [c for c in clock_changes([s['ts'] for s in part_segments],
+                                        [since(baseline, s['secs']) for s in part_segments])
+               if c['first'] < length]
+    samples = survey(make_measure(video, part_segments, baseline, listen, changes),
+                     length, window, late_first, changes)
     if not samples:
         return None, None, 'no lines matched the audio'
-    return samples, points_from(samples, video['offset_seconds'], part_segments[0]['ts']), None
+    return samples, points_from(samples, video['offset_seconds'], part_segments[0]['ts'], changes), None
 
 
 def main():

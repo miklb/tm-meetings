@@ -8,6 +8,10 @@ be corrected during a meeting too. For those a video carries
 
     "sync_points": [{"from": "11:12:40AM", "offset_seconds": 505}, ...]
 
+Many transcripts stamp part of a meeting 07:58:51PM and the rest 7:59:28PM: two
+captioning computers, each with its own clock. On 7/31/25 every line is 27 seconds
+off from exactly the line where that changes, so clock_changes() says where to listen.
+
 From that transcript time on, use that offset instead. It means what
 `offset_seconds` means: position = offset + (line's time - the part's first line's
 time). scripts/check-video-drift.py measures and writes them;
@@ -25,6 +29,8 @@ STEP_SECONDS = 4
 STEP_WINDOW_SECONDS = 150
 MAX_SPACING_SECONDS = 45 * 60
 MAX_SAMPLES = 24
+# A sample this close to a change of clocks speaks for that side of it
+BESIDE_SECONDS = 400
 
 _CLOCK_RE = re.compile(r"^(\d{1,2}):(\d{2}):(\d{2})\s*([AP])M$")
 
@@ -65,8 +71,28 @@ def sample_times(length: float) -> list[float]:
     return [first + (last - first) * i / steps for i in range(steps + 1)]
 
 
+def clock_changes(stamps: list[str], times: list[float]) -> list[dict]:
+    """
+    Where the stamps go from 07:58:51PM to 7:59:28PM or back: [{"last", "first", "from"}],
+    the seconds of the last line before and the first line after, and that line's stamp.
+    Hours 10 to 12 look the same either way, so a change among them shows only as
+    the two being far apart, or not at all.
+    """
+    changes, before = [], None
+    for stamp, at in zip(stamps, times):
+        hour = stamp.split(":")[0]
+        if len(hour) == 2 and hour[0] != "0":
+            continue
+        padded = len(hour) == 2
+        if before and before[0] != padded:
+            changes.append({"last": before[1], "first": at, "from": stamp})
+        before = (padded, at)
+    return changes
+
+
 def survey(measure: Callable[..., Optional[dict]], length: float,
-           window: float = STEP_WINDOW_SECONDS, late_first: bool = False) -> list[dict]:
+           window: float = STEP_WINDOW_SECONDS, late_first: bool = False,
+           changes: list[dict] = ()) -> list[dict]:
     """
     Measure across the part, then close in on every step between two samples.
 
@@ -76,7 +102,8 @@ def survey(measure: Callable[..., Optional[dict]], length: float,
     a spot between two samples stays between them.
 
     `window` is how closely to place a step. With `late_first` it listens near the
-    end before anything else, and stops there if the offset still holds.
+    end before anything else, and at the end of each clock's stretch when `changes`
+    has any, and stops there if the offset still holds.
     """
     samples: list[dict] = []
     tried: list[float] = []
@@ -95,29 +122,48 @@ def survey(measure: Callable[..., Optional[dict]], length: float,
         # Nothing may match in the last minutes (votes, a recess): step back
         if not any(take(max(times[-1] - back, length / 2)) for back in (0, 600, 1500)):
             return []
-        if abs(samples[0]["drift"]) <= STEP_SECONDS:
+        for change in changes:
+            take(change["last"])
+        if all(abs(s["drift"]) <= STEP_SECONDS for s in samples):
             return samples
         times = [times[0]] if len(times) > 1 else []
+    else:
+        times = sorted(times + [c["first"] for c in changes])
     for at in times:
         take(at)
+
+    def closer(a: dict, b: dict) -> Optional[tuple]:
+        """Where to listen next for the step between two samples, or None when it is placed."""
+        for c in changes:
+            if a["at"] <= c["last"] and c["first"] <= b["at"] and c["first"] - c["last"] <= window:
+                for side in (c["last"], c["first"]):
+                    if side not in tried:
+                        return (side,)
+                if c["last"] - a["at"] <= BESIDE_SECONDS and b["at"] - c["first"] <= BESIDE_SECONDS:
+                    return None  # the clocks changed there, and it was heard on both sides
+        middle = (a["at"] + b["at"]) / 2
+        if b["at"] - a["at"] <= window or any(abs(middle - t) < 30 for t in tried):
+            return None
+        return middle, (b["at"] - a["at"]) / 4
+
     while len(tried) < MAX_SAMPLES:
         for a, b in zip(samples, samples[1:]):
-            middle = (a["at"] + b["at"]) / 2
-            if (abs(b["drift"] - a["drift"]) > STEP_SECONDS
-                    and b["at"] - a["at"] > window
-                    and not any(abs(middle - t) < 30 for t in tried)):
-                take(middle, (b["at"] - a["at"]) / 4)
+            spot = closer(a, b) if abs(b["drift"] - a["drift"]) > STEP_SECONDS else None
+            if spot:
+                take(*spot)
                 break
         else:
             break
     return samples
 
 
-def points_from(samples: list[dict], offset_seconds: float, first_line: str) -> list[dict]:
+def points_from(samples: list[dict], offset_seconds: float, first_line: str,
+                changes: list[dict] = ()) -> list[dict]:
     """
     Turn samples into sync points. None are needed while the drift stays within
     STEP_SECONDS of zero. When the first sample is already out, the opening
-    offset itself is, so its point starts at the part's first line.
+    offset itself is, so its point starts at the part's first line. A step with a
+    change of clocks in it starts at that line, not at the first one that was heard.
     """
     points: list[dict] = []
     level: list[float] = [0.0]
@@ -129,6 +175,8 @@ def points_from(samples: list[dict], offset_seconds: float, first_line: str) -> 
             points[-1]["offset_seconds"] = int(round(offset_seconds + median(level)))
             continue
         level = [s["drift"]]
-        points.append({"from": first_line if i == 0 else s["from"],
+        switched = [c["from"] for c in changes
+                    if i and samples[i - 1]["at"] <= c["last"] and c["first"] <= s["at"]]
+        points.append({"from": first_line if i == 0 else switched[-1] if switched else s["from"],
                        "offset_seconds": int(round(offset_seconds + s["drift"]))})
     return points

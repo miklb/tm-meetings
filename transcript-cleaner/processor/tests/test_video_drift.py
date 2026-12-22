@@ -9,7 +9,7 @@ import random
 from pathlib import Path
 
 from scripts.build.match_whisper_to_transcript import save_offset_to_mapping
-from src.sync_points import clock_seconds, offset_at, points_from, sample_times, survey
+from src.sync_points import clock_changes, clock_seconds, offset_at, points_from, sample_times, survey
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 _spec = importlib.util.spec_from_file_location("check_video_drift", REPO_ROOT / "scripts" / "check-video-drift.py")
@@ -153,6 +153,53 @@ def test_a_steady_video_needs_no_sync_point():
     assert reason is None and points == []
     assert samples[0]["at"] < 300 and samples[-1]["at"] > 3 * 3600 - 300
     assert len(calls) == len(samples) == 5  # nothing to close in on
+
+
+def two_clocks(length, change, lost):
+    """7/31/25: stamps lose their leading zero at the line where the other clock takes over."""
+    mapping, segments, video, listen, calls = meeting(length, lost)
+    for s in segments:
+        if s["secs"] - START < change and len(s["ts"]) == 9:
+            s["ts"] = "0" + s["ts"]
+    return mapping, segments, video, listen, calls
+
+
+def test_a_change_of_clocks_is_read_from_the_stamps():
+    stamps = ["07:58:51PM", "7:59:28PM", "10:05:00PM", "12:10:00AM", "01:00:00AM"]
+    assert clock_changes(stamps, [0, 37, 7569, 15069, 18069]) == [
+        {"last": 0, "first": 37, "from": "7:59:28PM"}, {"last": 37, "first": 18069, "from": "01:00:00AM"}]
+    assert clock_changes(["9:59:00AM", "10:00:00AM", "1:30:00PM"], [0, 60, 12660]) == []
+
+
+def test_two_clocks_that_agree_cost_one_more_listen():
+    mapping, segments, video, listen, calls = two_clocks(3000, 2000, lambda t: 0)
+    samples, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert len(calls) == len(samples) == 2 and points == []
+
+
+def test_a_step_between_two_clocks_starts_at_the_line_where_they_change():
+    mapping, segments, video, listen, calls = two_clocks(3000, 2000, lambda t: 0 if t < 2000 else 27)
+    _, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert points == [{"from": stamp(START + 2000), "offset_seconds": OFFSET - 27}]
+    assert len(calls) == 4  # the end, both sides of the change, and the opening
+
+
+def test_a_clock_that_is_only_out_in_the_middle_is_caught():
+    """Its own stretch is checked even when the end of the video is right."""
+    mapping, segments, video, listen, _ = meeting(3200, lambda t: 30 if 900 <= t < 2100 else 0)
+    for s in segments:
+        if 900 <= s["secs"] - START < 2100:
+            s["ts"] = "0" + s["ts"]
+    _, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert points == [{"from": "0" + stamp(START + 900), "offset_seconds": OFFSET - 30},
+                      {"from": stamp(START + 2100), "offset_seconds": OFFSET}]
+
+
+def test_a_drop_away_from_the_change_of_clocks_is_still_found():
+    mapping, segments, video, listen, _ = two_clocks(3000, 600, lambda t: 0 if t < 2000 else 40)
+    _, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert [p["offset_seconds"] for p in points] == [OFFSET - 40]
+    assert 0 <= clock_seconds(points[0]["from"]) - START - 2000 <= 200
 
 
 def test_two_drops_are_found_and_placed():

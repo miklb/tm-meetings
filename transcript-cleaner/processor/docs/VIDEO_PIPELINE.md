@@ -214,7 +214,7 @@ pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
 Videos are still found by title, and Whisper still sets the offset. `youtube_fetcher.py` also saves when the stream started and ended, which takes no extra request, and with that:
 
 1. The opening listen is five minutes around the expected spot, not the first 10 to 25. If nobody speaks or nothing matches there, it falls back to the longer window.
-2. `archive-meeting.sh` listens to three minutes near the end of each video (`check-video-drift.py --late-first`), picking a stretch where several people start speaking, since one long public comment gives it nothing to match. If the offset still holds, that is all. If not, it finds where it stopped and saves a sync point.
+2. `archive-meeting.sh` listens to three minutes near the end of each video (`check-video-drift.py --late-first`), picking a stretch where several people start speaking, since one long public comment gives it nothing to match. It also listens once where the transcript changes clocks (below). If the offset still holds, that is all. If not, it finds where it stopped and saves a sync point.
 3. The audit compares the offset with the start time, unless step 2 has settled it against the audio.
 
 With the mid-meeting check that is about 11 minutes of audio per video, where the opening alone used to take 10 to 25. Clips are deleted once they are read.
@@ -227,7 +227,9 @@ A link should start just before the person speaks. Measured on 625 lines in 95 s
 
 One offset holds for a whole video only if the stream never lost time and the transcript's clock was right throughout. Where it stops holding, the video carries `sync_points`, each a transcript time and the offset to use from then on. `build-db.js` stores them and `seek-math.js` applies them.
 
-`scripts/check-video-drift.py` finds them. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, and more only when that is out. Without the flag it listens at least every 45 minutes along each video.
+About half the transcripts stamp part of a meeting `07:58:51PM` and the rest `7:59:28PM`. Those look like two captioning computers trading off, each with its own clock. On 7/31/25 every line from 7:59:28PM on is 27 seconds off from the lines before it. `clock_changes()` in `src/sync_points.py` finds those lines, so a step there needs no hunting. Hours 10 to 12 look the same on both, so a change in late morning doesn't show.
+
+`scripts/check-video-drift.py` finds them. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, one for each change of clocks, and more only when one of those is out. Without the flag it listens at least every 45 minutes along each video.
 
 ---
 
