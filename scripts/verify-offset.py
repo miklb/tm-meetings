@@ -32,6 +32,9 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAPPING_DIR = os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor', 'data')
 PROCESSED_DIR = os.path.join(MAPPING_DIR, 'processed')
 
+sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
+from src.sync_points import offset_at  # noqa: E402
+
 NON_WORD_RE = re.compile(r'[^A-Z0-9 ]')
 BRACKET_RE = re.compile(r'\[[^\]]*\]')
 
@@ -327,7 +330,7 @@ def verdict_for(drift):
 
 def run_candidate(mapping_video, baseline, seg, clip_dir, keep_wav, url):
     seg_secs = seg['secs']
-    predicted = mapping_video['offset_seconds'] + (seg_secs - baseline)
+    predicted = offset_at(mapping_video, baseline, seg_secs) + (seg_secs - baseline)
     duration_secs = parse_iso_duration(mapping_video.get('duration')) or (predicted + 3600)
     clip_start_abs = max(0, predicted - CLIP_HALF_WINDOW)
     clip_end_abs = min(duration_secs, predicted + CLIP_HALF_WINDOW)

@@ -4,6 +4,9 @@
 // seconds into a YouTube video. A video's offset_seconds says where its
 // baseline transcript timestamp lands in the video, so a segment's position is
 //   offset_seconds + (segment wall-clock − baseline wall-clock).
+// Where a video slips partway through, its sync_points replace offset_seconds
+// from a transcript time on (transcript-cleaner/processor/src/sync_points.py).
+// A link starts LEAD_IN_SECONDS before that, so the speaker's first word is heard.
 // Evening sessions can run past midnight (meeting 2652 ends at 3:04 AM), so
 // the wall-clock difference must wrap: a segment that reads earlier than its
 // baseline by more than half a day happened the next morning, not before the
@@ -11,6 +14,11 @@
 
 export const SECONDS_PER_DAY = 86400;
 export const WRAP_THRESHOLD = SECONDS_PER_DAY / 2;
+
+// Measured 2026-12-22 on 625 lines in 95 synced videos: the computed position
+// is within -2 to +4 s of the first word, and 39% of links started just after
+// it. Three seconds earlier, 7% do, and 89% start within 5 s before it.
+export const LEAD_IN_SECONDS = 3;
 
 /**
  * Parse a transcript wall-clock timestamp like "9:15:50AM" or "01:02:10 PM"
@@ -78,8 +86,19 @@ export function pickVideo(videos, segSec, meetingBaseline) {
   return { video: best, elapsed: bestElapsed };
 }
 
+/** The offset in force `elapsed` seconds after the video's baseline. */
+export function offsetAt(video, baselineSec, elapsed) {
+  let offset = video.offset_seconds || 0;
+  for (const point of video.sync_points || []) {
+    const from = parseTimestampToSec(point.from);
+    if (from !== null && elapsed >= secondsSince(baselineSec, from)) offset = point.offset_seconds;
+  }
+  return offset;
+}
+
 /**
- * Resolve a segment timestamp to a video position.
+ * Resolve a segment timestamp to the video position a link should start at,
+ * LEAD_IN_SECONDS before the line was said.
  * Returns { seconds, videoPart, videoId } or null when it cannot.
  */
 export function seekPosition(segTimestamp, videos, meetingBaseline) {
@@ -88,6 +107,7 @@ export function seekPosition(segTimestamp, videos, meetingBaseline) {
   if (segSec === null) return null;
   const pick = pickVideo(videos, segSec, meetingBaseline);
   if (!pick) return null;
-  const seconds = Math.max(0, (pick.video.offset_seconds || 0) + pick.elapsed);
+  const offset = offsetAt(pick.video, resolveBaselineSec(pick.video, meetingBaseline), pick.elapsed);
+  const seconds = Math.max(0, offset + pick.elapsed - LEAD_IN_SECONDS);
   return { seconds, videoPart: pick.video.part, videoId: pick.video.video_id };
 }

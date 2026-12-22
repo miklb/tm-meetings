@@ -209,6 +209,16 @@ pipeline/archive-meeting.sh 2513 2023-11-02 --skip-agenda --skip-site --no-sync
 - `scripts/build-db.js` also leaves out a chosen meeting's videos until all of them have an offset.
 - New meetings don't use any of this. They have no `stream_started_at`, so both checks skip them.
 
+### Links: lead-in and sync points
+
+**Files:** `site/lib/seek-math.js`, `src/sync_points.py`, `scripts/check-video-drift.py`
+
+A link should start just before the person speaks. Measured on 625 lines in 95 synced videos (2026-12-22, opening minutes only), the computed position is within 2 seconds early to 4 late of the first word for nine lines in ten, and 39% started just after it. Links now start `LEAD_IN_SECONDS` (3) sooner: 7% start after the first word and 89% start within 5 seconds before it.
+
+One offset holds for a whole video only if the stream never lost time and the transcript's clock was right throughout. Where it stops holding, the video carries `sync_points`, each a transcript time and the offset to use from then on. `build-db.js` stores them and `seek-math.js` applies them.
+
+`scripts/check-video-drift.py --tid <ID> [--write]` finds them by listening at several places in each video. Every place is a request to YouTube, which has blocked this address before, so the pipeline doesn't run it.
+
 ---
 
 ## Data Schema

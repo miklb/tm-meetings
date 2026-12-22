@@ -339,9 +339,14 @@ test('videos chosen by stream start stay off the site until every one is synced'
   assert.equal(count(), 0);
   assert.ok(f.logs.some((l) => /1 mapping\(s\) skipped \(not synced yet\)/.test(l)));
 
-  save([video(1, 400), video(2, 0)]); // a measured 0 is an offset
+  const points = [{ from: '11:15:00AM', offset_seconds: 370 }];
+  save([{ ...video(1, 400), sync_points: points }, video(2, 0)]); // a measured 0 is an offset
   f.build();
   assert.equal(count(), 2);
+  const db = f.open();
+  assert.deepEqual(JSON.parse(one(db, 'SELECT sync_points AS p FROM videos WHERE part = 1').p), points);
+  assert.equal(one(db, 'SELECT sync_points AS p FROM videos WHERE part = 2').p, null);
+  db.close();
 });
 
 // ---------------------------------------------------------------------------

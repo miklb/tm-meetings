@@ -110,7 +110,8 @@ CREATE TABLE IF NOT EXISTS videos (
   published_at TEXT,
   duration TEXT,
   offset_seconds INTEGER DEFAULT 0,
-  transcript_start_time TEXT
+  transcript_start_time TEXT,
+  sync_points TEXT
 );
 
 CREATE TABLE IF NOT EXISTS video_chapters (
@@ -493,7 +494,7 @@ function importVideos(db, opts) {
     'SELECT id FROM meetings WHERE transcript_source_id = ? LIMIT 1'
   );
   const insertVideo = db.prepare(
-    'INSERT INTO videos (meeting_id, video_id, title, part, session, published_at, duration, offset_seconds, transcript_start_time) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
+    'INSERT INTO videos (meeting_id, video_id, title, part, session, published_at, duration, offset_seconds, transcript_start_time, sync_points) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
   );
   const insertChapter = db.prepare(
     'INSERT INTO video_chapters (video_db_id, chapter_index, title, timestamp, seconds) VALUES (?, ?, ?, ?, ?)'
@@ -554,6 +555,7 @@ function importVideos(db, opts) {
           v.duration || null,
           v.offset_seconds ?? 0,
           v.transcript_start_time || null,
+          v.sync_points && v.sync_points.length ? JSON.stringify(v.sync_points) : null,
         );
         const videoDbId = result.lastInsertRowid;
         totalVideos++;

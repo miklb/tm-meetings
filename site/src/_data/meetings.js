@@ -111,7 +111,7 @@ module.exports = function () {
   `);
   const stmtVideos = db.prepare(`
     SELECT id AS db_id, video_id, title, part, session,
-           published_at, duration, offset_seconds, transcript_start_time
+           published_at, duration, offset_seconds, transcript_start_time, sync_points
     FROM videos
     WHERE meeting_id = ?
     ORDER BY part
@@ -156,7 +156,11 @@ module.exports = function () {
     const videos = m.has_video
       ? stmtVideos.all(m.id).map((v) => {
           const { db_id, ...rest } = v;
-          return { ...rest, chapters: stmtChapters.all(db_id) };
+          return {
+            ...rest,
+            sync_points: rest.sync_points ? JSON.parse(rest.sync_points) : [],
+            chapters: stmtChapters.all(db_id),
+          };
         })
       : [];
 

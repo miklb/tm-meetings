@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""
+Check that a meeting's video links stay right to the end, not just at the start.
+
+Listens to short stretches of each video: near the start, near the end, and at
+least every 45 minutes between. In each it finds the transcript's lines in what
+Whisper hears and measures how far they are from where offset_seconds puts them.
+If that changes partway, the stream dropped time or the transcript's clock was
+corrected; it listens again between the two samples until it has the spot, and
+records a sync point there (see transcript-cleaner/processor/src/sync_points.py).
+
+Every sample is a request to YouTube, five or more per video, and YouTube has
+blocked this address before. So the archive pipeline does not run this: use it by
+hand, on a meeting there is a reason to doubt.
+
+Usage (pipeline venv):
+    python3 scripts/check-video-drift.py --tid <TID>           # measure and print
+    python3 scripts/check-video-drift.py --tid <TID> --write   # and save sync points
+
+Without --write nothing is changed. Exits 1 when a part could not be measured.
+"""
+import argparse
+import importlib.util
+import json
+import os
+import sys
+import tempfile
+from datetime import datetime, timezone
+from difflib import SequenceMatcher
+from statistics import median
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
+from src.sync_points import points_from, since, survey  # noqa: E402
+
+_spec = importlib.util.spec_from_file_location(
+    'verify_offset', os.path.join(REPO_ROOT, 'scripts', 'verify-offset.py'))
+vo = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(vo)
+
+HALF_WINDOW = 90          # seconds of audio either side of the spot
+WIDE_HALF_WINDOW = 300    # tried once when nothing matches: the video may be minutes out
+OPENING_WORDS = 8
+MIN_RATIO = 0.85
+AGREE_SECONDS = 4         # lines this close to each other back one measurement
+MIN_LINES = 2
+
+
+def line_drifts(lines, words, half_window):
+    """For each transcript line, how far its opening words are from where they
+    should be. `lines` is [(predicted_seconds, text)], `words` [(WORD, seconds)]."""
+    out = []
+    for index, (predicted, text) in enumerate(lines):
+        target = vo.normalize_words(text)[:OPENING_WORDS]
+        if len(target) < 7 or len(set(target)) < 6:
+            continue  # "Thank you. Thank you very much." matches anywhere
+        near = [(w, t) for w, t in words if abs(t - predicted) <= half_window]
+        best, heard = 0.0, None
+        for i in range(len(near) - len(target) + 1):
+            if near[i][0] != target[0]:
+                continue  # its first word has to be there: that is the moment we want
+            ratio = SequenceMatcher(None, target, [w for w, _ in near[i:i + len(target)]]).ratio()
+            if ratio > best:
+                best, heard = ratio, near[i][1]
+        if best >= MIN_RATIO:
+            out.append((index, heard - predicted))
+    return out
+
+
+def agreed_drift(drifts):
+    """The largest group of lines that agree, as (median drift, first index, count), or None."""
+    best = []
+    for _, d in drifts:
+        group = [(i, x) for i, x in drifts if abs(x - d) <= AGREE_SECONDS]
+        if len(group) > len(best):
+            best = group
+    if len(best) < MIN_LINES:
+        return None
+    return median(x for _, x in best), min(i for i, _ in best), len(best)
+
+
+def make_measure(video, part_segments, baseline, url, clip_dir, listen=None):
+    """measure(at) for sync_points.survey. `listen(start, end)` returns the words
+    heard in that stretch of video, timed from the start of the video."""
+    duration = vo.parse_iso_duration(video.get('duration')) or 0
+
+    def listen_online(start, end):
+        path = os.path.join(clip_dir, f'{int(start)}.wav')
+        if not vo.extract_clip(url, start, end, path):
+            return []
+        try:
+            return [(w, t + start) for w, t in vo.transcribe(path)]
+        finally:
+            if os.path.exists(path):
+                os.remove(path)
+
+    listen = listen or listen_online
+
+    def measure(at):
+        for half in (HALF_WINDOW, WIDE_HALF_WINDOW):
+            centre = video['offset_seconds'] + at
+            start, end = max(0, centre - half), centre + half
+            if duration:
+                end = min(end, duration)
+            if end - start < 20:
+                return None
+            lines = [(video['offset_seconds'] + since(baseline, s['secs']), s) for s in part_segments]
+            lines = [(p, s) for p, s in lines if start <= p <= end]
+            found = agreed_drift(line_drifts([(p, s['text']) for p, s in lines], listen(start, end), half))
+            if found:
+                drift, first, count = found
+                seg = lines[first][1]
+                return {'at': since(baseline, seg['secs']), 'from': seg['ts'],
+                        'drift': round(drift, 1), 'lines': count}
+        return None
+
+    return measure
+
+
+def check_part(mapping, segments, video, listen=None):
+    """Samples and sync points for one video, or a reason it couldn't be measured."""
+    context = vo.part_context(mapping, segments, video.get('part', 1))
+    if context is None or context == 'AMBIGUOUS':
+        return None, None, 'part boundaries are not set'
+    baseline, part_segments, _ = context
+    if not part_segments or video.get('offset_seconds') is None:
+        return None, None, 'not synced yet'
+    url = None
+    if listen is None:
+        url, _ = vo.get_direct_url(video['video_id'])
+        if not url:
+            return None, None, 'no playable stream'
+    duration = vo.parse_iso_duration(video.get('duration')) or 0
+    length = max(since(baseline, s['secs']) for s in part_segments)
+    if duration:
+        length = min(length, max(0, duration - video['offset_seconds']))
+    with tempfile.TemporaryDirectory() as clip_dir:
+        samples = survey(make_measure(video, part_segments, baseline, url, clip_dir, listen), length)
+    if not samples:
+        return None, None, 'no lines matched the audio'
+    return samples, points_from(samples, video['offset_seconds'], part_segments[0]['ts']), None
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--tid', type=int, required=True)
+    ap.add_argument('--write', action='store_true', help='save sync points in the mapping file')
+    args = ap.parse_args()
+
+    path = os.path.join(vo.MAPPING_DIR, f'video_mapping_{args.tid}.json')
+    mapping = vo.load_mapping(args.tid)
+    segments = vo.load_segments(args.tid) or []
+    missed = 0
+    for video in sorted(mapping.get('videos', []), key=lambda v: v.get('part', 1)):
+        samples, points, reason = check_part(mapping, segments, video)
+        name = f"{mapping.get('meeting_date')} {args.tid} part {video.get('part', 1)}"
+        if reason:
+            missed += 1
+            print(f'{name}: not measured, {reason}')
+            continue
+        print(f'{name}: ' + ', '.join(f"{s['from']} {s['drift']:+.0f}s" for s in samples))
+        for p in points:
+            print(f"    from {p['from']} use {p['offset_seconds']}s "
+                  f"({p['offset_seconds'] - video['offset_seconds']:+.0f}s)")
+        if args.write:
+            video.pop('sync_points', None)
+            if points:
+                video['sync_points'] = points
+            video['drift_check'] = {
+                'checked_at': datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z'),
+                'samples': [{'at': s['from'], 'off_by': s['drift'], 'lines': s['lines']} for s in samples],
+            }
+    if args.write:
+        with open(path, 'w') as f:
+            f.write(json.dumps(mapping, indent=2) + '\n')
+    return 1 if missed else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

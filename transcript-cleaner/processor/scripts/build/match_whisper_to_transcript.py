@@ -98,6 +98,10 @@ def save_offset_to_mapping(video_mapping_file: str, video_id: str, offset: float
                 logger.info("  Offset changed for %s; clearing recorded verification (%s)",
                             video_id, mapping['verification'].get('status'))
                 del mapping['verification']
+            if video.get('offset_seconds') != new_offset:
+                # Measured against the old offset (scripts/check-video-drift.py)
+                video.pop('sync_points', None)
+                video.pop('drift_check', None)
             video['offset_seconds'] = new_offset
             updated = True
             break

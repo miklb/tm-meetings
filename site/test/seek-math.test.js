@@ -9,6 +9,7 @@ import {
   pickVideo,
   seekPosition,
   SECONDS_PER_DAY,
+  LEAD_IN_SECONDS,
 } from '../lib/seek-math.js';
 
 test('parseTimestampToSec handles clerk formats', () => {
@@ -44,7 +45,7 @@ test('post-midnight segment seeks forward instead of clamping to 0', () => {
   // Before the fix: 607 + (11096 − 61585) < 0 → clamped to 0
   const pos = seekPosition('3:04:56AM', singlePart, '5:06:25PM');
   assert.deepEqual(pos, {
-    seconds: 607 + (parseTimestampToSec('3:04:56AM') - parseTimestampToSec('5:06:25PM') + SECONDS_PER_DAY),
+    seconds: 607 + (parseTimestampToSec('3:04:56AM') - parseTimestampToSec('5:06:25PM') + SECONDS_PER_DAY) - LEAD_IN_SECONDS,
     videoPart: 1,
     videoId: 'QsXC_3wOViE',
   });
@@ -52,12 +53,37 @@ test('post-midnight segment seeks forward instead of clamping to 0', () => {
 });
 
 test('same-day segment math is unchanged', () => {
-  assert.equal(seekPosition('5:16:25PM', singlePart, '5:06:25PM').seconds, 607 + 600);
+  assert.equal(seekPosition('5:16:25PM', singlePart, '5:06:25PM').seconds, 607 + 600 - LEAD_IN_SECONDS);
   // A stamp 5 s before the baseline subtracts from the offset…
-  assert.equal(seekPosition('5:06:20PM', singlePart, '5:06:25PM').seconds, 602);
+  assert.equal(seekPosition('5:06:20PM', singlePart, '5:06:25PM').seconds, 602 - LEAD_IN_SECONDS);
   // …and only a negative result clamps to 0
   const tiny = [{ video_id: 't', part: 1, offset_seconds: 3, transcript_start_time: null }];
   assert.equal(seekPosition('5:06:20PM', tiny, '5:06:25PM').seconds, 0);
+});
+
+test('a link starts a little before the line was said, never before the video does', () => {
+  assert.equal(LEAD_IN_SECONDS, 3);
+  assert.equal(seekPosition('5:06:25PM', singlePart, '5:06:25PM').seconds, 604);
+  const atOnce = [{ video_id: 'x', part: 1, offset_seconds: 2, transcript_start_time: null }];
+  assert.equal(seekPosition('5:06:25PM', atOnce, '5:06:25PM').seconds, 0);
+});
+
+test('sync points replace the offset from their time on', () => {
+  // 1/23/25 part 1: right at first, then out by about 32 s and later 52 s
+  const slipped = [{ video_id: 's', part: 1, offset_seconds: 537, transcript_start_time: null,
+    sync_points: [{ from: '11:15:00AM', offset_seconds: 505 }, { from: '11:45:00AM', offset_seconds: 485 }] }];
+  const at = (t) => seekPosition(t, slipped, '9:07:00AM').seconds;
+  assert.equal(at('9:17:00AM'), 537 + 600 - LEAD_IN_SECONDS);
+  assert.equal(at('11:14:59AM'), 537 + 7679 - LEAD_IN_SECONDS);
+  assert.equal(at('11:15:00AM'), 505 + 7680 - LEAD_IN_SECONDS);
+  assert.equal(at('12:02:00PM'), 485 + 10500 - LEAD_IN_SECONDS);
+});
+
+test('a sync point after midnight counts from the evening before', () => {
+  const late = [{ video_id: 'n', part: 1, offset_seconds: 400, transcript_start_time: null,
+    sync_points: [{ from: '12:15:00AM', offset_seconds: 340 }] }];
+  assert.equal(seekPosition('11:00:00PM', late, '5:00:00PM').seconds, 400 + 6 * 3600 - LEAD_IN_SECONDS);
+  assert.equal(seekPosition('12:30:00AM', late, '5:00:00PM').seconds, 340 + 7.5 * 3600 - LEAD_IN_SECONDS);
 });
 
 const twoParts = [
@@ -75,10 +101,10 @@ test('pickVideo chooses the latest part starting at or before the segment', () =
 
 test('multi-part seek positions', () => {
   assert.deepEqual(seekPosition('9:10:00AM', twoParts, '9:00:00AM'),
-    { seconds: 100 + 600, videoPart: 1, videoId: 'part1' });
+    { seconds: 100 + 600 - LEAD_IN_SECONDS, videoPart: 1, videoId: 'part1' });
   assert.deepEqual(seekPosition('1:45:00PM', twoParts, '9:00:00AM'),
-    { seconds: 50 + 900, videoPart: 2, videoId: 'part2' });
-  assert.equal(seekPosition('8:59:50AM', twoParts, '9:00:00AM').seconds, 100 - 10);
+    { seconds: 50 + 900 - LEAD_IN_SECONDS, videoPart: 2, videoId: 'part2' });
+  assert.equal(seekPosition('8:59:50AM', twoParts, '9:00:00AM').seconds, 100 - 10 - LEAD_IN_SECONDS);
 });
 
 test('evening part 2 that crosses midnight stays on part 2', () => {
@@ -87,7 +113,7 @@ test('evening part 2 that crosses midnight stays on part 2', () => {
     { video_id: 'e2', part: 2, offset_seconds: 40, transcript_start_time: '7:00:00PM' },
   ];
   const pos = seekPosition('12:30:00AM', evening, '5:01:00PM');
-  assert.deepEqual(pos, { seconds: 40 + 5.5 * 3600, videoPart: 2, videoId: 'e2' });
+  assert.deepEqual(pos, { seconds: 40 + 5.5 * 3600 - LEAD_IN_SECONDS, videoPart: 2, videoId: 'e2' });
 });
 
 test('returns null without videos or a parseable timestamp', () => {

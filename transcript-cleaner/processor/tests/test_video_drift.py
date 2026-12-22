@@ -1,0 +1,146 @@
+"""Late check: does an offset still hold at the end of the video, and where does it stop?
+
+Speech is synthetic: one distinct sentence every 20 seconds, heard at its
+transcript time plus the offset, less whatever the stream has dropped by then.
+"""
+import importlib.util
+import json
+from pathlib import Path
+
+from scripts.build.match_whisper_to_transcript import save_offset_to_mapping
+from src.sync_points import clock_seconds, offset_at, points_from, sample_times, survey
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+_spec = importlib.util.spec_from_file_location("check_video_drift", REPO_ROOT / "scripts" / "check-video-drift.py")
+drift = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(drift)
+
+OFFSET = 537
+START = 9 * 3600 + 7 * 60
+WORDS = ("stormwater riverwalk zoning budget ordinance bayshore drainage library transit housing "
+         "sidewalk contract appeal variance overlay permit firehouse parking landmark easement "
+         "resolution pension airport cemetery festival bridge seawall canopy tunnel streetcar").split()
+
+
+def stamp(secs):
+    secs %= 86400
+    h, m, s = secs // 3600, secs % 3600 // 60, secs % 60
+    return f"{(h - 1) % 12 + 1}:{m:02d}:{s:02d}{'AM' if h < 12 else 'PM'}"
+
+
+def sentence(n):
+    return " ".join(WORDS[(n * k + n // 7 + k * k) % len(WORDS)] + str(n) for k in range(1, 11))
+
+
+def meeting(length, lost):
+    """Transcript lines and a listen() for a video that has lost lost(t) seconds by t."""
+    segments = [{"ts": stamp(START + t), "secs": (START + t) % 86400, "text": sentence(t // 20), "speaker": "A"}
+                for t in range(0, length, 20)]
+    words = []
+    for t in range(0, length, 20):
+        for k, w in enumerate(sentence(t // 20).upper().split()):
+            words.append((w, OFFSET + t - lost(t) + 0.4 * k))
+    calls = []
+
+    def listen(start, end):
+        calls.append((start, end))
+        return [(w, t) for w, t in words if start <= t <= end]
+
+    video = {"video_id": "v", "part": 1, "duration": "PT9H", "offset_seconds": OFFSET}
+    return {"meeting_id": 1, "videos": [video]}, segments, video, listen, calls
+
+
+def test_a_steady_video_needs_no_sync_point():
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
+    samples, points, reason = drift.check_part(mapping, segments, video, listen)
+    assert reason is None and points == []
+    assert samples[0]["at"] < 300 and samples[-1]["at"] > 3 * 3600 - 300
+    assert len(calls) == len(samples) == 5  # nothing to close in on
+
+
+def test_two_drops_are_found_and_placed():
+    """The shape of 1/23/25: 32 s lost after two hours, 20 more half an hour later."""
+    mapping, segments, video, listen, _ = meeting(
+        3 * 3600, lambda t: 0 if t < 7680 else 32 if t < 9480 else 52)
+    samples, points, _ = drift.check_part(mapping, segments, video, listen)
+    assert [p["offset_seconds"] for p in points] == [OFFSET - 32, OFFSET - 52]
+    for point, true_start in zip(points, (7680, 9480)):
+        placed = clock_seconds(point["from"]) - START
+        assert 0 <= placed - true_start <= 200
+    video["sync_points"] = points
+    end = clock_seconds(segments[-1]["ts"])
+    assert offset_at(video, START, end) == OFFSET - 52
+    assert offset_at(video, START, START + 600) == OFFSET
+
+
+def test_a_video_minutes_out_is_found_with_the_wider_stretch():
+    mapping, segments, video, listen, calls = meeting(2 * 3600, lambda t: 0 if t < 3000 else 200)
+    _, points, _ = drift.check_part(mapping, segments, video, listen)
+    assert [p["offset_seconds"] for p in points] == [OFFSET - 200]
+    assert max(b - a for a, b in calls) == 600
+
+
+def test_an_opening_offset_that_is_out_is_replaced_from_the_first_line():
+    """6/4/26: every line of the opening lands about 15 seconds early."""
+    mapping, segments, video, listen, _ = meeting(2 * 3600, lambda t: -15)
+    _, points, _ = drift.check_part(mapping, segments, video, listen)
+    assert points == [{"from": "9:07:00AM", "offset_seconds": OFFSET + 15}]
+
+
+def test_small_wander_is_left_alone():
+    samples = [{"at": t, "from": stamp(START + t), "drift": d, "lines": 4}
+               for t, d in ((90, 1.2), (3000, -2.1), (6000, 3.4), (9000, 0.2))]
+    assert points_from(samples, OFFSET, stamp(START)) == []
+
+
+def test_a_level_takes_the_middle_of_its_samples():
+    samples = [{"at": t, "from": stamp(START + t), "drift": d, "lines": 4}
+               for t, d in ((90, 0), (3000, -30), (6000, -33), (9000, -32))]
+    assert points_from(samples, OFFSET, stamp(START)) == [
+        {"from": stamp(START + 3000), "offset_seconds": OFFSET - 32}]
+
+
+def test_silence_is_not_a_measurement():
+    mapping, segments, video, _, _ = meeting(3600, lambda t: 0)
+    assert drift.check_part(mapping, segments, video, lambda a, b: []) == (None, None, "no lines matched the audio")
+
+
+def test_one_matching_line_is_not_enough():
+    assert drift.agreed_drift([(0, 12.0)]) is None
+    assert drift.agreed_drift([(0, 12.0), (3, -1.0), (4, 0.5)]) == (-0.25, 3, 2)
+
+
+def test_it_listens_near_both_ends_and_every_45_minutes():
+    times = sample_times(4 * 3600)
+    assert times[0] == 90 and times[-1] == 4 * 3600 - 90
+    assert max(b - a for a, b in zip(times, times[1:])) <= 45 * 60
+    assert sample_times(400) == [200]
+
+
+def test_a_noisy_measure_cannot_run_forever():
+    seen = []
+
+    def measure(at):
+        seen.append(at)
+        return {"at": at, "from": stamp(START + int(at)), "drift": 50 * (len(seen) % 2), "lines": 2}
+
+    survey(measure, 4 * 3600)
+    assert len(seen) <= 24
+
+
+def test_after_midnight():
+    video = {"offset_seconds": 400, "sync_points": [{"from": "12:15:00AM", "offset_seconds": 340}]}
+    evening = 17 * 3600
+    assert offset_at(video, evening, 23 * 3600) == 400
+    assert offset_at(video, evening, 30 * 60) == 340
+
+
+def test_a_new_offset_clears_what_was_measured_against_the_old_one(tmp_path):
+    path = tmp_path / "video_mapping_1.json"
+    video = {"video_id": "v", "offset_seconds": 537, "sync_points": [{"from": "9:07:00AM", "offset_seconds": 505}],
+             "drift_check": {"samples": []}}
+    path.write_text(json.dumps({"meeting_id": 1, "videos": [video]}))
+    save_offset_to_mapping(str(path), "v", 537.2)
+    assert "sync_points" in json.loads(path.read_text())["videos"][0]
+    save_offset_to_mapping(str(path), "v", 540)
+    assert json.loads(path.read_text())["videos"][0] == {"video_id": "v", "offset_seconds": 540}

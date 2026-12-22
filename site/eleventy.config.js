@@ -1,4 +1,4 @@
-const { seekPosition } = require('./lib/seek-math.js');
+const { seekPosition, LEAD_IN_SECONDS } = require('./lib/seek-math.js');
 const { newest } = require('./lib/last-changed.js');
 const { cleanTitle, meetingMarkdown } = require('./lib/meeting-markdown.js');
 
@@ -97,6 +97,9 @@ module.exports = function (eleventyConfig) {
    */
   eleventyConfig.addFilter('videoSeekData', (segTimestamp, videos, meetingBaseline) =>
     seekPosition(segTimestamp, videos, meetingBaseline));
+
+  /** Seconds a link starts before the line was said; video.njk uses it for the opening chapter. */
+  eleventyConfig.addGlobalData('videoLeadIn', LEAD_IN_SECONDS);
 
   return {
     dir: {

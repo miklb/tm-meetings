@@ -60,6 +60,7 @@
                                 {% if ch.seconds == 0 and video.offset_seconds %}
                                     {% set chSeconds = video.offset_seconds %}
                                     {% set chTimestamp = chSeconds | hms %}
+                                    {% set chSeconds = chSeconds - videoLeadIn %}
                                 {% else %}
                                     {% set chSeconds = ch.seconds %}
                                     {% set chTimestamp = ch.timestamp %}
