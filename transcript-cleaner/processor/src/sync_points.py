@@ -65,12 +65,16 @@ def sample_times(length: float) -> list[float]:
     return [first + (last - first) * i / steps for i in range(steps + 1)]
 
 
-def survey(measure: Callable[[float], Optional[dict]], length: float) -> list[dict]:
+def survey(measure: Callable[[float], Optional[dict]], length: float,
+           window: float = STEP_WINDOW_SECONDS, late_first: bool = False) -> list[dict]:
     """
     Measure across the part, then close in on every step between two samples.
 
     `measure(at)` listens around `at` seconds after the part's first line and
     returns {"at", "from", "drift", "lines"} for what it heard there, or None.
+
+    `window` is how closely to place a step. With `late_first` it listens near the
+    end before anything else, and stops there if the offset still holds.
     """
     samples: list[dict] = []
     tried: list[float] = []
@@ -84,13 +88,21 @@ def survey(measure: Callable[[float], Optional[dict]], length: float) -> list[di
         samples.sort(key=lambda s: s["at"])
         return True
 
-    for at in sample_times(length):
+    times = sample_times(length)
+    if late_first:
+        # Nothing may match in the last minutes (votes, a recess): step back
+        if not any(take(max(times[-1] - back, length / 2)) for back in (0, 600, 1500)):
+            return []
+        if abs(samples[0]["drift"]) <= STEP_SECONDS:
+            return samples
+        times = [times[0]] if len(times) > 1 else []
+    for at in times:
         take(at)
     while len(tried) < MAX_SAMPLES:
         for a, b in zip(samples, samples[1:]):
             middle = (a["at"] + b["at"]) / 2
             if (abs(b["drift"] - a["drift"]) > STEP_SECONDS
-                    and b["at"] - a["at"] > STEP_WINDOW_SECONDS
+                    and b["at"] - a["at"] > window
                     and not any(abs(middle - t) < 30 for t in tried)):
                 take(middle)
                 break

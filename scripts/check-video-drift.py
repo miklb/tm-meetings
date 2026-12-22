@@ -16,6 +16,12 @@ hand, on a meeting there is a reason to doubt.
 Usage (pipeline venv):
     python3 scripts/check-video-drift.py --tid <TID>           # measure and print
     python3 scripts/check-video-drift.py --tid <TID> --write   # and save sync points
+    python3 scripts/check-video-drift.py --tid <TID> --part 2 --late-first --window 900 --write
+
+The last form is for older videos whose recording came out short
+(choose_backfill_videos.py --sync lists them). They have no offset yet, so it
+starts from the one their stream's start time gives. It listens near the end, and
+only if that is out does it look for where, to within `--window` seconds.
 
 Without --write nothing is changed. Exits 1 when a part could not be measured.
 """
@@ -23,27 +29,34 @@ import argparse
 import importlib.util
 import json
 import os
+import subprocess
 import sys
-import tempfile
+import time
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from statistics import median
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
-from src.sync_points import points_from, since, survey  # noqa: E402
+from src.stream_start import ESTIMATE, expected_offset  # noqa: E402
+from src.sync_points import STEP_WINDOW_SECONDS, points_from, since, survey  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location(
     'verify_offset', os.path.join(REPO_ROOT, 'scripts', 'verify-offset.py'))
 vo = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(vo)
 
+PAUSE_SECONDS = 20        # between downloads
 HALF_WINDOW = 90          # seconds of audio either side of the spot
 WIDE_HALF_WINDOW = 300    # tried once when nothing matches: the video may be minutes out
 OPENING_WORDS = 8
 MIN_RATIO = 0.85
 AGREE_SECONDS = 4         # lines this close to each other back one measurement
 MIN_LINES = 2
+
+
+class DownloadFailed(Exception):
+    """YouTube would not give the audio. Stop, rather than keep asking."""
 
 
 def line_drifts(lines, words, half_window):
@@ -79,15 +92,19 @@ def agreed_drift(drifts):
     return median(x for _, x in best), min(i for i, _ in best), len(best)
 
 
-def make_measure(video, part_segments, baseline, url, clip_dir, listen=None):
+def make_measure(video, part_segments, baseline, listen=None):
     """measure(at) for sync_points.survey. `listen(start, end)` returns the words
     heard in that stretch of video, timed from the start of the video."""
     duration = vo.parse_iso_duration(video.get('duration')) or 0
 
     def listen_online(start, end):
-        path = os.path.join(clip_dir, f'{int(start)}.wav')
-        if not vo.extract_clip(url, start, end, path):
-            return []
+        from scripts.build.transcribe_with_whisper import download_audio_sample
+        start = int(start)
+        time.sleep(PAUSE_SECONDS)
+        try:
+            path = download_audio_sample(video['video_id'], int(end) - start, start)
+        except (RuntimeError, subprocess.CalledProcessError) as e:
+            raise DownloadFailed(str(e)) from e
         try:
             return [(w, t + start) for w, t in vo.transcribe(path)]
         finally:
@@ -117,25 +134,24 @@ def make_measure(video, part_segments, baseline, url, clip_dir, listen=None):
     return measure
 
 
-def check_part(mapping, segments, video, listen=None):
+def check_part(mapping, segments, video, listen=None, window=STEP_WINDOW_SECONDS, late_first=False):
     """Samples and sync points for one video, or a reason it couldn't be measured."""
     context = vo.part_context(mapping, segments, video.get('part', 1))
     if context is None or context == 'AMBIGUOUS':
         return None, None, 'part boundaries are not set'
     baseline, part_segments, _ = context
-    if not part_segments or video.get('offset_seconds') is None:
-        return None, None, 'not synced yet'
-    url = None
-    if listen is None:
-        url, _ = vo.get_direct_url(video['video_id'])
-        if not url:
-            return None, None, 'no playable stream'
+    if not part_segments:
+        return None, None, 'no transcript lines in it'
+    if video.get('offset_seconds') is None:
+        estimate = expected_offset(video, mapping['meeting_date'], part_segments[0]['ts'])
+        if estimate is None:
+            return None, None, 'not synced yet'
+        video['offset_seconds'], video['offset_source'] = int(round(estimate)), ESTIMATE
     duration = vo.parse_iso_duration(video.get('duration')) or 0
     length = max(since(baseline, s['secs']) for s in part_segments)
     if duration:
         length = min(length, max(0, duration - video['offset_seconds']))
-    with tempfile.TemporaryDirectory() as clip_dir:
-        samples = survey(make_measure(video, part_segments, baseline, url, clip_dir, listen), length)
+    samples = survey(make_measure(video, part_segments, baseline, listen), length, window, late_first)
     if not samples:
         return None, None, 'no lines matched the audio'
     return samples, points_from(samples, video['offset_seconds'], part_segments[0]['ts']), None
@@ -145,6 +161,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--tid', type=int, required=True)
     ap.add_argument('--write', action='store_true', help='save sync points in the mapping file')
+    ap.add_argument('--part', type=int, default=None, help='one video only (default: every part)')
+    ap.add_argument('--late-first', action='store_true',
+                    help='listen near the end, and stop there if the offset still holds')
+    ap.add_argument('--window', type=int, default=STEP_WINDOW_SECONDS,
+                    help='how closely to place a slip, in seconds (default: %(default)s)')
     args = ap.parse_args()
 
     path = os.path.join(vo.MAPPING_DIR, f'video_mapping_{args.tid}.json')
@@ -152,10 +173,21 @@ def main():
     segments = vo.load_segments(args.tid) or []
     missed = 0
     for video in sorted(mapping.get('videos', []), key=lambda v: v.get('part', 1)):
-        samples, points, reason = check_part(mapping, segments, video)
+        if args.part is not None and video.get('part', 1) != args.part:
+            continue
+        had = video.get('offset_seconds')
+        try:
+            samples, points, reason = check_part(mapping, segments, video, window=args.window,
+                                                 late_first=args.late_first)
+        except DownloadFailed as e:
+            print(f'stopping: YouTube would not give the audio ({e})')
+            return 3
         name = f"{mapping.get('meeting_date')} {args.tid} part {video.get('part', 1)}"
         if reason:
             missed += 1
+            if had is None:  # nothing was heard to back the starting point
+                video.pop('offset_seconds', None)
+                video.pop('offset_source', None)
             print(f'{name}: not measured, {reason}')
             continue
         print(f'{name}: ' + ', '.join(f"{s['from']} {s['drift']:+.0f}s" for s in samples))

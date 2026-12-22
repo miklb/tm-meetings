@@ -5,6 +5,7 @@ transcript time plus the offset, less whatever the stream has dropped by then.
 """
 import importlib.util
 import json
+import random
 from pathlib import Path
 
 from scripts.build.match_whisper_to_transcript import save_offset_to_mapping
@@ -29,7 +30,7 @@ def stamp(secs):
 
 
 def sentence(n):
-    return " ".join(WORDS[(n * k + n // 7 + k * k) % len(WORDS)] + str(n) for k in range(1, 11))
+    return " ".join(random.Random(n).sample(WORDS, 10))
 
 
 def meeting(length, lost):
@@ -48,6 +49,41 @@ def meeting(length, lost):
 
     video = {"video_id": "v", "part": 1, "duration": "PT9H", "offset_seconds": OFFSET}
     return {"meeting_id": 1, "videos": [video]}, segments, video, listen, calls
+
+
+def test_late_first_stops_after_one_listen_when_the_end_holds():
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
+    samples, points, _ = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert len(calls) == len(samples) == 1 and points == []
+    assert samples[0]["at"] > 3 * 3600 - 300
+
+
+def test_late_first_steps_back_from_a_silent_end_and_never_settles_for_the_opening():
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0)
+    quiet_after = OFFSET + 3 * 3600 - 700
+    samples, _, _ = drift.check_part(mapping, segments, video, late_first=True,
+                                     listen=lambda a, b: [w for w in listen(a, b) if w[1] < quiet_after])
+    assert len(samples) == 1 and samples[0]["at"] > 3 * 3600 - 1000
+    only_opening = lambda a, b: [w for w in listen(a, b) if w[1] < OFFSET + 1200]
+    assert drift.check_part(mapping, segments, video, only_opening, late_first=True)[2] == "no lines matched the audio"
+
+
+def test_late_first_looks_for_the_slip_when_the_end_is_out():
+    mapping, segments, video, listen, calls = meeting(3 * 3600, lambda t: 0 if t < 7000 else 47)
+    _, points, _ = drift.check_part(mapping, segments, video, listen, window=900, late_first=True)
+    assert [p["offset_seconds"] for p in points] == [OFFSET - 47]
+    assert 0 <= clock_seconds(points[0]["from"]) - START - 7000 <= 900
+    assert len(calls) <= 6
+
+
+def test_a_short_video_starts_from_its_stream_time():
+    mapping, segments, video, listen, _ = meeting(3600, lambda t: 0)
+    mapping["meeting_date"] = "2025-01-23"
+    del video["offset_seconds"]
+    video["stream_started_at"] = "2025-01-23T13:58:12Z"  # 8:58:12; first line 9:07:00
+    _, points, reason = drift.check_part(mapping, segments, video, listen, late_first=True)
+    assert reason is None and points == []
+    assert (video["offset_seconds"], video["offset_source"]) == (OFFSET, "stream_start")
 
 
 def test_a_steady_video_needs_no_sync_point():
