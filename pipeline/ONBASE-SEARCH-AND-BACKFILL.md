@@ -5,7 +5,7 @@ under "Verified" was tested by hand that day with curl. Updated 2026-12-19:
 transcripts are done; agendas are done through 2023. What's left is in issue
 #137._
 
-## Status, 2026-12-19
+## Status, 2026-12-21
 
 - **Transcripts: done.** 138 council and CRA transcripts, 2023-05-01 to
   2025-06-26 (pkeys 2474 to 2613), are in the archive without agendas or video.
@@ -14,8 +14,9 @@ transcripts are done; agendas are done through 2023. What's left is in issue
 - **Not covered:** 2023-01-20 to 2023-04-30.
 - **No City transcript:** 2023-12-21, 2024-02-01, 2024-07-25, 2024-09-17,
   2024-12-05, 2024-12-12, 2024-12-19.
-- **Agendas, 2023-05-01 to 2023-12-31: done.** 60 OnBase entries. Documents are
-  not mirrored; items link the City's copies.
+- **Agendas, 2023-05-01 to 2023-12-31: done.** 60 OnBase entries. The 975
+  documents, all from 2023-11-16 on, are not mirrored yet; items link the City's
+  copies.
 - **The switch, 2023-11-16.** From that meeting on, OnBase links each item to its
   own page and documents. Earlier agendas are one static page: item numbers,
   file numbers and descriptions, no documents and no agenda packet. They parse
@@ -33,8 +34,26 @@ transcripts are done; agendas are done through 2023. What's left is in issue
 - **Smaller holes in 2023:** OnBase has no agenda for the Nov. 9 CRA meeting. The
   June 8 CRA retreat (2373) posts a schedule with no numbered items. Neither the
   retreat nor the Dec. 7 special discussion (2381) has a City transcript here.
-- **Agendas, 2024-01-01 to 2025-07-16:** not started. The current scraper handles
-  the format (tested on OnBase 2437, 2024-10-03).
+- **Agendas, 2024-01-01 to 2025-07-16: paused before the first one was saved.**
+  The current scraper handles the format (tested on OnBase 2437, 2024-10-03).
+  2024 has 81 to pull, in date order within each type:
+  - regular: 117 155 2390 2409 2388 2384 2424 2389 2427 2387 2392 2431 161 162
+    2443 163 2469 164 165 2492 2396 2385 2438 2441 2437 2526 2428 2480 2531
+    2534 2486 2547 2500 2555 2502
+  - evening: 119 124 2411 127 130 2422 135 141 2464 144 147 150 153 2434 2413
+    2450 2451 2452 2499 2527 2501
+  - cra: 118 122 129 134 140 146 152 2433 2445 2446 2447 2448
+  - workshop: 126 2395 137 143 149 2435 2449
+  - special: 2420 2468 2487 2488 2496 2497
+- **2024 cases to watch:**
+  - 2416 (Feb. 21 workshop addendum) and 138 (Apr. 25 evening) have no agenda.
+  - 2449, 2451 (Sept. 26) and 2446, 2452 (Oct. 10) are headed CANCELLED. The
+    archive has no way to say so; add one before pulling them.
+  - 2427 is the Apr. 4 addendum but OnBase dates it Apr. 3. Check that it folds
+    into the Apr. 4 meeting.
+  - The budget workshops and hearings (2487, 2488, 2496, 2497) are pulled as
+    `special`, like their transcripts (2497 has none).
+- **2025-01-01 to 2025-07-16:** 43 entries, 8 of them addenda.
 - **Pull past meetings with `json-scraper.js <id> --type <type>`,** not
   `process-agenda.sh`, which would also mirror the documents and write agenda
   posts. The nightly scrape reads only the current list, so it never touches
