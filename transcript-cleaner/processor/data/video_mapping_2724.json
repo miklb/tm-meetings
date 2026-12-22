@@ -1,0 +1,34 @@
+{
+  "meeting_id": 2724,
+  "meeting_date": "2026-12-17",
+  "meeting_type": "City Council",
+  "videos": [
+    {
+      "video_id": "DlPZ62YH2IQ",
+      "title": "Tampa City Council - 12/17/26",
+      "part": 1,
+      "session": null,
+      "published_at": "2026-12-18T05:05:08Z",
+      "duration": "PT3H1M45S",
+      "chapters": [],
+      "offset_seconds": 630
+    },
+    {
+      "video_id": "x7H5cCRyz0o",
+      "title": "Tampa City Council - 12/17/26 PT 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2026-12-18T09:37:21Z",
+      "duration": "PT3H3M41S",
+      "chapters": [],
+      "transcript_start_time": "12:57:15PM",
+      "offset_seconds": 27
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checked_at": "2026-12-22T18:38:18Z",
+    "audit_rc": 0,
+    "verify_rc": 0
+  }
+}
