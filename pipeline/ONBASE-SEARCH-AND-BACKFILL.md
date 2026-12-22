@@ -8,7 +8,7 @@ transcripts are done; agendas are done through 2023. What's left is in issue
 ## Status, 2026-12-22
 
 - **Transcripts: done.** 138 council and CRA transcripts, 2023-05-01 to
-  2025-06-26 (pkeys 2474 to 2613), are in the archive without agendas or video.
+  2025-06-26 (pkeys 2474 to 2613), are in the archive, without video.
   Meeting types come from the page title, with three corrected by hand in
   `scripts/build-db.js`.
 - **Not covered:** 2023-01-20 to 2023-04-30.
