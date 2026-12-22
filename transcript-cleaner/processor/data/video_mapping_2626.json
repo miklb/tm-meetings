@@ -87,7 +87,38 @@
           "seconds": 9625
         }
       ],
-      "offset_seconds": 435
+      "offset_seconds": 435,
+      "sync_points": [
+        {
+          "from": "7:45:01PM",
+          "offset_seconds": 393
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-22T20:09:25Z",
+        "samples": [
+          {
+            "at": "05:02:44PM",
+            "off_by": 0.4,
+            "lines": 14
+          },
+          {
+            "at": "07:42:27PM",
+            "off_by": 0.9,
+            "lines": 8
+          },
+          {
+            "at": "7:45:26PM",
+            "off_by": -42.0,
+            "lines": 5
+          },
+          {
+            "at": "7:49:20PM",
+            "off_by": -41.9,
+            "lines": 5
+          }
+        ]
+      }
     }
   ]
 }

@@ -37,7 +37,17 @@
           "seconds": 443
         }
       ],
-      "offset_seconds": 261
+      "offset_seconds": 261,
+      "drift_check": {
+        "checked_at": "2026-12-22T20:10:33Z",
+        "samples": [
+          {
+            "at": "05:01:57PM",
+            "off_by": 0.3,
+            "lines": 3
+          }
+        ]
+      }
     }
   ]
 }
