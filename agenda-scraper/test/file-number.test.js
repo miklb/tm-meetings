@@ -23,6 +23,39 @@ test('a plan amendment mentioned inside another item does not take over its file
   );
 });
 
+test('the title run straight on, or after a hyphen, is not part of the number', () => {
+  assert.equal(extractFileNumber('File No. CM25-16989Staff to provide a written report on a plaque'), 'CM25-16989');
+  assert.equal(extractFileNumber('File No. CRA25-19535 - CRA Staff to present on the Franklin Street'), 'CRA25-19535');
+  assert.equal(extractFileNumber('File No. DEO26-28141 - Resolution approving an Interlocal Agreement'), 'DEO26-28141');
+  assert.equal(extractFileNumber('File No. VAC-25-10Public hearing on application by'), 'VAC-25-10');
+  assert.equal(extractFileNumber('File. CRA25-19542CRA Staff to discuss not having funding limits'), 'CRA25-19542');
+  assert.equal(extractFileNumber('File No. B2027-2Council to discuss the FY27 Budget'), 'B2027-2');
+});
+
+test('an item with no number gets none, whatever hyphens and slashes its text has', () => {
+  assert.equal(extractFileNumber('Election by the CRA for the Vice-Chairman of the Community Redevelopment Agency'), null);
+  assert.equal(extractFileNumber('Vivian Walker, Director of Internal Audit, transmitting audit report. (To be R/F)'), null);
+  assert.equal(extractFileNumber('Public hearing requesting to vacate 15th Avenue lying North of I-4'), null);
+  assert.equal(extractFileNumber('CRA staff to report on the FY24-25 plan'), null);
+  assert.equal(extractFileNumber('Memorandum regarding CM26-20936'), null);
+  assert.equal(extractFileNumber('Administration Update\n\nMemorandum from the Chief of Staff (To be R/F)'), 'Administration Update');
+});
+
+test('plan amendments: every spelling the clerk has used', () => {
+  assert.equal(extractFileNumber('File No. TA/CPA 26-11A\nPublic Hearing'), 'TA/CPA26-11A');
+  assert.equal(extractFileNumber('File No. TA/CPA-23-01\n(Ordinance being presented'), 'TA/CPA23-01');
+  assert.equal(extractFileNumber('File No. TA-CPA 23-05\n(Ordinance being presented'), 'TA/CPA23-05');
+});
+
+test('less common shapes', () => {
+  assert.equal(extractFileNumber('REZ-23-18 (UNAN; Carlson absent)\nOrdinance'), 'REZ-23-18');
+  assert.equal(extractFileNumber('File No. VAC-25-0000008\nPublic hearing'), 'VAC-25-0000008');
+  assert.equal(extractFileNumber('File No. HPC 2023-03 & HPC 2023-04'), 'HPC 2023-03');
+  assert.equal(extractFileNumber('0BFile No. CM24-5717/CM25-20837 – See Item 80'), 'CM24-5717/CM25-20837');
+  assert.equal(extractFileNumber('File NO. F26-22365 (Part 1 of 2)'), 'F26-22365');
+  assert.equal(extractFileNumber('File No. CIP-CIS FY26-30\nPublic hearing'), 'CIP-CIS', 'the clerk gave a label, not a number');
+});
+
 test('everything else extracts as before', () => {
   assert.equal(extractFileNumber('File No. FDN 25-36-C\nPublic hearing text'), 'FDN 25-36-C');
   assert.equal(extractFileNumber('CM25-12001 Mobility Department to provide a report'), 'CM25-12001');

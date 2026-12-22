@@ -124,61 +124,41 @@ function formatBackgroundText(text) {
     return result;
 }
 
+// What an item can start with: "File No.", now and then "File." or a stray Word
+// bookmark ("0BFile No.").
+const FILE_NUMBER_LABEL = String.raw`(?:\d+B(?=File))?File\b\.?\s*(?:[Nn][Oo]\b\.?)?\s*`;
+
+// Letters, a year and a sequence number: "CM25-12001", "REZ-26-48", "AB2-26-17",
+// "E2026-8", "HPC 2023-03", "FDN 25-36-C". Upper case and bounded, because the
+// clerk often runs the title straight on ("CM25-16989Staff to provide",
+// "CRA25-19535 - CRA Staff to present").
+const FILE_NUMBER = String.raw`[A-Z]{1,5}\d?[\s-]*\d{2,4}\s*-\s*\d{1,7}(?!\d)(?:-[A-Z](?![A-Za-z]))?`;
+
+const FILE_NUMBER_RE = new RegExp(String.raw`^\W*(?:${FILE_NUMBER_LABEL})?(${FILE_NUMBER}(?:\s*/\s*${FILE_NUMBER})*)`);
+// "TA/CPA25-19", "TA/CPA 26-05", "TA/CPA-23-01", "TA-CPA 23-05", "TA/CPA 26-11A"
+const PLAN_AMENDMENT_RE = new RegExp(String.raw`^\W*(?:${FILE_NUMBER_LABEL})?TA\s*[/-]\s*CPA[\s-]*(\d{2,4})\s*-\s*(\d{1,6}(?:[A-Z](?![A-Za-z]))?)(?!\d)`);
+// The clerk's label where there is no number: "File No. CIP-CIS FY26-30".
+const FILE_LABEL_RE = new RegExp(String.raw`^\W*${FILE_NUMBER_LABEL}([A-Z]{2,5}(?:[/-][A-Z]{2,5})?\d{0,4})(?![A-Za-z\d])`);
+
 /**
- * Extract file number from agenda item text
+ * File number of an agenda item, read from the head of its text only. Items
+ * without one (walk-ons, CRA motions, memos) get null: a number further in
+ * belongs to some other item, and words like "R/F" or "Vice-Chairman" are not
+ * numbers.
  * @param {string} text - Agenda item text
- * @returns {string|null} - Extracted file number or null if not found
+ * @returns {string|null} - File number, "Administration Update", or null
  */
 function extractFileNumber(text) {
     if (!text) return null;
 
-    const normalizeFileNumber = (value) =>
-        value
-            .replace(/\s*-\s*/g, '-')
-            .replace(/\s*\/\s*/g, '/')
-            .replace(/\s+/g, ' ')
-            .trim();
-
-    // Plan amendments. The clerk usually writes the number closed up
-    // ("TA/CPA25-19") but sometimes with a space ("TA/CPA 26-05"), and the
-    // general pattern below only allows digits straight after the FIRST run of
-    // letters, so it stopped at "TA/CPA" and all five amendments on the 9/24/26
-    // agenda shared one file number. Checked first, anchored to the head of the
-    // item so a TA/CPA mentioned later in another item's text cannot win, and
-    // stored closed up so both spellings of one case are the same file number.
-    const planAmendment = text.match(/^\s*(?:File\s+No\.?\s+)?TA\s*\/\s*CPA\s*(\d{1,4})\s*-\s*(\d{1,6})\b/i);
+    // Stored closed up, so every spelling of one case is the same file number.
+    const planAmendment = text.match(PLAN_AMENDMENT_RE);
     if (planAmendment) return `TA/CPA${planAmendment[1]}-${planAmendment[2]}`;
 
-    const patterns = [
-        // Standard "File No." prefix with flexible separators/spaces
-        /File\s+No\.?\s+([A-Z]{1,5}(?:\s*\d{1,4})?(?:\s*[-\/]\s*[A-Z\d]{1,8})*)/i,
-        // TA/CPA special case that sometimes lacks the "File No." prefix
-        /\b(TA\/CPA\d{1,4}\s*[-\/]\s*\d{1,6})\b/i,
-        // REZ/CPA/PD cases with optional separators
-        /\b((?:REZ|CPA|PD)\s*[-\/]?\d{2,4}\s*[-\/]\s*\d{1,6}(?:\s*[-\/]\s*[A-Z\d]+)*)\b/i,
-        // General direct file number pattern (captures CM25-12001, FDN 25-36-C, etc.)
-        /\b([A-Z]{1,5}(?:\s*\d{1,4})?(?:\s*[-\/]\s*[A-Z\d]{1,8})+)\b/i
-    ];
+    const match = text.match(FILE_NUMBER_RE) || text.match(FILE_LABEL_RE);
+    if (match) return match[1].replace(/\s*([-/])\s*/g, '$1').replace(/\s+/g, ' ');
 
-    for (const pattern of patterns) {
-        const match = text.match(pattern);
-        if (match && match[1]) {
-            return normalizeFileNumber(match[1]);
-        }
-    }
-    
-    // Pattern 2: Direct file number pattern (for items without "File No." prefix)
-    // Matches patterns like CM25-13759, E2025-15, PS25-15649, FDN 25-36-C, etc.
-    const directFileMatch = text.match(/^([A-Z]{1,5}\d{2,4}-\d{2,6}(?:-[A-Z])?)/i);
-    if (directFileMatch) {
-        return directFileMatch[1];
-    }
-
-    if (/Administration Update/i.test(text)) {
-        return 'Administration Update';
-    }
-
-    return null;
+    return /^\W*Administration Update/i.test(text) ? 'Administration Update' : null;
 }
 
 /**

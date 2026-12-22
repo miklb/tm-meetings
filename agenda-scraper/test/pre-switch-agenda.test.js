@@ -6,7 +6,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
-  isPreSwitchAgenda, titleDates, wrongAgendaDate, extractPreSwitchAgendaType, preSwitchFileNumber, parsePreSwitchAgendaItems,
+  isPreSwitchAgenda, titleDates, wrongAgendaDate, extractPreSwitchAgendaType, parsePreSwitchAgendaItems,
 } = require('../lib/http-utils');
 const { extractFileNumber } = require('../json-scraper');
 
@@ -59,14 +59,6 @@ test('"continued" headings and public notices do not replace the heading', () =>
     table(row('7.', 'File No. PS23-83419<br>Resolution.')),
   ));
   assert.equal(items[0].section, 'Public Safety Committee (Items 7 through 8)');
-});
-
-test('file numbers come from the head of the item only', () => {
-  const fn = (t) => preSwitchFileNumber(t, extractFileNumber);
-  assert.equal(fn('File No. TA/CPA 22-28\nOrdinance'), 'TA/CPA22-28');
-  assert.equal(fn('REZ-23-18 (UNAN; Carlson absent)\nOrdinance'), 'REZ-23-18');
-  assert.equal(fn('Memorandum requesting the report. (To be R/F)'), null);
-  assert.equal(fn('CRA staff to report on the FY24-25 plan'), null);
 });
 
 test('the final or draft label is read outside the heading', () => {

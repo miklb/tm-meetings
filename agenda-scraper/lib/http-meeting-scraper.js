@@ -29,7 +29,6 @@ const {
   titleDates,
   wrongAgendaDate,
   extractPreSwitchAgendaType,
-  preSwitchFileNumber,
   parsePreSwitchAgendaItems,
   parseSupportingDocuments
 } = require('./http-utils');
@@ -361,7 +360,7 @@ async function fetchMeeting(meetingId, meetingType = 'regular', options = {}) {
   if (agendaItems.length === 0 && isAddendum) {
     agendaItems = parseStaticAddendumItems(
       agendaHtml,
-      preSwitch ? (text) => preSwitchFileNumber(text, extractFileNumber) : extractFileNumber
+      extractFileNumber
     );
     console.log(`[HTTP] Static addendum fallback found ${agendaItems.length} item(s)`);
   }

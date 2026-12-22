@@ -564,19 +564,6 @@ function extractPreSwitchAgendaType(html) {
 }
 
 /**
- * File number of a pre-switch item. Only one at the head of the item counts
- * ("File No. CM23-83539", now and then a bare "REZ-23-18"): CRA items and
- * walk-ons have none, and the general patterns would read "R/F" (receive and
- * file) in their text as one.
- * @param {string} text - Item text
- * @param {Function} extractFileNumber - File number extraction function
- * @returns {string|null}
- */
-function preSwitchFileNumber(text, extractFileNumber) {
-  return /^\s*(?:File\s+No\b|[A-Z]{1,5}-?\d{2}-\d)/.test(text || '') ? extractFileNumber(text) : null;
-}
-
-/**
  * Parse a pre-switch agenda. Each item is a table row with its number in one
  * cell and its text in the next; now and then the row starts with a blank
  * cell, or shares a table with another item. One-cell rows are headings.
@@ -616,7 +603,7 @@ function parsePreSwitchAgendaItems(html, extractFileNumber) {
       agendaItemId: null,
       rawText,
       linkId: null,
-      extractedFileNumber: preSwitchFileNumber(rawText, extractFileNumber),
+      extractedFileNumber: extractFileNumber(rawText),
       section
     });
   });
@@ -645,7 +632,6 @@ module.exports = {
   titleDates,
   wrongAgendaDate,
   extractPreSwitchAgendaType,
-  preSwitchFileNumber,
   parsePreSwitchAgendaItems,
   parseSupportingDocuments
 };
