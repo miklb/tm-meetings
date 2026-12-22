@@ -1,0 +1,70 @@
+{
+  "meeting_id": 2589,
+  "meeting_date": "2025-02-13",
+  "videos": [
+    {
+      "video_id": "DrhdTHcm5Po",
+      "title": "Tampa City Council PM - 02/13/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-02-14T13:38:40Z",
+      "duration": "PT3H16M33S",
+      "stream_started_at": "2025-02-13T21:58:22Z",
+      "stream_ended_at": "2025-02-14T01:14:55Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 2: VAC-25-03 - Marie Ave, N of Kennedy Blvd",
+          "timestamp": "00:10:03",
+          "seconds": 603
+        },
+        {
+          "title": "Item 8: REZ-25-05 - 201 N Dale Mabry Hwy",
+          "timestamp": "00:20:20",
+          "seconds": 1220
+        },
+        {
+          "title": "Item 3: REZ-24-47 - 2010 E Powhatan Ave",
+          "timestamp": "00:59:21",
+          "seconds": 3561
+        },
+        {
+          "title": "Item 4: REZ-24-90 - 3916 W Alva St",
+          "timestamp": "01:06:42",
+          "seconds": 4002
+        },
+        {
+          "title": "Item 3: REZ-24-47 - 2010 E Powhatan Ave",
+          "timestamp": "01:15:45",
+          "seconds": 4545
+        },
+        {
+          "title": "Item 5: REZ-24-96 - 3212 W Marlin Ave",
+          "timestamp": "01:20:20",
+          "seconds": 4820
+        },
+        {
+          "title": "Item 7: REZ-25-04 - 2711 N MacDill Ave",
+          "timestamp": "01:30:39",
+          "seconds": 5439
+        },
+        {
+          "title": "Item 9: REZ-25-08 - 5200 S Manhattan Ave",
+          "timestamp": "02:07:31",
+          "seconds": 7651
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "03:07:32",
+          "seconds": 11252
+        }
+      ],
+      "offset_seconds": 350,
+      "offset_source": "stream_start"
+    }
+  ]
+}

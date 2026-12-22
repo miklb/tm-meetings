@@ -1,0 +1,88 @@
+{
+  "meeting_id": 2523,
+  "meeting_date": "2024-01-18",
+  "videos": [
+    {
+      "video_id": "mNxpTTCX4sg",
+      "title": "CRA 1/18/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-01-18T18:21:05Z",
+      "duration": "PT4H12M",
+      "stream_started_at": "2024-01-18T13:59:29Z",
+      "stream_ended_at": "2024-01-18T18:11:53Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:05:00",
+          "seconds": 300
+        },
+        {
+          "title": "Public Comment",
+          "timestamp": "0:06:30",
+          "seconds": 390
+        },
+        {
+          "title": "Item 1: CRA24-2242 CAC Chair report",
+          "timestamp": "0:22:30",
+          "seconds": 1350
+        },
+        {
+          "title": "Item 16: CRA24-2607 CAC Applications",
+          "timestamp": "1:15:28",
+          "seconds": 4528
+        },
+        {
+          "title": "Item 2: CRA24-2241 CRA Director's Monthly Report",
+          "timestamp": "1:29:00",
+          "seconds": 5340
+        },
+        {
+          "title": "Item 3: CRA24-1540 CRA Staff Activities",
+          "timestamp": "1:59:45",
+          "seconds": 7185
+        },
+        {
+          "title": "Item 4: CRA24-2197 Veterans and Affordable Housing",
+          "timestamp": "2:45:30",
+          "seconds": 9930
+        },
+        {
+          "title": "Item 5: CRA24-2212 Army Navy Lot",
+          "timestamp": "3:16:14",
+          "seconds": 11774
+        },
+        {
+          "title": "Item 6: CRA24-2234 Ybor logo licensing agreement",
+          "timestamp": "4:04:00",
+          "seconds": 14640
+        },
+        {
+          "title": "Item 9: CRA24-1541 East Tampa Grocery Store",
+          "timestamp": "4:07:00",
+          "seconds": 14820
+        },
+        {
+          "title": "Required Approvals",
+          "timestamp": "4:08:00",
+          "seconds": 14880
+        },
+        {
+          "title": "New Business",
+          "timestamp": "4:08:20",
+          "seconds": 14900
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:10:50",
+          "seconds": 15050
+        }
+      ]
+    }
+  ]
+}

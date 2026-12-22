@@ -1,0 +1,165 @@
+{
+  "meeting_id": 2559,
+  "meeting_date": "2024-08-01",
+  "videos": [
+    {
+      "video_id": "MtYF_lv7_x8",
+      "title": "Tampa City Council 8/1/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-08-02T04:24:18Z",
+      "duration": "PT2H53M11S",
+      "stream_started_at": "2024-08-01T12:56:11Z",
+      "stream_ended_at": "2024-08-01T15:49:11Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: Police officer of the Month",
+          "timestamp": "00:14:21",
+          "seconds": 861
+        },
+        {
+          "title": "Item 2: ATU 1464 Employee of the Month",
+          "timestamp": "00:24:58",
+          "seconds": 1498
+        },
+        {
+          "title": "Item 3: Firefighter of the Quarter",
+          "timestamp": "00:35:33",
+          "seconds": 2133
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:54:40",
+          "seconds": 3280
+        },
+        {
+          "title": "Item 4/Item 64: Citizens Budget Advisory Council",
+          "timestamp": "1:37:32",
+          "seconds": 5852
+        },
+        {
+          "title": "Item 5: Affordable Housing Advisory Committee",
+          "timestamp": "2:06:20",
+          "seconds": 7580
+        },
+        {
+          "title": "Committee Reports/Consent Agenda",
+          "timestamp": "2:06:54",
+          "seconds": 7614
+        },
+        {
+          "title": "Item 48: Watering Restrictions",
+          "timestamp": "2:15:08",
+          "seconds": 8108
+        },
+        {
+          "title": "Item 49: Washington St. South of Jackson",
+          "timestamp": "2:42:58",
+          "seconds": 9778
+        },
+        {
+          "title": "Item 50: Ida St. North of MLK",
+          "timestamp": "2:47:30",
+          "seconds": 10050
+        }
+      ],
+      "offset_seconds": 327,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "km_QfggcSUg",
+      "title": "Tampa City Council 8/1/2024 Pt. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-08-01T22:00:50Z",
+      "duration": "PT4H22M58S",
+      "stream_started_at": "2024-08-01T17:25:02Z",
+      "stream_ended_at": "2024-08-01T21:47:49Z",
+      "transcript_start_time": "01:30:56PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 64: Citizens Budget Advisory Committee",
+          "timestamp": "00:07:09",
+          "seconds": 429
+        },
+        {
+          "title": "Item 54: Courtney Campbell Causeway",
+          "timestamp": "00:11:19",
+          "seconds": 679
+        },
+        {
+          "title": "Item 51: 3416 Harbor View Ave",
+          "timestamp": "00:12:59",
+          "seconds": 779
+        },
+        {
+          "title": "Item 52: 2510 Guy N Verger Blvd.",
+          "timestamp": "00:27:21",
+          "seconds": 1641
+        },
+        {
+          "title": "Item 53: 1715 E. 4th Ave.",
+          "timestamp": "01:39:10",
+          "seconds": 5950
+        },
+        {
+          "title": "Item 55: Citizen Review Board",
+          "timestamp": "03:03:00",
+          "seconds": 10980
+        },
+        {
+          "title": "Administration Update",
+          "timestamp": "03:16:20",
+          "seconds": 11780
+        },
+        {
+          "title": "Item 58: Solid Waste Operations Fund",
+          "timestamp": "03:19:00",
+          "seconds": 11940
+        },
+        {
+          "title": "Item 62: Job Order Contracting",
+          "timestamp": "03:33:20",
+          "seconds": 12800
+        },
+        {
+          "title": "Item 65: Six Pilot Project",
+          "timestamp": "03:43:25",
+          "seconds": 13405
+        },
+        {
+          "title": "Item 66: Land Development Code",
+          "timestamp": "03:52:35",
+          "seconds": 13955
+        },
+        {
+          "title": "Item 67: Whistleblower Protection Program",
+          "timestamp": "03:56:44",
+          "seconds": 14204
+        },
+        {
+          "title": "Item 69: Racial Recognition Committee",
+          "timestamp": "04:13:20",
+          "seconds": 15200
+        },
+        {
+          "title": "New Business",
+          "timestamp": "04:18:10",
+          "seconds": 15490
+        }
+      ],
+      "offset_seconds": 363,
+      "offset_source": "stream_start"
+    }
+  ]
+}

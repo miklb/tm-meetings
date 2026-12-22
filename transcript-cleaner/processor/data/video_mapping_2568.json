@@ -1,0 +1,225 @@
+{
+  "meeting_id": 2568,
+  "meeting_date": "2024-09-05",
+  "videos": [
+    {
+      "video_id": "94LRkWncGtI",
+      "title": "Tampa City Council Meeting 9/5/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-09-06T04:43:45Z",
+      "duration": "PT3H23M9S",
+      "stream_started_at": "2024-09-05T13:00:28Z",
+      "stream_ended_at": "2024-09-05T16:23:29Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Introduction by Guido Maniscalco, acknowledgment of Margarita Gonzalez",
+          "timestamp": "00:01:56",
+          "seconds": 116
+        },
+        {
+          "title": "Moment of Silence, followed by the Pledge of Allegiance",
+          "timestamp": "00:03:20",
+          "seconds": 200
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "00:03:36",
+          "seconds": 216
+        },
+        {
+          "title": "Motion to adopt minutes from August meetings",
+          "timestamp": "00:03:53",
+          "seconds": 233
+        },
+        {
+          "title": "Discussion of agenda items",
+          "timestamp": "00:04:31",
+          "seconds": 271
+        },
+        {
+          "title": "Storm and Mobility updates by Vik Bhide",
+          "timestamp": "00:05:02",
+          "seconds": 302
+        },
+        {
+          "title": "Item 1: Police Officer of the Month Presentation",
+          "timestamp": "00:08:33",
+          "seconds": 513
+        },
+        {
+          "title": "Item 2: Recognition of Pepin Academies' 25th Anniversary",
+          "timestamp": "00:20:07",
+          "seconds": 1207
+        },
+        {
+          "title": "Item 3: Presentation by Florida Orchestra",
+          "timestamp": "00:30:27",
+          "seconds": 1827
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:36:08",
+          "seconds": 2168
+        },
+        {
+          "title": "Appointment to the Barrio Latino Commission",
+          "timestamp": "01:03:04",
+          "seconds": 3784
+        },
+        {
+          "title": "Item 58: Rezoning of 3614 Temple Street",
+          "timestamp": "01:26:57",
+          "seconds": 5217
+        },
+        {
+          "title": "Item 59: Rezoning of 5825 South 5th Street",
+          "timestamp": "01:28:47",
+          "seconds": 5327
+        },
+        {
+          "title": "Item 60: Rezoning of 2201 North Glenwood Drive",
+          "timestamp": "01:31:22",
+          "seconds": 5482
+        },
+        {
+          "title": "Item 61: Rezoning of 701, 705, and 801 East Wilma Street",
+          "timestamp": "01:33:00",
+          "seconds": 5580
+        },
+        {
+          "title": "Item 62: Pinewood BF LLC Development Agreement",
+          "timestamp": "01:56:11",
+          "seconds": 6971
+        },
+        {
+          "title": "Administration Update",
+          "timestamp": "02:32:52",
+          "seconds": 9172
+        }
+      ],
+      "offset_seconds": 111,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "KF8M07vNnoc",
+      "title": "Tampa City Council Meeting  Part 2 - 9/5/2024",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-09-06T09:55:05Z",
+      "duration": "PT3H58M1S",
+      "stream_started_at": "2024-09-05T17:40:22Z",
+      "stream_ended_at": "2024-09-05T21:38:12Z",
+      "transcript_start_time": "01:47:57PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting - Guido Maniscalco calls the City Council meeting to order.",
+          "timestamp": "00:07:43",
+          "seconds": 463
+        },
+        {
+          "title": "Item 64: Request to continue to a later date.",
+          "timestamp": "00:08:04",
+          "seconds": 484
+        },
+        {
+          "title": "Item 63: Hearing on property at 2115 North Dale Mabry Highway.",
+          "timestamp": "00:09:04",
+          "seconds": 544
+        },
+        {
+          "title": "Staff overview of rezoning application changes and appeal hearing.",
+          "timestamp": "00:12:31",
+          "seconds": 751
+        },
+        {
+          "title": "Presentation by LaChone Dock on zoning for 2115 N. Dale Mabry.",
+          "timestamp": "00:20:45",
+          "seconds": 1245
+        },
+        {
+          "title": "Applicant presentation by John Dix, representing Green Lane.",
+          "timestamp": "00:21:09",
+          "seconds": 1269
+        },
+        {
+          "title": "Public comments.",
+          "timestamp": "00:24:35",
+          "seconds": 1475
+        },
+        {
+          "title": "Motion to overturn zoning administrator\u2019s decision.",
+          "timestamp": "00:26:27",
+          "seconds": 1587
+        },
+        {
+          "title": "Discussion on City Council financial transfers and budget amendments.",
+          "timestamp": "00:27:21",
+          "seconds": 1641
+        },
+        {
+          "title": "Item 28: Pulled for discussion.",
+          "timestamp": "00:57:37",
+          "seconds": 3457
+        },
+        {
+          "title": "Item 40 and 42: Lease agreements with University of Tampa.",
+          "timestamp": "01:54:00",
+          "seconds": 6840
+        },
+        {
+          "title": "Item 71: Tampa Fire Rescue and real estate property maintenance report.",
+          "timestamp": "02:07:53",
+          "seconds": 7673
+        },
+        {
+          "title": "Item 72: Discussion on stormwater management and city infrastructure.",
+          "timestamp": "02:19:12",
+          "seconds": 8352
+        },
+        {
+          "title": "Item 73: Tampa Bay Area Regional Transit Authority update.",
+          "timestamp": "02:28:45",
+          "seconds": 8925
+        },
+        {
+          "title": "Item 74:  Tampa River Center event.",
+          "timestamp": "02:35:16",
+          "seconds": 9316
+        },
+        {
+          "title": "Item 76:  Code changes and public meeting.",
+          "timestamp": "03:02:50",
+          "seconds": 10970
+        },
+        {
+          "title": "Item 77: PIPES program five-year anniversary update by Brad Baird.",
+          "timestamp": "03:05:30",
+          "seconds": 11130
+        },
+        {
+          "title": "Item 78: Abbye Feeley discussion on public hearing notices.",
+          "timestamp": "03:24:58",
+          "seconds": 12298
+        },
+        {
+          "title": "Item 79: Justin Vaske on City Council salary resolution.",
+          "timestamp": "03:31:33",
+          "seconds": 12693
+        },
+        {
+          "title": "New business discussion and final motions.",
+          "timestamp": "03:56:10",
+          "seconds": 14170
+        }
+      ],
+      "offset_seconds": 464,
+      "offset_source": "stream_start"
+    }
+  ]
+}

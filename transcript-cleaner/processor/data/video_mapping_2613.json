@@ -1,0 +1,165 @@
+{
+  "meeting_id": 2613,
+  "meeting_date": "2025-06-26",
+  "videos": [
+    {
+      "video_id": "v1YKvdnsXrA",
+      "title": "Tampa City Council - 06/26/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-06-27T04:21:58Z",
+      "duration": "PT2H45M46S",
+      "stream_started_at": "2025-06-26T12:55:56Z",
+      "stream_ended_at": "2025-06-26T15:41:28Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Election of Officers",
+          "timestamp": "00:13:59",
+          "seconds": 839
+        },
+        {
+          "title": "Item 2: CM25-14839 - Commendation For Natalie Hernandez",
+          "timestamp": "00:18:49",
+          "seconds": 1129
+        },
+        {
+          "title": "Item 3: CM25-14838 - Commendation For Code Magistrates",
+          "timestamp": "00:24:35",
+          "seconds": 1475
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:33:05",
+          "seconds": 1985
+        },
+        {
+          "title": "Item 4: BA25-15444 - Appointment To Preservation Commission",
+          "timestamp": "01:38:22",
+          "seconds": 5902
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:39:52",
+          "seconds": 5992
+        },
+        {
+          "title": "Item 84: E2025-8 CH 26.5 - Business Conduct Code Adoption",
+          "timestamp": "01:44:02",
+          "seconds": 6242
+        },
+        {
+          "title": "Item 85: AB2-25-03 - Alcohol Permit At 2330 W Horatio",
+          "timestamp": "01:46:02",
+          "seconds": 6362
+        },
+        {
+          "title": "Item 86: AB2-25-05 - Alcohol Permit At 1601 E Columbus",
+          "timestamp": "01:48:32",
+          "seconds": 6512
+        },
+        {
+          "title": "Item 87: AB2-25-08 - Alcohol Permit At 2701 N 16th",
+          "timestamp": "01:50:22",
+          "seconds": 6622
+        },
+        {
+          "title": "Item 88: AB2-25-09 - Alcohol Permit At 1530 E Columbus",
+          "timestamp": "01:52:02",
+          "seconds": 6722
+        },
+        {
+          "title": "Item 89: AB2-25-10 - Alcohol Permit At 1509 E Columbus",
+          "timestamp": "01:53:42",
+          "seconds": 6822
+        },
+        {
+          "title": "Item 92: Z03-77 - Rezoning For 4905 Price Avenue",
+          "timestamp": "01:56:12",
+          "seconds": 6972
+        },
+        {
+          "title": "Item 47: Tree Ordinance",
+          "timestamp": "01:57:32",
+          "seconds": 7052
+        },
+        {
+          "title": "Item 101: CM25-12209 - Review Of Employee Grievance Process",
+          "timestamp": "02:15:02",
+          "seconds": 8102
+        }
+      ],
+      "offset_seconds": 364,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "o_Ysupv4j7k",
+      "title": "Tampa City Council - 06/26/25 - Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-06-27T09:00:38Z",
+      "duration": "PT3H35M16S",
+      "stream_started_at": "2025-06-26T16:59:46Z",
+      "stream_ended_at": "2025-06-26T20:34:50Z",
+      "transcript_start_time": "01:01:17PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 94: MAM25-12063 - Budget Transfer For Ashley Project",
+          "timestamp": "00:04:28",
+          "seconds": 268
+        },
+        {
+          "title": "Item 97: CM24-5717 - Station 24 Project Monthly Update",
+          "timestamp": "00:19:00",
+          "seconds": 1140
+        },
+        {
+          "title": "Item 96: E2021-8 CH 11 & 18 - Fire Rescue Master Plan Report",
+          "timestamp": "00:50:47",
+          "seconds": 3047
+        },
+        {
+          "title": "Item 91: DE1-25-72-C - Review Hearing For 3701 N 52nd",
+          "timestamp": "01:28:06",
+          "seconds": 5286
+        },
+        {
+          "title": "Item 47&48",
+          "timestamp": "01:51:35",
+          "seconds": 6695
+        },
+        {
+          "title": "Item 98: CM25-13402 - FY25 Mid-Year Budget Review",
+          "timestamp": "01:53:15",
+          "seconds": 6795
+        },
+        {
+          "title": "Item 99: CM25-12001 - Stormwater Maintenance Monthly Report",
+          "timestamp": "02:32:54",
+          "seconds": 9174
+        },
+        {
+          "title": "Item 100: CM25-13970 - FY26 Charter Review Budget Plan",
+          "timestamp": "02:51:17",
+          "seconds": 10277
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "03:11:10",
+          "seconds": 11470
+        }
+      ],
+      "offset_seconds": 100,
+      "offset_source": "stream_start"
+    }
+  ]
+}

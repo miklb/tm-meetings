@@ -1,0 +1,65 @@
+{
+  "meeting_id": 2580,
+  "meeting_date": "2025-01-16",
+  "videos": [
+    {
+      "video_id": "j1utED1akrM",
+      "title": "Community Redevelopment Agency - 01/16/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-01-17T05:12:06Z",
+      "duration": "PT2H53M11S",
+      "stream_started_at": "2025-01-16T13:58:35Z",
+      "stream_ended_at": "2025-01-16T16:51:29Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:10:47",
+          "seconds": 647
+        },
+        {
+          "title": "Item 1: File No. CRA24-2242 Tampa Heights CAC",
+          "timestamp": "00:43:23",
+          "seconds": 2603
+        },
+        {
+          "title": "Item 2: File No. CRA24-2241 CRA Director's Monthly Report",
+          "timestamp": "00:48:25",
+          "seconds": 2905
+        },
+        {
+          "title": "Item 3: File No. CRA24-10772 CRA Hiring Process",
+          "timestamp": "00:50:22",
+          "seconds": 3022
+        },
+        {
+          "title": "Item 4: File No. CRA24-10771  Tampa CRA Housing subsidy",
+          "timestamp": "00:59:52",
+          "seconds": 3592
+        },
+        {
+          "title": "Item 10: File No. CRA25-11190 East Tampa CAC Appointment",
+          "timestamp": "02:22:31",
+          "seconds": 8551
+        },
+        {
+          "title": "Item 6:  File No. CRA25-11191 West Riverwalk Multimodal Network",
+          "timestamp": "02:26:10",
+          "seconds": 8770
+        },
+        {
+          "title": "New Business",
+          "timestamp": "02:51:40",
+          "seconds": 10300
+        }
+      ],
+      "offset_seconds": 195,
+      "offset_source": "stream_start"
+    }
+  ]
+}

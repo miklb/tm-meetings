@@ -1,0 +1,60 @@
+{
+  "meeting_id": 2547,
+  "meeting_date": "2024-05-09",
+  "videos": [
+    {
+      "video_id": "ZT2CPQ6vmc8",
+      "title": "Tampa City Council PM 05/09/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-05-10T10:58:38Z",
+      "duration": "PT1H52M46S",
+      "stream_started_at": "2024-05-09T20:54:54Z",
+      "stream_ended_at": "2024-05-09T22:47:29Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:09:53",
+          "seconds": 593
+        },
+        {
+          "title": "Item 1: SU2-23-09 16001 Tampa Palms Blvd.",
+          "timestamp": "0:11:23",
+          "seconds": 683
+        },
+        {
+          "title": "Item 2: REZ-23-84 5006 E. 97th Avenue",
+          "timestamp": "0:22:48",
+          "seconds": 1368
+        },
+        {
+          "title": "Item 3: REZ-24-48 1102 W. Ohio Avenue",
+          "timestamp": "1:05:29",
+          "seconds": 3929
+        },
+        {
+          "title": "Item 4: REZ-24-29 1408 E. 21st Avenue",
+          "timestamp": "1:35:15",
+          "seconds": 5715
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "1:47:19",
+          "seconds": 6439
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "1:52:16",
+          "seconds": 6736
+        }
+      ],
+      "offset_seconds": 586,
+      "offset_source": "stream_start"
+    }
+  ]
+}

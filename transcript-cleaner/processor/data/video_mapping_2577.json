@@ -1,0 +1,95 @@
+{
+  "meeting_id": 2577,
+  "meeting_date": "2024-11-21",
+  "videos": [
+    {
+      "video_id": "YfHHl_hd2lA",
+      "title": "Tampa City Council 11/21/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-11-22T06:16:36Z",
+      "duration": "PT3H51M56S",
+      "stream_started_at": "2024-11-21T13:57:42Z",
+      "stream_ended_at": "2024-11-21T17:49:25Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM24-8157 - Commendation For David Rowland",
+          "timestamp": "00:18:47",
+          "seconds": 1127
+        },
+        {
+          "title": "Item 2: CM24-9547 - Hillsborough County Stormwater Study",
+          "timestamp": "00:28:09",
+          "seconds": 1689
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:51:48",
+          "seconds": 3108
+        },
+        {
+          "title": "Item 4: BA24-9697 - James Kempton Reappointment",
+          "timestamp": "03:49:22",
+          "seconds": 13762
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "03:49:42",
+          "seconds": 13782
+        }
+      ],
+      "offset_seconds": 383,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "uHW9GM0vgP4",
+      "title": "Tampa City Council 11/21/24 Pt. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-11-22T09:53:29Z",
+      "duration": "PT2H22M6S",
+      "stream_started_at": "2024-11-21T18:56:21Z",
+      "stream_ended_at": "2024-11-21T21:18:15Z",
+      "transcript_start_time": "2:03:03PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 53: E2024-8 CH 16 - Smoking Ban In Parks",
+          "timestamp": "00:07:00",
+          "seconds": 420
+        },
+        {
+          "title": "Item 58: INF24-9731 - South Howard Flood Project",
+          "timestamp": "00:30:35",
+          "seconds": 1835
+        },
+        {
+          "title": "Item 60: INF24-9740 - Union Station Renovation Agreement",
+          "timestamp": "02:14:29",
+          "seconds": 8069
+        },
+        {
+          "title": "Item 66: CM24-8546 - Julian B. Lane Park Discussion",
+          "timestamp": "02:16:26",
+          "seconds": 8186
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "02:20:19",
+          "seconds": 8419
+        }
+      ],
+      "offset_seconds": 411,
+      "offset_source": "stream_start"
+    }
+  ]
+}

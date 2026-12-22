@@ -1,0 +1,60 @@
+{
+  "meeting_id": 2607,
+  "meeting_date": "2025-05-22",
+  "videos": [
+    {
+      "video_id": "-Vtp6W3XMNc",
+      "title": "Tampa City Council - 05/22/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-05-22T17:13:38Z",
+      "duration": "PT4H2M6S",
+      "stream_started_at": "2025-05-22T13:01:41Z",
+      "stream_ended_at": "2025-05-22T17:03:30Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM23-1002 - Name Multisports Field",
+          "timestamp": "00:04:58",
+          "seconds": 298
+        },
+        {
+          "title": "Item 2: CM25-12212 - Stormwater Plan Update Report",
+          "timestamp": "00:26:45",
+          "seconds": 1605
+        },
+        {
+          "title": "Item 3: CM25-12001 - Monthly Stormwater Maintenance Report",
+          "timestamp": "01:27:50",
+          "seconds": 5270
+        },
+        {
+          "title": "Item 4: CM25-13046 - Stormwater Staffing And Cost Review",
+          "timestamp": "02:18:38",
+          "seconds": 8318
+        },
+        {
+          "title": "Item 5: CM24-9046 - Discussion On Lost Graves Fund",
+          "timestamp": "02:59:40",
+          "seconds": 10780
+        },
+        {
+          "title": "Item 6: CM24-4304 - Parking Lease Terms Report",
+          "timestamp": "03:33:42",
+          "seconds": 12822
+        },
+        {
+          "title": "Item 7: E2025-8 CH 27 - July 2024 Amendment Cycle",
+          "timestamp": "03:38:18",
+          "seconds": 13098
+        }
+      ],
+      "offset_seconds": 30,
+      "offset_source": "stream_start"
+    }
+  ]
+}

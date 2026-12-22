@@ -1,0 +1,55 @@
+{
+  "meeting_id": 2552,
+  "meeting_date": "2024-06-27",
+  "videos": [
+    {
+      "video_id": "JrnBit42gyE",
+      "title": "Tampa City Council 6/27/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-06-27T17:52:38Z",
+      "duration": "PT4H41M1S",
+      "stream_started_at": "2024-06-27T12:57:07Z",
+      "stream_ended_at": "2024-06-27T17:37:57Z",
+      "chapters": [
+        {
+          "title": "Meeting Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:11:06",
+          "seconds": 666
+        },
+        {
+          "title": "Item 2: Future Land Use Study",
+          "timestamp": "0:28:41",
+          "seconds": 1721
+        },
+        {
+          "title": "Item 4: Westshore Height Limits",
+          "timestamp": "1:40:10",
+          "seconds": 6010
+        },
+        {
+          "title": "Item 1: Capital Improvement Project",
+          "timestamp": "2:18:46",
+          "seconds": 8326
+        },
+        {
+          "title": "Item 5: Council Salary",
+          "timestamp": "3:34:30",
+          "seconds": 12870
+        },
+        {
+          "title": "New Business",
+          "timestamp": "4:32:30",
+          "seconds": 16350
+        }
+      ],
+      "offset_seconds": 269,
+      "offset_source": "stream_start"
+    }
+  ]
+}

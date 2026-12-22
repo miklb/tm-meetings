@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2560,
+  "meeting_date": "2024-08-05",
+  "videos": [
+    {
+      "video_id": "aYjJIHsuMJ8",
+      "title": "Tampa City Council Special Call Hearing 8/5/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-08-06T07:33:42Z",
+      "duration": "PT2H22M20S",
+      "stream_started_at": "2024-08-05T16:55:45Z",
+      "stream_ended_at": "2024-08-05T19:17:50Z",
+      "chapters": [],
+      "offset_seconds": 283,
+      "offset_source": "stream_start"
+    }
+  ]
+}

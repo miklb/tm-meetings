@@ -1,0 +1,114 @@
+{
+  "meeting_id": 2538,
+  "meeting_date": "2024-03-28",
+  "videos": [
+    {
+      "video_id": "F1_tk5zclgI",
+      "title": "Tampa City Council - 03/28/2023",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-03-29T04:48:01Z",
+      "duration": "PT3H17M6S",
+      "stream_started_at": "2024-03-28T12:56:08Z",
+      "stream_ended_at": "2024-03-28T16:13:01Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:07:00",
+          "seconds": 420
+        },
+        {
+          "title": "Item 2: CM24-3582 Joel Sousa Commendation",
+          "timestamp": "0:19:30",
+          "seconds": 1170
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:26:00",
+          "seconds": 1560
+        },
+        {
+          "title": "Commitee Reports/Consent Agenda",
+          "timestamp": "1:46:15",
+          "seconds": 6375
+        },
+        {
+          "title": "Item 79: E2023-8 CH 27 E. Tampa Overlay District (Scrivener's Error)",
+          "timestamp": "1:52:00",
+          "seconds": 6720
+        },
+        {
+          "title": "Item 80: HPC-23-02-C 115 Columbus Drive",
+          "timestamp": "1:54:15",
+          "seconds": 6855
+        },
+        {
+          "title": "Item 83: AB2-24-01 304 E. Davis Blvd.",
+          "timestamp": "1:58:35",
+          "seconds": 7115
+        },
+        {
+          "title": "Item 84: AB2-24-03 253 Westshore Plaza",
+          "timestamp": "2:00:30",
+          "seconds": 7230
+        },
+        {
+          "title": "Item 85: 601 South Harbour Island",
+          "timestamp": "2:02:10",
+          "seconds": 7330
+        },
+        {
+          "title": "Item 86: VAC-24-01 Alley vacating",
+          "timestamp": "2:04:45",
+          "seconds": 7485
+        },
+        {
+          "title": "Item 89: DE1-23-235-C 401 S. Howard Avenue",
+          "timestamp": "2:36:38",
+          "seconds": 9398
+        },
+        {
+          "title": "Item 87: DA24-2855 4019, 4105 & 4151 E. Fowler Avenue",
+          "timestamp": "2:38:05",
+          "seconds": 9485
+        },
+        {
+          "title": "Item 88: SU1-24-03-C 1014 E. 31st Avenue",
+          "timestamp": "2:39:55",
+          "seconds": 9595
+        },
+        {
+          "title": "Item 90: Administration Update",
+          "timestamp": "3:04:20",
+          "seconds": 11060
+        },
+        {
+          "title": "Lunch",
+          "timestamp": "3:16:10",
+          "seconds": 11770
+        }
+      ],
+      "offset_seconds": 421,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "bMfAua_LmtA",
+      "title": "Tampa City Council - 3/28/24 - Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-03-29T09:03:25Z",
+      "duration": "PT3H19M46S",
+      "stream_started_at": "2024-03-28T17:25:58Z",
+      "stream_ended_at": "2024-03-28T20:45:30Z",
+      "transcript_start_time": "01:34:44PM",
+      "chapters": [],
+      "offset_seconds": 535,
+      "offset_source": "stream_start"
+    }
+  ]
+}

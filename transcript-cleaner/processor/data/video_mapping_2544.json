@@ -1,0 +1,73 @@
+{
+  "meeting_id": 2544,
+  "meeting_date": "2024-04-25",
+  "videos": [
+    {
+      "video_id": "jc1zfVc_XXQ",
+      "title": "Tampa City Council 04/25/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-04-26T02:01:53Z",
+      "duration": "PT58M12S",
+      "stream_started_at": "2024-04-25T12:54:56Z",
+      "stream_ended_at": "2024-04-25T13:53:16Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:13:25",
+          "seconds": 805
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:15:35",
+          "seconds": 935
+        },
+        {
+          "title": "Item 1: CM23-1902 Economic Development Corporation",
+          "timestamp": "0:47:00",
+          "seconds": 2820
+        }
+      ]
+    },
+    {
+      "video_id": "H550Iid1u8I",
+      "title": "Tampa City Council 04/25/2024 Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-04-26T05:12:54Z",
+      "duration": "PT2H58M2S",
+      "stream_started_at": "2024-04-25T13:55:40Z",
+      "stream_ended_at": "2024-04-25T16:53:31Z",
+      "transcript_start_time": "9:58:31AM",
+      "chapters": [
+        {
+          "title": "Item 1: (Continued) CM23-1902 Economic Development Corporation",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Items 3 & 4: CM23-82254 Mitigation trees & CM23-84096 Implementation and location of trees",
+          "timestamp": "0:14:30",
+          "seconds": 870
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "2:50:10",
+          "seconds": 10210
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "2:57:49",
+          "seconds": 10669
+        }
+      ],
+      "offset_seconds": 180,
+      "offset_source": "stream_start"
+    }
+  ]
+}

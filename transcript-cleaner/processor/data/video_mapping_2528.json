@@ -1,0 +1,73 @@
+{
+  "meeting_id": 2528,
+  "meeting_date": "2024-02-08",
+  "videos": [
+    {
+      "video_id": "Q2xOSUbrBk8",
+      "title": "TCC 2/8/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-02-09T09:25:29Z",
+      "duration": "PT10H44M52S",
+      "stream_started_at": "2024-02-08T21:58:34Z",
+      "stream_ended_at": "2024-02-09T08:43:33Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 2 - REZ-23-101 4170 E. Hillsborough Ave.",
+          "timestamp": "9:00",
+          "seconds": 540
+        },
+        {
+          "title": "Item 3 - REZ-23-68 203 N. Fremont Ave.",
+          "timestamp": "32:06",
+          "seconds": 1926
+        },
+        {
+          "title": "Item 2 part 2",
+          "timestamp": "48:57",
+          "seconds": 2937
+        },
+        {
+          "title": "Item 4 - REZ-23-93 3203 W. Saint John St.",
+          "timestamp": "1:10:29",
+          "seconds": 4229
+        },
+        {
+          "title": "Item 5 REZ -23-118 3110 N. Tampa St.",
+          "timestamp": "2:25:52",
+          "seconds": 8752
+        },
+        {
+          "title": "Item 6 - REZ-24-04 4116 & 4118 W. Estrella St.",
+          "timestamp": "2:58:20",
+          "seconds": 10700
+        },
+        {
+          "title": "Item 7 - REZ-24-08 1911 W. Beach St.",
+          "timestamp": "3:55:52",
+          "seconds": 14152
+        },
+        {
+          "title": "Item 8 - REZ-24-06 2713 Bayshore Blvd.",
+          "timestamp": "4:52:00",
+          "seconds": 17520
+        },
+        {
+          "title": "Item 9 - REZ-24-06 2713 Bayshore Blvd.",
+          "timestamp": "10:37:27",
+          "seconds": 38247
+        },
+        {
+          "title": "New Business and Information Reports",
+          "timestamp": "10:38:12",
+          "seconds": 38292
+        }
+      ]
+    }
+  ]
+}

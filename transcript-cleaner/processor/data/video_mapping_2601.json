@@ -1,0 +1,90 @@
+{
+  "meeting_id": 2601,
+  "meeting_date": "2025-04-17",
+  "videos": [
+    {
+      "video_id": "rf93vF5n2Uw",
+      "title": "Tampa City Council - 04/17/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-04-17T17:55:22Z",
+      "duration": "PT4H47M21S",
+      "stream_started_at": "2025-04-17T12:56:36Z",
+      "stream_ended_at": "2025-04-17T17:43:42Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM25-12904 - Commendation For Water Department",
+          "timestamp": "00:13:19",
+          "seconds": 799
+        },
+        {
+          "title": "Item 2: CM24-11102 - Feeding Tampa Bay Presentation",
+          "timestamp": "00:28:06",
+          "seconds": 1686
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:41:36",
+          "seconds": 2496
+        },
+        {
+          "title": "Item 3: BA25-13149 - EBOAC Applicants Presentations",
+          "timestamp": "01:51:44",
+          "seconds": 6704
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "03:08:04",
+          "seconds": 11284
+        },
+        {
+          "title": "Item 3: BA25-13149 - EBOAC Applicants Presentations",
+          "timestamp": "03:14:30",
+          "seconds": 11670
+        },
+        {
+          "title": "Item 49: VAC-25-01 - Street Vacation Near Drew Park",
+          "timestamp": "03:42:13",
+          "seconds": 13333
+        },
+        {
+          "title": "Item 50: E2025-8 CH 15 - Revised Parking Ordinance Adoption",
+          "timestamp": "03:43:07",
+          "seconds": 13387
+        },
+        {
+          "title": "Item 3: BA25-13149 - EBOAC Applicants Presentations",
+          "timestamp": "03:44:10",
+          "seconds": 13450
+        },
+        {
+          "title": "Item 55: CM25-12605 - Energy Efficiency Update Report",
+          "timestamp": "03:59:10",
+          "seconds": 14350
+        },
+        {
+          "title": "Administration Update",
+          "timestamp": "04:21:23",
+          "seconds": 15683
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "04:24:23",
+          "seconds": 15863
+        },
+        {
+          "title": "Item 51: DE1-25-01-C - Zoning Review Withdrawal Request",
+          "timestamp": "04:46:43",
+          "seconds": 17203
+        }
+      ],
+      "offset_seconds": 540,
+      "offset_source": "stream_start"
+    }
+  ]
+}

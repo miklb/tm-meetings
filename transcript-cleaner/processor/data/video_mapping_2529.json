@@ -1,0 +1,189 @@
+{
+  "meeting_id": 2529,
+  "meeting_date": "2024-02-15",
+  "videos": [
+    {
+      "video_id": "4oPKW5QzGAg",
+      "title": "TCC 2/15/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-02-16T05:52:08Z",
+      "duration": "PT3H7M24S",
+      "stream_started_at": "2024-02-15T14:00:49Z",
+      "stream_ended_at": "2024-02-15T17:08:16Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Invocation",
+          "timestamp": "1:36",
+          "seconds": 96
+        },
+        {
+          "title": "Housekeeping",
+          "timestamp": "5:33",
+          "seconds": 333
+        },
+        {
+          "title": "Item 2 City Council Salary Increase",
+          "timestamp": "17:12",
+          "seconds": 1032
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "19:45",
+          "seconds": 1185
+        },
+        {
+          "title": "Items 49 & 50",
+          "timestamp": "1:37:54",
+          "seconds": 5874
+        },
+        {
+          "title": "Item 43 2425 E Dr. MLK Blvd. Memorial Park Cemetery",
+          "timestamp": "1:39:23",
+          "seconds": 5963
+        },
+        {
+          "title": "Item 3 Ordinance No. 2024-5",
+          "timestamp": "2:08:42",
+          "seconds": 7722
+        },
+        {
+          "title": "Item 4 Ordinance No. 2023-161",
+          "timestamp": "2:10:08",
+          "seconds": 7808
+        },
+        {
+          "title": "Committee Reports and Consent Agenda",
+          "timestamp": "2:12:15",
+          "seconds": 7935
+        },
+        {
+          "title": "Item 45 REZ-22-61 3602 N. 50th St.",
+          "timestamp": "2:16:15",
+          "seconds": 8175
+        },
+        {
+          "title": "- Item 46 REZ-23-58 3301 W. Iowa St.",
+          "timestamp": "2:18:50",
+          "seconds": 8330
+        },
+        {
+          "title": "Item 48  VRB-23-66-C 701 W. Hillsborough Ave.",
+          "timestamp": "2:26:28",
+          "seconds": 8788
+        },
+        {
+          "title": "Item 47 VRB-23-55-C 2802 West Bay Ave,",
+          "timestamp": "2:27:46",
+          "seconds": 8866
+        }
+      ],
+      "offset_seconds": 95,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "aIYWEZJvjI4",
+      "title": "TCC 2/15/2024 part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-02-16T06:03:32Z",
+      "duration": "PT38M2S",
+      "stream_started_at": "2024-02-15T17:17:12Z",
+      "stream_ended_at": "2024-02-15T17:55:00Z",
+      "transcript_start_time": "12:17:03PM",
+      "chapters": [],
+      "offset_seconds": 0,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "SfLuTUBujnE",
+      "title": "TCC 2/15/2024 part 3",
+      "part": 3,
+      "session": null,
+      "published_at": "2024-02-16T10:41:15Z",
+      "duration": "PT2H42M28S",
+      "stream_started_at": "2024-02-15T19:17:12Z",
+      "stream_ended_at": "2024-02-15T21:59:28Z",
+      "transcript_start_time": "02:21:48PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "4:47",
+          "seconds": 287
+        },
+        {
+          "title": "Item 66 Future Land Use Update",
+          "timestamp": "5:05",
+          "seconds": 305
+        },
+        {
+          "title": "Items 57 & 58",
+          "timestamp": "8:29",
+          "seconds": 509
+        },
+        {
+          "title": "Item 55 Federal Lawsuit Settlement",
+          "timestamp": "9:23",
+          "seconds": 563
+        },
+        {
+          "title": "Item 56 Insurance Fund Appropriation",
+          "timestamp": "18:15",
+          "seconds": 1095
+        },
+        {
+          "title": "Item 52 S. Howard Flood Relief & Streetscape Project",
+          "timestamp": "19:10",
+          "seconds": 1150
+        },
+        {
+          "title": "Item 59 TFR Projects",
+          "timestamp": "53:49",
+          "seconds": 3229
+        },
+        {
+          "title": "Item 62 City Fees",
+          "timestamp": "55:07",
+          "seconds": 3307
+        },
+        {
+          "title": "Item 61 Parking Lots Safety & Security",
+          "timestamp": "56:26",
+          "seconds": 3386
+        },
+        {
+          "title": "Item 63 & 64  Tampa Heights Riverfront Development and Annual Monitoring Report",
+          "timestamp": "1:40:18",
+          "seconds": 6018
+        },
+        {
+          "title": "Item 2 part 2 Salary Discussion",
+          "timestamp": "1:42:42",
+          "seconds": 6162
+        },
+        {
+          "title": "Information Reports and Unfinished Business",
+          "timestamp": "2:16:16",
+          "seconds": 8176
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "2:42:15",
+          "seconds": 9735
+        }
+      ],
+      "offset_seconds": 285,
+      "offset_source": "stream_start"
+    }
+  ]
+}

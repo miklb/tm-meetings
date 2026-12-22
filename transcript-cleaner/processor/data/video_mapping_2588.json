@@ -1,0 +1,50 @@
+{
+  "meeting_id": 2588,
+  "meeting_date": "2025-02-13",
+  "videos": [
+    {
+      "video_id": "OfqyBlCtkwU",
+      "title": "Community Redevelopment Agency - 02/13/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-02-14T04:11:12Z",
+      "duration": "PT2H26S",
+      "stream_started_at": "2025-02-13T13:57:37Z",
+      "stream_ended_at": "2025-02-13T15:57:47Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:11:11",
+          "seconds": 671
+        },
+        {
+          "title": "Item 1: CRA24-2242 - Channel District CAC Report",
+          "timestamp": "00:52:58",
+          "seconds": 3178
+        },
+        {
+          "title": "Item 2: CRA24-2241 - CRA Director's Monthly Report",
+          "timestamp": "01:05:27",
+          "seconds": 3927
+        },
+        {
+          "title": "Items 5, 6, 7",
+          "timestamp": "01:19:05",
+          "seconds": 4745
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:20:36",
+          "seconds": 4836
+        }
+      ],
+      "offset_seconds": 297,
+      "offset_source": "stream_start"
+    }
+  ]
+}

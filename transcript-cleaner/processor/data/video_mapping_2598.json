@@ -1,0 +1,55 @@
+{
+  "meeting_id": 2598,
+  "meeting_date": "2025-04-10",
+  "videos": [
+    {
+      "video_id": "2XTdMbCNIxU",
+      "title": "Community Redevelopment Agency - 04/10/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-04-11T03:02:08Z",
+      "duration": "PT1H53M46S",
+      "stream_started_at": "2025-04-10T12:56:16Z",
+      "stream_ended_at": "2025-04-10T14:49:46Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:08:42",
+          "seconds": 522
+        },
+        {
+          "title": "Item 1: CRA24-2242 - East Tampa CAC Verbal Report",
+          "timestamp": "00:45:16",
+          "seconds": 2716
+        },
+        {
+          "title": "Item 2: CRA24-2241 - CRA Director\u2019s Monthly Report",
+          "timestamp": "01:02:22",
+          "seconds": 3742
+        },
+        {
+          "title": "Item 3: CRA25-12436 - CRA Youth Job Training Feasibility",
+          "timestamp": "01:19:02",
+          "seconds": 4742
+        },
+        {
+          "title": "Item 11: CRA25-13185 - Downtown Plan Amendment",
+          "timestamp": "01:22:40",
+          "seconds": 4960
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:35:00",
+          "seconds": 5700
+        }
+      ],
+      "offset_seconds": 408,
+      "offset_source": "stream_start"
+    }
+  ]
+}

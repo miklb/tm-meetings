@@ -1,0 +1,160 @@
+{
+  "meeting_id": 2574,
+  "meeting_date": "2024-11-07",
+  "videos": [
+    {
+      "video_id": "mOqngD5nIoc",
+      "title": "Tampa City Council Meeting - 11/7/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-11-08T05:54:02Z",
+      "duration": "PT3H39M56S",
+      "stream_started_at": "2024-11-07T13:54:23Z",
+      "stream_ended_at": "2024-11-07T17:34:10Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Approval of Agenda",
+          "timestamp": "00:16:05",
+          "seconds": 965
+        },
+        {
+          "title": "Item 1 File No. E2024-15 Police Officers of the month",
+          "timestamp": "00:21:18",
+          "seconds": 1278
+        },
+        {
+          "title": "Item 2:  File No. E2024-15  Firefighter of the Quarter",
+          "timestamp": "00:39:51",
+          "seconds": 2391
+        },
+        {
+          "title": "Item 3: File No. CM24-9545 Tampa Bay Water",
+          "timestamp": "00:51:54",
+          "seconds": 3114
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:21:00",
+          "seconds": 4860
+        },
+        {
+          "title": "Item 4: File No. BA24-9702  Variance Review Board Applicant",
+          "timestamp": "03:22:09",
+          "seconds": 12129
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "03:26:00",
+          "seconds": 12360
+        }
+      ],
+      "offset_seconds": 594,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "oyvlcjnLkXQ",
+      "title": "Tampa City Council Meeting - 11/7/2024 - Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-11-08T11:56:39Z",
+      "duration": "PT3H56M21S",
+      "stream_started_at": "2024-11-07T19:00:17Z",
+      "stream_ended_at": "2024-11-07T22:56:26Z",
+      "transcript_start_time": "02:08:02PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 63: File No. DA24-8133 Pinewood Development Agreement",
+          "timestamp": "00:08:26",
+          "seconds": 506
+        },
+        {
+          "title": "Item 64:  File No. DEO24-8589  3812 Pinewood Street",
+          "timestamp": "00:16:50",
+          "seconds": 1010
+        },
+        {
+          "title": "Item 57:  File No. HL24-9126 Charlie Miranda Plaza",
+          "timestamp": "00:17:23",
+          "seconds": 1043
+        },
+        {
+          "title": "Item 58:  File No. E2024-8 CH 2 three bid requirement for contracts",
+          "timestamp": "00:19:10",
+          "seconds": 1150
+        },
+        {
+          "title": "Item 59: File No. E2024-8 CH 2 cooperative contracts",
+          "timestamp": "00:20:51",
+          "seconds": 1251
+        },
+        {
+          "title": "Item 60: File No. BF24-9169 2302 East Hillsborough Ave",
+          "timestamp": "00:22:23",
+          "seconds": 1343
+        },
+        {
+          "title": "Item 61:  File No. BF24-9170 East Ybor Brownfields",
+          "timestamp": "00:27:56",
+          "seconds": 1676
+        },
+        {
+          "title": "Item 62:  File No. BF24-9171 810 Channelside Drive",
+          "timestamp": "00:32:35",
+          "seconds": 1955
+        },
+        {
+          "title": "Item 67:  File No. E2024-8 CH 18 Citizen Review Board",
+          "timestamp": "00:33:30",
+          "seconds": 2010
+        },
+        {
+          "title": "Item 69 File No. INF24-9423: Citywide Meter, Hydrant and Valve Installation",
+          "timestamp": "00:41:34",
+          "seconds": 2494
+        },
+        {
+          "title": "Item 70:  File No. INF24-9433  Design-Build Initial Services",
+          "timestamp": "00:42:00",
+          "seconds": 2520
+        },
+        {
+          "title": "Item 72 & 73:  File No. CM24-6831 Flooding Issues",
+          "timestamp": "00:45:36",
+          "seconds": 2736
+        },
+        {
+          "title": "Item 75:   File No. CM24-9317 Digital Advertising Contract Renewal",
+          "timestamp": "02:36:11",
+          "seconds": 9371
+        },
+        {
+          "title": "14 Item 76:  File No. CM24-4303 Land Development Code Reform",
+          "timestamp": "02:54",
+          "seconds": 174
+        },
+        {
+          "title": "Item 77:  File No. CM24-9547 Hurricane Infrastructure Review",
+          "timestamp": "03:02:29",
+          "seconds": 10949
+        },
+        {
+          "title": "Information Reports/New Business",
+          "timestamp": "03:10:01",
+          "seconds": 11401
+        }
+      ],
+      "offset_seconds": 474,
+      "offset_source": "stream_start"
+    }
+  ]
+}

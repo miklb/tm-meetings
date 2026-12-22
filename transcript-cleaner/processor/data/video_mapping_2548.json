@@ -1,0 +1,155 @@
+{
+  "meeting_id": 2548,
+  "meeting_date": "2024-05-16",
+  "videos": [
+    {
+      "video_id": "NAnInX3dZVA",
+      "title": "Tampa City Council 05/16/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-05-17T04:42:56Z",
+      "duration": "PT3H32M46S",
+      "stream_started_at": "2024-05-16T12:57:02Z",
+      "stream_ended_at": "2024-05-16T16:29:39Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:06:20",
+          "seconds": 380
+        },
+        {
+          "title": "Item 1: CM24-4064 Commendation to Water Department",
+          "timestamp": "0:14:33",
+          "seconds": 873
+        },
+        {
+          "title": "Item 2: CM24-4059 Florida League of Cities Award to Councilman Charlie Miranda",
+          "timestamp": "0:26:04",
+          "seconds": 1564
+        },
+        {
+          "title": "Item 3: CM24-3198 Gold Star Families presentation",
+          "timestamp": "0:32:35",
+          "seconds": 1955
+        },
+        {
+          "title": "Item 4: CM24-4058 Miss Tampa presentation",
+          "timestamp": "0:38:00",
+          "seconds": 2280
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:43:40",
+          "seconds": 2620
+        },
+        {
+          "title": "Items 75: E2021-8 CH 11 & 18 & Item 76: CM23-2141 TPD Annual report on Public Safety            Master Plan",
+          "timestamp": "1:41:35",
+          "seconds": 6095
+        },
+        {
+          "title": "Item 80: CM24-4864 FY 2024 Mid-Year Review",
+          "timestamp": "2:39:00",
+          "seconds": 9540
+        },
+        {
+          "title": "Committee Reports/Consent Agenda",
+          "timestamp": "3:30:10",
+          "seconds": 12610
+        },
+        {
+          "title": "Lunch Break",
+          "timestamp": "3:32:00",
+          "seconds": 12720
+        }
+      ],
+      "offset_seconds": 337,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "KO5-oKYCd2Y",
+      "title": "Tampa City Council 05/16/2024 Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-05-17T09:15:32Z",
+      "duration": "PT3H16M21S",
+      "stream_started_at": "2024-05-16T17:39:18Z",
+      "stream_ended_at": "2024-05-16T20:55:26Z",
+      "transcript_start_time": "01:41:02PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:01:50",
+          "seconds": 110
+        },
+        {
+          "title": "Item 77: CM23-84939, Item 78: E2023-8 CH 11, Item 79: E2023-8 CH 11 TFR Business",
+          "timestamp": "0:02:10",
+          "seconds": 130
+        },
+        {
+          "title": "Item 70: HL24-3846 900 North Ashley Drive",
+          "timestamp": "1:09:20",
+          "seconds": 4160
+        },
+        {
+          "title": "Item 72: DE1-23-235-C 401 S. Howard Avenue",
+          "timestamp": "1:10:50",
+          "seconds": 4250
+        },
+        {
+          "title": "Item 73: Administration Update",
+          "timestamp": "1:11:30",
+          "seconds": 4290
+        },
+        {
+          "title": "Item 74: T24-5105 City Roadway Improvements",
+          "timestamp": "1:25:00",
+          "seconds": 5100
+        },
+        {
+          "title": "Item 81: CM24-2874 Stepping Stones",
+          "timestamp": "1:43:50",
+          "seconds": 6230
+        },
+        {
+          "title": "Item 85: CM24-3309 Proof of Residency",
+          "timestamp": "2:04:45",
+          "seconds": 7485
+        },
+        {
+          "title": "Item 86: CM24-3583 Racial Reconciliation Committee",
+          "timestamp": "2:18:15",
+          "seconds": 8295
+        },
+        {
+          "title": "Item 87: CM24-4865 Hillsborough River and Technical advisory committee",
+          "timestamp": "2:25:44",
+          "seconds": 8744
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "2:43:30",
+          "seconds": 9810
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "3:15:50",
+          "seconds": 11750
+        }
+      ],
+      "offset_seconds": 113,
+      "offset_source": "stream_start"
+    }
+  ]
+}

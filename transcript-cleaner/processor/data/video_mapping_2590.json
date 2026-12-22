@@ -1,0 +1,148 @@
+{
+  "meeting_id": 2590,
+  "meeting_date": "2025-02-20",
+  "videos": [
+    {
+      "video_id": "NczRIPao4ak",
+      "title": "Tampa City Council - 02/20/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-02-21T05:07:06Z",
+      "duration": "PT2H56M32S",
+      "stream_started_at": "2025-02-20T13:56:00Z",
+      "stream_ended_at": "2025-02-20T16:52:39Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: E2025-15 - Commendation for ATU Local 1464 Employee",
+          "timestamp": "00:22:12",
+          "seconds": 1332
+        },
+        {
+          "title": "Item 2: CM25-11998 - Commendation for Valentina Michelini, Eagle Scout",
+          "timestamp": "00:40:07",
+          "seconds": 2407
+        },
+        {
+          "title": "Item 4: CM24-9968 - Jackson House Renovation Plans",
+          "timestamp": "00:47:34",
+          "seconds": 2854
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:39:59",
+          "seconds": 5999
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:21:09",
+          "seconds": 8469
+        },
+        {
+          "title": "Item 51: VAC-24-16 - Mulberry Dr",
+          "timestamp": "02:27:47",
+          "seconds": 8867
+        },
+        {
+          "title": "Item 52: HL25-10735 - 1405 W Azeele St",
+          "timestamp": "02:30:02",
+          "seconds": 9002
+        },
+        {
+          "title": "Item 53: TA/CPA24-12 - 801 E 26th Ave",
+          "timestamp": "02:31:32",
+          "seconds": 9092
+        },
+        {
+          "title": "Item 54: REZ-25-12 - 702 W Columbus Dr",
+          "timestamp": "02:33:02",
+          "seconds": 9182
+        },
+        {
+          "title": "Item 55: REZ-24-52 - 205-2315 N Florida Ave",
+          "timestamp": "02:35:52",
+          "seconds": 9352
+        },
+        {
+          "title": "Item 56: AB2-24-46 - 1901 E 7th Ave",
+          "timestamp": "02:44:22",
+          "seconds": 9862
+        },
+        {
+          "title": "Item 57: AB2-24-49 - 2501 W Busch Blvd",
+          "timestamp": "02:47:42",
+          "seconds": 10062
+        },
+        {
+          "title": "Item 58: File No. NCA25-11920 Event Zones",
+          "timestamp": "02:49:32",
+          "seconds": 10172
+        },
+        {
+          "title": "Item 59: File No. E2025-8 CH 15 (See Item 71) Franklin St Parking",
+          "timestamp": "02:52:07",
+          "seconds": 10327
+        }
+      ]
+    },
+    {
+      "video_id": "TcU4G6B9FSM",
+      "title": "Tampa City Council - Part 2 - 02/20/25",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-02-21T09:46:48Z",
+      "duration": "PT2H58M16S",
+      "stream_started_at": "2025-02-20T18:30:51Z",
+      "stream_ended_at": "2025-02-20T21:28:53Z",
+      "transcript_start_time": "01:33:19PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "File No. NCA25-11961 (Part 2 of 2)(See Item 19) Budget Changes",
+          "timestamp": "00:02:45",
+          "seconds": 165
+        },
+        {
+          "title": "Item 65: INF25-12064 - Gas Worx Public Infrastructure Agreement",
+          "timestamp": "00:39:51",
+          "seconds": 2391
+        },
+        {
+          "title": "Item 66: CM24-9047 - Waste to Energy Cost Comparison Report",
+          "timestamp": "00:48:11",
+          "seconds": 2891
+        },
+        {
+          "title": "Item 67: CM24-9543 - Tampa Convention Center Renovation Overview",
+          "timestamp": "01:15:21",
+          "seconds": 4521
+        },
+        {
+          "title": "Item 69: CM24-10781 - Downtown Traffic Plan Compliance Report",
+          "timestamp": "01:43:51",
+          "seconds": 6231
+        },
+        {
+          "title": "Item 70: CM24-4303 - Land Development Code Reform Update",
+          "timestamp": "02:04:31",
+          "seconds": 7471
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "02:12:46",
+          "seconds": 7966
+        }
+      ],
+      "offset_seconds": 157,
+      "offset_source": "stream_start"
+    }
+  ]
+}

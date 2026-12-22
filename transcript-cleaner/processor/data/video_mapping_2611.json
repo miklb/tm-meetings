@@ -1,0 +1,100 @@
+{
+  "meeting_id": 2611,
+  "meeting_date": "2025-06-12",
+  "videos": [
+    {
+      "video_id": "7ioIWDlaOOI",
+      "title": "Community Redevelopment Agency - 06/12/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-06-12T18:02:28Z",
+      "duration": "PT4H54M46S",
+      "stream_started_at": "2025-06-12T12:56:51Z",
+      "stream_ended_at": "2025-06-12T17:51:23Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Tribute to Gwendolyn Henderson",
+          "timestamp": "00:06:40",
+          "seconds": 400
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:51:33",
+          "seconds": 6693
+        },
+        {
+          "title": "Item 1: CRA24-2242 - Drew Park CAC Report",
+          "timestamp": "02:57:54",
+          "seconds": 10674
+        },
+        {
+          "title": "Item 2: CRA24-2241 - CRA Director's Monthly Report",
+          "timestamp": "03:08:55",
+          "seconds": 11335
+        },
+        {
+          "title": "Item 4: CRA25-13632 - Ashley Drive UNITE Project Funding",
+          "timestamp": "03:30:10",
+          "seconds": 12610
+        },
+        {
+          "title": "Item 5: CRA25-12420 - Lt. Lopez Monument Update",
+          "timestamp": "04:04:34",
+          "seconds": 14674
+        },
+        {
+          "title": "Item 7: CRA24-2197 - Veterans Affordable Housing Plan",
+          "timestamp": "04:04:40",
+          "seconds": 14680
+        },
+        {
+          "title": "Item 10: CRA25-14861 - Vincente Ybor Project Funding",
+          "timestamp": "04:07:44",
+          "seconds": 14864
+        }
+      ],
+      "offset_seconds": 403,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "BjUb0-Q0-kk",
+      "title": "Community Redevelopment Agency - Part 2 - 06/12/25",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-06-13T08:35:05Z",
+      "duration": "PT1H14M56S",
+      "stream_started_at": "2025-06-12T19:13:31Z",
+      "stream_ended_at": "2025-06-12T20:28:14Z",
+      "transcript_start_time": "3:27:12PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 10: CRA25-14861 - Vincente Ybor Project Funding",
+          "timestamp": "00:14:00",
+          "seconds": 840
+        },
+        {
+          "title": "Item 11: CRA25-14951 - Commercial Grants Guideline Amendments",
+          "timestamp": "00:42:41",
+          "seconds": 2561
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:10:24",
+          "seconds": 4224
+        }
+      ],
+      "offset_seconds": 830,
+      "offset_source": "stream_start"
+    }
+  ]
+}

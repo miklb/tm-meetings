@@ -1,0 +1,75 @@
+{
+  "meeting_id": 2581,
+  "meeting_date": "2025-01-16",
+  "videos": [
+    {
+      "video_id": "ubbuQh77uRw",
+      "title": "Tampa City Council PM - 01/16/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-01-17T03:43:17Z",
+      "duration": "PT5H28M20S",
+      "stream_started_at": "2025-01-16T21:55:31Z",
+      "stream_ended_at": "2025-01-17T03:23:41Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 3 REZ-24-85 - 2010 East Idlewild Avenue",
+          "timestamp": "00:13:56",
+          "seconds": 836
+        },
+        {
+          "title": "Item 1 REZ-24-61 - 3704 and 3706 East Dr. Martin Luther King Jr. Boulevard",
+          "timestamp": "00:16:44",
+          "seconds": 1004
+        },
+        {
+          "title": "Item 2 REZ-24-79 - 223 South Howard Avenue",
+          "timestamp": "00:28:22",
+          "seconds": 1702
+        },
+        {
+          "title": "Item 4 REZ-24-92 - 4015 East 11th Avenue",
+          "timestamp": "00:43:52",
+          "seconds": 2632
+        },
+        {
+          "title": "Item 5 REZ-24-95 - 2508 North 58th Street",
+          "timestamp": "00:56:22",
+          "seconds": 3382
+        },
+        {
+          "title": "Item 6 REZ-24-98 - 1709 East Henry Avenue",
+          "timestamp": "01:03:22",
+          "seconds": 3802
+        },
+        {
+          "title": "Item 7 REZ-24-99 - 6111 North Rome Avenue",
+          "timestamp": "01:46:16",
+          "seconds": 6376
+        },
+        {
+          "title": "Item 8 REZ-24-112 - 509 South Hyde Park Avenue",
+          "timestamp": "04:29:43",
+          "seconds": 16183
+        },
+        {
+          "title": "Item 9 REZ-23-71 - 5106 East 21st Avenue",
+          "timestamp": "05:04:29",
+          "seconds": 18269
+        },
+        {
+          "title": "New Business",
+          "timestamp": "05:12:36",
+          "seconds": 18756
+        }
+      ],
+      "offset_seconds": 338,
+      "offset_source": "stream_start"
+    }
+  ]
+}

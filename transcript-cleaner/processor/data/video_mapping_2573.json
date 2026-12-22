@@ -1,0 +1,65 @@
+{
+  "meeting_id": 2573,
+  "meeting_date": "2024-10-17",
+  "videos": [
+    {
+      "video_id": "pEiLv5wjRMw",
+      "title": "Tampa City Council Meeting - 10/17/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-10-17T17:58:49Z",
+      "duration": "PT4H45M20S",
+      "stream_started_at": "2024-10-17T12:58:17Z",
+      "stream_ended_at": "2024-10-17T17:43:27Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Administration Update-Hurricane Milton",
+          "timestamp": "00:21:10",
+          "seconds": 1270
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:25:12",
+          "seconds": 5112
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:47:32",
+          "seconds": 10052
+        },
+        {
+          "title": "File No. PH24-8396 (BSR-24-02)  Displace vitrified brick streets on Twiggs St.",
+          "timestamp": "03:08:06",
+          "seconds": 11286
+        },
+        {
+          "title": "File No. DA24-8133 Pinewood Development Agreement",
+          "timestamp": "03:14:30",
+          "seconds": 11670
+        },
+        {
+          "title": "File No. INF24-9302 Street Resurfacing and Cold Milling",
+          "timestamp": "03:24:37",
+          "seconds": 12277
+        },
+        {
+          "title": "File No. INF24-8730 HFC AWTP Master Plan",
+          "timestamp": "03:23:05",
+          "seconds": 12185
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "03:24:36",
+          "seconds": 12276
+        }
+      ],
+      "offset_seconds": 514,
+      "offset_source": "stream_start"
+    }
+  ]
+}

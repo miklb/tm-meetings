@@ -1,0 +1,200 @@
+{
+  "meeting_id": 2564,
+  "meeting_date": "2024-08-22",
+  "videos": [
+    {
+      "video_id": "-1qvvBeK_8E",
+      "title": "Tampa City Council Meeting 8/22/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-08-23T04:14:25Z",
+      "duration": "PT3H1S",
+      "stream_started_at": "2024-08-22T12:56:48Z",
+      "stream_ended_at": "2024-08-22T15:56:36Z",
+      "chapters": [
+        {
+          "title": "recording start",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: Commendation to Richard Formica",
+          "timestamp": "00:14:13",
+          "seconds": 853
+        },
+        {
+          "title": "Item 2:  FDOT update",
+          "timestamp": "00:21:31",
+          "seconds": 1291
+        },
+        {
+          "title": "Public Comment",
+          "timestamp": "00:37:24",
+          "seconds": 2244
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:05:27",
+          "seconds": 3927
+        },
+        {
+          "title": "Item 65: Local Govt. Dev. Agreement Act",
+          "timestamp": "01:10:06",
+          "seconds": 4206
+        },
+        {
+          "title": "Item 66: Channelside Drive",
+          "timestamp": "01:12:02",
+          "seconds": 4322
+        },
+        {
+          "title": "Item 67: Grant Ave. ROW",
+          "timestamp": "01:13:25",
+          "seconds": 4405
+        },
+        {
+          "title": "Item 68: N. Washington St.",
+          "timestamp": "01:14:49",
+          "seconds": 4489
+        },
+        {
+          "title": "Item 69 MLK Blvd.",
+          "timestamp": "01:16:22",
+          "seconds": 4582
+        },
+        {
+          "title": "Item 70 610 E. Zack St.",
+          "timestamp": "01:17:36",
+          "seconds": 4656
+        },
+        {
+          "title": "Item 71: 5607 N. 30th St.",
+          "timestamp": "01:19:45",
+          "seconds": 4785
+        },
+        {
+          "title": "Item 72: 6718 N. Rome Ave.",
+          "timestamp": "01:21:06",
+          "seconds": 4866
+        },
+        {
+          "title": "Item 73: 2306 N. 43rd St.",
+          "timestamp": "01:29:03",
+          "seconds": 5343
+        },
+        {
+          "title": "Item 74: 5402 N. Laurel St.",
+          "timestamp": "01:31:50",
+          "seconds": 5510
+        },
+        {
+          "title": "Item 75: 3601 N. Central Ave.",
+          "timestamp": "01:33:13",
+          "seconds": 5593
+        },
+        {
+          "title": "Item 76: 3601 N. Central Ave.",
+          "timestamp": "01:42:24",
+          "seconds": 6144
+        },
+        {
+          "title": "Item 77: Stormwater Service Assessment",
+          "timestamp": "01:47:09",
+          "seconds": 6429
+        },
+        {
+          "title": "Item 79: Streetcar Assessment",
+          "timestamp": "02:06:19",
+          "seconds": 7579
+        },
+        {
+          "title": "Item 80: Downtown Ad Valorem Assessment",
+          "timestamp": "02:10:38",
+          "seconds": 7838
+        },
+        {
+          "title": "Item 77: Stormwater Service Assessment",
+          "timestamp": "02:16:17",
+          "seconds": 8177
+        },
+        {
+          "title": "Item 81: Westshore Ad Valorem Assessment",
+          "timestamp": "02:27:50",
+          "seconds": 8870
+        },
+        {
+          "title": "Item 82: 4th Ave. ROW",
+          "timestamp": "02:32:29",
+          "seconds": 9149
+        },
+        {
+          "title": "Recess",
+          "timestamp": "02:59:42",
+          "seconds": 10782
+        }
+      ],
+      "offset_seconds": 286,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "d_w4b8-EHDc",
+      "title": "Tampa City Council Meeting (Part 2) 8/22/2024",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-08-23T09:17:58Z",
+      "duration": "PT3H25M56S",
+      "stream_started_at": "2024-08-22T17:25:38Z",
+      "stream_ended_at": "2024-08-22T20:51:23Z",
+      "transcript_start_time": "01:34:20PM",
+      "chapters": [
+        {
+          "title": "Recording start",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Meeting start",
+          "timestamp": "00:08:46",
+          "seconds": 526
+        },
+        {
+          "title": "Item 77: Stormwater Service Assessment",
+          "timestamp": "00:09:07",
+          "seconds": 547
+        },
+        {
+          "title": "Item 78: Stormwater Capital Improvement Assessment",
+          "timestamp": "00:13:00",
+          "seconds": 780
+        },
+        {
+          "title": "Item 83: 16 Davis Blvd.",
+          "timestamp": "00:17:30",
+          "seconds": 1050
+        },
+        {
+          "title": "Items 3 & 38: TPD Annex",
+          "timestamp": "02:38:51",
+          "seconds": 9531
+        },
+        {
+          "title": "Item 94: Design-Build Projects",
+          "timestamp": "03:02:45",
+          "seconds": 10965
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "03:07:14",
+          "seconds": 11234
+        },
+        {
+          "title": "Meeting adjourned",
+          "timestamp": "03:25:41",
+          "seconds": 12341
+        }
+      ],
+      "offset_seconds": 531,
+      "offset_source": "stream_start"
+    }
+  ]
+}

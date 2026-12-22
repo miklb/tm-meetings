@@ -1,0 +1,55 @@
+{
+  "meeting_id": 2553,
+  "meeting_date": "2024-06-27",
+  "videos": [
+    {
+      "video_id": "YcY78taOL90",
+      "title": "Tampa City Council 6/27/2024 PM",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-06-28T11:27:59Z",
+      "duration": "PT2H14M6S",
+      "stream_started_at": "2024-06-27T20:56:52Z",
+      "stream_ended_at": "2024-06-27T23:10:46Z",
+      "chapters": [
+        {
+          "title": "Start of meeting",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: AAP24-5010 Annual Action Plan",
+          "timestamp": "0:07:39",
+          "seconds": 459
+        },
+        {
+          "title": "Item 2: E2024-8 CH 27 Publicly Initiated Text Amendments",
+          "timestamp": "0:17:07",
+          "seconds": 1027
+        },
+        {
+          "title": "Item 3: TA/CPA 24-01  307 N. Westland Ave.",
+          "timestamp": "1:28:51",
+          "seconds": 5331
+        },
+        {
+          "title": "Item 4: AB2-24-09 226: S. Boulevard",
+          "timestamp": "1:36:00",
+          "seconds": 5760
+        },
+        {
+          "title": "Item 5: AB2-24-10 6102 S. MacDill Ave.",
+          "timestamp": "1:46:31",
+          "seconds": 6391
+        },
+        {
+          "title": "New Business",
+          "timestamp": "2:00:43",
+          "seconds": 7243
+        }
+      ],
+      "offset_seconds": 419,
+      "offset_source": "stream_start"
+    }
+  ]
+}

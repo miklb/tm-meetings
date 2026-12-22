@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2501,
+  "meeting_date": "2023-09-19",
+  "videos": [
+    {
+      "video_id": "IL0XDmhdYQc",
+      "title": "TCC Budget Hearing  9/19/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-09-20T03:40:39Z",
+      "duration": "PT6H10M6S",
+      "stream_started_at": "2023-09-19T21:02:00Z",
+      "stream_ended_at": "2023-09-20T03:11:54Z",
+      "chapters": [],
+      "offset_seconds": 161,
+      "offset_source": "stream_start"
+    }
+  ]
+}

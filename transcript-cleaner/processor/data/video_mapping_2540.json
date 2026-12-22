@@ -1,0 +1,45 @@
+{
+  "meeting_id": 2540,
+  "meeting_date": "2024-04-08",
+  "videos": [
+    {
+      "video_id": "I8rAd8OHE4I",
+      "title": "TCC Special Call 4/8/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-04-08T18:07:09Z",
+      "duration": "PT4H52M2S",
+      "stream_started_at": "2024-04-08T12:55:53Z",
+      "stream_ended_at": "2024-04-08T17:47:44Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:13:00",
+          "seconds": 780
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "2:45:26",
+          "seconds": 9926
+        },
+        {
+          "title": "Item 2: CM24-2939 Agenda Items; Item 3: CM24-2936 Amending rules & Procedures;",
+          "timestamp": "2:45:40",
+          "seconds": 9940
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:51:20",
+          "seconds": 17480
+        }
+      ],
+      "offset_seconds": 310,
+      "offset_source": "stream_start"
+    }
+  ]
+}

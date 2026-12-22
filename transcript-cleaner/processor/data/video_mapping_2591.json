@@ -1,0 +1,145 @@
+{
+  "meeting_id": 2591,
+  "meeting_date": "2025-03-06",
+  "videos": [
+    {
+      "video_id": "NAELmXiaXqE",
+      "title": "Tampa City Council - 03/06/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-03-07T05:36:31Z",
+      "duration": "PT2H51M19S",
+      "stream_started_at": "2025-03-06T13:56:52Z",
+      "stream_ended_at": "2025-03-06T16:48:12Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: E2025-15 - Commendation for Police Officer of the Month",
+          "timestamp": "00:12:51",
+          "seconds": 771
+        },
+        {
+          "title": "Item 2: E2025-15 - Commendation for Firefighter of the Quarter",
+          "timestamp": "00:28:50",
+          "seconds": 1730
+        },
+        {
+          "title": "Item 3: CM24-4303 - Land Development Code Reform Update",
+          "timestamp": "00:40:42",
+          "seconds": 2442
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:12:19",
+          "seconds": 4339
+        },
+        {
+          "title": "Item 4: BA25-12602 - Reappointment to Human Rights Board",
+          "timestamp": "02:04:47",
+          "seconds": 7487
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:06:17",
+          "seconds": 7577
+        },
+        {
+          "title": "Item 71: E2025-8 CH 25 - Pedicab and Nonmotorized Vehicle Regulations",
+          "timestamp": "02:01:27",
+          "seconds": 7287
+        },
+        {
+          "title": "Item 72: VAC-25-03 - Marie Ave.",
+          "timestamp": "02:13:21",
+          "seconds": 8001
+        },
+        {
+          "title": "Item 73: REZ-25-05 - 201 N. Dale Mabry Hwy",
+          "timestamp": "02:15:23",
+          "seconds": 8123
+        },
+        {
+          "title": "Item 74: REZ-24-47 - 2010 E. Powhatan Ave.",
+          "timestamp": "02:17:40",
+          "seconds": 8260
+        },
+        {
+          "title": "Item 75: REZ-24-90 - 3916 W. Alva St.",
+          "timestamp": "02:19:45",
+          "seconds": 8385
+        },
+        {
+          "title": "Item 76: REZ-24-96 - 3212 W. Marlin Ave.",
+          "timestamp": "02:21:09",
+          "seconds": 8469
+        },
+        {
+          "title": "Item 77: REZ-25-08 - 5200 S. Manhattan Ave.",
+          "timestamp": "02:22:59",
+          "seconds": 8579
+        },
+        {
+          "title": "Item 82: CM25-11527 - Renaming Park for Lisa Chesser",
+          "timestamp": "02:37:19",
+          "seconds": 9439
+        }
+      ],
+      "offset_seconds": 387,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "ljcXPmBfAiE",
+      "title": "Tampa City Council - Part 2 - 03/06/25",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-03-07T09:00:58Z",
+      "duration": "PT2H19M6S",
+      "stream_started_at": "2025-03-06T18:28:01Z",
+      "stream_ended_at": "2025-03-06T20:46:51Z",
+      "transcript_start_time": "01:33:13PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 79: DE1-25-01-C - 1802 N. Armenia Ave.",
+          "timestamp": "00:05:52",
+          "seconds": 352
+        },
+        {
+          "title": "Item 80: SU1-24-85-C - 3127 W. Oaklyn Ave.",
+          "timestamp": "00:07:02",
+          "seconds": 422
+        },
+        {
+          "title": "Item 85: CM25-12001 - Monthly Stormwater Maintenance Report",
+          "timestamp": "00:25:54",
+          "seconds": 1554
+        },
+        {
+          "title": "Item 87: CM24-8158 - General Fund Major Revenue Discussion",
+          "timestamp": "01:03:56",
+          "seconds": 3836
+        },
+        {
+          "title": "Item 86: CM25-12003 - Additional Stormwater Operations Funding",
+          "timestamp": "01:45:17",
+          "seconds": 6317
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:53:09",
+          "seconds": 6789
+        }
+      ],
+      "offset_seconds": 321,
+      "offset_source": "stream_start"
+    }
+  ]
+}

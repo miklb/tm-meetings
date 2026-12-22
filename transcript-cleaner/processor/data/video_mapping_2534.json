@@ -1,0 +1,85 @@
+{
+  "meeting_id": 2534,
+  "meeting_date": "2024-02-29",
+  "videos": [
+    {
+      "video_id": "l72rf0SFqjQ",
+      "title": "TCC 2/29/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-03-01T06:18:59Z",
+      "duration": "PT3H48M11S",
+      "stream_started_at": "2024-02-29T13:56:13Z",
+      "stream_ended_at": "2024-02-29T17:44:22Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Invocation",
+          "timestamp": "0:11:04",
+          "seconds": 664
+        },
+        {
+          "title": "Item 1: CM24-3584 Housing Goals",
+          "timestamp": "0:15:58",
+          "seconds": 958
+        },
+        {
+          "title": "Recess",
+          "timestamp": "03:48:02",
+          "seconds": 13682
+        }
+      ],
+      "offset_seconds": 662,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "_ykoz4LvEQU",
+      "title": "TCC 2/29/24 PT. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-02-29T23:26:20Z",
+      "duration": "PT4H16M43S",
+      "stream_started_at": "2024-02-29T18:56:34Z",
+      "stream_ended_at": "2024-02-29T23:13:17Z",
+      "transcript_start_time": "2:04:09PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:07:50",
+          "seconds": 470
+        },
+        {
+          "title": "Item 1: CM24-3584 Housing Goals (Continued)",
+          "timestamp": "0:08:46",
+          "seconds": 526
+        },
+        {
+          "title": "Item 2: CM23-84135 Housing Report",
+          "timestamp": "1:26:28",
+          "seconds": 5188
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "4:15:11",
+          "seconds": 15311
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:16:27",
+          "seconds": 15387
+        }
+      ],
+      "offset_seconds": 464,
+      "offset_source": "stream_start"
+    }
+  ]
+}

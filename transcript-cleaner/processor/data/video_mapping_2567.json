@@ -1,0 +1,215 @@
+{
+  "meeting_id": 2567,
+  "meeting_date": "2024-09-03",
+  "videos": [
+    {
+      "video_id": "1ntf0lh5wbk",
+      "title": "Tampa City Council Special Meeting 9/3/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-09-04T05:36:03Z",
+      "duration": "PT4H20M11S",
+      "stream_started_at": "2024-09-03T20:59:01Z",
+      "stream_ended_at": "2024-09-04T01:18:59Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to order: Tampa City Council budget public hearing",
+          "timestamp": "00:05:35",
+          "seconds": 335
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "00:05:42",
+          "seconds": 342
+        },
+        {
+          "title": "Motion to open public hearing for FY 2025 budget",
+          "timestamp": "00:05:59",
+          "seconds": 359
+        },
+        {
+          "title": "Finance chair reads first public hearing statement",
+          "timestamp": "00:06:24",
+          "seconds": 384
+        },
+        {
+          "title": "Discussion of FY 2025 budget",
+          "timestamp": "00:06:43",
+          "seconds": 403
+        },
+        {
+          "title": "Presentation by Mr. O'Hara begins",
+          "timestamp": "00:07:24",
+          "seconds": 444
+        },
+        {
+          "title": "Budget overview for FY 2025",
+          "timestamp": "00:08:15",
+          "seconds": 495
+        },
+        {
+          "title": "FY 2025 budget breakdown: $1.8 billion, 3% increase",
+          "timestamp": "00:08:44",
+          "seconds": 524
+        },
+        {
+          "title": "Enterprise and general funds breakdown",
+          "timestamp": "00:09:50",
+          "seconds": 590
+        },
+        {
+          "title": "Property tax and CRA contributions discussion",
+          "timestamp": "00:10:22",
+          "seconds": 622
+        },
+        {
+          "title": "Discussion on property values and tight general fund",
+          "timestamp": "00:11:15",
+          "seconds": 675
+        },
+        {
+          "title": "General fund balance and projections",
+          "timestamp": "00:11:48",
+          "seconds": 708
+        },
+        {
+          "title": "Capital Improvement Program (CIP) FY 2025-2029",
+          "timestamp": "00:12:50",
+          "seconds": 770
+        },
+        {
+          "title": "Six new positions added in FY 2025 budget",
+          "timestamp": "00:13:33",
+          "seconds": 813
+        },
+        {
+          "title": "Breakdown of major citywide projects: Pipes program, Public Safety",
+          "timestamp": "00:14:52",
+          "seconds": 892
+        },
+        {
+          "title": "District-specific CIP projects: Parks, Fire Stations, Riverwalk",
+          "timestamp": "00:15:48",
+          "seconds": 948
+        },
+        {
+          "title": "Final public hearing scheduled for September 17, 2024",
+          "timestamp": "00:17:04",
+          "seconds": 1024
+        },
+        {
+          "title": "Budget document availability and conclusion of presentation",
+          "timestamp": "00:17:20",
+          "seconds": 1040
+        },
+        {
+          "title": "Council round of questions",
+          "timestamp": "00:17:32",
+          "seconds": 1052
+        },
+        {
+          "title": "Hart (Tampa's transit system) presentation by Justin Willet",
+          "timestamp": "00:18:14",
+          "seconds": 1094
+        },
+        {
+          "title": "Proposal for Route 1: Fair-free service improvements",
+          "timestamp": "00:18:42",
+          "seconds": 1122
+        },
+        {
+          "title": "Ridership statistics and route details",
+          "timestamp": "00:19:43",
+          "seconds": 1183
+        },
+        {
+          "title": "Estimated cost for Route 1 improvements: $1.48 million",
+          "timestamp": "00:20:49",
+          "seconds": 1249
+        },
+        {
+          "title": "Council discussion on equity and funding for transit",
+          "timestamp": "00:22:04",
+          "seconds": 1324
+        },
+        {
+          "title": "Specific questions from council members about Route 1 proposal",
+          "timestamp": "00:23:32",
+          "seconds": 1412
+        },
+        {
+          "title": "Discussion of transit funding challenges",
+          "timestamp": "00:24:49",
+          "seconds": 1489
+        },
+        {
+          "title": "Broader discussion of transportation needs in Tampa",
+          "timestamp": "00:29:08",
+          "seconds": 1748
+        },
+        {
+          "title": "Hart\u2019s operating reserves and funding challenges",
+          "timestamp": "00:31:00",
+          "seconds": 1860
+        },
+        {
+          "title": "Discussion on funding sources for transit",
+          "timestamp": "00:33:43",
+          "seconds": 2023
+        },
+        {
+          "title": "Further council questions and comments",
+          "timestamp": "00:35:32",
+          "seconds": 2132
+        },
+        {
+          "title": "Social action and arts funding presentation by Hegerty Kesey",
+          "timestamp": "00:37:03",
+          "seconds": 2223
+        },
+        {
+          "title": "Breakdown of FY 2025 social action and arts funding",
+          "timestamp": "00:39:00",
+          "seconds": 2340
+        },
+        {
+          "title": "Discussion on funding agreements and accountability for nonprofits",
+          "timestamp": "00:48:44",
+          "seconds": 2924
+        },
+        {
+          "title": "Overview of City of Tampa's cultural facilities funding",
+          "timestamp": "01:04:47",
+          "seconds": 3887
+        },
+        {
+          "title": "Resurfacing and sidewalk projects: Capacity and funding gaps",
+          "timestamp": "01:06:16",
+          "seconds": 3976
+        },
+        {
+          "title": "General Fund discussion and balancing efforts",
+          "timestamp": "01:12:00",
+          "seconds": 4320
+        },
+        {
+          "title": "$500,000 motion for affordable housing with Art Space project",
+          "timestamp": "01:15:30",
+          "seconds": 4530
+        },
+        {
+          "title": "Council debate on reducing fund balance below 23%",
+          "timestamp": "01:22:47",
+          "seconds": 4967
+        }
+      ],
+      "offset_seconds": 342,
+      "offset_source": "stream_start"
+    }
+  ]
+}

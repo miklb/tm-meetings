@@ -1,0 +1,50 @@
+{
+  "meeting_id": 2561,
+  "meeting_date": "2024-08-08",
+  "videos": [
+    {
+      "video_id": "WrPR8Jtxv_w",
+      "title": "Community Redevelopment Agency 08/8/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-08-09T03:33:43Z",
+      "duration": "PT2H23M",
+      "stream_started_at": "2024-08-08T13:00:04Z",
+      "stream_ended_at": "2024-08-08T15:22:49Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:08:00",
+          "seconds": 480
+        },
+        {
+          "title": "Item 1: Central Park CAC Report",
+          "timestamp": "00:23:18",
+          "seconds": 1398
+        },
+        {
+          "title": "Item 2: CRA Directors Report",
+          "timestamp": "00:28:41",
+          "seconds": 1721
+        },
+        {
+          "title": "Item 3: CRA Staff Activities",
+          "timestamp": "00:48:22",
+          "seconds": 2902
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:50:10",
+          "seconds": 6610
+        }
+      ],
+      "offset_seconds": 176,
+      "offset_source": "stream_start"
+    }
+  ]
+}

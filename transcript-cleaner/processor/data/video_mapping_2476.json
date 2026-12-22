@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2476,
+  "meeting_date": "2023-05-11",
+  "videos": [
+    {
+      "video_id": "7QYznZdLdKM",
+      "title": "TCC PM 5/11/23",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2023-05-12T05:21:23Z",
+      "duration": "PT7H37M21S",
+      "stream_started_at": "2023-05-11T20:56:19Z",
+      "stream_ended_at": "2023-05-12T04:33:35Z",
+      "chapters": [],
+      "offset_seconds": 708,
+      "offset_source": "stream_start"
+    }
+  ]
+}

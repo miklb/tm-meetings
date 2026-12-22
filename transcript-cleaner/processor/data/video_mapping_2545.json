@@ -1,0 +1,175 @@
+{
+  "meeting_id": 2545,
+  "meeting_date": "2024-05-02",
+  "videos": [
+    {
+      "video_id": "oBvILofTKso",
+      "title": "Tampa City Council 05/02/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-05-03T05:07:11Z",
+      "duration": "PT3H35M1S",
+      "stream_started_at": "2024-05-02T12:54:10Z",
+      "stream_ended_at": "2024-05-02T16:28:59Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order - Shirley Foxx-Knowles",
+          "timestamp": "0:09:50",
+          "seconds": 590
+        },
+        {
+          "title": "Election of Officers",
+          "timestamp": "0:10:20",
+          "seconds": 620
+        },
+        {
+          "title": "Meeting Called to Order",
+          "timestamp": "0:15:55",
+          "seconds": 955
+        },
+        {
+          "title": "Building Safety Month",
+          "timestamp": "0:17:20",
+          "seconds": 1040
+        },
+        {
+          "title": "Item 6: E2024-15 Firefighter of the Quarter",
+          "timestamp": "0:21:00",
+          "seconds": 1260
+        },
+        {
+          "title": "Item 5: E2024-15 Police Officer of the Month",
+          "timestamp": "0:47:25",
+          "seconds": 2845
+        },
+        {
+          "title": "Item 7: CM24-4063 Drinking Water Week",
+          "timestamp": "1:09:15",
+          "seconds": 4155
+        },
+        {
+          "title": "Item 8: CM24-4655 David Llanos Commendation",
+          "timestamp": "1:17:35",
+          "seconds": 4655
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "1:22:25",
+          "seconds": 4945
+        },
+        {
+          "title": "Reconsideration of Legislative Matters",
+          "timestamp": "2:10:35",
+          "seconds": 7835
+        },
+        {
+          "title": "Item 24: F24-4859 Residency waiver for Lee Bercaw",
+          "timestamp": "2:14:50",
+          "seconds": 8090
+        },
+        {
+          "title": "Item 25: F24-4911 Employment Agreement with Lee Bercaw",
+          "timestamp": "2:22:10",
+          "seconds": 8530
+        },
+        {
+          "title": "Item 10: E2024-8 CH 17.5 Affordable Housing Ordinance",
+          "timestamp": "2:42:55",
+          "seconds": 9775
+        },
+        {
+          "title": "Item 11 VAC-22-06 Scrivener's Error correction",
+          "timestamp": "2:45:50",
+          "seconds": 9950
+        },
+        {
+          "title": "Committee Reports/Consent Agenda",
+          "timestamp": "2:47:50",
+          "seconds": 10070
+        },
+        {
+          "title": "Item 35: DE1-24-93-C 3206 E. Emma Street",
+          "timestamp": "2:50:10",
+          "seconds": 10210
+        },
+        {
+          "title": "Item 38: TA/CPA 22-28 Tampa Comprehensive Plan",
+          "timestamp": "2:51:55",
+          "seconds": 10315
+        },
+        {
+          "title": "Item 39: REZ-23-34 610 Harbor Street",
+          "timestamp": "2:56:40",
+          "seconds": 10600
+        },
+        {
+          "title": "Item 40: REZ-23-39 5309 & 5311 East Columbus Drive",
+          "timestamp": "2:59:05",
+          "seconds": 10745
+        },
+        {
+          "title": "Item 41: REZ-23-78 4212 West North B Street",
+          "timestamp": "3:04:50",
+          "seconds": 11090
+        },
+        {
+          "title": "Item 42: REZ-23-112 1324 West Fig Street",
+          "timestamp": "3:07:09",
+          "seconds": 11229
+        },
+        {
+          "title": "Item 43: REZ-23-119 213 South New Jersey Avenue",
+          "timestamp": "3:08:40",
+          "seconds": 11320
+        },
+        {
+          "title": "Item 44: REZ-24:11 4314 West Gray Street",
+          "timestamp": "3:10:05",
+          "seconds": 11405
+        },
+        {
+          "title": "Item 45: 803 & 809 West Linebaugh Avenue",
+          "timestamp": "3:11:30",
+          "seconds": 11490
+        },
+        {
+          "title": "Item 46: DA24-3934 Banana Docks, LLC",
+          "timestamp": "3:13:45",
+          "seconds": 11625
+        },
+        {
+          "title": "Item 50: CM24-2874 Stepping Stones",
+          "timestamp": "3:15:45",
+          "seconds": 11745
+        },
+        {
+          "title": "Item 52: CM22-77457 Pending Cemetery Issues",
+          "timestamp": "3:18:20",
+          "seconds": 11900
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "3:23:15",
+          "seconds": 12195
+        },
+        {
+          "title": "Item 54: CM23-4303 Land Development Code Reform Process",
+          "timestamp": "3:29:30",
+          "seconds": 12570
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "3:32:35",
+          "seconds": 12755
+        }
+      ],
+      "offset_seconds": 595,
+      "offset_source": "stream_start"
+    }
+  ]
+}

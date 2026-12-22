@@ -1,0 +1,50 @@
+{
+  "meeting_id": 2555,
+  "meeting_date": "2024-06-13",
+  "videos": [
+    {
+      "video_id": "kDH_UluVEgM",
+      "title": "Tampa City Council Special Call 06/13/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-06-14T04:04:40Z",
+      "duration": "PT1H11S",
+      "stream_started_at": "2024-06-13T14:59:06Z",
+      "stream_ended_at": "2024-06-13T15:59:07Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:06:00",
+          "seconds": 360
+        },
+        {
+          "title": "Item 1: PH24-5978 Proposed Project List",
+          "timestamp": "0:06:50",
+          "seconds": 410
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:53:35",
+          "seconds": 3215
+        },
+        {
+          "title": "Item 2: F24-6494 Local Government Infrastructure Surtax",
+          "timestamp": "0:56:30",
+          "seconds": 3390
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "0:59:50",
+          "seconds": 3590
+        }
+      ],
+      "offset_seconds": 126,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "meeting_id": 2556,
+  "meeting_date": "2024-06-13",
+  "videos": [
+    {
+      "video_id": "lnys02HLK4I",
+      "title": "Tampa City Council PM 6/13/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-06-14T13:11:59Z",
+      "duration": "PT3H55M1S",
+      "stream_started_at": "2024-06-13T20:59:07Z",
+      "stream_ended_at": "2024-06-14T00:53:56Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:02:27",
+          "seconds": 147
+        },
+        {
+          "title": "Item 1: AAP24-5009 2024 Annual Action Plan",
+          "timestamp": "0:02:49",
+          "seconds": 169
+        },
+        {
+          "title": "Item 2: REZ-23-37  7105, 7109, 7111 S. Kissimmee Street",
+          "timestamp": "0:14:29",
+          "seconds": 869
+        },
+        {
+          "title": "Item 4: REZ-23-94 8026 Interbay Blvd.",
+          "timestamp": "0:37:00",
+          "seconds": 2220
+        },
+        {
+          "title": "Item 5: REZ-23-114 3900 N. Marguerite Street",
+          "timestamp": "0:55:00",
+          "seconds": 3300
+        },
+        {
+          "title": "Item 6: REZ-24-02 17302 Morris Bridge Road & Item 7: REZ-24-03 Folio #59222.0003",
+          "timestamp": "1:08:45",
+          "seconds": 4125
+        },
+        {
+          "title": "Item 8: REZ-24-13 3108, 3110, 3112 & 3114 W. Varn Avenue",
+          "timestamp": "1:45:20",
+          "seconds": 6320
+        },
+        {
+          "title": "Item 9: REZ-24-22 5016 N. Florida Avenue",
+          "timestamp": "1:59:40",
+          "seconds": 7180
+        },
+        {
+          "title": "Item 10: REZ-24-23 8748 Hidden River Parkway",
+          "timestamp": "2:22:10",
+          "seconds": 8530
+        },
+        {
+          "title": "Item 11: DRI24-5971 Hidden River Corporate Park",
+          "timestamp": "3:20:24",
+          "seconds": 12024
+        },
+        {
+          "title": "Item 12: REZ-24-37 1505 W. Arch Street",
+          "timestamp": "3:33:33",
+          "seconds": 12813
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "3:43:35",
+          "seconds": 13415
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "3:54:40",
+          "seconds": 14080
+        }
+      ],
+      "offset_seconds": 147,
+      "offset_source": "stream_start"
+    }
+  ]
+}

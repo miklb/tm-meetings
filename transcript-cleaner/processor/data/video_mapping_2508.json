@@ -1,0 +1,40 @@
+{
+  "meeting_id": 2508,
+  "meeting_date": "2023-10-12",
+  "videos": [
+    {
+      "video_id": "auoSySdcVwI",
+      "title": "CRA 10/12/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-10-13T04:13:55Z",
+      "duration": "PT2H57M9S",
+      "stream_started_at": "2023-10-12T12:53:53Z",
+      "stream_ended_at": "2023-10-12T15:50:53Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "10:31",
+          "seconds": 631
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "15:14",
+          "seconds": 914
+        },
+        {
+          "title": "Item 1 Channel District CAC Chair Report",
+          "timestamp": "42:11",
+          "seconds": 2531
+        }
+      ],
+      "offset_seconds": 626,
+      "offset_source": "stream_start"
+    }
+  ]
+}

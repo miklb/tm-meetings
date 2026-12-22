@@ -1,0 +1,210 @@
+{
+  "meeting_id": 2609,
+  "meeting_date": "2025-06-05",
+  "videos": [
+    {
+      "video_id": "dLAaS3ZrR7o",
+      "title": "Tampa City Council - 06/05/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-06-06T04:11:16Z",
+      "duration": "PT2H58M41S",
+      "stream_started_at": "2025-06-05T12:55:41Z",
+      "stream_ended_at": "2025-06-05T15:54:05Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: E2025-15 - Police Officer Of The Month",
+          "timestamp": "00:14:44",
+          "seconds": 884
+        },
+        {
+          "title": "Item 2: E2025-15 - Firefighter Of The Quarter",
+          "timestamp": "00:27:33",
+          "seconds": 1653
+        },
+        {
+          "title": "Item 3: E2025-15 - ATU Local 1464 Employee Of The Month",
+          "timestamp": "00:43:24",
+          "seconds": 2604
+        },
+        {
+          "title": "Mayor's Youth Corps",
+          "timestamp": "00:58:07",
+          "seconds": 3487
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:06:37",
+          "seconds": 3997
+        },
+        {
+          "title": "Item 4: BA25-14947 - ARC Reappointment Presentation",
+          "timestamp": "02:18:02",
+          "seconds": 8282
+        },
+        {
+          "title": "Item 5: BA25-14948 - Historic Preservation Applicant Presentation",
+          "timestamp": "02:23:52",
+          "seconds": 8632
+        },
+        {
+          "title": "Item 6: BA25-14949 - Planning Commission Applicants Presentation",
+          "timestamp": "02:26:12",
+          "seconds": 8772
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:52:22",
+          "seconds": 10342
+        }
+      ],
+      "offset_seconds": 303,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "p4XgaK0Hnhc",
+      "title": "Tampa City Council - 06/05/25 Pt. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-06-05T22:03:31Z",
+      "duration": "PT4H36M6S",
+      "stream_started_at": "2025-06-05T17:14:31Z",
+      "stream_ended_at": "2025-06-05T21:50:23Z",
+      "transcript_start_time": "01:18:38PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 69: E2021-8 CH 11 & 18 - Public Safety Master Plan Update",
+          "timestamp": "00:05:21",
+          "seconds": 321
+        },
+        {
+          "title": "Item 70: CM25-12685 - Station 24 Update Report",
+          "timestamp": "00:34:25",
+          "seconds": 2065
+        },
+        {
+          "title": "Item 45: E2010-8 CH 27 - Amend Encore District Boundaries",
+          "timestamp": "00:48:00",
+          "seconds": 2880
+        },
+        {
+          "title": "Item 46: HN25-14310 - Naming Playground For Boonstoppel",
+          "timestamp": "00:50:30",
+          "seconds": 3030
+        },
+        {
+          "title": "Item 47: HN25-14352 - Naming Park For Chesser",
+          "timestamp": "00:51:50",
+          "seconds": 3110
+        },
+        {
+          "title": "Item 48: HTX25-13984 - 1807 North Morgan Street",
+          "timestamp": "00:53:10",
+          "seconds": 3190
+        },
+        {
+          "title": "Item 49: HTX25-13986 - 1704 West Jetton Avenue",
+          "timestamp": "00:55:05",
+          "seconds": 3305
+        },
+        {
+          "title": "Item 50: REZ-25-02 - 2701 North Fremont Avenue",
+          "timestamp": "00:56:40",
+          "seconds": 3400
+        },
+        {
+          "title": "Item 51: REZ-25-21 - 3210 East Yukon Street",
+          "timestamp": "00:59:10",
+          "seconds": 3550
+        },
+        {
+          "title": "Item 52: REZ-25-23 - 1905 West Sligh Avenue",
+          "timestamp": "01:01:10",
+          "seconds": 3670
+        },
+        {
+          "title": "Item 53: REZ-25-25 - 808 N Armenia & 2402 W State",
+          "timestamp": "01:03:00",
+          "seconds": 3780
+        },
+        {
+          "title": "Item 54: REZ-25-29 - 240 & 258 S Plant And Platt",
+          "timestamp": "01:04:40",
+          "seconds": 3880
+        },
+        {
+          "title": "Item 55: REZ-25-32 - 918 East 23rd Avenue",
+          "timestamp": "01:06:30",
+          "seconds": 3990
+        },
+        {
+          "title": "Item 56: REZ-25-13 - 4601 & 4611 West North A Street",
+          "timestamp": "01:08:10",
+          "seconds": 4090
+        },
+        {
+          "title": "Item 57: SU1-25-13-C - 2219 East Columbus Drive",
+          "timestamp": "01:10:30",
+          "seconds": 4230
+        },
+        {
+          "title": "Item 58: ARC-25-55-C - 909 South Rome Avenue",
+          "timestamp": "01:24:00",
+          "seconds": 5040
+        },
+        {
+          "title": "Item 60: E2025-8 CH 26.5 - Code Of Business Conduct",
+          "timestamp": "02:00:27",
+          "seconds": 7227
+        },
+        {
+          "title": "Item 70: CM25-12685 - Station 24 Update Report",
+          "timestamp": "02:04:27",
+          "seconds": 7467
+        },
+        {
+          "title": "Item 62: F25-14353 - Reimbursement Resolution Amendment",
+          "timestamp": "02:41:27",
+          "seconds": 9687
+        },
+        {
+          "title": "Item 63: F25-14872 - Revenue Bonds For Improvements",
+          "timestamp": "02:57:17",
+          "seconds": 10637
+        },
+        {
+          "title": "Item 71: CM24-9358 - Convention Center Feasibility Study",
+          "timestamp": "03:11:27",
+          "seconds": 11487
+        },
+        {
+          "title": "Item 72: CM25-14492 - Davis Islands Stormwater Solutions",
+          "timestamp": "03:39:17",
+          "seconds": 13157
+        },
+        {
+          "title": "Item 74: CM24-9124 - Ybor Parking Compliance Report",
+          "timestamp": "04:02:39",
+          "seconds": 14559
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "04:14:50",
+          "seconds": 15290
+        }
+      ],
+      "offset_seconds": 256,
+      "offset_source": "stream_start"
+    }
+  ]
+}

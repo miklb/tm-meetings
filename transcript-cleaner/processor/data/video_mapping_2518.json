@@ -10,7 +10,10 @@
       "published_at": "2023-12-14T18:31:07Z",
       "duration": "PT4H23M7S",
       "stream_started_at": "2023-12-14T13:56:24Z",
-      "chapters": []
+      "chapters": [],
+      "stream_ended_at": "2023-12-14T18:19:23Z",
+      "offset_seconds": 331,
+      "offset_source": "stream_start"
     },
     {
       "video_id": "yIdVeSJq6tg",
@@ -21,7 +24,10 @@
       "duration": "PT3H8M40S",
       "stream_started_at": "2023-12-14T18:32:48Z",
       "transcript_start_time": "01:42:33PM",
-      "chapters": []
+      "chapters": [],
+      "stream_ended_at": "2023-12-14T21:41:22Z",
+      "offset_seconds": 594,
+      "offset_source": "stream_start"
     }
   ]
 }

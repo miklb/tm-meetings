@@ -1,0 +1,29 @@
+{
+  "meeting_id": 2486,
+  "meeting_date": "2023-06-15",
+  "videos": [
+    {
+      "video_id": "DVI9e_Dl3NU",
+      "title": "TCC 6/15/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-06-15T18:56:42Z",
+      "duration": "PT4H10M38S",
+      "stream_started_at": "2023-06-15T13:01:43Z",
+      "stream_ended_at": "2023-06-15T17:12:28Z",
+      "chapters": []
+    },
+    {
+      "video_id": "siEt3IL81bk",
+      "title": "TCC  Pt. 2 6/15/23",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-06-16T02:29:53Z",
+      "duration": "PT6H52M34S",
+      "stream_started_at": "2023-06-15T17:53:48Z",
+      "stream_ended_at": "2023-06-16T00:46:33Z",
+      "transcript_start_time": "1:56:59PM",
+      "chapters": []
+    }
+  ]
+}

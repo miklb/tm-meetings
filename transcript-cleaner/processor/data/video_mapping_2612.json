@@ -1,0 +1,80 @@
+{
+  "meeting_id": 2612,
+  "meeting_date": "2025-06-12",
+  "videos": [
+    {
+      "video_id": "t6ME7iPc00c",
+      "title": "Tampa City Council PM - 06/12/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-06-13T11:44:58Z",
+      "duration": "PT2H29M35S",
+      "stream_started_at": "2025-06-12T20:56:26Z",
+      "stream_ended_at": "2025-06-12T23:25:48Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: BG25-14034 - Fiscal Year 2026 Plan",
+          "timestamp": "00:10:25",
+          "seconds": 625
+        },
+        {
+          "title": "Item 3: VAC-24-19 - N 7th Ave Alley",
+          "timestamp": "00:18:16",
+          "seconds": 1096
+        },
+        {
+          "title": "Item 10: REZ-25-03 - 614 E 7th Ave",
+          "timestamp": "00:36:06",
+          "seconds": 2166
+        },
+        {
+          "title": "Item 4: REZ-24-114 - 206 W Columbus Dr",
+          "timestamp": "00:39:46",
+          "seconds": 2386
+        },
+        {
+          "title": "Item 5: REZ-25-17 - 7602 N Nebraska Ave",
+          "timestamp": "00:59:46",
+          "seconds": 3586
+        },
+        {
+          "title": "Item 6: REZ-25-34 - 3305 W Oakellar Ave",
+          "timestamp": "01:12:06",
+          "seconds": 4326
+        },
+        {
+          "title": "Tribute to Brian Sullivan",
+          "timestamp": "01:19:26",
+          "seconds": 4766
+        },
+        {
+          "title": "Item 7: REZ-25-38 - 102 S Dale Mabry Hwy",
+          "timestamp": "01:24:57",
+          "seconds": 5097
+        },
+        {
+          "title": "Item 8: REZ-25-44 - 2509 N 54th St",
+          "timestamp": "02:10:09",
+          "seconds": 7809
+        },
+        {
+          "title": "Item 9: REZ-25-47 - 2511 W Saint Isabel St",
+          "timestamp": "02:15:59",
+          "seconds": 8159
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "02:21:49",
+          "seconds": 8509
+        }
+      ],
+      "offset_seconds": 470,
+      "offset_source": "stream_start"
+    }
+  ]
+}

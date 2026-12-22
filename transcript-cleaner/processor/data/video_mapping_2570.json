@@ -1,0 +1,83 @@
+{
+  "meeting_id": 2570,
+  "meeting_date": "2024-09-12",
+  "videos": [
+    {
+      "video_id": "BDSJC8twHkU",
+      "title": "Community Redevelopment Agency 09/12/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-09-13T03:48:48Z",
+      "duration": "PT2H34M23S",
+      "stream_started_at": "2024-09-12T12:56:27Z",
+      "stream_ended_at": "2024-09-12T15:32:35Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Invocation by Pastor Nathan",
+          "timestamp": "00:04:55",
+          "seconds": 295
+        },
+        {
+          "title": "Public Comments Begin",
+          "timestamp": "00:09:14",
+          "seconds": 554
+        },
+        {
+          "title": "East Tampa CAC Update by Clinton Paris",
+          "timestamp": "00:36:08",
+          "seconds": 2168
+        },
+        {
+          "title": "Item 4: Job Descriptions for Communication & Community Engagement Positions",
+          "timestamp": "00:43:51",
+          "seconds": 2631
+        },
+        {
+          "title": "Ybor CAC Arts Funding Update by Rich Simmons",
+          "timestamp": "00:47:06",
+          "seconds": 2826
+        },
+        {
+          "title": "CRA Staff Reports Begin",
+          "timestamp": "01:06:52",
+          "seconds": 4012
+        },
+        {
+          "title": "Discussion on Grant Programs",
+          "timestamp": "01:10:46",
+          "seconds": 4246
+        },
+        {
+          "title": "CRA Communication Strategy Discussion",
+          "timestamp": "01:31:20",
+          "seconds": 5480
+        },
+        {
+          "title": "Motion to Continue Positions Discussion",
+          "timestamp": "01:47:24",
+          "seconds": 6444
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:50:10",
+          "seconds": 6610
+        },
+        {
+          "title": "Budget Review for Ybor and East Tampa CRAs",
+          "timestamp": "01:53:30",
+          "seconds": 6810
+        },
+        {
+          "title": "Motion to Adjourn the Meeting",
+          "timestamp": "02:33:04",
+          "seconds": 9184
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2506,
+  "meeting_date": "2023-09-28",
+  "videos": [
+    {
+      "video_id": "zGt31rMe0ZI",
+      "title": "TCC PM 9/28/23",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2023-09-29T11:18:50Z",
+      "duration": "PT2H11M27S",
+      "stream_started_at": "2023-09-28T20:59:44Z",
+      "stream_ended_at": "2023-09-28T23:11:01Z",
+      "chapters": [],
+      "offset_seconds": 154,
+      "offset_source": "stream_start"
+    }
+  ]
+}

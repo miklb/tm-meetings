@@ -1,0 +1,60 @@
+{
+  "meeting_id": 2608,
+  "meeting_date": "2025-05-22",
+  "videos": [
+    {
+      "video_id": "mFDiEJ2sLB0",
+      "title": "Tampa City Council PM - 05/22/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-05-23T01:41:03Z",
+      "duration": "PT4H28M36S",
+      "stream_started_at": "2025-05-22T20:56:46Z",
+      "stream_ended_at": "2025-05-23T01:25:07Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: TA/CPA24-04 - Land Use Text Update",
+          "timestamp": "00:11:07",
+          "seconds": 667
+        },
+        {
+          "title": "Item 6: AB2-25-05 - 1601 East Columbus Drive",
+          "timestamp": "02:53:56",
+          "seconds": 10436
+        },
+        {
+          "title": "Item 7: AB2-25-08 - 2701 North 16th Street",
+          "timestamp": "03:28:06",
+          "seconds": 12486
+        },
+        {
+          "title": "Item 8: AB2-25-09 - 1530 East Columbus Drive",
+          "timestamp": "03:29:26",
+          "seconds": 12566
+        },
+        {
+          "title": "Item 9: AB2-25-10 - 1509 East Columbus Drive",
+          "timestamp": "03:30:26",
+          "seconds": 12626
+        },
+        {
+          "title": "Item 5: AB2-25-03 - 2330 West Horatio Street",
+          "timestamp": "03:32:06",
+          "seconds": 12726
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "04:22:19",
+          "seconds": 15739
+        }
+      ],
+      "offset_seconds": 346,
+      "offset_source": "stream_start"
+    }
+  ]
+}

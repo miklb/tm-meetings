@@ -1,0 +1,62 @@
+{
+  "meeting_id": 2536,
+  "meeting_date": "2024-03-21",
+  "videos": [
+    {
+      "video_id": "Q95nhkia8Ow",
+      "title": "CRA 3/21/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-03-22T05:13:31Z",
+      "duration": "PT3H36M46S",
+      "stream_started_at": "2024-03-21T12:55:45Z",
+      "stream_ended_at": "2024-03-21T16:32:39Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to order",
+          "timestamp": "6:38",
+          "seconds": 398
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "10:10",
+          "seconds": 610
+        },
+        {
+          "title": "Item 1 - Ybor CAC Chair Report",
+          "timestamp": "54:30",
+          "seconds": 3270
+        },
+        {
+          "title": "Item 2 - Downtown CRP Discussion",
+          "timestamp": "1:33:00",
+          "seconds": 5580
+        },
+        {
+          "title": "Item 3 - CRA Director's Monthly Report",
+          "timestamp": "2:32:00",
+          "seconds": 9120
+        }
+      ]
+    },
+    {
+      "video_id": "BfBnkrr9s4o",
+      "title": "CRA 3/21/2024 PT 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-03-21T16:42:28Z",
+      "duration": "PT3M56S",
+      "stream_started_at": "2024-03-21T16:36:25Z",
+      "stream_ended_at": "2024-03-21T16:40:13Z",
+      "transcript_start_time": "12:36:10PM",
+      "chapters": [],
+      "offset_seconds": -6,
+      "offset_source": "stream_start"
+    }
+  ]
+}

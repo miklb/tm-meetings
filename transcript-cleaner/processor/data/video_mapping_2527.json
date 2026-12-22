@@ -1,0 +1,68 @@
+{
+  "meeting_id": 2527,
+  "meeting_date": "2024-02-08",
+  "videos": [
+    {
+      "video_id": "VAvBGQzN_XU",
+      "title": "CRA 2/8/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-02-09T08:34:04Z",
+      "duration": "PT2H49M58S",
+      "stream_started_at": "2024-02-08T13:55:40Z",
+      "stream_ended_at": "2024-02-08T16:46:06Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:11:01",
+          "seconds": 661
+        },
+        {
+          "title": "CAC Vice Chair Report",
+          "timestamp": "0:56:57",
+          "seconds": 3417
+        },
+        {
+          "title": "Director's Report",
+          "timestamp": "01:07:29",
+          "seconds": 4049
+        },
+        {
+          "title": "Item 3: Conceptual Project Update",
+          "timestamp": "01:26:39",
+          "seconds": 5199
+        },
+        {
+          "title": "Items 4 & 5: Union Station Update",
+          "timestamp": "01:51:59",
+          "seconds": 6719
+        },
+        {
+          "title": "Item 7:  WW1 Memorial Marker",
+          "timestamp": "02:16:49",
+          "seconds": 8209
+        },
+        {
+          "title": "East Tampa Stormwater Ponds",
+          "timestamp": "02:25:36",
+          "seconds": 8736
+        },
+        {
+          "title": "New Business",
+          "timestamp": "02:39:01",
+          "seconds": 9541
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "02:39:38",
+          "seconds": 9578
+        }
+      ]
+    }
+  ]
+}

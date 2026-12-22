@@ -1,0 +1,117 @@
+{
+  "meeting_id": 2551,
+  "meeting_date": "2024-06-06",
+  "videos": [
+    {
+      "video_id": "jl53r2CXK7o",
+      "title": "Tampa City Council 6/6/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-06-07T04:03:45Z",
+      "duration": "PT2H58M21S",
+      "stream_started_at": "2024-06-06T12:55:57Z",
+      "stream_ended_at": "2024-06-06T15:54:11Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:08:29",
+          "seconds": 509
+        },
+        {
+          "title": "Item 1: E2024-15 TPD Officer of the Month",
+          "timestamp": "0:16:30",
+          "seconds": 990
+        },
+        {
+          "title": "Item 2: E2024-15 ATU Local 1464 Employee of the Month",
+          "timestamp": "0:31:08",
+          "seconds": 1868
+        },
+        {
+          "title": "Item 4: BA24-5956 BLC applicant",
+          "timestamp": "0:46:35",
+          "seconds": 2795
+        },
+        {
+          "title": "Item 5: BA24-5957 Affordable Housing Advisory Committee appointment",
+          "timestamp": "0:51:46",
+          "seconds": 3106
+        },
+        {
+          "title": "Item 3: CM24-5700 CRB/TPD annual report",
+          "timestamp": "1:06:18",
+          "seconds": 3978
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "1:11:20",
+          "seconds": 4280
+        },
+        {
+          "title": "Item 45: F24-5720 Eric Hayden appointment as Director of T&I",
+          "timestamp": "2:03:45",
+          "seconds": 7425
+        },
+        {
+          "title": "Item 6: E2024-8 CH 26 Water Conservation",
+          "timestamp": "2:17:53",
+          "seconds": 8273
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "2:28:50",
+          "seconds": 8930
+        },
+        {
+          "title": "Item 79: VAC-22-06 Scrivener's error",
+          "timestamp": "2:47:30",
+          "seconds": 10050
+        },
+        {
+          "title": "Item 80: SU2-23-09 16001 Tampa Palms Blvd.",
+          "timestamp": "2:49:15",
+          "seconds": 10155
+        },
+        {
+          "title": "Item 81: REZ-24-28 1102 West Ohio Avenue",
+          "timestamp": "2:50:58",
+          "seconds": 10258
+        },
+        {
+          "title": "Item 82: REZ-24-29 1408 East 21st Avenue",
+          "timestamp": "2:52:46",
+          "seconds": 10366
+        },
+        {
+          "title": "Item 83: DA24-4996 City of Tampa Development Agreement",
+          "timestamp": "2:54:30",
+          "seconds": 10470
+        },
+        {
+          "title": "Lunch Recess",
+          "timestamp": "2:57:20",
+          "seconds": 10640
+        }
+      ],
+      "offset_seconds": 420,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "NuAx9cuPY2U",
+      "title": "Tampa City Council 6/6/2024 Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-06-06T23:10:27Z",
+      "duration": "PT5H27M4S",
+      "stream_started_at": "2024-06-06T17:27:33Z",
+      "stream_ended_at": "2024-06-06T22:56:30Z",
+      "transcript_start_time": "01:32:24PM",
+      "chapters": []
+    }
+  ]
+}

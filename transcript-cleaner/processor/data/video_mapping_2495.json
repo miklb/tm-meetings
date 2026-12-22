@@ -1,0 +1,45 @@
+{
+  "meeting_id": 2495,
+  "meeting_date": "2023-08-24",
+  "videos": [
+    {
+      "video_id": "iy7pso6JOzc",
+      "title": "TCC 8/24/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-08-25T02:59:51Z",
+      "duration": "PT1H51M53S",
+      "stream_started_at": "2023-08-24T12:56:54Z",
+      "stream_ended_at": "2023-08-24T14:48:54Z",
+      "chapters": []
+    },
+    {
+      "video_id": "mfwVgym46m0",
+      "title": "TCC 8/24/23 part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-08-25T06:23:43Z",
+      "duration": "PT48M37S",
+      "stream_started_at": "2023-08-24T15:41:19Z",
+      "stream_ended_at": "2023-08-24T16:29:46Z",
+      "transcript_start_time": "11:42:23AM",
+      "chapters": [],
+      "offset_seconds": 73,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "kbIho6QhsPM",
+      "title": "TCC 8/24/23 part 3",
+      "part": 3,
+      "session": null,
+      "published_at": "2023-08-25T09:17:51Z",
+      "duration": "PT2H57M29S",
+      "stream_started_at": "2023-08-24T18:01:05Z",
+      "stream_ended_at": "2023-08-24T20:58:28Z",
+      "transcript_start_time": "2:04:30PM",
+      "chapters": [],
+      "offset_seconds": 214,
+      "offset_source": "stream_start"
+    }
+  ]
+}

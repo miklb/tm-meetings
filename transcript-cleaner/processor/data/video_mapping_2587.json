@@ -1,0 +1,170 @@
+{
+  "meeting_id": 2587,
+  "meeting_date": "2025-02-06",
+  "videos": [
+    {
+      "video_id": "TBgfQOy8tso",
+      "title": "Tampa City Council - 02/06/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-02-07T05:51:02Z",
+      "duration": "PT3H24M40S",
+      "stream_started_at": "2025-02-06T14:07:16Z",
+      "stream_ended_at": "2025-02-06T17:31:45Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1 E2025-15 Police Officer Of The Month",
+          "timestamp": "00:06:26",
+          "seconds": 386
+        },
+        {
+          "title": "Item 3 B2020-10 FDOT Update On City Projects",
+          "timestamp": "00:17:49",
+          "seconds": 1069
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:22:44",
+          "seconds": 1364
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:20:14",
+          "seconds": 4814
+        },
+        {
+          "title": "Item 47 E2024-8 CH 2 Bidding & Contracts Expenditure Limit",
+          "timestamp": "01:25:09",
+          "seconds": 5109
+        },
+        {
+          "title": "Item 48 E2024-8 CH 2 Work Order Approval Threshold",
+          "timestamp": "01:30:33",
+          "seconds": 5433
+        },
+        {
+          "title": "Item 49 REZ-23-71 5106 E. 21st Ave.",
+          "timestamp": "01:32:29",
+          "seconds": 5549
+        },
+        {
+          "title": "Item 50 REZ-24-61 3704 & 3706 MLK Blvd.",
+          "timestamp": "01:35:16",
+          "seconds": 5716
+        },
+        {
+          "title": "Item 51 REZ-24-79 223 S. Howard Ave.",
+          "timestamp": "01:38:35",
+          "seconds": 5915
+        },
+        {
+          "title": "Item 52 REZ-24-92 4015 E. 11th Ave.",
+          "timestamp": "01:40:09",
+          "seconds": 6009
+        },
+        {
+          "title": "Item 53 REZ-24-95 2508 N. 58th St.",
+          "timestamp": "01:42:10",
+          "seconds": 6130
+        },
+        {
+          "title": "Item 54 REZ-24-98 1709 E. Henry Ave.",
+          "timestamp": "01:43:50",
+          "seconds": 6230
+        },
+        {
+          "title": "Item 55 REZ-24-112 509 S. Hyde Park Ave.",
+          "timestamp": "01:45:50",
+          "seconds": 6350
+        },
+        {
+          "title": "Item 58 E2025-8 CH 25 Pedicab & Nonmotorized Vehicle Rules",
+          "timestamp": "01:49:20",
+          "seconds": 6560
+        },
+        {
+          "title": "Item 60 DEO25-11752 Housing Program Funds Agreement",
+          "timestamp": "01:56:20",
+          "seconds": 6980
+        },
+        {
+          "title": "Item 67 CM24-5717 Fire Station 24 & Property Updates",
+          "timestamp": "02:30:50",
+          "seconds": 9050
+        },
+        {
+          "title": "Item 68 CM25-11797 Firefighters Public Safety Records Request",
+          "timestamp": "03:10:24",
+          "seconds": 11424
+        }
+      ],
+      "offset_seconds": -205,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "n_cWRK6Mg2o",
+      "title": "Tampa City Council - 02/06/25 - Afternoon",
+      "part": 2,
+      "session": "afternoon",
+      "published_at": "2025-02-07T09:28:35Z",
+      "duration": "PT2H24M20S",
+      "stream_started_at": "2025-02-06T18:43:51Z",
+      "stream_ended_at": "2025-02-06T21:07:57Z",
+      "transcript_start_time": "01:51:25PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 56 SU1-24-66-C Review Hearing 706 E. Hugh St.",
+          "timestamp": "00:09:20",
+          "seconds": 560
+        },
+        {
+          "title": "Item 64 INF25-11571 Ditch Rehabilitation Grady & 43rd St.",
+          "timestamp": "00:10:58",
+          "seconds": 658
+        },
+        {
+          "title": "Item 71 CM24-9961 Backup Generators For Stormwater Ponds",
+          "timestamp": "00:21:38",
+          "seconds": 1298
+        },
+        {
+          "title": "Item 72 CM24-9962 Flooding Solutions North Tampa",
+          "timestamp": "00:27:18",
+          "seconds": 1638
+        },
+        {
+          "title": "Item 70 CM22-78636 Naming East Tampa Complex",
+          "timestamp": "01:00:28",
+          "seconds": 3628
+        },
+        {
+          "title": "Item 73 CM24-9124 Ybor City Parking Compliance Report",
+          "timestamp": "01:19:17",
+          "seconds": 4757
+        },
+        {
+          "title": "Item 74 E2025-48 Tentative 2025-2026 Council Calendar",
+          "timestamp": "01:27:52",
+          "seconds": 5272
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:30:12",
+          "seconds": 5412
+        }
+      ],
+      "offset_seconds": 463,
+      "offset_source": "stream_start"
+    }
+  ]
+}

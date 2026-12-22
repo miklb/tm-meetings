@@ -1,0 +1,145 @@
+{
+  "meeting_id": 2572,
+  "meeting_date": "2024-09-19",
+  "videos": [
+    {
+      "video_id": "XqTHe_3w8Bs",
+      "title": "Tampa City Council Meeting - 9/19/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-09-20T04:35:35Z",
+      "duration": "PT3H14M11S",
+      "stream_started_at": "2024-09-19T12:56:08Z",
+      "stream_ended_at": "2024-09-19T16:10:06Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1:CM24-8406 Hispanic Heritage Committee",
+          "timestamp": "00:14:55",
+          "seconds": 895
+        },
+        {
+          "title": "Item 2: CM24-6496 Commendation to Officer Richard Mercado",
+          "timestamp": "00:16:26",
+          "seconds": 986
+        },
+        {
+          "title": "Item 3:  CM24-7649 Tampa Bay Regional Planning Council",
+          "timestamp": "00:23:34",
+          "seconds": 1414
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:32:51",
+          "seconds": 1971
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "00:58:40",
+          "seconds": 3520
+        },
+        {
+          "title": "Item 70: CM24-4068 2045 Future Land Use update.",
+          "timestamp": "01:03:14",
+          "seconds": 3794
+        },
+        {
+          "title": "Item 57:  VAC-24-13  Ordinance to Vacate 4th Ave.",
+          "timestamp": "01:16:36",
+          "seconds": 4596
+        },
+        {
+          "title": "Item 59:  TA/CPA 24-09 North Massachusetts Avenue",
+          "timestamp": "01:21:57",
+          "seconds": 4917
+        },
+        {
+          "title": "Item 60: TA/CPA 24-10  2101 West Main Street",
+          "timestamp": "01:22:36",
+          "seconds": 4956
+        },
+        {
+          "title": "Item 61 . DA24-8133 Pinewood Development Agreement",
+          "timestamp": "01:36:13",
+          "seconds": 5773
+        },
+        {
+          "title": "Item 62:  E2024-8 CH 24 Downtown/Historic Ybor Tampa Tourism Marketing District",
+          "timestamp": "02:21:37",
+          "seconds": 8497
+        },
+        {
+          "title": "Item 63: VAC-24-04 Good's Addition",
+          "timestamp": "02:24:13",
+          "seconds": 8653
+        },
+        {
+          "title": "Item 64: PH24-8557 \"Live Local Act Property",
+          "timestamp": "02:39:04",
+          "seconds": 9544
+        },
+        {
+          "title": "Item 71: CM24-8066 McKay Bay Waste-to-Energy Retrofit",
+          "timestamp": "02:44:51",
+          "seconds": 9891
+        }
+      ],
+      "offset_seconds": 366,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "s-6k2eOixcc",
+      "title": "Tampa City Council Meeting Part 2 - 9/19/2024",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-09-19T21:57:51Z",
+      "duration": "PT4H18M1S",
+      "stream_started_at": "2024-09-19T17:27:46Z",
+      "stream_ended_at": "2024-09-19T21:45:49Z",
+      "transcript_start_time": "01:33:12PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 65: E2024-8 CH 27 7700 Courtney Campbell Causeway",
+          "timestamp": "00:09:11",
+          "seconds": 551
+        },
+        {
+          "title": "Item 66  E2024-8 CH 22 Streets/Sidewalk Code",
+          "timestamp": "02:58:16",
+          "seconds": 10696
+        },
+        {
+          "title": "Item 72: CM24-8731 CIT Passage Support",
+          "timestamp": "03:00:17",
+          "seconds": 10817
+        },
+        {
+          "title": "Item 73:  CM24-5328 College Hill Cemetery",
+          "timestamp": "03:18:09",
+          "seconds": 11889
+        },
+        {
+          "title": "Item 74 CM24-4304 Parking Leases",
+          "timestamp": "03:18:53",
+          "seconds": 11933
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "03:34:05",
+          "seconds": 12845
+        }
+      ],
+      "offset_seconds": 335,
+      "offset_source": "stream_start"
+    }
+  ]
+}

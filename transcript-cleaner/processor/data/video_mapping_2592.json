@@ -1,0 +1,43 @@
+{
+  "meeting_id": 2592,
+  "meeting_date": "2025-02-27",
+  "videos": [
+    {
+      "video_id": "TRuGzUFVjzw",
+      "title": "Tampa City Council - 02/27/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-02-27T19:10:27Z",
+      "duration": "PT4H55M32S",
+      "stream_started_at": "2025-02-27T13:56:11Z",
+      "stream_ended_at": "2025-02-27T18:53:29Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM24-9046 - City Fund for Lost Graves",
+          "timestamp": "00:12:43",
+          "seconds": 763
+        },
+        {
+          "title": "Item 2: CM24-10252 - Bi-Annual Capital Projects Report",
+          "timestamp": "00:18:32",
+          "seconds": 1112
+        },
+        {
+          "title": "Item 4: CM23-1835 - Annual Bonding Capacity Report",
+          "timestamp": "03:13:35",
+          "seconds": 11615
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "04:40:14",
+          "seconds": 16814
+        }
+      ]
+    }
+  ]
+}

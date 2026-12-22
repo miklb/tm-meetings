@@ -1,0 +1,90 @@
+{
+  "meeting_id": 2537,
+  "meeting_date": "2024-03-21",
+  "videos": [
+    {
+      "video_id": "9CK7bGafq00",
+      "title": "TCC 3/21/2024 PM",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-03-22T03:51:15Z",
+      "duration": "PT6H37M8S",
+      "stream_started_at": "2024-03-21T20:55:39Z",
+      "stream_ended_at": "2024-03-22T03:32:38Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order & Housekeeping",
+          "timestamp": "8:10",
+          "seconds": 490
+        },
+        {
+          "title": "Item 3 - Amending Future Land Use Map",
+          "timestamp": "19:30",
+          "seconds": 1170
+        },
+        {
+          "title": "Item 1 - Alleyway and ROW vacating South of Palm Avenue",
+          "timestamp": "1:15:15",
+          "seconds": 4515
+        },
+        {
+          "title": "Item 7 - 110 E. Oak Avenue",
+          "timestamp": "1:26:55",
+          "seconds": 5215
+        },
+        {
+          "title": "Recess",
+          "timestamp": "3:29:55",
+          "seconds": 12595
+        },
+        {
+          "title": "Item 6 - 2402 W. Cypress Street",
+          "timestamp": "3:47:40",
+          "seconds": 13660
+        },
+        {
+          "title": "Item 8 - 4075 Henderson Blvd.",
+          "timestamp": "4:27:54",
+          "seconds": 16074
+        },
+        {
+          "title": "Item 9 - 100 & 204 N. Westshore Blvd.",
+          "timestamp": "4:43:45",
+          "seconds": 17025
+        },
+        {
+          "title": "Item 10 - 205 N. Albany Avenue",
+          "timestamp": "6:01:32",
+          "seconds": 21692
+        },
+        {
+          "title": "Item 11 - 2302 & 2304 North Boulevard",
+          "timestamp": "6:11:55",
+          "seconds": 22315
+        },
+        {
+          "title": "Item 12 - 1101 W. Sligh Avenue",
+          "timestamp": "6:20:49",
+          "seconds": 22849
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "6:30:30",
+          "seconds": 23430
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "6:36:50",
+          "seconds": 23810
+        }
+      ],
+      "offset_seconds": 502,
+      "offset_source": "stream_start"
+    }
+  ]
+}

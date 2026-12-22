@@ -1,0 +1,85 @@
+{
+  "meeting_id": 2583,
+  "meeting_date": "2025-01-23",
+  "videos": [
+    {
+      "video_id": "QAwtIlIMN58",
+      "title": "Tampa City Council - 01/23/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-01-24T05:25:27Z",
+      "duration": "PT3H9M14S",
+      "stream_started_at": "2025-01-23T13:56:46Z",
+      "stream_ended_at": "2025-01-23T17:06:36Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM24-8159 - Commendation For Harry Hedges",
+          "timestamp": "00:21:45",
+          "seconds": 1305
+        },
+        {
+          "title": "Item 2: CM24-8409 - Holocaust Remembrance Day Presentation",
+          "timestamp": "00:32:01",
+          "seconds": 1921
+        },
+        {
+          "title": "Item 3: CM24-3582 - Disability Internship Program Update",
+          "timestamp": "00:44:37",
+          "seconds": 2677
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:52:57",
+          "seconds": 3177
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:30:20",
+          "seconds": 5420
+        },
+        {
+          "title": "Item 48: SU1-24-98-C - 4465 W. Gandy Blvd.",
+          "timestamp": "01:41:30",
+          "seconds": 6090
+        },
+        {
+          "title": "Item 49: VAC-23-30 - North Of Amelia Avenue",
+          "timestamp": "01:53:13",
+          "seconds": 6793
+        },
+        {
+          "title": "Item 50: REZ-25-12 - 702 W. Columbus Drive",
+          "timestamp": "02:02:12",
+          "seconds": 7332
+        },
+        {
+          "title": "Item 51: REZ-24-52 - 205-209 E. Columbus Drive",
+          "timestamp": "02:32:58",
+          "seconds": 9178
+        },
+        {
+          "title": "Item 52: VAC-24-16 - Mulberry Drive",
+          "timestamp": "02:51:38",
+          "seconds": 10298
+        }
+      ]
+    },
+    {
+      "video_id": "T4-K9ov-kzE",
+      "title": "Tampa City Council - Part 2 - 01/23/25",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-01-24T09:12:00Z",
+      "duration": "PT2H21M59S",
+      "stream_started_at": "2025-01-23T18:32:11Z",
+      "stream_ended_at": "2025-01-24T03:11:11Z",
+      "transcript_start_time": "01:36:28PM",
+      "chapters": []
+    }
+  ]
+}

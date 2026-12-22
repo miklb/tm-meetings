@@ -1,0 +1,158 @@
+{
+  "meeting_id": 2605,
+  "meeting_date": "2025-05-15",
+  "videos": [
+    {
+      "video_id": "PEiE7QQ8yp8",
+      "title": "Tampa City Council - 05/15/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-05-16T04:07:20Z",
+      "duration": "PT2H54M43S",
+      "stream_started_at": "2025-05-15T12:55:56Z",
+      "stream_ended_at": "2025-05-15T15:51:45Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 2: CM25-13044 - Commendation for Sligh Robotics Club",
+          "timestamp": "00:27:32",
+          "seconds": 1652
+        },
+        {
+          "title": "Item 1: CM25-13398 - Gold Star Families Presentation",
+          "timestamp": "00:35:19",
+          "seconds": 2119
+        },
+        {
+          "title": "Item 67: HN25-14310 - Name Playground for Boonstoppel",
+          "timestamp": "00:41:35",
+          "seconds": 2495
+        },
+        {
+          "title": "Item 68: HN25-14352 - Name Park for Lisa Chesser",
+          "timestamp": "01:03:26",
+          "seconds": 3806
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:19:18",
+          "seconds": 4758
+        },
+        {
+          "title": "Item 4: BA25-13983 - Historic Commission Appointment",
+          "timestamp": "01:54:26",
+          "seconds": 6866
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:02:02",
+          "seconds": 7322
+        },
+        {
+          "title": "Item 58: TA/CPA24-19 - 706 S. Moody Ave. Plan Change",
+          "timestamp": "02:10:57",
+          "seconds": 7857
+        },
+        {
+          "title": "Item 59: TA/CPA24-20 - 701 S. Howard Ave. Plan Change",
+          "timestamp": "02:13:20",
+          "seconds": 8000
+        },
+        {
+          "title": "Item 60: AB2-24-33 - 3003 W. Cypress St.",
+          "timestamp": "02:15:00",
+          "seconds": 8100
+        },
+        {
+          "title": "Item 61: AB2-25-01 - 608 N. Willow Ave.",
+          "timestamp": "02:17:20",
+          "seconds": 8240
+        },
+        {
+          "title": "Item 62: REZ-25-06 - 118 Bosphorous Ave.",
+          "timestamp": "02:21:10",
+          "seconds": 8470
+        },
+        {
+          "title": "Item 63: REZ-25-14 - 8414 N. 18th St.",
+          "timestamp": "02:25:10",
+          "seconds": 8710
+        },
+        {
+          "title": "Item 64: DA25-13021 - 2305 N. 35th St. Dev. Agreement",
+          "timestamp": "02:27:40",
+          "seconds": 8860
+        },
+        {
+          "title": "Item 69: HTX25-13984 - 1807 N. Morgan St.",
+          "timestamp": "02:43:20",
+          "seconds": 9800
+        },
+        {
+          "title": "Item 70: HTX25-13986 - 1704 W. Jetton Ave.",
+          "timestamp": "02:47:50",
+          "seconds": 10070
+        }
+      ]
+    },
+    {
+      "video_id": "UJTuuuwEP24",
+      "title": "Tampa City Council - 05/15/25 part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-05-15T22:09:29Z",
+      "duration": "PT4H18M6S",
+      "stream_started_at": "2025-05-15T17:33:51Z",
+      "stream_ended_at": "2025-05-15T21:51:43Z",
+      "transcript_start_time": "01:38:04PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 60: AB2-24-33 - 3003 W. Cypress St.",
+          "timestamp": "00:05:08",
+          "seconds": 308
+        },
+        {
+          "title": "Item 65: SU1-24-66-C - 706 E. Hugh St.",
+          "timestamp": "00:07:18",
+          "seconds": 438
+        },
+        {
+          "title": "Item 66: SU1-24-98-C - 4465 W. Gandy Blvd.",
+          "timestamp": "00:12:10",
+          "seconds": 730
+        },
+        {
+          "title": "Item 73: F25-14353 - Amend Capital Reimbursement Policy",
+          "timestamp": "03:36:30",
+          "seconds": 12990
+        },
+        {
+          "title": "Item 77: CM25-13402 - FY25 Mid-Year Review Presentation",
+          "timestamp": "03:37:07",
+          "seconds": 13027
+        },
+        {
+          "title": "Item 81: CM23-1002 - Naming Multisports Field for Roland Paz",
+          "timestamp": "03:37:08",
+          "seconds": 13028
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "03:47:18",
+          "seconds": 13638
+        }
+      ],
+      "offset_seconds": 262,
+      "offset_source": "stream_start"
+    }
+  ]
+}

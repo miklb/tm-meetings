@@ -1,0 +1,195 @@
+{
+  "meeting_id": 2603,
+  "meeting_date": "2025-05-01",
+  "videos": [
+    {
+      "video_id": "IigjP6pTX4A",
+      "title": "Tampa City Council - 05/01/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-05-02T04:49:57Z",
+      "duration": "PT3H36M17S",
+      "stream_started_at": "2025-05-01T12:56:28Z",
+      "stream_ended_at": "2025-05-01T16:32:34Z",
+      "chapters": [
+        {
+          "title": "Start of meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: Election Of Chair",
+          "timestamp": "00:07:05",
+          "seconds": 425
+        },
+        {
+          "title": "Item 2:Election Of Chair Pro-Tem",
+          "timestamp": "00:09:26",
+          "seconds": 566
+        },
+        {
+          "title": "Item 3: CRA Chairman Election",
+          "timestamp": "00:10:14",
+          "seconds": 614
+        },
+        {
+          "title": "Item 4: CRA Vice-Chairman Election",
+          "timestamp": "00:10:34",
+          "seconds": 634
+        },
+        {
+          "title": "Item 5: E2025-15 \u2013 Police Officer Of The Month",
+          "timestamp": "00:19:54",
+          "seconds": 1194
+        },
+        {
+          "title": "Item 6: CM25-12444 \u2013 Commendation To Paul Guzzo",
+          "timestamp": "00:30:04",
+          "seconds": 1804
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:41:44",
+          "seconds": 2504
+        },
+        {
+          "title": "Item 8: BA25-13668 \u2013 Goodley Reappointment Approval",
+          "timestamp": "01:34:24",
+          "seconds": 5664
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:35:04",
+          "seconds": 5704
+        },
+        {
+          "title": "Item 49: DE1-25-72-C \u2013 3701 N. 52nd Street",
+          "timestamp": "01:37:54",
+          "seconds": 5874
+        },
+        {
+          "title": "Item 50: HPC-24-39-C \u2013 206 W. Columbus Drive",
+          "timestamp": "01:38:54",
+          "seconds": 5934
+        },
+        {
+          "title": "Item 51: REZ-24-15 \u2013 2007 Davis Street",
+          "timestamp": "01:41:24",
+          "seconds": 6084
+        },
+        {
+          "title": "Item 52: REZ-24-82 \u2013 Florida, Marion & Morgan Streets",
+          "timestamp": "01:42:54",
+          "seconds": 6174
+        },
+        {
+          "title": "Item 53: REZ-24-89 \u2013 2705 E. 19th Avenue",
+          "timestamp": "01:46:14",
+          "seconds": 6374
+        },
+        {
+          "title": "Item 54: REZ-24-111 \u2013 2403 W. Fig Street",
+          "timestamp": "01:47:54",
+          "seconds": 6474
+        },
+        {
+          "title": "Item 55: REZ-25-07 \u2013 405 W. Amelia Avenue",
+          "timestamp": "01:49:24",
+          "seconds": 6564
+        },
+        {
+          "title": "Item 56: REZ-25-16 \u2013 103 S. Hale Avenue",
+          "timestamp": "01:51:04",
+          "seconds": 6664
+        },
+        {
+          "title": "Item 57: REZ-25-18 \u2013 2315 W. Spruce Street",
+          "timestamp": "01:52:34",
+          "seconds": 6754
+        },
+        {
+          "title": "Item 58: REZ-25-28 \u2013 8413 N. Orangeview Avenue",
+          "timestamp": "01:54:24",
+          "seconds": 6864
+        },
+        {
+          "title": "Item 56: REZ-25-16 \u2013 103 S. Hale Avenue",
+          "timestamp": "01:56:34",
+          "seconds": 6994
+        },
+        {
+          "title": "Item 59: DA25-13021 \u2013 2305 N. 35th Street",
+          "timestamp": "02:04:04",
+          "seconds": 7444
+        },
+        {
+          "title": "Item 60: VAC-25-06 \u2013 W. Dryad St. Near San Miguel",
+          "timestamp": "02:28:34",
+          "seconds": 8914
+        },
+        {
+          "title": "Item 62: E2010-8 CH 27 \u2013 Encore District Boundary Change",
+          "timestamp": "03:30:34",
+          "seconds": 12634
+        }
+      ],
+      "offset_seconds": 420,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "DM4OmrnvrrE",
+      "title": "Tampa City Council - Part 2 - 05/01/25",
+      "part": 2,
+      "session": null,
+      "published_at": "2025-05-02T08:04:02Z",
+      "duration": "PT1H55M36S",
+      "stream_started_at": "2025-05-01T17:55:51Z",
+      "stream_ended_at": "2025-05-01T19:51:13Z",
+      "transcript_start_time": "02:06:03PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 64: INF25-13662 \u2013 Liquid Ferric Sulfate Award",
+          "timestamp": "00:10:43",
+          "seconds": 643
+        },
+        {
+          "title": "Item 65: MAM25-13674 \u2013 NAPA Parts Store Agreement",
+          "timestamp": "00:11:10",
+          "seconds": 670
+        },
+        {
+          "title": "Item 66: CM25-12734 \u2013 Federal Grant Update",
+          "timestamp": "00:14:33",
+          "seconds": 873
+        },
+        {
+          "title": "Item 69: CM25-12002 \u2013 Stormwater Fee Report",
+          "timestamp": "00:48:33",
+          "seconds": 2913
+        },
+        {
+          "title": "Item 70: CM25-13517 \u2013 South Howard Project Routing",
+          "timestamp": "00:55:23",
+          "seconds": 3323
+        },
+        {
+          "title": "Item 71: CM24-4303 \u2013 Code Reform Process Update",
+          "timestamp": "01:14:33",
+          "seconds": 4473
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:16:13",
+          "seconds": 4573
+        }
+      ],
+      "offset_seconds": 621,
+      "offset_source": "stream_start"
+    }
+  ]
+}

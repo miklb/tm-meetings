@@ -1,0 +1,60 @@
+{
+  "meeting_id": 2604,
+  "meeting_date": "2025-05-08",
+  "videos": [
+    {
+      "video_id": "gmhZT7vGeQU",
+      "title": "Community Redevelopment Agency - 05/08/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-05-09T02:39:12Z",
+      "duration": "PT1H29M26S",
+      "stream_started_at": "2025-05-08T12:55:51Z",
+      "stream_ended_at": "2025-05-08T14:25:04Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:13:05",
+          "seconds": 785
+        },
+        {
+          "title": "Item 1: CRA24-2242 - Ybor CAC Monthly Verbal Report",
+          "timestamp": "00:46:36",
+          "seconds": 2796
+        },
+        {
+          "title": "Item 2: CRA24-2241 - CRA Director's Monthly Report",
+          "timestamp": "01:05:47",
+          "seconds": 3947
+        },
+        {
+          "title": "Item 5: CRA25-13633 - PR Contract Amendment For CRA",
+          "timestamp": "01:10:33",
+          "seconds": 4233
+        },
+        {
+          "title": "Item 6: CRA25-13975 - East Tampa Land Purchase Approval",
+          "timestamp": "01:12:23",
+          "seconds": 4343
+        },
+        {
+          "title": "Item 7: CRA25-13782 - Post Disaster Grant Relief Plan",
+          "timestamp": "01:15:26",
+          "seconds": 4526
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:18:36",
+          "seconds": 4716
+        }
+      ],
+      "offset_seconds": 641,
+      "offset_source": "stream_start"
+    }
+  ]
+}

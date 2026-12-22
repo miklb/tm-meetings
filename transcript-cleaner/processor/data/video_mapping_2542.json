@@ -1,0 +1,80 @@
+{
+  "meeting_id": 2542,
+  "meeting_date": "2024-04-11",
+  "videos": [
+    {
+      "video_id": "FjOSz8mlxhQ",
+      "title": "TCC PM 04/11/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-04-12T02:58:09Z",
+      "duration": "PT5H47M14S",
+      "stream_started_at": "2024-04-11T20:55:56Z",
+      "stream_ended_at": "2024-04-12T02:42:55Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:08:00",
+          "seconds": 480
+        },
+        {
+          "title": "Item 1: CM24-3450 American Legion Oratorical Contest",
+          "timestamp": "0:09:45",
+          "seconds": 585
+        },
+        {
+          "title": "Item 3: REZ-23-88 203 S. Moody Avenue",
+          "timestamp": "0:25:00",
+          "seconds": 1500
+        },
+        {
+          "title": "Item 2: TA/CPA 22-28 Tampa Comprehensive Plan",
+          "timestamp": "1:06:07",
+          "seconds": 3967
+        },
+        {
+          "title": "Item 6: REZ-23-39 5309 & 5311 East Columbus Drive",
+          "timestamp": "3:28:19",
+          "seconds": 12499
+        },
+        {
+          "title": "Item 7: REZ-23-78 4212 W. North B Street",
+          "timestamp": "4:23:20",
+          "seconds": 15800
+        },
+        {
+          "title": "item 8: REZ-23-112 1324 W. Fig Street",
+          "timestamp": "4:36:17",
+          "seconds": 16577
+        },
+        {
+          "title": "Item 9: REZ-23-119 213 S. New Jersey Avenue",
+          "timestamp": "4:49:20",
+          "seconds": 17360
+        },
+        {
+          "title": "Item 11: REZ-24-11 4314 W. Gray Street",
+          "timestamp": "4:59:10",
+          "seconds": 17950
+        },
+        {
+          "title": "Item 12: REZ-24-19 803 & 809 W. Linebaugh Avenue",
+          "timestamp": "5:13:39",
+          "seconds": 18819
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "5:46:54",
+          "seconds": 20814
+        }
+      ],
+      "offset_seconds": 498,
+      "offset_source": "stream_start"
+    }
+  ]
+}

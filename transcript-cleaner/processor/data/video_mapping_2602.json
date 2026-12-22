@@ -1,0 +1,53 @@
+{
+  "meeting_id": 2602,
+  "meeting_date": "2025-04-24",
+  "videos": [
+    {
+      "video_id": "zkbpAvOyec4",
+      "title": "Tampa City Council PM - 04/24/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-04-25T13:18:59Z",
+      "duration": "PT11H55M1S",
+      "stream_started_at": "2025-04-24T20:56:41Z",
+      "stream_ended_at": "2025-04-25T12:40:39Z",
+      "chapters": [
+        {
+          "title": "Start of meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: TA/CPA24-19 - 706 South Moody Avenue",
+          "timestamp": "00:07:14",
+          "seconds": 434
+        },
+        {
+          "title": "Item 2: TA/CPA24-20 - 701 South Howard Avenue",
+          "timestamp": "00:15:58",
+          "seconds": 958
+        },
+        {
+          "title": "Item 3: AB2-24-33 - 3003 West Cypress Street",
+          "timestamp": "00:21:30",
+          "seconds": 1290
+        },
+        {
+          "title": "Item 4: AB2-25-01 - 608 North Willow Avenue",
+          "timestamp": "00:36:51",
+          "seconds": 2211
+        },
+        {
+          "title": "Item 5: REZ-25-06 - 118 Bosphorous Avenue A & B",
+          "timestamp": "00:47:05",
+          "seconds": 2825
+        },
+        {
+          "title": "Item 6: REZ-25-14 - 8414 North 18th Street",
+          "timestamp": "01:06:56",
+          "seconds": 4016
+        }
+      ]
+    }
+  ]
+}

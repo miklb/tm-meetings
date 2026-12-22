@@ -1,0 +1,40 @@
+{
+  "meeting_id": 2563,
+  "meeting_date": "2024-08-19",
+  "videos": [
+    {
+      "video_id": "JjZmNp_2_vM",
+      "title": "Tampa City Council Special Call Meeting 8/19/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-08-19T16:20:21Z",
+      "duration": "PT3H14M56S",
+      "stream_started_at": "2024-08-19T12:54:42Z",
+      "stream_ended_at": "2024-08-19T16:09:30Z",
+      "chapters": [
+        {
+          "title": "Start of meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 3: TPD Budget",
+          "timestamp": "00:11:17",
+          "seconds": 677
+        },
+        {
+          "title": "Item 1: FY 2025 Budget",
+          "timestamp": "01:11:24",
+          "seconds": 4284
+        },
+        {
+          "title": "Item 2: TFR Budget",
+          "timestamp": "02:27:23",
+          "seconds": 8843
+        }
+      ],
+      "offset_seconds": 588,
+      "offset_source": "stream_start"
+    }
+  ]
+}

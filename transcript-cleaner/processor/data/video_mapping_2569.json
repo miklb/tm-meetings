@@ -1,0 +1,155 @@
+{
+  "meeting_id": 2569,
+  "meeting_date": "2024-10-03",
+  "videos": [
+    {
+      "video_id": "UqJk1aCHejk",
+      "title": "Tampa City Council Meeting - 10/3/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-10-04T05:03:45Z",
+      "duration": "PT3H12M15S",
+      "stream_started_at": "2024-10-03T12:55:57Z",
+      "stream_ended_at": "2024-10-03T16:08:03Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Hurricane Helena Update",
+          "timestamp": "00:20:55",
+          "seconds": 1255
+        },
+        {
+          "title": "Item 2: File No. E2024-15 ATU Local 1464 Employee of the Month",
+          "timestamp": "00:52:38",
+          "seconds": 3158
+        },
+        {
+          "title": "Item 3: File No. CM24-9040  Racial Reconciliation Committee",
+          "timestamp": "01:06:25",
+          "seconds": 3985
+        },
+        {
+          "title": "Item 4: File No. CM24-8851  SBA Disaster Loan program",
+          "timestamp": "01:29:42",
+          "seconds": 5382
+        },
+        {
+          "title": "Item 67 & 68 : File No. DA24-8133 3812 Pinewood Street",
+          "timestamp": "01:40:01",
+          "seconds": 6001
+        },
+        {
+          "title": "Item 70:  File No. HL24-9126 \u201cCharlie Miranda Plaza\u201d",
+          "timestamp": "02:55:47",
+          "seconds": 10547
+        }
+      ],
+      "offset_seconds": 552,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "E08L8_eEBsE",
+      "title": "Tampa City Council Meeting Part 2 - 10/3/2024",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-10-04T08:17:08Z",
+      "duration": "PT2H22M16S",
+      "stream_started_at": "2024-10-03T17:34:27Z",
+      "stream_ended_at": "2024-10-03T19:56:34Z",
+      "transcript_start_time": "01:36:17PM",
+      "chapters": [
+        {
+          "title": "Public Comments",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "00:15:45",
+          "seconds": 945
+        },
+        {
+          "title": "Item 60: File No. REZ-24-18  2109 West Spruce Street",
+          "timestamp": "00:22:15",
+          "seconds": 1335
+        },
+        {
+          "title": "Item 59:  File No. TA/CPA24-02 2301, 2303, 2307 and 2315 North Florida Avenue",
+          "timestamp": "00:25:15",
+          "seconds": 1515
+        },
+        {
+          "title": "Item 61:  File No. REZ-24-20 2511 North Howard Avenue",
+          "timestamp": "00:27:40",
+          "seconds": 1660
+        },
+        {
+          "title": "Item 62:  File No. REZ-24-58 405 North Armenia Avenue",
+          "timestamp": "00:29:40",
+          "seconds": 1780
+        },
+        {
+          "title": "Item 63: File No. REZ-24-60 2409 West Fig Street",
+          "timestamp": "00:32:40",
+          "seconds": 1960
+        },
+        {
+          "title": "Item 65:  File No. REZ-24-65 206 Chippewa Avenue",
+          "timestamp": "00:36:00",
+          "seconds": 2160
+        },
+        {
+          "title": "Item 66:  File No. REZ-24-66 4001 West Carmen Street",
+          "timestamp": "00:39:10",
+          "seconds": 2350
+        },
+        {
+          "title": "Item 69:  File No. DE1-24-153-C 5710 Adamo Drive",
+          "timestamp": "00:40:40",
+          "seconds": 2440
+        },
+        {
+          "title": "Item 71:  File No. E2024-8 CH 2 City Council approval all purchases",
+          "timestamp": "00:52:20",
+          "seconds": 3140
+        },
+        {
+          "title": "Item 73:  File No. E2024-8 CH 2 3 bid requirement for contracts for public improvements",
+          "timestamp": "01:00:40",
+          "seconds": 3640
+        },
+        {
+          "title": "Item 41:  File No. B2024-6 Job Order Contracting",
+          "timestamp": "01:05:20",
+          "seconds": 3920
+        },
+        {
+          "title": "Item 75: Administration Update",
+          "timestamp": "01:12:35",
+          "seconds": 4355
+        },
+        {
+          "title": "Item 76: File No. INF24-8730 HFC AWTP Master Plan Project",
+          "timestamp": "01:30:17",
+          "seconds": 5417
+        },
+        {
+          "title": "Item 81: File No. CM24-8549 Apprenticeship Program Update",
+          "timestamp": "01:37:07",
+          "seconds": 5827
+        },
+        {
+          "title": "Information Reports and  New Business",
+          "timestamp": "01:42:27",
+          "seconds": 6147
+        }
+      ],
+      "offset_seconds": 119,
+      "offset_source": "stream_start"
+    }
+  ]
+}

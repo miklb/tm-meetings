@@ -1,0 +1,190 @@
+{
+  "meeting_id": 2557,
+  "meeting_date": "2024-06-20",
+  "videos": [
+    {
+      "video_id": "LTlkZzh7sSo",
+      "title": "Tampa City Council 6/20/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-06-21T04:33:18Z",
+      "duration": "PT3H27M6S",
+      "stream_started_at": "2024-06-20T12:56:37Z",
+      "stream_ended_at": "2024-06-20T16:23:33Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:05:55",
+          "seconds": 355
+        },
+        {
+          "title": "Item 2: CM24-4300 Ultimate Medical Academy commendation",
+          "timestamp": "0:31:40",
+          "seconds": 1900
+        },
+        {
+          "title": "Item 4: CM24-5699 Citizen Budget Advisory Board presentation",
+          "timestamp": "0:36:35",
+          "seconds": 2195
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "1:17:20",
+          "seconds": 4640
+        },
+        {
+          "title": "Item 74: BLC-22-185-C 1715 E. 4th Avenue",
+          "timestamp": "2:38:00",
+          "seconds": 9480
+        },
+        {
+          "title": "Item 92: CM24-4992 Yellow Jackets Baseball team baseball field",
+          "timestamp": "2:48:00",
+          "seconds": 10080
+        },
+        {
+          "title": "Recess",
+          "timestamp": "3:26:40",
+          "seconds": 12400
+        }
+      ],
+      "offset_seconds": 307,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "K653gtkNbsw",
+      "title": "Tampa City Council 6/20/2024 Pt. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-06-20T22:15:49Z",
+      "duration": "PT4H27M46S",
+      "stream_started_at": "2024-06-20T17:36:58Z",
+      "stream_ended_at": "2024-06-20T22:04:30Z",
+      "transcript_start_time": "1:40:02PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:03:20",
+          "seconds": 200
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "0:03:40",
+          "seconds": 220
+        },
+        {
+          "title": "Item 63: DA24-4996 Tampa Bay 1, LLC Development Agreement",
+          "timestamp": "0:05:29",
+          "seconds": 329
+        },
+        {
+          "title": "Item 64: TA/CPA 24-07 2425 East Dr. MLK, Jr. Blvd.",
+          "timestamp": "0:07:00",
+          "seconds": 420
+        },
+        {
+          "title": "Item 65: AB2-23-30 1500 West Cass Street",
+          "timestamp": "0:09:15",
+          "seconds": 555
+        },
+        {
+          "title": "Item 66: AB2-24-05 1905 West Kennedy Blvd",
+          "timestamp": "0:22:16",
+          "seconds": 1336
+        },
+        {
+          "title": "Item 67: AB2-24-06 1509, 1511 & 1529 West North A Street",
+          "timestamp": "0:24:53",
+          "seconds": 1493
+        },
+        {
+          "title": "Item 68: AB2-24-07 1720 North Nebraska Avenue",
+          "timestamp": "0:27:16",
+          "seconds": 1636
+        },
+        {
+          "title": "Item 70: VAC-24-05 Street vacating",
+          "timestamp": "0:29:10",
+          "seconds": 1750
+        },
+        {
+          "title": "Item 71: REZ-23-84 5006 E. 97th Avenue",
+          "timestamp": "0:35:30",
+          "seconds": 2130
+        },
+        {
+          "title": "Item 72: VRB 23-53-C 109 East 26th Avenue",
+          "timestamp": "0:51:10",
+          "seconds": 3070
+        },
+        {
+          "title": "Item 73: DE1-24-93-C 3206 E. Emma Street",
+          "timestamp": "0:59:34",
+          "seconds": 3574
+        },
+        {
+          "title": "Item 75: E2024-8 CH 2 Residency Requirements for City Officers",
+          "timestamp": "1:43:10",
+          "seconds": 6190
+        },
+        {
+          "title": "Item 76: CO2-26 711 E. Henderson Avenue",
+          "timestamp": "2:12:15",
+          "seconds": 7935
+        },
+        {
+          "title": "Item 77: Administration Update",
+          "timestamp": "2:18:40",
+          "seconds": 8320
+        },
+        {
+          "title": "Item 78: MAM24-6502 Design Build Services & Item 80: MAM24-6570 Multi-Modal Safety",
+          "timestamp": "2:23:40",
+          "seconds": 8620
+        },
+        {
+          "title": "Item 79: MAM24-6571 Grant Agreement",
+          "timestamp": "3:20:50",
+          "seconds": 12050
+        },
+        {
+          "title": "Item 84: CM24-4660 Live Local Access",
+          "timestamp": "3:29:47",
+          "seconds": 12587
+        },
+        {
+          "title": "Item 85: CM24-2874 Community Stepping Stones",
+          "timestamp": "3:42:44",
+          "seconds": 13364
+        },
+        {
+          "title": "Item 92: Yellow Jacket's baseball team baseball field",
+          "timestamp": "3:44:20",
+          "seconds": 13460
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "3:57:58",
+          "seconds": 14278
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:27:10",
+          "seconds": 16030
+        }
+      ],
+      "offset_seconds": 193,
+      "offset_source": "stream_start"
+    }
+  ]
+}

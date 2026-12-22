@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2489,
+  "meeting_date": "2023-07-20",
+  "videos": [
+    {
+      "video_id": "NJJ-7ada4mo",
+      "title": "TCCPM 7/20/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-07-21T11:32:53Z",
+      "duration": "PT2H26M53S",
+      "stream_started_at": "2023-07-20T20:56:30Z",
+      "stream_ended_at": "2023-07-20T23:23:15Z",
+      "chapters": [],
+      "offset_seconds": 449,
+      "offset_source": "stream_start"
+    }
+  ]
+}

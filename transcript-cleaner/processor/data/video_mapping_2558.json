@@ -1,0 +1,215 @@
+{
+  "meeting_id": 2558,
+  "meeting_date": "2024-07-18",
+  "videos": [
+    {
+      "video_id": "UoathedRk4c",
+      "title": "Tampa City Council 07/18/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-07-19T04:32:12Z",
+      "duration": "PT3H29M46S",
+      "stream_started_at": "2024-07-18T12:53:23Z",
+      "stream_ended_at": "2024-07-18T16:23:00Z",
+      "chapters": [
+        {
+          "title": "Start of meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: FY 2025 Budget",
+          "timestamp": "00:18:39",
+          "seconds": 1119
+        },
+        {
+          "title": "Item 2: Police Officer of the month",
+          "timestamp": "01:34:36",
+          "seconds": 5676
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "01:44:50",
+          "seconds": 6290
+        },
+        {
+          "title": "Item 3: Community Benefits Agreement Committee",
+          "timestamp": "02:07:28",
+          "seconds": 7648
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "02:37:50",
+          "seconds": 9470
+        },
+        {
+          "title": "Item 93: Residency Requirements for City Officers",
+          "timestamp": "02:47:11",
+          "seconds": 10031
+        },
+        {
+          "title": "Item 94: Code of Ordinances",
+          "timestamp": "02:48:12",
+          "seconds": 10092
+        },
+        {
+          "title": "Item 95: 307 N. Westland Ave",
+          "timestamp": "02:51:49",
+          "seconds": 10309
+        },
+        {
+          "title": "Item 96: 711 E. Henderson Ave.",
+          "timestamp": "02:53:41",
+          "seconds": 10421
+        },
+        {
+          "title": "Item 97: 7111 Kissimmee St.",
+          "timestamp": "02:55:47",
+          "seconds": 10547
+        },
+        {
+          "title": "Item 98: 8026 Interbay Blvd",
+          "timestamp": "02:57:12",
+          "seconds": 10632
+        },
+        {
+          "title": "Item 99: 3900 N Marguerite St.",
+          "timestamp": "03:00:35",
+          "seconds": 10835
+        },
+        {
+          "title": "Item 100: 17302 Morris Bridge Rd",
+          "timestamp": "03:01:26",
+          "seconds": 10886
+        },
+        {
+          "title": "Item 101: Pictoral Park Dr.",
+          "timestamp": "03:03:00",
+          "seconds": 10980
+        },
+        {
+          "title": "Item 91: K-Bar Ranch Property",
+          "timestamp": "03:04:10",
+          "seconds": 11050
+        },
+        {
+          "title": "Item 102: 3108 W. Varn Ave",
+          "timestamp": "03:05:29",
+          "seconds": 11129
+        },
+        {
+          "title": "Item 103: 5016 N. Florida Ave.",
+          "timestamp": "03:06:31",
+          "seconds": 11191
+        },
+        {
+          "title": "Item 104 8748 Hidden River Parkway",
+          "timestamp": "03:07:32",
+          "seconds": 11252
+        },
+        {
+          "title": "Item 105: Hidden River 6 Corporate Park",
+          "timestamp": "03:10:32",
+          "seconds": 11432
+        },
+        {
+          "title": "Item 106: 1505 W. Arch St.",
+          "timestamp": "03:12:22",
+          "seconds": 11542
+        },
+        {
+          "title": "Item 107: 1500 W. Cass St.",
+          "timestamp": "03:13:10",
+          "seconds": 11590
+        },
+        {
+          "title": "Item 109: 226 S. Boulevard",
+          "timestamp": "03:26:29",
+          "seconds": 12389
+        },
+        {
+          "title": "Item 110: 6102 S. MacDill, Suite F",
+          "timestamp": "03:27:53",
+          "seconds": 12473
+        }
+      ],
+      "offset_seconds": 514,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "3d8pXdSwPnI",
+      "title": "Tampa City Council 07/18/2024 Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-07-18T21:59:48Z",
+      "duration": "PT4H2M26S",
+      "stream_started_at": "2024-07-18T17:43:08Z",
+      "stream_ended_at": "2024-07-18T21:45:23Z",
+      "transcript_start_time": "01:53:58PM",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 94: Code of Ordinances",
+          "timestamp": "00:12:15",
+          "seconds": 735
+        },
+        {
+          "title": "Item 111: Channelside Dr., N of 3rd Avej",
+          "timestamp": "00:35:48",
+          "seconds": 2148
+        },
+        {
+          "title": "Item 112: E. N. Nebraska Ave.",
+          "timestamp": "00:38:57",
+          "seconds": 2337
+        },
+        {
+          "title": "Item 114: Development Agreement Procedures",
+          "timestamp": "01:12:18",
+          "seconds": 4338
+        },
+        {
+          "title": "Item 113: e. 5th Ave Right of Way",
+          "timestamp": "01:30:13",
+          "seconds": 5413
+        },
+        {
+          "title": "Item 115: Multimodal & Safety Improvements Project",
+          "timestamp": "01:53:21",
+          "seconds": 6801
+        },
+        {
+          "title": "Item 117: Roadway Improvements",
+          "timestamp": "03:02:00",
+          "seconds": 10920
+        },
+        {
+          "title": "Item 119: Road Repair Budget",
+          "timestamp": "03:02:49",
+          "seconds": 10969
+        },
+        {
+          "title": "Item 121: Businesses on 7th & 8th Ave",
+          "timestamp": "03:22:00",
+          "seconds": 12120
+        },
+        {
+          "title": "Item 122: Racial Reconcilliation Committee",
+          "timestamp": "03:29:13",
+          "seconds": 12553
+        },
+        {
+          "title": "New Business",
+          "timestamp": "03:30:52",
+          "seconds": 12652
+        }
+      ],
+      "offset_seconds": 659,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -10,7 +10,10 @@
       "published_at": "2023-12-15T19:49:29Z",
       "duration": "PT1H56M49S",
       "stream_started_at": "2023-12-14T21:59:26Z",
-      "chapters": []
+      "chapters": [],
+      "stream_ended_at": "2023-12-14T23:56:06Z",
+      "offset_seconds": 334,
+      "offset_source": "stream_start"
     }
   ]
 }

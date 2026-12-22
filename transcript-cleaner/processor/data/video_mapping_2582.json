@@ -1,0 +1,60 @@
+{
+  "meeting_id": 2582,
+  "meeting_date": "2025-01-28",
+  "videos": [
+    {
+      "video_id": "WffshGqfcIc",
+      "title": "Tampa City Council - 01/28/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-01-28T18:35:42Z",
+      "duration": "PT4H27M35S",
+      "stream_started_at": "2025-01-28T13:56:11Z",
+      "stream_ended_at": "2025-01-28T18:23:39Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "1.File No. CM24-6825  Code Enforcement Discussion",
+          "timestamp": "00:08:00",
+          "seconds": 480
+        },
+        {
+          "title": "2.File No. CM23-84886 Parking Plans",
+          "timestamp": "00:46:45",
+          "seconds": 2805
+        },
+        {
+          "title": "3.File No. CM24-7050 Planned Developments",
+          "timestamp": "01:13:08",
+          "seconds": 4388
+        },
+        {
+          "title": "4.File No. CM24-3587 Design Exceptions",
+          "timestamp": "01:48:45",
+          "seconds": 6525
+        },
+        {
+          "title": "5.File No. E2024-8 CH 27 Land Development Amendments",
+          "timestamp": "01:53:50",
+          "seconds": 6830
+        },
+        {
+          "title": "6.File No. CM24-9361 Large Format Media",
+          "timestamp": "02:51:11",
+          "seconds": 10271
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "04:23:20",
+          "seconds": 15800
+        }
+      ],
+      "offset_seconds": 356,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "meeting_id": 2541,
+  "meeting_date": "2024-04-11",
+  "videos": [
+    {
+      "video_id": "IQebIumfqEA",
+      "title": "CRA - 4/11/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-04-12T07:06:27Z",
+      "duration": "PT3H57M35S",
+      "stream_started_at": "2024-04-11T12:56:29Z",
+      "stream_ended_at": "2024-04-11T16:53:52Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:07:34",
+          "seconds": 454
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:11:38",
+          "seconds": 698
+        },
+        {
+          "title": "Item 3: CRA 24-2242 Drew Park CAC Chair report",
+          "timestamp": "0:47:00",
+          "seconds": 2820
+        },
+        {
+          "title": "Item 1: CRA 24-2195 Downtown CRA cap & Item 2: CRA 24-2225 Channelside CRA capping",
+          "timestamp": "1:09:40",
+          "seconds": 4180
+        },
+        {
+          "title": "Item 9: CRA 24-2235 Ybor CRA boundary extension",
+          "timestamp": "2:31:12",
+          "seconds": 9072
+        },
+        {
+          "title": "Item 10: CRA 24-3340 Sulfur Springs CRA",
+          "timestamp": "2:40:30",
+          "seconds": 9630
+        },
+        {
+          "title": "Item 6: CRA 24-1535 East Tampa Summer Youth Employment program",
+          "timestamp": "3:10:30",
+          "seconds": 11430
+        },
+        {
+          "title": "Item 4: CRA Director's Monthly Report",
+          "timestamp": "3:49:45",
+          "seconds": 13785
+        },
+        {
+          "title": "New Business",
+          "timestamp": "3:52:20",
+          "seconds": 13940
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "3:57:10",
+          "seconds": 14230
+        }
+      ],
+      "offset_seconds": 447,
+      "offset_source": "stream_start"
+    }
+  ]
+}

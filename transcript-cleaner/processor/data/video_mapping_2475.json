@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2475,
+  "meeting_date": "2023-05-11",
+  "videos": [
+    {
+      "video_id": "FXl9uqD7WYo",
+      "title": "CRA 5/11/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-05-12T02:22:59Z",
+      "duration": "PT1H18M16S",
+      "stream_started_at": "2023-05-11T12:57:50Z",
+      "stream_ended_at": "2023-05-11T14:15:56Z",
+      "chapters": [],
+      "offset_seconds": 386,
+      "offset_source": "stream_start"
+    }
+  ]
+}

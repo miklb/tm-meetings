@@ -1,0 +1,240 @@
+{
+  "meeting_id": 2543,
+  "meeting_date": "2024-04-18",
+  "videos": [
+    {
+      "video_id": "PntaJiHbg7w",
+      "title": "TCC 04/18/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-04-19T05:11:50Z",
+      "duration": "PT3H8M22S",
+      "stream_started_at": "2024-04-18T12:56:11Z",
+      "stream_ended_at": "2024-04-18T16:04:19Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "06:36",
+          "seconds": 396
+        },
+        {
+          "title": "Intern introduction",
+          "timestamp": "16:15",
+          "seconds": 975
+        },
+        {
+          "title": "Commendation to Cheryl Schroeder",
+          "timestamp": "20:40",
+          "seconds": 1240
+        },
+        {
+          "title": "Conservation Month Commendation",
+          "timestamp": "31:45",
+          "seconds": 1905
+        },
+        {
+          "title": "Arbor Day Presentation",
+          "timestamp": "42:15",
+          "seconds": 2535
+        },
+        {
+          "title": "ARC Appointment",
+          "timestamp": "57:15",
+          "seconds": 3435
+        },
+        {
+          "title": "FDOT Update",
+          "timestamp": "59:30",
+          "seconds": 3570
+        },
+        {
+          "title": "Public Comment",
+          "timestamp": "1:12:00",
+          "seconds": 4320
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "1:57:03",
+          "seconds": 7023
+        },
+        {
+          "title": "Item 55 BLC-22-185-C 1715 E. 4th Ave.",
+          "timestamp": "2:00:55",
+          "seconds": 7255
+        },
+        {
+          "title": "Item 56 TA/CPA 23-05 110 E. Oak Ave,",
+          "timestamp": "2:02:15",
+          "seconds": 7335
+        },
+        {
+          "title": "Item 57 VAC-23-20 Vacating Block located North of Oak Ave.",
+          "timestamp": "2:05:12",
+          "seconds": 7512
+        },
+        {
+          "title": "Item 58 REZ 23-82 Rezoning property 110 E. Oak Ave.",
+          "timestamp": "2:07:20",
+          "seconds": 7640
+        },
+        {
+          "title": "Item 59 REZ-23-90 4075 Henderson Blvd.",
+          "timestamp": "2:10:32",
+          "seconds": 7832
+        },
+        {
+          "title": "Item 60 REZ-23-105 100 & 204 N. Westshore Blvd.",
+          "timestamp": "2:12:10",
+          "seconds": 7930
+        },
+        {
+          "title": "Item 61 REZ-23-116 205 N. Albany Ave.",
+          "timestamp": "2:16:07",
+          "seconds": 8167
+        },
+        {
+          "title": "Item 62 REZ-24-01 2302 & 2304 North Boulevard",
+          "timestamp": "2:17:46",
+          "seconds": 8266
+        },
+        {
+          "title": "Item 63 REZ-24-07 1101 W. Sligh Ave.",
+          "timestamp": "2:19:29",
+          "seconds": 8369
+        },
+        {
+          "title": "Item 64 HL24-3846 900 Ashley Drive John F. Germany Library",
+          "timestamp": "2:21:07",
+          "seconds": 8467
+        },
+        {
+          "title": "Item 65 DE1-24-12-C 1910 W. Gray St.",
+          "timestamp": "3:03:19",
+          "seconds": 10999
+        },
+        {
+          "title": "Item 66 CRP24-3939 Modified Community Redevelopment Plan",
+          "timestamp": "3:03:37",
+          "seconds": 11017
+        },
+        {
+          "title": "Recess",
+          "timestamp": "3:07:56",
+          "seconds": 11276
+        }
+      ],
+      "offset_seconds": 396,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "g1PtgRhiddc",
+      "title": "TCC 04/18/2024 PT.2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-04-18T21:34:46Z",
+      "duration": "PT4H10S",
+      "stream_started_at": "2024-04-18T17:19:22Z",
+      "stream_ended_at": "2024-04-18T21:19:19Z",
+      "transcript_start_time": "1:20:48PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to order",
+          "timestamp": "01:39",
+          "seconds": 99
+        },
+        {
+          "title": "Item 86 CM24-3583 Racial Recognition Committee",
+          "timestamp": "02:30",
+          "seconds": 150
+        },
+        {
+          "title": "Item 68 & 69 BZP24-3932 & BZP24-3931 Tampa Union Station/Downtown CRA Fund",
+          "timestamp": "31:54",
+          "seconds": 1914
+        },
+        {
+          "title": "Items 70 - 75 Price Adjustment Factor",
+          "timestamp": "33:03",
+          "seconds": 1983
+        },
+        {
+          "title": "Item 81 CM23-2101 Purchasing bids discussion",
+          "timestamp": "35:23",
+          "seconds": 2123
+        },
+        {
+          "title": "Item 76 PW24-4329 Dallas 1 Construction",
+          "timestamp": "1:23:30",
+          "seconds": 5010
+        },
+        {
+          "title": "Item 77 PW24-4327 RTD Construction",
+          "timestamp": "1:24:09",
+          "seconds": 5049
+        },
+        {
+          "title": "Item 78 T24-4278 Kings Service Solutions LLC",
+          "timestamp": "1:24:21",
+          "seconds": 5061
+        },
+        {
+          "title": "Item 79 PS24-4503 Corporation to Develop Communities of Tampa",
+          "timestamp": "1:24:40",
+          "seconds": 5080
+        },
+        {
+          "title": "Item 80 CM24-3585 Road Repair Report",
+          "timestamp": "1:52:45",
+          "seconds": 6765
+        },
+        {
+          "title": "Item 82 CM23-2102 Projects Approved by Council Discussion",
+          "timestamp": "2:17:40",
+          "seconds": 8260
+        },
+        {
+          "title": "Item 83 CM24-3589 CFO Report - Communications Dept.",
+          "timestamp": "2:48:10",
+          "seconds": 10090
+        },
+        {
+          "title": "Item 84 CM24-4506 Community Benefits Agreement Committee",
+          "timestamp": "3:21:52",
+          "seconds": 12112
+        },
+        {
+          "title": "Item 85 CM24-4301 January 2024 Land Development Code Amendment Cycle",
+          "timestamp": "3:25:04",
+          "seconds": 12304
+        },
+        {
+          "title": "Item 53 (&54) T24-4410 Accelerator Cooperative Agreement",
+          "timestamp": "3:34:15",
+          "seconds": 12855
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "3:40:50",
+          "seconds": 13250
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:00:00",
+          "seconds": 14400
+        }
+      ],
+      "offset_seconds": 95,
+      "offset_source": "stream_start"
+    }
+  ]
+}

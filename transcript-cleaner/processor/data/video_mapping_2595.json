@@ -1,0 +1,50 @@
+{
+  "meeting_id": 2595,
+  "meeting_date": "2025-03-13",
+  "videos": [
+    {
+      "video_id": "YVc9gCPfJYQ",
+      "title": "Tampa City Council PM - 03/13/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-03-14T02:41:47Z",
+      "duration": "PT5H27M46S",
+      "stream_started_at": "2025-03-13T20:56:11Z",
+      "stream_ended_at": "2025-03-14T02:23:45Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: REZ-24-113 - 9220, 9222, 9224 N. Hyaleah Rd.",
+          "timestamp": "00:12:24",
+          "seconds": 744
+        },
+        {
+          "title": "Item 2: REZ-25-09 - 2520 W. Beach St.",
+          "timestamp": "00:23:04",
+          "seconds": 1384
+        },
+        {
+          "title": "Item 3: REZ-23-99 - 319 Bayshore Blvd.",
+          "timestamp": "01:04:19",
+          "seconds": 3859
+        },
+        {
+          "title": "Item 3: REZ-23-99 - 319 Bayshore Blvd. (Part 2 after recess)",
+          "timestamp": "03:42:10",
+          "seconds": 13330
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "05:12:59",
+          "seconds": 18779
+        }
+      ],
+      "offset_seconds": 664,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "meeting_id": 2565,
+  "meeting_date": "2024-08-29",
+  "videos": [
+    {
+      "video_id": "hUJMAGev7ko",
+      "title": "Tampa City Council Workshop 8/29/2024",
+      "part": 1,
+      "session": "morning",
+      "published_at": "2024-08-30T03:47:07Z",
+      "duration": "PT2H1M21S",
+      "stream_started_at": "2024-08-29T12:56:18Z",
+      "stream_ended_at": "2024-08-29T14:57:26Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: Alcohol Regulations",
+          "timestamp": "00:10:20",
+          "seconds": 620
+        },
+        {
+          "title": "Item 2: City Election Timing & Turnout",
+          "timestamp": "00:42:15",
+          "seconds": 2535
+        },
+        {
+          "title": "Items 3, 4, 5: City Contracts",
+          "timestamp": "01:34:45",
+          "seconds": 5685
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:58:10",
+          "seconds": 7090
+        }
+      ],
+      "offset_seconds": 324,
+      "offset_source": "stream_start"
+    }
+  ]
+}

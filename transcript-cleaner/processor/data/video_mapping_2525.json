@@ -1,0 +1,58 @@
+{
+  "meeting_id": 2525,
+  "meeting_date": "2024-01-18",
+  "videos": [
+    {
+      "video_id": "-68TfwFzEQg",
+      "title": "TCC PM 1/18/24",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-01-19T13:57:01Z",
+      "duration": "PT3H16M50S",
+      "stream_started_at": "2024-01-18T22:04:58Z",
+      "stream_ended_at": "2024-01-19T01:21:54Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:30",
+          "seconds": 30
+        },
+        {
+          "title": "Item 2  3602 N 50th St. & 3501 N 46th St.",
+          "timestamp": "6:55",
+          "seconds": 415
+        },
+        {
+          "title": "Item 5  3301 W Iowa Ave.",
+          "timestamp": "39:44",
+          "seconds": 2384
+        },
+        {
+          "title": "Item 6  4904 W Paul Ave.",
+          "timestamp": "54:21",
+          "seconds": 3261
+        },
+        {
+          "title": "Item 8 203 S. Moody Ave.",
+          "timestamp": "1:46:04",
+          "seconds": 6364
+        },
+        {
+          "title": "Item 9 4001 W Corona St.",
+          "timestamp": "1:58:20",
+          "seconds": 7100
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "3:04:55",
+          "seconds": 11095
+        }
+      ]
+    }
+  ]
+}

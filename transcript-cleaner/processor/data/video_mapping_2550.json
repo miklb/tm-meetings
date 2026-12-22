@@ -1,0 +1,75 @@
+{
+  "meeting_id": 2550,
+  "meeting_date": "2024-05-23",
+  "videos": [
+    {
+      "video_id": "RLwsXOoaAjc",
+      "title": "Tampa City Council PM 05/23/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-05-24T11:01:59Z",
+      "duration": "PT1H38M6S",
+      "stream_started_at": "2024-05-23T20:57:37Z",
+      "stream_ended_at": "2024-05-23T22:35:31Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:12:00",
+          "seconds": 720
+        },
+        {
+          "title": "Item 1: AAP24-4031 FY 2024/Program Substantial Amendment",
+          "timestamp": "0:16:00",
+          "seconds": 960
+        },
+        {
+          "title": "Item 2: TA/CPA 24-01 307 North Westland Avenue",
+          "timestamp": "0:20:41",
+          "seconds": 1241
+        },
+        {
+          "title": "Item 4: TA/CPA 24-07 2425 E. Dr. MLK Jr. BLvd.",
+          "timestamp": "0:22:00",
+          "seconds": 1320
+        },
+        {
+          "title": "Item 6: AB2-23-30 1500 West Cass Street",
+          "timestamp": "0:28:00",
+          "seconds": 1680
+        },
+        {
+          "title": "Item 7: AB2-24-05 1905 W. Kennedy Blvd.",
+          "timestamp": "0:40:38",
+          "seconds": 2438
+        },
+        {
+          "title": "Item 8: AB2-24-06 1509, 1511 & 1529 W. North A Street",
+          "timestamp": "0:45:10",
+          "seconds": 2710
+        },
+        {
+          "title": "Item 9: AB2-24-07 1720 N. Nebraska Avenue",
+          "timestamp": "1:20:44",
+          "seconds": 4844
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "1:32:35",
+          "seconds": 5555
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "1:37:45",
+          "seconds": 5865
+        }
+      ],
+      "offset_seconds": 721,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2482,
+  "meeting_date": "2023-06-01",
+  "videos": [
+    {
+      "video_id": "OAU7tnLXyxc",
+      "title": "TCC  6/1/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-06-02T04:15:09Z",
+      "duration": "PT2H28M52S",
+      "stream_started_at": "2023-06-01T12:56:23Z",
+      "stream_ended_at": "2023-06-01T15:25:09Z",
+      "chapters": [],
+      "offset_seconds": 455,
+      "offset_source": "stream_start"
+    }
+  ]
+}

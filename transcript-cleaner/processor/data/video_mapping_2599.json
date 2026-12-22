@@ -1,0 +1,90 @@
+{
+  "meeting_id": 2599,
+  "meeting_date": "2025-04-10",
+  "videos": [
+    {
+      "video_id": "-Mmg5Bn0gpo",
+      "title": "Tampa City Council PM - 04/10/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-04-11T03:49:29Z",
+      "duration": "PT6H29M6S",
+      "stream_started_at": "2025-04-10T20:56:32Z",
+      "stream_ended_at": "2025-04-11T03:25:22Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM25-12903 - USS Tampa Oratorical Contest",
+          "timestamp": "00:16:45",
+          "seconds": 1005
+        },
+        {
+          "title": "Item 2: REZ-24-15 - 2007 Davis Street",
+          "timestamp": "00:28:33",
+          "seconds": 1713
+        },
+        {
+          "title": "Item 3: REZ-24-68 - 307 South Melville Avenue",
+          "timestamp": "00:35:53",
+          "seconds": 2153
+        },
+        {
+          "title": "Item 4: REZ-24-82 - 1503-1505 N Florida, 1601-1615 N Marion, 1602-1608 N Morgan",
+          "timestamp": "01:03:37",
+          "seconds": 3817
+        },
+        {
+          "title": "Item 5: REZ-24-89 - 2705 East 19th Avenue",
+          "timestamp": "01:44:53",
+          "seconds": 6293
+        },
+        {
+          "title": "Item 6: REZ-24-100 - 3204 East Columbus Drive",
+          "timestamp": "01:54:55",
+          "seconds": 6895
+        },
+        {
+          "title": "Item 7: REZ-24-111 - 2403 West Fig Street",
+          "timestamp": "02:37:00",
+          "seconds": 9420
+        },
+        {
+          "title": "Item 8: REZ-25-07 - 405 West Amelia Avenue",
+          "timestamp": "02:50:19",
+          "seconds": 10219
+        },
+        {
+          "title": "Item 9: REZ-25-16 - 103 South Hale Avenue",
+          "timestamp": "03:04:08",
+          "seconds": 11048
+        },
+        {
+          "title": "Item 10: REZ-25-18 - 2315 West Spruce Street",
+          "timestamp": "04:06:53",
+          "seconds": 14813
+        },
+        {
+          "title": "Item 11: REZ-25-28 - 8413 North Orangeview Avenue",
+          "timestamp": "04:15:53",
+          "seconds": 15353
+        },
+        {
+          "title": "Item 12: REZ-24-78 - 4202 West Spruce Street",
+          "timestamp": "04:24:35",
+          "seconds": 15875
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "06:11:46",
+          "seconds": 22306
+        }
+      ],
+      "offset_seconds": 970,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meeting_id": 2584,
+  "meeting_date": "2025-01-28",
+  "videos": [
+    {
+      "video_id": "FmJVcG47jJ4",
+      "title": "Tampa City Council PM - 01/28/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-01-29T04:38:26Z",
+      "duration": "PT6H20M11S",
+      "stream_started_at": "2025-01-28T21:56:21Z",
+      "stream_ended_at": "2025-01-29T04:16:23Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: REZ24-06 2713 Bayshore Blvd.",
+          "timestamp": "00:25:37",
+          "seconds": 1537
+        }
+      ],
+      "offset_seconds": 790,
+      "offset_source": "stream_start"
+    }
+  ]
+}

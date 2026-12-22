@@ -1,0 +1,85 @@
+{
+  "meeting_id": 2576,
+  "meeting_date": "2024-11-14",
+  "videos": [
+    {
+      "video_id": "nVuUp_z_ZYk",
+      "title": "Tampa City Council Meeting PM - 11/14/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-11-15T03:18:26Z",
+      "duration": "PT4H50M46S",
+      "stream_started_at": "2024-11-14T22:13:23Z",
+      "stream_ended_at": "2024-11-15T03:03:59Z",
+      "chapters": [
+        {
+          "title": "Item 1:   VAC-24-09 vacate the alley lying North of E Amelia Ave",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 3:   REZ-24-52 205, 207, 209 E Columbus Dr",
+          "timestamp": "00:08:54",
+          "seconds": 534
+        },
+        {
+          "title": "Item 5:   REZ-24-14 2539 W. Cherry St",
+          "timestamp": "00:02:50",
+          "seconds": 170
+        },
+        {
+          "title": "Item 8:   REZ-24-56 708 N. Willow Ave",
+          "timestamp": "02:26:35",
+          "seconds": 8795
+        },
+        {
+          "title": "Item 9:   REZ-24-74 9313 N. 11th St.",
+          "timestamp": "02:37:00",
+          "seconds": 9420
+        },
+        {
+          "title": "Item 10  REZ-24-105 2706 & 2708 W. Chestnut St.",
+          "timestamp": "02:28:20",
+          "seconds": 8900
+        },
+        {
+          "title": "Item 11: REZ-24-106 2220 & 2222 Marconi St",
+          "timestamp": "02:56:09",
+          "seconds": 10569
+        },
+        {
+          "title": "Item 12: REZ-24-262704 W. Palmetto Street",
+          "timestamp": "03:04:08",
+          "seconds": 11048
+        },
+        {
+          "title": "Item 13:   REZ-24-62 1606 and 1608 North MacDill Avenue",
+          "timestamp": "03:17:11",
+          "seconds": 11831
+        },
+        {
+          "title": "Item 16: REZ-24-80 1007 and 1011 North Armenia Ave",
+          "timestamp": "03:58:26",
+          "seconds": 14306
+        },
+        {
+          "title": "Item 17: REZ-24-81 3109 North Boulevard",
+          "timestamp": "04:14:45",
+          "seconds": 15285
+        },
+        {
+          "title": "Item 18: REZ-24-88 3111 East 22nd Ave",
+          "timestamp": "04:33:50",
+          "seconds": 16430
+        },
+        {
+          "title": "New Business",
+          "timestamp": "04:40:00",
+          "seconds": 16800
+        }
+      ],
+      "offset_seconds": -494,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "meeting_id": 2493,
+  "meeting_date": "2023-08-17",
+  "videos": [
+    {
+      "video_id": "rzi-lQfQ90s",
+      "title": "CRA 8/17/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-08-18T04:22:25Z",
+      "duration": "PT3H38S",
+      "stream_started_at": "2023-08-17T12:56:13Z",
+      "stream_ended_at": "2023-08-17T15:56:47Z",
+      "chapters": [],
+      "offset_seconds": 353,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "mSB5NnpZjKg",
+      "title": "CRA 8/17/23 PT. 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-08-18T08:00:32Z",
+      "duration": "PT2H10M57S",
+      "stream_started_at": "2023-08-17T17:38:35Z",
+      "stream_ended_at": "2023-08-17T19:49:21Z",
+      "transcript_start_time": "1:42:55PM",
+      "chapters": [],
+      "offset_seconds": 269,
+      "offset_source": "stream_start"
+    }
+  ]
+}

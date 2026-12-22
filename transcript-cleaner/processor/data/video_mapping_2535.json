@@ -1,0 +1,225 @@
+{
+  "meeting_id": 2535,
+  "meeting_date": "2024-03-07",
+  "videos": [
+    {
+      "video_id": "HQNEAC-JB00",
+      "title": "TCC 3/7/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-03-08T05:57:50Z",
+      "duration": "PT3H3M56S",
+      "stream_started_at": "2024-03-07T13:53:51Z",
+      "stream_ended_at": "2024-03-07T16:57:36Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:11:22",
+          "seconds": 682
+        },
+        {
+          "title": "Item 1: E2024-15 Police Officer of the Month",
+          "timestamp": "0:19:00",
+          "seconds": 1140
+        },
+        {
+          "title": "Item 2: E2024-15 Firefighter of the Quarter",
+          "timestamp": "0:30:30",
+          "seconds": 1830
+        },
+        {
+          "title": "Item 3: CM24-3452 Tampa Pride Commendation",
+          "timestamp": "0:47:30",
+          "seconds": 2850
+        },
+        {
+          "title": "Item 4: CM24-3640 Dan Foglia Commendation",
+          "timestamp": "0:56:30",
+          "seconds": 3390
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "1:03:30",
+          "seconds": 3810
+        },
+        {
+          "title": "Item 5: REZ-22-61 3602 N. 50th Street",
+          "timestamp": "2:07:28",
+          "seconds": 7648
+        },
+        {
+          "title": "Item 6: VRB-23-66-C 701 W. Hillsborough Avenue",
+          "timestamp": "2:12:15",
+          "seconds": 7935
+        },
+        {
+          "title": "Item 88 PRC24-3502 East Tampa Recreational Complex",
+          "timestamp": "2:16:20",
+          "seconds": 8180
+        },
+        {
+          "title": "Lunch recess",
+          "timestamp": "3:03:40",
+          "seconds": 11020
+        }
+      ],
+      "offset_seconds": 640,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "2eI3loobroY",
+      "title": "TCC 3/7/24 PART 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2024-03-07T23:07:18Z",
+      "duration": "PT4H21M37S",
+      "stream_started_at": "2024-03-07T18:30:12Z",
+      "stream_ended_at": "2024-03-07T22:51:37Z",
+      "transcript_start_time": "1:32:41PM",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "0:04:00",
+          "seconds": 240
+        },
+        {
+          "title": "Item 7: E2023-8 CH 27 Ordinance No. 2023-88",
+          "timestamp": "0:04:13",
+          "seconds": 253
+        },
+        {
+          "title": "Consent Agenda",
+          "timestamp": "0:06:00",
+          "seconds": 360
+        },
+        {
+          "title": "Item 76: HPC-23-02-C 115 Columbia Drive",
+          "timestamp": "0:10:30",
+          "seconds": 630
+        },
+        {
+          "title": "Item 77: TA/CPA 23-15 Ordinance No. 2023-161",
+          "timestamp": "0:18:20",
+          "seconds": 1100
+        },
+        {
+          "title": "Item 78: TA/CPA 23-16 Ordinance No. 2024-5",
+          "timestamp": "0:20:00",
+          "seconds": 1200
+        },
+        {
+          "title": "Item 79: HPC-23-07-C 2425 E. Dr. MLK Jr. Blvd.",
+          "timestamp": "0:21:20",
+          "seconds": 1280
+        },
+        {
+          "title": "Item 80: REZ-23-68 1723 West North A Street",
+          "timestamp": "0:32:20",
+          "seconds": 1940
+        },
+        {
+          "title": "Item 81: REZ-23-93 3203 West St. John Street",
+          "timestamp": "0:34:00",
+          "seconds": 2040
+        },
+        {
+          "title": "Item 82: REZ-23-118 3110 North Tampa Street",
+          "timestamp": "1:24:43",
+          "seconds": 5083
+        },
+        {
+          "title": "Item 83: REZ-24-04 4116 & 4118 West Estrella Street",
+          "timestamp": "1:26:40",
+          "seconds": 5200
+        },
+        {
+          "title": "Item 84: REZ-24-08 1911 West Beach Street",
+          "timestamp": "1:39:43",
+          "seconds": 5983
+        },
+        {
+          "title": "Item 85: DA24-2855 4019 E. Fowler Avenue",
+          "timestamp": "1:43:00",
+          "seconds": 6180
+        },
+        {
+          "title": "Item 86: SU1-24-05-C 4901 & 4903 S. Quincy Street",
+          "timestamp": "1:47:10",
+          "seconds": 6430
+        },
+        {
+          "title": "Item 48: PW24-3333 Professional Services",
+          "timestamp": "2:23:35",
+          "seconds": 8615
+        },
+        {
+          "title": "Item 29: PW24-3188 Contract 22-C-34004",
+          "timestamp": "2:35:00",
+          "seconds": 9300
+        },
+        {
+          "title": "Item 89: PW24-3455 Contract 20-C-00015 & Item 90: PW24-3556 Pumping Station",
+          "timestamp": "2:38:17",
+          "seconds": 9497
+        },
+        {
+          "title": "Item 91: PW24-2642 Contract 18-C-00039",
+          "timestamp": "2:46:25",
+          "seconds": 9985
+        },
+        {
+          "title": "Item 92: CM23-2097 PIPES Project",
+          "timestamp": "2:49:56",
+          "seconds": 10196
+        },
+        {
+          "title": "Item 93: CM22-79132 Downtown Roads",
+          "timestamp": "3:20:56",
+          "seconds": 12056
+        },
+        {
+          "title": "Item 94: CM23-83975 Garage Size Parking Spaces",
+          "timestamp": "3:41:00",
+          "seconds": 13260
+        },
+        {
+          "title": "Item 95: CM23-83414 Aisle Style Developments",
+          "timestamp": "3:45:00",
+          "seconds": 13500
+        },
+        {
+          "title": "Item 97: CM24-2939 Continued Agenda Items",
+          "timestamp": "3:45:18",
+          "seconds": 13518
+        },
+        {
+          "title": "Item 100: CM24-3200 Hillsborough River Technical Advisory Board",
+          "timestamp": "3:57:50",
+          "seconds": 14270
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "3:59:40",
+          "seconds": 14380
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "4:21:15",
+          "seconds": 15675
+        }
+      ],
+      "offset_seconds": 158,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "meeting_id": 2597,
+  "meeting_date": "2025-04-03",
+  "videos": [
+    {
+      "video_id": "sW91HwaFAmA",
+      "title": "Tampa City Council - 04/03/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-04-04T04:50:04Z",
+      "duration": "PT3H23M51S",
+      "stream_started_at": "2025-04-03T12:56:06Z",
+      "stream_ended_at": "2025-04-03T16:19:42Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: E2025-15 - Police Officer of the Month",
+          "timestamp": "00:11:10",
+          "seconds": 670
+        },
+        {
+          "title": "Item 3: CM25-12902 - Water Conservation Commendation",
+          "timestamp": "00:24:37",
+          "seconds": 1477
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "00:37:35",
+          "seconds": 2255
+        },
+        {
+          "title": "Item 4: BA25-13406 - Variance Review Board Applicants",
+          "timestamp": "00:55:55",
+          "seconds": 3355
+        },
+        {
+          "title": "Item 5: BA25-13155 - Timothy Jones ARC Appointment",
+          "timestamp": "01:04:58",
+          "seconds": 3898
+        },
+        {
+          "title": "Committee Reports",
+          "timestamp": "01:05:43",
+          "seconds": 3943
+        },
+        {
+          "title": "Item 30: REZ-24-113 - 9220-9224 N Hyaleah Road",
+          "timestamp": "01:10:25",
+          "seconds": 4225
+        },
+        {
+          "title": "Item 31: REZ-25-09 - 2520 West Beach Street",
+          "timestamp": "01:13:00",
+          "seconds": 4380
+        },
+        {
+          "title": "Item 47: CM25-12905 - Crosswalk Safety Improvements Report",
+          "timestamp": "01:18:40",
+          "seconds": 4720
+        },
+        {
+          "title": "Item 32: HPC-24-39-C - 206 W Columbus Drive",
+          "timestamp": "01:35:59",
+          "seconds": 5759
+        },
+        {
+          "title": "Item 34: MAM25-12063 - UNITE: Ashley Drive Budget Transfer",
+          "timestamp": "01:47:18",
+          "seconds": 6438
+        },
+        {
+          "title": "Item 36: MAM25-13163 - FDOT Assistance Agreement Approval",
+          "timestamp": "02:12:15",
+          "seconds": 7935
+        },
+        {
+          "title": "Item 38: CM24-3585 - Quarterly Road Repair Update",
+          "timestamp": "02:23:40",
+          "seconds": 8620
+        },
+        {
+          "title": "Item 39: CM25-12001 - Monthly Stormwater System Report",
+          "timestamp": "02:31:50",
+          "seconds": 9110
+        },
+        {
+          "title": "Item 40: CM23-2097 - PIPES Update",
+          "timestamp": "02:43:03",
+          "seconds": 9783
+        },
+        {
+          "title": "Item 41: CM24-9124 - Ybor Parking Compliance Report",
+          "timestamp": "02:57:31",
+          "seconds": 10651
+        },
+        {
+          "title": "Item 42: CM24-4303 - Land Development Code Update",
+          "timestamp": "03:03:43",
+          "seconds": 11023
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "03:06:08",
+          "seconds": 11168
+        }
+      ],
+      "offset_seconds": 366,
+      "offset_source": "stream_start"
+    }
+  ]
+}

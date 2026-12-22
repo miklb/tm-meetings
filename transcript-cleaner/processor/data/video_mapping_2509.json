@@ -1,0 +1,19 @@
+{
+  "meeting_id": 2509,
+  "meeting_date": "2023-10-12",
+  "videos": [
+    {
+      "video_id": "4K4KQrInELY",
+      "title": "TCC 10/12/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-10-13T12:31:46Z",
+      "duration": "PT3H22M35S",
+      "stream_started_at": "2023-10-12T20:53:19Z",
+      "stream_ended_at": "2023-10-13T00:15:46Z",
+      "chapters": [],
+      "offset_seconds": 660,
+      "offset_source": "stream_start"
+    }
+  ]
+}

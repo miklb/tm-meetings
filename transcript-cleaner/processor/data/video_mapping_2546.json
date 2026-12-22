@@ -1,0 +1,90 @@
+{
+  "meeting_id": 2546,
+  "meeting_date": "2024-05-09",
+  "videos": [
+    {
+      "video_id": "rfv2xqEp1Uc",
+      "title": "Community Redevelopment Agency - 05/9/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-05-10T07:12:44Z",
+      "duration": "PT3H56M59S",
+      "stream_started_at": "2024-05-09T13:02:32Z",
+      "stream_ended_at": "2024-05-09T16:59:29Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:02:40",
+          "seconds": 160
+        },
+        {
+          "title": "Item 1: CRA24-2242 Tampa Heights CAC Report",
+          "timestamp": "0:49:29",
+          "seconds": 2969
+        },
+        {
+          "title": "Item 2: CRA24-2241 CRA Director Monthly Report",
+          "timestamp": "0:54:00",
+          "seconds": 3240
+        },
+        {
+          "title": "Item 3: CRA24-1539 CRA Staff move",
+          "timestamp": "1:23:10",
+          "seconds": 4990
+        },
+        {
+          "title": "Item 4: CRA24-4917 Florida Aquarium project",
+          "timestamp": "1:39:20",
+          "seconds": 5960
+        },
+        {
+          "title": "Item 6: CRA24-4916 Washington Street Park Conceptual Plan",
+          "timestamp": "2:22:50",
+          "seconds": 8570
+        },
+        {
+          "title": "Item 7: CRA24-1537 Tampa Theatre Renovation",
+          "timestamp": "2:44:10",
+          "seconds": 9850
+        },
+        {
+          "title": "Item 8: CRA24-1523 Tampa Theatre Film Camp",
+          "timestamp": "3:08:00",
+          "seconds": 11280
+        },
+        {
+          "title": "Item 9: CRA24-3914 Ferry Service Operations",
+          "timestamp": "3:20:40",
+          "seconds": 12040
+        },
+        {
+          "title": "Required Approvals",
+          "timestamp": "3:39:35",
+          "seconds": 13175
+        },
+        {
+          "title": "Item 21: CRA24-4884 1911 East Osborne Avenue",
+          "timestamp": "3:39:59",
+          "seconds": 13199
+        },
+        {
+          "title": "Information Reports",
+          "timestamp": "3:54:30",
+          "seconds": 14070
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "3:55:48",
+          "seconds": 14148
+        }
+      ],
+      "offset_seconds": -153,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "meeting_id": 2586,
+  "meeting_date": "2025-01-30",
+  "videos": [
+    {
+      "video_id": "6MYwoc-_2vg",
+      "title": "Tampa City Council PM - 01/30/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-01-31T12:28:31Z",
+      "duration": "PT2H12M16S",
+      "stream_started_at": "2025-01-30T22:01:16Z",
+      "stream_ended_at": "2025-01-31T00:13:42Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "04:05",
+          "seconds": 245
+        },
+        {
+          "title": "Items 1 and 2 - DEO24-8399 - Lease Agreement with University of Tampa",
+          "timestamp": "05:05",
+          "seconds": 305
+        },
+        {
+          "title": "Agenda Clean up and staff introduction",
+          "timestamp": "43:00",
+          "seconds": 2580
+        },
+        {
+          "title": "Item 3 - TA/CPA24-12 - 801 E. 26th Ave.",
+          "timestamp": "45:35",
+          "seconds": 2735
+        },
+        {
+          "title": "Item 5 - AB2-24-46 - 1901 E. 7th Ave.",
+          "timestamp": "54:30",
+          "seconds": 3270
+        },
+        {
+          "title": "Item 6 - AB2-24-49 - 2501 W. Busch Boulevard, Unit 5A",
+          "timestamp": "1:44:35",
+          "seconds": 6275
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "1:55:40",
+          "seconds": 6940
+        }
+      ]
+    }
+  ]
+}

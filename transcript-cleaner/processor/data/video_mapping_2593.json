@@ -1,0 +1,73 @@
+{
+  "meeting_id": 2593,
+  "meeting_date": "2025-02-27",
+  "videos": [
+    {
+      "video_id": "gEQ7XTBufE8",
+      "title": "Tampa City Council PM - 02/27/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-02-28T03:46:57Z",
+      "duration": "PT5H26M17S",
+      "stream_started_at": "2025-02-27T21:56:16Z",
+      "stream_ended_at": "2025-02-28T03:35:32Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: REZ-24-45 - 3807 & 3811 W Swann Ave",
+          "timestamp": "00:12:12",
+          "seconds": 732
+        },
+        {
+          "title": "Item 2: REZ-24-70 - 3602 W Azeele St",
+          "timestamp": "01:10:42",
+          "seconds": 4242
+        },
+        {
+          "title": "Item 3: REZ-24-101 - 8813 Brooks St, 8901 N 13th St, 8814 N 14th St",
+          "timestamp": "01:21:22",
+          "seconds": 4882
+        },
+        {
+          "title": "Item 4: REZ-24-102 - 3604 Temple St",
+          "timestamp": "01:33:42",
+          "seconds": 5622
+        },
+        {
+          "title": "Item 5: REZ-24-104 - 402 S Oregon Ave",
+          "timestamp": "01:42:42",
+          "seconds": 6162
+        },
+        {
+          "title": "Item 6: REZ-24-108 - 2902 Melburne Blvd",
+          "timestamp": "04:06:00",
+          "seconds": 14760
+        },
+        {
+          "title": "Item 7: REZ-24-110 - 622 & 642 W Dr. MLK Jr. Blvd, 3912, 3915 & 3917 N Blvd",
+          "timestamp": "04:15:48",
+          "seconds": 15348
+        },
+        {
+          "title": "Item 8: REZ-25-13 - 4601 & 4611 W North A St",
+          "timestamp": "04:29:29",
+          "seconds": 16169
+        },
+        {
+          "title": "Item 9: REZ-25-19 - 3502 N Lincoln Ave",
+          "timestamp": "05:06:49",
+          "seconds": 18409
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "05:16:36",
+          "seconds": 18996
+        }
+      ]
+    }
+  ]
+}

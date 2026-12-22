@@ -1,0 +1,33 @@
+{
+  "meeting_id": 2505,
+  "meeting_date": "2023-09-28",
+  "videos": [
+    {
+      "video_id": "8LeHBghmyMI",
+      "title": "TCC 9/28/23",
+      "part": 1,
+      "session": null,
+      "published_at": "2023-09-29T05:13:58Z",
+      "duration": "PT3H56M24S",
+      "stream_started_at": "2023-09-28T12:54:35Z",
+      "stream_ended_at": "2023-09-28T16:50:48Z",
+      "chapters": [],
+      "offset_seconds": 584,
+      "offset_source": "stream_start"
+    },
+    {
+      "video_id": "bBRN5RsFEOA",
+      "title": "TCC 9/28/23 PT.2",
+      "part": 2,
+      "session": null,
+      "published_at": "2023-09-29T08:35:55Z",
+      "duration": "PT2H12M44S",
+      "stream_started_at": "2023-09-28T18:14:50Z",
+      "stream_ended_at": "2023-09-28T20:27:36Z",
+      "transcript_start_time": "2:19:25PM",
+      "chapters": [],
+      "offset_seconds": 284,
+      "offset_source": "stream_start"
+    }
+  ]
+}

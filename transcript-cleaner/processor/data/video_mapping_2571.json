@@ -1,0 +1,95 @@
+{
+  "meeting_id": 2571,
+  "meeting_date": "2024-09-12",
+  "videos": [
+    {
+      "video_id": "lVlb-5aU7Pg",
+      "title": "Tampa City Council Meeting PM - 9/12/2024",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2024-09-13T18:17:22Z",
+      "duration": "PT3H15M36S",
+      "stream_started_at": "2024-09-12T20:57:38Z",
+      "stream_ended_at": "2024-09-13T00:13:01Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Roll Call and Meeting Quorum Confirmation",
+          "timestamp": "00:16:01",
+          "seconds": 961
+        },
+        {
+          "title": "Recusal Disclosure for Item 5 (Property Management)",
+          "timestamp": "00:18:22",
+          "seconds": 1102
+        },
+        {
+          "title": "Motion to Continue VAC-24-09",
+          "timestamp": "00:19:11",
+          "seconds": 1151
+        },
+        {
+          "title": "Motion to Remove REZ-24-26 (Misnotice)",
+          "timestamp": "00:21:59",
+          "seconds": 1319
+        },
+        {
+          "title": "Item 1: Presentation on TA/CPA 24-02",
+          "timestamp": "00:27:03",
+          "seconds": 1623
+        },
+        {
+          "title": "Introduction of New Team Member Stephanie Pope",
+          "timestamp": "00:25:18",
+          "seconds": 1518
+        },
+        {
+          "title": "Item 3: 2109 W. Spruce St.",
+          "timestamp": "00:43:54",
+          "seconds": 2634
+        },
+        {
+          "title": "Item 4: 2511 N. Howard Ave",
+          "timestamp": "00:56:24",
+          "seconds": 3384
+        },
+        {
+          "title": "Item 5: 405 N. Armenia",
+          "timestamp": "01:12:26",
+          "seconds": 4346
+        },
+        {
+          "title": "Item 6: 2409 W. Fig St.",
+          "timestamp": "01:35:38",
+          "seconds": 5738
+        },
+        {
+          "title": "Item 7: 709 W. Park Ave.",
+          "timestamp": "01:45:12",
+          "seconds": 6312
+        },
+        {
+          "title": "Item 8 :206 Chippewa Ave",
+          "timestamp": "01:59:45",
+          "seconds": 7185
+        },
+        {
+          "title": "Item 9: 4001 W. Carmen St",
+          "timestamp": "02:50:17",
+          "seconds": 10217
+        },
+        {
+          "title": "New Business",
+          "timestamp": "03:01:17",
+          "seconds": 10877
+        }
+      ],
+      "offset_seconds": 954,
+      "offset_source": "stream_start"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "meeting_id": 2532,
+  "meeting_date": "2024-02-22",
+  "videos": [
+    {
+      "video_id": "HB-t2xygndY",
+      "title": "TCC 2/22/24",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-02-23T04:57:41Z",
+      "duration": "PT2H42M55S",
+      "stream_started_at": "2024-02-22T13:56:09Z",
+      "stream_ended_at": "2024-02-22T16:38:54Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "7:48",
+          "seconds": 468
+        },
+        {
+          "title": "Public Comment",
+          "timestamp": "13:55",
+          "seconds": 835
+        },
+        {
+          "title": "Item6 1, 2 and 3 - Construction Services Department Discussion",
+          "timestamp": "29:39",
+          "seconds": 1779
+        },
+        {
+          "title": "Item 7 - City Planning Staff Presentation",
+          "timestamp": "1:45:35",
+          "seconds": 6335
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "2:10:40",
+          "seconds": 7840
+        },
+        {
+          "title": "- Adjournment",
+          "timestamp": "2:42:39",
+          "seconds": 9759
+        }
+      ],
+      "offset_seconds": 468,
+      "offset_source": "stream_start"
+    }
+  ]
+}

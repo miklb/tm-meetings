@@ -22,7 +22,10 @@
       "duration": "PT2H47M44S",
       "stream_started_at": "2023-12-07T18:16:43Z",
       "transcript_start_time": "1:25:14PM",
-      "chapters": []
+      "chapters": [],
+      "stream_ended_at": "2023-12-07T21:04:17Z",
+      "offset_seconds": 520,
+      "offset_source": "stream_start"
     }
   ]
 }

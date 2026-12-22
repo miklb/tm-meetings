@@ -1,0 +1,80 @@
+{
+  "meeting_id": 2585,
+  "meeting_date": "2025-01-30",
+  "videos": [
+    {
+      "video_id": "byozIQzn_6k",
+      "title": "Tampa City Council - 01/30/25",
+      "part": 1,
+      "session": null,
+      "published_at": "2025-01-30T19:04:46Z",
+      "duration": "PT4H54M42S",
+      "stream_started_at": "2025-01-30T13:56:37Z",
+      "stream_ended_at": "2025-01-30T18:51:07Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to order",
+          "timestamp": "10:35",
+          "seconds": 635
+        },
+        {
+          "title": "Invocation",
+          "timestamp": "10:43",
+          "seconds": 643
+        },
+        {
+          "title": "Roll Call",
+          "timestamp": "13:10",
+          "seconds": 790
+        },
+        {
+          "title": "Rules and Procedures",
+          "timestamp": "12:39",
+          "seconds": 759
+        },
+        {
+          "title": "Housekeeping",
+          "timestamp": "16:35",
+          "seconds": 995
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "22:14",
+          "seconds": 1334
+        },
+        {
+          "title": "Item 1 CM24-4510 - 3rd party solutions for Employee Grievances",
+          "timestamp": "36:25",
+          "seconds": 2185
+        },
+        {
+          "title": "Item 2 CM24-8578 - Social Action & Arts Funding",
+          "timestamp": "2:10:00",
+          "seconds": 7800
+        },
+        {
+          "title": "Item 3 CM23-1803 - Artificial Turf",
+          "timestamp": "2:55:56",
+          "seconds": 10556
+        },
+        {
+          "title": "Item 4 CM23-999 - Mobility/Multi-Modal Impact Fee Study",
+          "timestamp": "3:07:20",
+          "seconds": 11240
+        },
+        {
+          "title": "Item 6 CM24-9965 - Report on short term flooding solutions",
+          "timestamp": "3:14:54",
+          "seconds": 11694
+        }
+      ],
+      "offset_seconds": 638,
+      "offset_source": "stream_start"
+    }
+  ]
+}

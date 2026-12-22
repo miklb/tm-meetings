@@ -1,0 +1,70 @@
+{
+  "meeting_id": 2554,
+  "meeting_date": "2024-06-13",
+  "videos": [
+    {
+      "video_id": "LVrbj8PGAzY",
+      "title": "Community Redevelopment Agency 06/13/2024",
+      "part": 1,
+      "session": null,
+      "published_at": "2024-06-14T02:35:04Z",
+      "duration": "PT1H29M46S",
+      "stream_started_at": "2024-06-13T12:58:43Z",
+      "stream_ended_at": "2024-06-13T14:28:15Z",
+      "chapters": [
+        {
+          "title": "Open",
+          "timestamp": "0:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Call to Order",
+          "timestamp": "0:01:29",
+          "seconds": 89
+        },
+        {
+          "title": "Public Comments",
+          "timestamp": "0:06:00",
+          "seconds": 360
+        },
+        {
+          "title": "Item 5: CRA24-4919 CRA Housing Presentation",
+          "timestamp": "0:43:00",
+          "seconds": 2580
+        },
+        {
+          "title": "Item 22: CRA24-5945 1308 E. 7th Avenue",
+          "timestamp": "1:00:00",
+          "seconds": 3600
+        },
+        {
+          "title": "Item 23: CRA24-5930 4603 North 19th Street",
+          "timestamp": "1:04:40",
+          "seconds": 3880
+        },
+        {
+          "title": "Item 25: CRA24-5966 CRA Commercial Grants",
+          "timestamp": "1:14:40",
+          "seconds": 4480
+        },
+        {
+          "title": "Required Approvals Items 7-21",
+          "timestamp": "1:19:15",
+          "seconds": 4755
+        },
+        {
+          "title": "New Business and Information Reports",
+          "timestamp": "1:19:44",
+          "seconds": 4784
+        },
+        {
+          "title": "Adjournment",
+          "timestamp": "1:29:18",
+          "seconds": 5358
+        }
+      ],
+      "offset_seconds": 91,
+      "offset_source": "stream_start"
+    }
+  ]
+}
