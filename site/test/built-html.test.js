@@ -112,6 +112,20 @@ if (!fs.existsSync(DB)) {
     }
   });
 
+  test('redirects lead from retired addresses to real pages', () => {
+    const rules = fs.readFileSync(path.join(OUT, '_redirects'), 'utf8').split('\n').filter(Boolean);
+    assert.ok(rules.length > 0 && rules.length < 2000, `${rules.length} rules; Cloudflare Pages allows 2,000`);
+    const seen = new Set();
+    for (const rule of rules) {
+      const [from, to, code, ...rest] = rule.split(' ');
+      assert.ok(code === '301' && rest.length === 0, rule);
+      assert.ok(!seen.has(from), `${from} listed twice`);
+      seen.add(from);
+      assert.ok(fs.existsSync(path.join(OUT, to.endsWith('/') ? `${to}index.html` : to)), `${to} is not a built page`);
+    }
+    for (const rule of rules) assert.ok(!seen.has(rule.split(' ')[1]), `redirect chain: ${rule}`);
+  });
+
   // ── Search engines ──
   const ORIGIN = 'https://meetings.tampamonitor.com';
 

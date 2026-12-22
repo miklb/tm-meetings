@@ -41,6 +41,15 @@ module.exports = function () {
   for (const m of all) m.last_changed = meetingLastChanged(sources, m);
 
   // ------------------------------------------------------------------
+  // A transcript with no agenda gets a page at 1,000,000 + its transcript id
+  // (scripts/build-db.js). Once the agenda arrives, the page moves to the
+  // agenda's id; src/redirects.njk sends the old address there.
+  // ------------------------------------------------------------------
+  const redirects = all
+    .filter((m) => m.has_transcript && m.id < 1000000)
+    .map((m) => ({ from: 1000000 + Number(m.transcript_source_id), to: m.id }));
+
+  // ------------------------------------------------------------------
   // Group by date for homepage
   // ------------------------------------------------------------------
   const byDate = {};
@@ -161,6 +170,6 @@ module.exports = function () {
 
   db.close();
 
-  return { all, byDate, dates, archiveYears, archiveByYear, details };
+  return { all, byDate, dates, archiveYears, archiveByYear, details, redirects };
 };
 

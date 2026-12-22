@@ -1,0 +1,11 @@
+---
+# Cloudflare Pages redirects, built from the data (meetings.redirects in
+# src/_data/meetings.js) so a transcript's temporary address always leads to
+# the meeting's page. Add a hand-written rule here if one is ever needed.
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+{% for r in meetings.redirects -%}
+/meetings/{{ r.from }}/ /meetings/{{ r.to }}/ 301
+/meetings/{{ r.from }}/index.md /meetings/{{ r.to }}/index.md 301
+{% endfor %}
