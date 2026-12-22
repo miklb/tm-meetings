@@ -86,6 +86,22 @@ test('a sync point after midnight counts from the evening before', () => {
   assert.equal(seekPosition('12:30:00AM', late, '5:00:00PM').seconds, 340 + 7.5 * 3600 - LEAD_IN_SECONDS);
 });
 
+test('a line said while nothing was recorded gets no link', () => {
+  // 2/15/24: part 1 stopped at 12:08, part 2 began at 12:17
+  const gap = [
+    { video_id: 'g1', part: 1, offset_seconds: 200, transcript_start_time: null, duration: 'PT3H8M20S' },
+    { video_id: 'g2', part: 2, offset_seconds: 12, transcript_start_time: '12:17:30PM', duration: 'PT38M' },
+  ];
+  assert.equal(seekPosition('12:00:00PM', gap, '9:02:00AM').videoPart, 1);
+  assert.equal(seekPosition('12:12:00PM', gap, '9:02:00AM'), null);
+  assert.equal(seekPosition('12:17:30PM', gap, '9:02:00AM').videoPart, 2);
+  // 11/14/24: the stream began eight minutes into the meeting
+  const late = [{ video_id: 'l', part: 1, offset_seconds: -471, transcript_start_time: null, duration: 'PT4H50M' }];
+  assert.equal(seekPosition('5:05:00PM', late, '5:05:00PM'), null);
+  assert.equal(seekPosition('5:12:40PM', late, '5:05:00PM').seconds, 0);
+  assert.equal(seekPosition('5:20:00PM', late, '5:05:00PM').seconds, 900 - 471 - LEAD_IN_SECONDS);
+});
+
 const twoParts = [
   { video_id: 'part1', part: 1, offset_seconds: 100, transcript_start_time: null },
   { video_id: 'part2', part: 2, offset_seconds: 50, transcript_start_time: '1:30:00PM' },

@@ -20,6 +20,9 @@ export const WRAP_THRESHOLD = SECONDS_PER_DAY / 2;
 // it. Three seconds earlier, 7% do, and 89% start within 5 s before it.
 export const LEAD_IN_SECONDS = 3;
 
+// A line this long before the video begins isn't in it.
+export const OUTSIDE_SECONDS = 30;
+
 /**
  * Parse a transcript wall-clock timestamp like "9:15:50AM" or "01:02:10 PM"
  * into seconds since midnight. Returns null when the string does not parse.
@@ -96,10 +99,18 @@ export function offsetAt(video, baselineSec, elapsed) {
   return offset;
 }
 
+/** "PT3H8M43S" in seconds, or null. */
+function durationSec(iso) {
+  const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(iso || '');
+  return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : null;
+}
+
 /**
  * Resolve a segment timestamp to the video position a link should start at,
  * LEAD_IN_SECONDS before the line was said.
- * Returns { seconds, videoPart, videoId } or null when it cannot.
+ * Returns { seconds, videoPart, videoId } or null when it cannot, or when the
+ * line was said while nothing was being recorded (between two parts, or more
+ * than OUTSIDE_SECONDS before the video begins).
  */
 export function seekPosition(segTimestamp, videos, meetingBaseline) {
   if (!videos || !videos.length || !segTimestamp) return null;
@@ -108,6 +119,9 @@ export function seekPosition(segTimestamp, videos, meetingBaseline) {
   const pick = pickVideo(videos, segSec, meetingBaseline);
   if (!pick) return null;
   const offset = offsetAt(pick.video, resolveBaselineSec(pick.video, meetingBaseline), pick.elapsed);
-  const seconds = Math.max(0, offset + pick.elapsed - LEAD_IN_SECONDS);
+  const position = offset + pick.elapsed;
+  const length = durationSec(pick.video.duration);
+  if (position < -OUTSIDE_SECONDS || (length && position > length)) return null;
+  const seconds = Math.max(0, position - LEAD_IN_SECONDS);
   return { seconds, videoPart: pick.video.part, videoId: pick.video.video_id };
 }

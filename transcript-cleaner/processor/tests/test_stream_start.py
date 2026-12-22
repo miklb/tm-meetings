@@ -7,11 +7,11 @@ import json
 from pathlib import Path
 
 from scripts.build import process_video
-from scripts.build.choose_backfill_videos import choose_range, describe
+from scripts.build.choose_backfill_videos import choose_range, describe, sync_range
 from scripts.build.match_whisper_to_transcript import calculate_smart_duration
 from src.stream_start import (
     choose_videos, disagreement, duration_seconds, expected_offset, is_council_title,
-    seconds_into_stream,
+    lost_seconds, seconds_into_stream,
 )
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -142,6 +142,56 @@ def test_dry_run_writes_nothing_and_an_existing_mapping_is_left_alone(tmp_path):
     counts = choose_range("2023-05-01", "2023-05-31", [MAY18_1], data_dir=data)
     assert counts["already"] == 1
     assert (data / "video_mapping_2477.json").read_text() == '{"mine": true}'
+
+
+def test_a_short_recording_lost_time():
+    """Live and recorded lengths of three real videos."""
+    steady = upload("aYx4HqoV16g", "TCC 5/18/23", "2023-05-18T12:55:00Z", "PT3H10M8S",
+                    stream_ended_at="2023-05-18T16:05:00Z")
+    assert lost_seconds(steady) == 3
+    slipped = upload("QAwtIlIMN58", "Tampa City Council - 01/23/25", "2025-01-23T13:56:00Z", "PT3H10M",
+                     stream_ended_at="2025-01-23T17:06:36Z")
+    assert lost_seconds(slipped) == 47
+    assert lost_seconds(upload("up", "TCC 8-24-23 part 1a", None, "PT57M29S")) is None
+    assert lost_seconds(upload("on", "TCC 5/18/23", "2023-05-18T12:55:00Z", "PT3H")) is None
+
+
+def _ended(video, at):
+    return {**video, "stream_ended_at": at}
+
+
+def test_sync_estimates_what_is_whole_and_leaves_the_rest_for_audio(tmp_path, capsys):
+    data = _data_dir(tmp_path)
+    whole = _ended(MAY18_1, "2023-05-18T16:04:49Z")   # PT3H10M, 11 s longer than live
+    short = _ended(MAY18_2, "2023-05-18T19:51:00Z")   # PT2H20M of 2:21:00
+    choose_range("2023-05-01", "2023-05-31", [whole, short], data_dir=data)
+    counts = sync_range("2023-05-01", "2023-05-31", [whole, short], data_dir=data)
+    assert counts == {"synced": 1, "left": 1, "meetings_ready": 0, "meetings_waiting": 1}
+    one, two = json.loads((data / "video_mapping_2477.json").read_text())["videos"]
+    assert (one["offset_seconds"], one["offset_source"]) == (490 + 9, "stream_start")
+    assert "offset_seconds" not in two
+    assert "NEEDS AUDIO: part 2, TCC pt.2 5/18/23: recording is 71s short" in capsys.readouterr().out
+
+
+def test_sync_leaves_measured_offsets_and_title_found_videos_alone(tmp_path):
+    data = _data_dir(tmp_path)
+    path = data / "video_mapping_2477.json"
+    measured = {**_ended(MAY18_1, "2023-05-18T16:04:49Z"), "part": 1, "offset_seconds": 505}
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [measured]}))
+    assert sync_range("2023-05-01", "2023-05-31", [], data_dir=data)["synced"] == 0
+    assert json.loads(path.read_text())["videos"][0]["offset_seconds"] == 505
+    by_title = {"video_id": "t", "title": "TCC 5/18/23", "part": 1}
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [by_title]}))
+    sync_range("2023-05-01", "2023-05-31", [], data_dir=data)
+    assert json.loads(path.read_text())["videos"] == [by_title]
+
+
+def test_whisper_replaces_an_estimate(tmp_path):
+    path = tmp_path / "video_mapping_1.json"
+    path.write_text(json.dumps({"meeting_id": 1, "videos": [
+        {"video_id": "v", "offset_seconds": 499, "offset_source": "stream_start"}]}))
+    process_video.save_offset_to_mapping(str(path), "v", 501)
+    assert json.loads(path.read_text())["videos"][0] == {"video_id": "v", "offset_seconds": 501}
 
 
 def _window(tmp_path, video, first="9:03:10AM", date="2023-05-18"):

@@ -8,17 +8,20 @@ so however long it runs, it is counted. The City's transcript stamps every line
 with the time of day it was said. Subtracting one from the other says which video
 a line is in and roughly how far into it.
 
-Used two ways, both only for videos that carry `stream_started_at`:
+Used three ways, all only for videos that carry `stream_started_at`:
 
   1. scripts/build/choose_backfill_videos.py picks the videos of an older meeting
      by the hours they cover. The older titles can't be relied on for that
      ("TCC Pt. 2  6/15/23", "TCCPM 7/20/23", "CRA11/9/23").
   2. scripts/audit-video-offsets.py compares it with the offset Whisper measured
      and flags the meeting when they disagree.
+  3. choose_backfill_videos.py --sync sets an offset from it, with no audio, when
+     the recording is as long as the stream was live. Those are marked
+     `offset_source: "stream_start"`: an estimate, which a Whisper sync replaces.
 
-It never sets an offset. Whisper does, because a stream can lose time partway
-through (1/23/25 slips about 50 seconds by noon) and a video the City uploaded
-afterward has no start time at all.
+A recording that came out short lost time somewhere (1/23/25 is 47 seconds short
+and slips about that much by noon), and only the audio shows where. Those, and
+videos the City uploaded afterward with no start time, are left for Whisper.
 """
 
 import re
@@ -33,6 +36,13 @@ CITY_TZ = ZoneInfo("America/New_York")
 TYPICAL_LAG_SECONDS = 9
 # Further apart than this and a person should look. 135 of those 138 are closer.
 MAX_DISAGREEMENT_SECONDS = 30
+
+# Recordings usually run this much longer than the stream was live (median of 445
+# council streams, 2026-12-22). One further from that than the limit lost time,
+# or its end was cut off.
+TYPICAL_EXTRA_SECONDS = 11
+MAX_LOST_SECONDS = 15
+ESTIMATE = "stream_start"
 
 # A line may be stamped a little outside the stream it was said in.
 EARLY_SLACK_SECONDS = 15
@@ -112,6 +122,43 @@ def disagreement(video: dict, meeting_date: str, baseline_timestamp: str) -> Opt
     if expected is None or measured is None:
         return None
     return measured - expected
+
+
+def lost_seconds(upload: dict) -> Optional[float]:
+    """Seconds of the stream missing from its recording. None when YouTube has no
+    end time for it."""
+    started, ended = upload.get("stream_started_at"), upload.get("stream_ended_at")
+    recorded = duration_seconds(upload.get("duration"))
+    if not started or not ended or not recorded:
+        return None
+    live = (local_start(ended) - local_start(started)).total_seconds()
+    return live + TYPICAL_EXTRA_SECONDS - recorded
+
+
+def estimate_offsets(mapping: dict, first_timestamp: str) -> list[str]:
+    """
+    Set offset_seconds from the start time on each video that has none and lost
+    no time. Changes the mapping in place; returns why any were left, one line each.
+    """
+    left = []
+    for video in mapping["videos"]:
+        if video.get("offset_seconds") is not None:
+            continue
+        name = f"part {video.get('part', 1)}, {video['title'].strip()}"
+        lost = lost_seconds(video)
+        if lost is None:
+            left.append(f"{name}: no end time to compare its length with")
+        elif abs(lost) > MAX_LOST_SECONDS:
+            left.append(f"{name}: recording is {abs(lost):.0f}s {'short' if lost > 0 else 'long'}")
+        else:
+            expected = expected_offset(
+                video, mapping["meeting_date"], video.get("transcript_start_time") or first_timestamp)
+            if expected is None:
+                left.append(f"{name}: first line has no time")
+                continue
+            video["offset_seconds"] = int(round(expected))
+            video["offset_source"] = ESTIMATE
+    return left
 
 
 def choose_videos(timestamps: list[str], meeting_date: str, uploads: list[dict]) -> dict:

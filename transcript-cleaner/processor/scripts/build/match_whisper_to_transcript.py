@@ -103,6 +103,7 @@ def save_offset_to_mapping(video_mapping_file: str, video_id: str, offset: float
                 video.pop('sync_points', None)
                 video.pop('drift_check', None)
             video['offset_seconds'] = new_offset
+            video.pop('offset_source', None)  # measured now, not estimated
             updated = True
             break
 

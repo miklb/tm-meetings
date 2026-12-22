@@ -40,6 +40,7 @@ DATA_DIR = PROJECT_ROOT / "data"
 
 from src.logging_config import setup_logging
 from src.meeting_type_detector import detect_meeting_type
+from src.stream_start import ESTIMATE
 from src.transcript_gap_detector import (
     BOUNDARY_FLOOR_MINUTES, detect_gaps, save_gaps_to_mapping, select_part_boundaries,
 )
@@ -191,8 +192,9 @@ def process_single_video(
         "duration_used": None,
     }
 
-    # Skip if offset already calculated
-    if existing_offset is not None:
+    # Skip if offset already calculated; one estimated from the stream's start
+    # time (choose_backfill_videos.py --sync) is there to be replaced
+    if existing_offset is not None and video.get("offset_source") != ESTIMATE:
         logger.info("  ✓ Part %d (%s): offset already set to %ds — skipping", part, video_id, existing_offset)
         result["status"] = "already_done"
         return result
@@ -415,7 +417,9 @@ def run_pipeline(
         results = []
         for i, video in enumerate(videos):
             window = None
-            if i > 0 and not dry_run and video.get("offset_seconds") is None:
+            if i > 0 and not dry_run and (
+                video.get("offset_seconds") is None or video.get("offset_source") == ESTIMATE
+            ):
                 # Rate-limit yt-dlp downloads — unless this exact sample window
                 # is already cached. (The old check globbed any cache file for
                 # the video, so a stale cache from another window skipped it.)

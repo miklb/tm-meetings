@@ -7,10 +7,11 @@ finds the live streams whose hours cover it and writes video_mapping_<ID>.json
 with the parts in the order they ran. New meetings don't use this: they go
 through src/youtube_fetcher.py, by title, as before.
 
-It chooses videos and nothing else. No audio is downloaded and no offset is set;
-scripts/build/process_video.py does that next and leaves an existing mapping's
-videos alone. Until every video of a meeting has an offset, scripts/build-db.js
-keeps the meeting's videos off the site.
+No audio is downloaded. With --sync it also estimates each video's offset from the
+start time, unless the recording is shorter than the stream was live: that one
+lost time somewhere, and needs scripts/build/process_video.py, which also replaces
+an estimate with a Whisper offset. Until every video of a meeting has an offset,
+scripts/build-db.js keeps the meeting's videos off the site.
 
 Reads the channel's upload list once per run (about 2 API units per 50 videos,
 against 100 for a single search).
@@ -18,6 +19,7 @@ against 100 for a single search).
 Usage:
     python scripts/build/choose_backfill_videos.py --from 2023-11-01 --to 2023-12-31 --dry-run
     python scripts/build/choose_backfill_videos.py --from 2023-11-01 --to 2023-12-31
+    python scripts/build/choose_backfill_videos.py --from 2023-11-01 --to 2023-12-31 --sync
 """
 
 import argparse
@@ -31,7 +33,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 DATA_DIR = PROJECT_ROOT / "data"
 
-from src.stream_start import choose_videos
+from src.stream_start import choose_videos, estimate_offsets
 from src.youtube_fetcher import YouTubeFetcher
 
 TRANSCRIPT_RE = re.compile(r"^processed_transcript_(\d+)_(\d{4}-\d{2}-\d{2})\.json$")
@@ -60,6 +62,7 @@ def list_uploads(fetcher: YouTubeFetcher, oldest: str) -> list[dict]:
                 "published_at": snippet["publishedAt"],
                 "duration": v["contentDetails"].get("duration"),
                 "stream_started_at": v.get("liveStreamingDetails", {}).get("actualStartTime"),
+                "stream_ended_at": v.get("liveStreamingDetails", {}).get("actualEndTime"),
                 "chapters": fetcher._parse_chapters_from_description(snippet.get("description", "")),
             })
         token = page.get("nextPageToken")
@@ -72,7 +75,7 @@ def build_mapping(meeting_id: int, meeting_date: str, videos: list[dict]) -> dic
     """The mapping file for a choice. No meeting_type: build-db.js would take it
     over the transcript's own title when it matches transcripts to agendas."""
     fields = ("video_id", "title", "part", "session", "published_at", "duration",
-              "stream_started_at", "transcript_start_time", "chapters")
+              "stream_started_at", "stream_ended_at", "transcript_start_time", "chapters")
     return {
         "meeting_id": meeting_id,
         "meeting_date": meeting_date,
@@ -126,11 +129,43 @@ def choose_range(start: str, end: str, uploads: list[dict], data_dir: Path = DAT
     return counts
 
 
+def sync_range(start: str, end: str, uploads: list[dict], data_dir: Path = DATA_DIR) -> dict:
+    """Estimate offsets for the range's chosen videos that have none. Returns counts."""
+    counts = {"synced": 0, "left": 0, "meetings_ready": 0, "meetings_waiting": 0}
+    ended = {u["video_id"]: u.get("stream_ended_at") for u in uploads}
+    files = []
+    for path in (data_dir / "processed").glob("processed_transcript_*.json"):
+        m = TRANSCRIPT_RE.match(path.name)
+        if m and start <= m.group(2) <= end:
+            files.append((m.group(2), int(m.group(1)), path))
+    for day, meeting_id, path in sorted(files):
+        out = data_dir / f"video_mapping_{meeting_id}.json"
+        if not out.exists():
+            continue
+        mapping = json.loads(out.read_text())
+        waiting = [v for v in mapping.get("videos", []) if v.get("offset_seconds") is None]
+        if not all(v.get("stream_started_at") for v in mapping.get("videos", [])):
+            continue  # found by title, not chosen here
+        for v in waiting:
+            v.setdefault("stream_ended_at", ended.get(v["video_id"]))
+        segments = json.loads(path.read_text()).get("segments", [])
+        left = estimate_offsets(mapping, segments[0].get("timestamp") if segments else "")
+        for note in left:
+            print(f"{day}  {meeting_id}  NEEDS AUDIO: {note}")
+        counts["synced"] += len(waiting) - len(left)
+        counts["left"] += len(left)
+        counts["meetings_waiting" if left else "meetings_ready"] += 1
+        if waiting:
+            out.write_text(json.dumps(mapping, indent=2) + "\n")
+    return counts
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--from", dest="start", required=True, help="first meeting date, YYYY-MM-DD")
     ap.add_argument("--to", dest="end", required=True, help="last meeting date, YYYY-MM-DD")
     ap.add_argument("--dry-run", action="store_true", help="show the choices without saving them")
+    ap.add_argument("--sync", action="store_true", help="also estimate offsets from the start times")
     args = ap.parse_args()
 
     fetcher = YouTubeFetcher()
@@ -143,6 +178,11 @@ def main() -> int:
     verb = "would save" if args.dry_run else "saved"
     print(f"\n{verb} {counts['saved']}, already had one {counts['already']}, "
           f"no video {counts['none']}, to look at {counts['look']}")
+    if args.sync and not args.dry_run:
+        print()
+        counts = sync_range(args.start, args.end, uploads)
+        print(f"\nestimated {counts['synced']} videos, {counts['left']} need audio; "
+              f"meetings ready {counts['meetings_ready']}, waiting {counts['meetings_waiting']}")
     return 0
 
 
