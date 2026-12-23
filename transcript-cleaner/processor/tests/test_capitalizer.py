@@ -226,6 +226,32 @@ def test_street_rule_cases_only_the_listed_name():
 
 
 # ──────────────────────────────────────────────
+# The words themselves never change (12/23/26: the street rule had moved
+# numbers and directions in 784 published segments)
+# ──────────────────────────────────────────────
+
+def test_street_rule_never_moves_a_word():
+    check({
+        "COME BACK ON JULY 17 FOR THE ANNUAL STREET NAMING": "Come back on July 17 for the annual street naming",
+        "IT RUNS WEST OF ARMENIA AVENUE": "It runs west of Armenia Avenue",
+        "THE CODE 27-160 IS A SPECIAL STREET SETBACK": "The code 27-160 is a special street setback",
+        "ONE BLOCK WEST OF NORTH ARMENIA AVENUE": "One block west of North Armenia Avenue",
+        "NOW THAT'S PART OF FLORIDA AVENUE": "Now that's part of Florida Avenue",
+        "SOUTH SIDE OF EAST 26TH AVENUE": "South side of East 26th Avenue",
+    })
+
+
+def test_every_word_comes_back_unchanged():
+    from src.capitalize_transcript import same_words
+    for raw in ("GETTING MY PH.D. IN HISTORY", "PRESERVE TAMPA, FLORIDA,'S NATIONAL LANDMARK",
+                "NORTH-SOUTH. IF TAMPA STREET IS ALREADY", "2907 WEST BAY TO BAY BOULEVARD",
+                "RS-50 ON BEACH STREET. AND ON", "ALSO LOCATED WEST OF YALE STREET",
+                "THE ALLEY LYING NORTH OF EMMA STREET", "WITH OFFICES AT 180 FOUNTAIN PARK WAY",
+                "IT'S A REALLY IMPORTANT PLACE. WE"):
+        assert same_words(raw, cap().capitalize_text(raw)), raw
+
+
+# ──────────────────────────────────────────────
 # Runner (pytest collects the test_* functions directly)
 # ──────────────────────────────────────────────
 

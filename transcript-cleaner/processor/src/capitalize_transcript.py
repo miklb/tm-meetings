@@ -162,6 +162,27 @@ def _case_name(word: str) -> str:
     return word[0].upper() + word[1:]
 
 
+def _match_case(source: str, cased: str) -> str:
+    """`source` with the capitals of `cased`. The characters are always the
+    source's own, so a list entry written differently ("PhD" for "ph.d.") can
+    lend its capitals but never its spelling."""
+    want = [c for c in cased if c.isalnum()]
+    have = [c for c in source if c.isalnum()]
+    if [c.lower() for c in want] != [c.lower() for c in have]:
+        return source
+    it = iter(want)
+    return ''.join(next(it) if c.isalnum() else c for c in source)
+
+
+def same_words(before: str, after: str) -> bool:
+    """True when two texts differ only in capitals and spacing."""
+    return before.lower().split() == after.lower().split()
+
+
+class WordsChangedError(ValueError):
+    """The capitalizer returned different words than it was given."""
+
+
 def _is_sentence_end(prev_word: str) -> bool:
     """True when the previous token closes a sentence.
 
@@ -447,6 +468,11 @@ class TranscriptCapitalizer:
             r'(' + suffix_alts + r')\b',
             re.IGNORECASE
         )
+        # Numbered streets: "7th avenue", "east 26th avenue"
+        self.numbered_street_pattern = re.compile(
+            r'\b(?:(?:north|south|east|west|n\.|s\.|e\.|w\.)\s+)?\d+(?:st|nd|rd|th)\s+(?:' + suffix_alts + r')\b',
+            re.IGNORECASE
+        )
 
     def capitalize_text(self, text: str) -> str:
         """
@@ -467,6 +493,8 @@ class TranscriptCapitalizer:
         
         # Step 1.5: Street/address capitalization
         text_lower = self.street_pattern.sub(self._capitalize_street_match, text_lower)
+        text_lower = self.numbered_street_pattern.sub(
+            lambda m: re.sub(r'(?<!\S)[a-z]', lambda c: c.group().upper(), m.group()), text_lower)
         
         # Step 2: Replace multi-word entities first (greedy longest match)
         for pattern in self.multiword_patterns:
@@ -643,58 +671,60 @@ class TranscriptCapitalizer:
                                        _tok(i + 2), gliner_entities, prev2_tok=_tok(i - 2))
             if proper is None:
                 proper = _case_name(base_core) if sentence_start else base_core
-            capitalized_words.append(leading_punct + proper + suffix + trailing_punct)
+            capitalized_words.append(leading_punct + _match_case(base_core, proper)
+                                     + suffix + trailing_punct)
 
-        return ' '.join(capitalized_words)
+        result = ' '.join(capitalized_words)
+        if not same_words(text, result):
+            raise WordsChangedError(f"capitalizing changed the words: {text[:80]!r} -> {result[:80]!r}")
+        return result
 
     def _capitalize_street_match(self, m) -> str:
-        """Case one street-pattern match, or return it untouched.
+        """Case one street-pattern match in place, or return it untouched.
 
-        Capitalizes when the address carries a house number or a direction,
-        or when the name is a known street (agenda addresses) or neighborhood
-        ("Bayshore Boulevard"). Leading stop words are not part of the name
-        ("on kennedy boulevard" -> "on Kennedy Boulevard")."""
-        number, direction, name_part, suffix = m.group(1), m.group(2) or '', m.group(3), m.group(4)
-        name_words = name_part.split()
-        # Trim stop words off the front; a stop word at the end means this is
-        # not an address at all ("walk across the street").
-        while name_words and name_words[0].lower() in _STREET_STOP:
-            name_words.pop(0)
-        if (len(name_words) > 1 and not direction.strip()
-                and name_words[0].lower().rstrip('.') in _DIRECTIONS):
-            direction = name_words.pop(0) + ' '
-        if not name_words or name_words[-1].lower() in _STREET_STOP:
-            return m.group(0)
-        # The name is the longest trailing run of words that is a listed
-        # street or neighborhood; with a house number or direction and no
-        # listed name, the whole run counts ("1505 north florida avenue").
-        known_len = 0
-        for k in range(len(name_words), 0, -1):
-            key = ' '.join(w.lower() for w in name_words[-k:])
-            if key in self.streets or key in self.neighborhoods:
-                known_len = k
-                break
-        if known_len:
-            name_words = name_words[-known_len:]
-        elif not (number or direction.strip()):
-            return m.group(0)
-        # Rebuild: untouched prefix words, then the cased address
-        prefix_len = len(name_part.split()) - len(name_words) - (1 if direction and not m.group(2) else 0)
-        prefix = ' '.join(name_part.split()[:prefix_len])
-        if direction.strip():
-            d = direction.strip()
-            if len(d.rstrip('.')) == 1:
-                direction = d.upper() + ' '
-            else:
-                direction = d.capitalize() + ' '
-        name_cap = ' '.join(self.known_surnames.get(w.lower(), _case_name(w)) for w in name_words)
-        out = f"{number + ' ' if number else ''}{direction}{name_cap} {suffix.capitalize()}"
-        if prefix:
-            # The stop words we trimmed sit between the house number/direction
-            # (which only match adjacent to the name) and the name, so a
-            # prefix only exists when neither is present.
-            out = f"{prefix} {out}"
-        return out
+        Only letters change case: every word stays where it was said. A house
+        number or direction belongs to the street only when it sits right
+        before the name ("1505 north florida avenue"). When other words come
+        between them ("july 17 for the annual street", "west of yale street")
+        only a listed street or neighborhood name is cased."""
+        text, name_part, suffix = m.group(0), m.group(3), m.group(4)
+        words = list(re.finditer(r"\S+", name_part))
+        first = 0
+        while first < len(words) and words[first].group().lower() in _STREET_STOP:
+            first += 1
+        if first == len(words) or words[-1].group().lower() in _STREET_STOP:
+            return text
+        # A direction the pattern took as part of the name ("on east kennedy")
+        inner_direction = (len(words) - first > 1
+                           and words[first].group().lower().rstrip('.') in _DIRECTIONS)
+        name_from = first + 1 if inner_direction else first
+        # The longest trailing run of words that is a listed name
+        listed_from = next((k for k in range(name_from, len(words))
+                            if ' '.join(w.group().lower() for w in words[k:]) in self.streets
+                            or ' '.join(w.group().lower() for w in words[k:]) in self.neighborhoods),
+                           None)
+        addressed = first == 0 and bool(m.group(1) or m.group(2))
+        if listed_from is not None:
+            start = listed_from
+        elif addressed or inner_direction:
+            start = name_from
+        else:
+            return text
+
+        chars = list(text)
+        base = m.start(3) - m.start()
+
+        def put(offset, cased):
+            chars[offset:offset + len(cased)] = cased
+
+        for w in words[start:]:
+            put(base + w.start(), self.known_surnames.get(w.group().lower(), _case_name(w.group())))
+        if inner_direction and start == name_from:
+            put(base + words[first].start(), words[first].group().capitalize())
+        if m.group(2) and start == 0:
+            put(m.start(2) - m.start(), m.group(2).capitalize())
+        put(m.start(4) - m.start(), suffix.capitalize())
+        return ''.join(chars)
 
     def _name_like(self, tok: str) -> bool:
         """A token that reads as a personal name: a known name, or a word
