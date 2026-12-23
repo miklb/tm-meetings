@@ -99,7 +99,17 @@
         }
       ],
       "transcript_start_time": "01:41:02PM",
-      "offset_seconds": 1037
+      "offset_seconds": 1037,
+      "drift_check": {
+        "checked_at": "2026-12-23T14:57:45Z",
+        "samples": [
+          {
+            "at": "03:25:45PM",
+            "off_by": -0.6,
+            "lines": 4
+          }
+        ]
+      }
     }
   ]
 }

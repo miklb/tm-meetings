@@ -11,7 +11,28 @@
       "published_at": null,
       "duration": "PT2H10M35S",
       "chapters": [],
-      "offset_seconds": 433
+      "offset_seconds": 433,
+      "sync_points": [
+        {
+          "from": "5:02:46PM",
+          "offset_seconds": 449
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T15:02:51Z",
+        "samples": [
+          {
+            "at": "5:06:39PM",
+            "off_by": 16.7,
+            "lines": 9
+          },
+          {
+            "at": "7:02:32PM",
+            "off_by": 15.5,
+            "lines": 13
+          }
+        ]
+      }
     }
   ]
 }

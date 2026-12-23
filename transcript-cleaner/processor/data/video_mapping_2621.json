@@ -134,7 +134,23 @@
         }
       ],
       "transcript_start_time": "01:34:57PM",
-      "offset_seconds": 463
+      "offset_seconds": 463,
+      "sync_points": [
+        {
+          "from": "01:34:57PM",
+          "offset_seconds": 471
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T14:55:25Z",
+        "samples": [
+          {
+            "at": "03:18:13PM",
+            "off_by": 8.1,
+            "lines": 6
+          }
+        ]
+      }
     }
   ]
 }
