@@ -11,7 +11,7 @@ Jan / Apr / Jul / Oct. ~30 min. Runs *with* that month's monthly checklist.
 
 - [ ] `.venv/bin/python -m pip list --outdated` (root — opengov's httpx stack)
 - [ ] `transcript-cleaner/processor/venv/bin/python -m pip list --outdated`
-      — ML deps (gliner, whisper, torch): read changelogs, upgrade only with
+      — ML deps (whisper, onnxruntime): read changelogs, upgrade only with
       a transcript run to verify
 
 ## Node

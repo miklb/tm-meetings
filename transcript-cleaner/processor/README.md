@@ -9,7 +9,7 @@ Part of the [Tampa Meetings](https://github.com/miklb/tampa-meetings) project.
 ## What It Does
 
 1. **Scrapes** official transcripts from tampagov.net (ALL CAPS format)
-2. **Capitalizes** text using entity lists (speaker roster, agenda entities, streets, neighborhoods, acronyms) and rules — GLiNER NER is optional and off by default
+2. **Capitalizes** text with word lists (who spoke, how the agendas write each word, streets, neighborhoods, acronyms) and a small case tagger that runs locally. Only the case of letters changes, never a word
 3. **Finds** matching YouTube videos for the meeting
 4. **Calculates** video-to-transcript time offsets via Whisper
 
@@ -29,6 +29,8 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
+
+Fetch the case tagger model once (about 210 MB, checksummed): `python -m src.case_tagger`. Without it the capitalizer still runs, on the lists alone.
 
 Copy `.env.example` to `.env` and add your YouTube API key.
 
@@ -70,7 +72,7 @@ processor/
 │   │   ├── match_whisper_to_transcript.py
 │   │   ├── transcribe_with_whisper.py
 │   │   ├── combine_entity_sources.py
-│   │   └── extract_agenda_entities.py
+│   │   └── build_agenda_vocabulary.py
 │   └── entity_sources/           # Entity database download scripts
 │
 ├── data/
@@ -80,7 +82,7 @@ processor/
 │   ├── sources/                  # Entity source data (holidays, states, etc.)
 │   ├── whisper_cache/            # Cached Whisper transcriptions
 │   ├── standard_entities.json    # Standard entity database
-│   ├── hybrid_entity_database.json  # Combined entity database
+│   ├── agenda_vocabulary.json       # How the agendas write each word
 │   ├── video_mapping_*.json      # Per-meeting video metadata
 │   └── meetings_metadata.json    # Meeting metadata cache
 │
@@ -109,7 +111,7 @@ processor/
 
 ## Known Issues
 
-- GLiNER is off by default (it title-cased ordinary words and only added one-off names); `--gliner` turns it back on and adds ~30 s model load plus ~40x the run time
+- Names that are also ordinary words ("Joe", "Grace") stay lowercase unless a title or another name sits beside them
 - `youtube-transcript-api` is deprecated; offset calculation uses Whisper instead
 - Some video intros are 8+ minutes of silence, complicating offset detection (see [docs/VIDEO_PIPELINE.md](docs/VIDEO_PIPELINE.md) Step 4)
 - Part 2+ transcript boundaries (`transcript_start_time`) not yet auto-populated (see [docs/VIDEO_PIPELINE.md](docs/VIDEO_PIPELINE.md) Step 3)

@@ -23,9 +23,14 @@ import argparse
 import glob
 import json
 import re
+import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from src.word_list import is_ordinary  # noqa: E402
 
 # Speaker labels that are roles/placeholders, not people.
 NON_PERSON_LABELS = {
@@ -37,22 +42,6 @@ NON_PERSON_LABELS = {
 
 # Tokens that, if present, mark the label as not a clean personal name.
 NON_PERSON_TOKENS = {'clerk', 'unknown', 'speaker', 'audience', 'staff', 'public'}
-
-DICT_PATH = '/usr/share/dict/words'
-
-
-def load_common_words() -> set:
-    """Lowercase English words used to keep common-word surnames (Young, Dock,
-    Steady, Pope) out of the single-word capitalization map."""
-    try:
-        with open(DICT_PATH, 'r', encoding='utf-8', errors='ignore') as f:
-            # Only entries the dictionary lists in lowercase are common words:
-            # "young" is, "Miranda" is not (the file also holds proper nouns).
-            return {w.strip() for w in f if w.strip().isalpha() and w.strip().islower()}
-    except OSError:
-        print(f"  ⚠ {DICT_PATH} not found — single-word filtering disabled")
-        return set()
-
 
 def _case_segment(seg: str) -> str:
     return seg[0].upper() + seg[1:].lower() if seg else seg
@@ -134,12 +123,6 @@ def build_roster(transcript_glob: str, min_count: int, config_path: str) -> dict
             if label:
                 counts[label] += 1
 
-    common = load_common_words()
-
-    def is_common(word):
-        # The word list has few plurals: "mills" (a tax rate) and "hills" count too
-        return word in common or (word.endswith('s') and word[:-1] in common)
-
     allowlist = load_name_allowlist(config_path)
 
     # Pass 1: best proper-casing and total count per name (merging source
@@ -161,7 +144,7 @@ def build_roster(transcript_glob: str, min_count: int, config_path: str) -> dict
         tokens = proper.split()
         for tok in (tokens[0], tokens[-1]):
             t = tok.lower().rstrip('.')
-            if len(t) >= 3 and t.isalpha() and (not is_common(t) or t in allowlist):
+            if len(t) >= 3 and t.isalpha() and (not is_ordinary(t) or t in allowlist):
                 single_word_names[t] = tok
 
     return {

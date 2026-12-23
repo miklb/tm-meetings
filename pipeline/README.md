@@ -67,7 +67,7 @@ Chains all pipeline steps for one meeting:
 
 0. **Agenda final check** — re-runs `agenda-scraper/process-agenda.sh <date>` (scrape → R2 mirror → reconcile → Markdown) and reports what changed since the last weekday run plus any supporting document still lacking a `mirroredUrl`. Catches documents the clerk attaches around/after the meeting. Date mode only; `--skip-agenda` to opt out; standalone: `./pipeline/agenda-final-check.sh <date>`.
 1. **Scrape** — Download ALL CAPS transcript from tampagov.net
-2. **Capitalize** — Convert to sentence case with NER (2-5 min, loads GLiNER)
+2. **Capitalize** — Convert to sentence case (about 10 seconds)
 3. **Video** — YouTube search → Whisper offset → gap detection
 3b. **Verify offsets** — `scripts/audit-video-offsets.py --tid` (span vs. duration, part boundaries) then `scripts/verify-offset.py --tid` (transcribes a mid-meeting window per video part and measures real drift). Fails the run (no DB/site rebuild) if any part is WRONG/NO-MATCH or SUSPECT (>15s). The matcher can save a confidently wrong offset — 2026-08-26 found seven archived meetings off by 2–140 min — so this is the check that keeps bad `?t=` links off the site. `--skip-verify` to opt out.
     The verdict is written to `video_mapping_<pkey>.json` as `verification.status` (`pass` / `fail` / `skipped`) by `scripts/record-offset-verification.py`. `build-db.js` imports the transcript but **no videos** for a `fail` mapping, so a bad offset stays off the site even if the DB is rebuilt by a later run. Re-running the matcher clears the record; re-verify with `scripts/verify-offset.py --tid <pkey> --strict` then `scripts/record-offset-verification.py --tid <pkey> --status pass`.
@@ -137,9 +137,9 @@ Quick rebuild without re-processing transcripts. Use after manual edits to agend
 
 `scripts/build-db.js` builds into `meetings.db.building` and renames it over `data/meetings.db` only when every step succeeds, so an interrupted build never leaves a half-empty database. `--output <path>` builds somewhere else (scratch comparisons). Addendum meetings are folded into their parent meeting's items rather than becoming meetings of their own; the build log lists each fold and any same-day meetings of the same type it kept.
 
-### `rebuild-entities.sh` — Update entity databases
+### `rebuild-entities.sh` — Update the capitalizer's word lists
 
-Regenerates the NER entity databases from current agenda data. Run this when new agendas are scraped so the capitalizer recognizes new people, organizations, and acronyms.
+Recounts how the agendas write each word and refreshes the acronyms, streets and speaker roster (about 20 seconds). Run this when new agendas are scraped so the capitalizer knows their names.
 
 ```bash
 ./pipeline/rebuild-entities.sh
@@ -164,7 +164,7 @@ tampagov.net         OnBase (Hyland)
      ▼                 │
 ┌──────────┐           │
 │capitalize│           │
-│ (GLiNER) │           │
+│ (lists)  │           │
 └────┬─────┘           │
      │                 │
      ▼                 │

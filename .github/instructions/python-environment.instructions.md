@@ -68,6 +68,6 @@ The video pipeline requires `YOUTUBE_API_KEY`. The `youtube_fetcher.py` script l
 
 ### Common mistakes
 
-- Running `python3 src/youtube_fetcher.py` without activating the venv — causes `ModuleNotFoundError` for `dotenv`, `gliner`, etc.
+- Running `python3 src/youtube_fetcher.py` without activating the venv — causes `ModuleNotFoundError` for `dotenv`, `faster_whisper`, etc.
 - Using system Python to install packages — they won't be available in the venv
 - Forgetting that `process_video.py` spawns subprocesses using `sys.executable` — if the parent process isn't the venv Python, children won't have dependencies either

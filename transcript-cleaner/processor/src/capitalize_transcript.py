@@ -1,22 +1,39 @@
 #!/usr/bin/env python3
-"""
-Comprehensive transcript capitalizer using three sources:
-1. Standard entities (countries, holidays, historical events, etc.)
-2. Hybrid agenda entities (Tampa-specific people and organizations)
-3. Heuristic rules (sentence starts, acronyms, pronoun "I")
+"""Turn the City's ALL-CAPS transcripts into sentence case.
+
+The text is lowercased, then capitals are put back in this order:
+
+  1. Streets and phrases   "Gandy Boulevard", "Tampa Convention Center"
+  2. Single words          I, acronyms, titles, months, then the name lists
+  3. Sentence starts
+  4. The case tagger       a small local model, allowed to add a capital only to
+                           a word no list knows, or to one right beside a name
+
+The lists, from most to least trusted, all in data/:
+  roster_entities.json         people who spoke, from the transcripts' labels
+  agenda_vocabulary.json       how the City's agendas write each word
+  standard_entities.json       countries, states, holidays, history
+  capitalization_config.json   acronyms, streets, neighborhoods, modern words
+  the macOS dictionary         words it lists only as names (src/word_list.py)
+
+Only the case of letters ever changes: capitalize_text raises
+WordsChangedError rather than return different words.
 
 Usage:
-    python capitalize_transcript.py input.json output.json
-    
-Input format: ALL CAPS transcript with speaker IDs and timestamps
-Output format: Properly capitalized transcript preserving structure
+    python src/capitalize_transcript.py input.json output.json
 """
 
 import json
 import logging
 import re
+import sys
 from pathlib import Path
-from typing import Dict, List, Set, Tuple
+from typing import Dict
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from src import case_tagger  # noqa: E402
+from src.word_list import dictionary_available, dictionary_names, is_ordinary  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
@@ -85,7 +102,8 @@ _DIRECTIONS = frozenset({'north', 'south', 'east', 'west', 'n', 's', 'e', 'w'})
 # Abbreviations whose trailing period is not a sentence boundary.
 _NO_BOUNDARY_ABBREVS = frozenset({
     'mr', 'ms', 'mrs', 'dr', 'jr', 'sr', 'st', 'ave', 'blvd', 'vs', 'etc',
-    'e.g', 'i.e', 'inc', 'no', 'u.s', 'a.m', 'p.m', 'p.a', 'llc',
+    'e.g', 'i.e', 'inc', 'no', 'a.m', 'p.m', 'llc', 'ph.d', 'ft', 'sq', 'mt',
+    'rev', 'sgt', 'lt', 'capt', 'sen', 'rep', 'gov', 'dept',
 })
 # Words that never form part of a street name (so "walk across the street"
 # is left alone). Applied to the name words in front of a street suffix.
@@ -116,41 +134,36 @@ _NAME_TITLE_PREV = frozenset({
 })
 
 _NAME_TITLE_PREV = _NAME_TITLE_PREV | _ROLE_TITLES
-# Generic demographic nouns. A GLiNER multi-word "person" ending in one of these
-# is a description ("young lady", "young man", "business owners"), not a name.
-_GENERIC_PERSON_NOUNS = frozenset({
-    'lady', 'ladies', 'man', 'men', 'woman', 'women', 'person', 'persons',
-    'people', 'guy', 'guys', 'gentleman', 'gentlemen', 'folks', 'kid', 'kids',
-    'child', 'children', 'boy', 'boys', 'girl', 'girls', 'family', 'families',
-    'citizen', 'citizens', 'resident', 'residents', 'neighbor', 'neighbors',
-    'owner', 'owners', 'student', 'students', 'professional', 'professionals',
-})
+# Everyday words of council speech. The tagger capitalizes them freely; it is
+# never followed on these, even beside a name.
+_NOT_FROM_TAGGER = frozenset("""
+    lord god father council member members board city county mayor chair staff department
+    pledge allegiance chief director chaplain pastor attorney and we the that but what you so
+    as to this they may it then is a which just program for because if general government
+    governor president community with will when take property project ordinance opportunity
+    office neighborhood have from councilwoman councilman committee commission commissioner
+    code area amendment all agenda act administrator chairman clerk aye ayes item items number
+    section budget review planning development district charter motion second or in on at of
+    be are was were public please today year hearing workshop finance capital commercial state
+    miss sir madam mr ms mrs dr vice mister yes no okay thank thanks good morning afternoon
+    evening petition petitioner applicant order resolution file consent not our my your his
+    her their its he she i me us them these those there here now very also only up down out
+    by an did does do had has can could would should about after before over under
+    """.split())
+_TITLES_BEFORE_NAMES = _ROLE_TITLES - {'madam', 'sir', 'attorney', 'director', 'administrator',
+                                       'father', 'sister', 'brother', 'coach', 'secretary'}
+_STREET_WORDS = frozenset({'street', 'avenue', 'boulevard', 'drive', 'road', 'lane', 'highway', 'parkway'})
+# Letters with periods: "u.s.", "d.o.t.", "f.a.r."
+_DOTTED = re.compile(r"^(?:[a-z]\.)+[a-z]?$")
+_DOTTED_LOWERCASE = frozenset({'a.m', 'p.m', 'i.e', 'e.g', 'a.k.a'})
+_FT_PLACES = frozenset({'myers', 'lauderdale', 'pierce', 'worth', 'walton', 'brooke', 'homer', 'desoto'})
 
 
 # Entity/config files live in the processor's data/ directory regardless of
 # the caller's working directory.
 _DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-
-_COMMON_WORDS_PATH = "/usr/share/dict/words"
-
-
-def _load_common_words() -> set:
-    """Lowercase English words, used to keep common-word surnames ("Young",
-    "Dock", "Pope", "Steady") and common-word "entities" ("Mass", "Black")
-    out of the unconditional lookups. Only entries the dictionary itself
-    lists in lowercase count: "young" is a common word, "Miranda" is not.
-
-    Returns an empty set, with a warning, when no dictionary is installed;
-    the capitalizer then trusts only the speaker roster's own classification
-    of which single names are safe to capitalize on their own."""
-    try:
-        with open(_COMMON_WORDS_PATH, 'r', encoding='utf-8', errors='ignore') as f:
-            return {w.strip() for w in f if w.strip().isalpha() and w.strip().islower()}
-    except OSError:
-        logger.warning("%s not found — common-word filtering limited to the speaker "
-                       "roster's own classification", _COMMON_WORDS_PATH)
-        print(f"  ⚠ {_COMMON_WORDS_PATH} not found — common-word filtering is limited")
-        return set()
+# A token's leading punctuation, the word itself, and trailing punctuation
+_WORD = re.compile(r'^([^\w]*)(.+?)([^\w]*)$')
 
 
 def _case_name(word: str) -> str:
@@ -194,10 +207,12 @@ def _is_sentence_end(prev_word: str) -> bool:
     core = w.rstrip('.!?').lower()
     if core in _NO_BOUNDARY_ABBREVS or core in _TITLE_ABBREVS:
         return False
+    if '.' in core and _DOTTED.match(core.lstrip('"\'([')):      # "the U.S. and"
+        return False
     return True
 
 
-def _prune_standard_entities(standard_data: dict, common_words: set, keep: set):
+def _prune_standard_entities(standard_data: dict, keep: set):
     """Standard entities minus single common words.
 
     The source lists are wholesale downloads (countries, religious terms,
@@ -216,7 +231,7 @@ def _prune_standard_entities(standard_data: dict, common_words: set, keep: set):
         items = [('all', e) for e in standard_data.get('all_entities', [])]
     for cat, e in items:
         single = ' ' not in e and '-' not in e
-        if (single and cat not in exempt and e.lower() in common_words
+        if (single and cat not in exempt and is_ordinary(e.lower())
                 and e.lower() not in keep):
             dropped.add(e)
         else:
@@ -225,7 +240,7 @@ def _prune_standard_entities(standard_data: dict, common_words: set, keep: set):
     for e in standard_data.get('all_entities', []):
         if e not in kept and e not in dropped:
             single = ' ' not in e and '-' not in e
-            if single and e.lower() in common_words and e.lower() not in keep:
+            if single and is_ordinary(e.lower()) and e.lower() not in keep:
                 dropped.add(e)
             else:
                 kept.add(e)
@@ -243,218 +258,91 @@ def _load_config(config_file: str = str(_DATA_DIR / "capitalization_config.json"
 
 
 class TranscriptCapitalizer:
-    def __init__(self, 
+    def __init__(self,
                  standard_entities_file: str = str(_DATA_DIR / "standard_entities.json"),
-                 hybrid_entities_file: str = str(_DATA_DIR / "hybrid_entity_database.json"),
+                 vocabulary_file: str = str(_DATA_DIR / "agenda_vocabulary.json"),
                  config_file: str = str(_DATA_DIR / "capitalization_config.json"),
                  roster_file: str = str(_DATA_DIR / "roster_entities.json"),
-                 use_gliner: bool = False):
-        """Initialize with entity databases and optionally the GLiNER model.
-
-        GLiNER is off by default (2026-09-09): measured on a real meeting it
-        mostly title-cased ordinary words ("They", "Business", "Running")
-        and one-off public commenters, at 40x the run time. Recurring
-        names come from the speaker roster and agenda entities instead."""
-        
-        print("Loading entity databases...")
-        
-        # Load config (acronyms, neighborhoods, street suffixes, skip words)
+                 use_tagger: bool = True, threads: int = 2):
         config = _load_config(config_file)
         self.acronyms = set(config.get('acronyms', []))
         self.neighborhoods = set(config.get('neighborhoods', []))
         self.street_suffixes = set(config.get('street_suffixes', []))
-        self.skip_words = set(config.get('skip_words', []))
-        # Street names seen in agenda addresses (generated by extract_config.py)
         self.streets = set(w.lower() for w in config.get('streets', []))
+        self.skip_words = set(config.get('skip_words', []))
         # Surnames that are dictionary words but should still capitalize alone
-        # (members/officials whose common-word sense is rare in council speech).
         self.name_allowlist = set(w.lower() for w in config.get('name_allowlist', []))
-        
-        # Load standard entities
-        with open(standard_entities_file, 'r') as f:
-            standard_data = json.load(f)
-        self.special_rules = standard_data['special_rules']
-        self._common_words = _load_common_words()
-        self.standard_entities, dropped = _prune_standard_entities(
-            standard_data, self._common_words, self.name_allowlist)
-        if dropped:
-            print(f"  ✓ Dropped {len(dropped)} common-word standard entities "
-                  f"(e.g. {', '.join(sorted(dropped)[:5])})")
-        
-        # Merge acronyms into always_uppercase
-        self.special_rules['always_uppercase'] = list(
-            set(self.special_rules.get('always_uppercase', [])) | self.acronyms
-        )
-        
-        print(f"  ✓ Loaded {len(self.standard_entities)} standard entities")
-        
-        # Load hybrid agenda entities
-        with open(hybrid_entities_file, 'r') as f:
-            hybrid_data = json.load(f)
-            
-            # Extract people and organizations with their proper casing
-            self.agenda_entities = {}
-            
-            # Hybrid database structure: {name: {frequency, confidence, ...}}
-            for name in hybrid_data['people'].keys():
-                # Fix hyphenated name casing on load. Single-token people
-                # ("Young") are not matched here: they go through the surname
-                # buckets below, where a common-word name needs a title first.
-                fixed = self._fix_hyphenated_name(name)
-                if ' ' in fixed:
-                    self.agenda_entities[fixed.lower()] = fixed
-            
-            for name in hybrid_data['organizations'].keys():
-                self.agenda_entities[name.lower()] = name
-        
-        # Add Tampa neighborhoods as multi-word entities
-        _lower_glue = set(w.lower() for w in self.special_rules.get('always_lowercase', []))
-        for neighborhood in self.neighborhoods:
-            words = neighborhood.split()
-            proper = ' '.join(w if (i and w in _lower_glue) else w.capitalize()
-                              for i, w in enumerate(words))
-            self.agenda_entities[neighborhood] = proper
-        
-        # Build the surname index from people names. Each name token is sorted
-        # into one of two buckets:
-        #   known_surnames   — capitalized unconditionally (not a common word,
-        #                      or explicitly allowlisted).
-        #   context_surnames — a common English word that is ALSO a surname
-        #                      (e.g. "Young", "Dock"); only capitalized when
-        #                      preceded by a title/role, so "councilwoman young"
-        #                      becomes "...Young" but "young people" is left alone.
-        # Role/title words from names like "Chair Clendenin", config-protected
-        # words, and ambiguous months are rejected outright.
-        _always_lower = set(w.lower() for w in self.special_rules.get('always_lowercase', []))
-        self._always_lower = _always_lower
-        self._always_upper = set(w.lower() for w in self.special_rules.get('always_uppercase', []))
-        self.known_surnames = {}
-        self.context_surnames = {}
 
-        # Speaker-label roster: the authoritative list of people who actually
-        # spoke in meetings (council/CRA members, staff, recurring guests).
-        # Built by build_speaker_roster.py, which also decides which single
-        # names are safe to capitalize on their own (`single_word_names`).
-        roster = {}
-        roster_path = Path(roster_file)
-        if roster_path.exists():
-            with open(roster_path, 'r') as f:
-                roster = json.load(f)
-        roster_standalone = set(k.lower() for k in roster.get('single_word_names', {}))
+        with open(standard_entities_file, encoding='utf-8') as f:
+            standard = json.load(f)
+        self._always_lower = set(w.lower() for w in standard['special_rules'].get('always_lowercase', []))
+        self._always_upper = set(w.lower() for w in standard['special_rules'].get('always_uppercase', []))
+        entities, _ = _prune_standard_entities(standard, self.name_allowlist)
+        self.standard_lookup = {e.lower(): e for e in entities}
 
-        def _register_surname(token: str):
-            t = token.lower().rstrip('.')
-            if (len(t) < 3 or not t.isalpha()
-                    or t in _NON_SURNAME_WORDS or t in self.skip_words
-                    or t in _always_lower or t in _AMBIGUOUS_MONTHS):
-                return
-            if self._common_words:
-                standalone = t not in self._common_words or t in self.name_allowlist
-            else:
-                # No dictionary on this machine: only the roster's own
-                # classification is trusted for standalone use.
-                standalone = t in roster_standalone or t in self.name_allowlist
-            if standalone:
-                self.known_surnames[t] = token
-            elif t not in self.known_surnames:
-                self.context_surnames[t] = token
+        with open(vocabulary_file, encoding='utf-8') as f:
+            vocabulary = json.load(f)
+        self.agenda_words = vocabulary['words']
+        self._agendas_lowercase = set(vocabulary['lowercase'])
 
-        for name in list(hybrid_data['people'].keys()):
-            parts = name.split()
-            if len(parts) == 1:
-                _register_surname(parts[0])
-            elif len(parts) >= 2:
-                last = parts[-1]
-                if '-' in last:
-                    for hp in last.split('-'):
-                        _register_surname(hp)
-                else:
-                    _register_surname(last)
-                _register_surname(parts[0])
-
-        for key, proper in roster.get('full_names', {}).items():
-            self.agenda_entities[key] = proper
+        with open(roster_file, encoding='utf-8') as f:
+            self.roster = json.load(f)['full_names']
+        # known_surnames capitalize anywhere. context_surnames are ordinary
+        # words too ("Young", "Dock"), so they need a title in front:
+        # "councilwoman Young", but "young people".
+        self.known_surnames, self.context_surnames = {}, {}
+        for proper in self.roster.values():
             tokens = proper.split()
-            _register_surname(tokens[0])
-            _register_surname(tokens[-1])
-        roster_names = len(roster.get('full_names', {}))
+            self._register_name(tokens[0], surname=False)
+            for part in {tokens[-1], *tokens[-1].split('-')}:
+                self._register_name(part, surname=True)
 
-        print(f"  ✓ Loaded {len(self.agenda_entities)} agenda entities")
-        print(f"  ✓ Built {len(self.known_surnames)} surname index "
-              f"(+{len(self.context_surnames)} title-gated)")
-        print(f"  ✓ Loaded {roster_names} roster names from speaker labels")
-        
-        # Load GLiNER for runtime entity detection
-        self.use_gliner = use_gliner
-        if use_gliner:
-            try:
-                from gliner import GLiNER
-                print("  Loading GLiNER model...")
-                self.gliner_model = GLiNER.from_pretrained("urchade/gliner_small-v2.1")
-                print(f"  ✓ GLiNER loaded")
-            except ImportError:
-                print("  ⚠ GLiNER not available - skipping runtime detection")
-                self.gliner_model = None
-                self.use_gliner = False
-        else:
-            self.gliner_model = None
-        
-        # Build lookup indices for fast matching
-        self._build_lookup_indices()
-        
-        print(f"✓ Total entities: {len(self.standard_entities) + len(self.agenda_entities)}")
-    
-    def _is_common_word_context_tokens(self, word: str, prev_word: str, next_word: str) -> bool:
-        """Return True when a context-sensitive word (it/us) is a pronoun, not an acronym."""
-        if word == 'it':
-            # Only treat as IT acronym when followed by a tech/department noun.
-            # Default to pronoun — matches preference for lowercase bias.
-            if next_word not in _IT_ACRONYM_NEXT:
-                return True
-        elif word == 'us':
-            # Treat as the pronoun unless preceded by a determiner like "the".
-            # In council transcripts, bare "us" is almost always the pronoun;
-            # the country abbreviation almost always appears as "the US".
-            if prev_word not in _US_COUNTRY_PREV:
-                return True
-        return False
+        self._build_phrases({**vocabulary['phrases'],
+                             **{name.lower(): name for name in config.get('civic_names', [])}})
+        self._build_street_patterns()
 
-    @staticmethod
-    def _fix_hyphenated_name(name: str) -> str:
-        """Capitalize each part of a hyphenated name: Johnson-velez → Johnson-Velez."""
-        if '-' not in name:
-            return name
-        parts = name.split('-')
-        return '-'.join(p.capitalize() if p.islower() or p.isupper() else p for p in parts)
-    
-    def _build_lookup_indices(self):
-        """Build efficient lookup structures."""
+        self.tagger = None
+        if use_tagger and case_tagger.available():
+            self.tagger = case_tagger.CaseTagger(threads=threads)
+        elif use_tagger:
+            print("  ⚠ Case tagger model not found: names no list knows stay lowercase. "
+                  "Fetch it once with: venv/bin/python -m src.case_tagger")
+        print(f"✓ Capitalizer: {len(self.roster)} speakers, {len(self.agenda_words)} agenda names, "
+              f"{len(self.phrases)} phrases, case tagger {'on' if self.tagger else 'off'}")
 
-        # Standard entities: exact match (case-insensitive key -> proper case)
-        self.standard_lookup = {e.lower(): e for e in self.standard_entities}
+    def _register_name(self, token: str, surname: bool):
+        t = token.lower().rstrip('.')
+        if (len(t) < 3 or not t.isalpha() or t in _NON_SURNAME_WORDS or t in self.skip_words
+                or t in self._always_lower or t in _AMBIGUOUS_MONTHS):
+            return
+        if t in self.name_allowlist or not is_ordinary(t):
+            self.known_surnames[t] = token
+        elif surname or t not in _NOT_FROM_TAGGER:      # "Pastor Sam", but never "attorney Will read"
+            self.context_surnames[t] = token
 
-        # Multi-word entities: for phrase matching
-        self.multiword_standard = {
-            e.lower(): e for e in self.standard_entities
-            if ' ' in e or '-' in e
-        }
-        # Organization names harvested with a leading article ("The Tampa
-        # Convention Center") are matched without it, so mid-sentence "the"
-        # stays lowercase and the sentence-start rule handles the rest.
-        self.multiword_agenda = {}
-        for k, v in self.agenda_entities.items():
-            if ' ' in v or '-' in v:
-                if k.startswith('the ') and len(k.split()) > 2:
-                    k, v = k[4:], v[4:]
-                self.multiword_agenda[k] = v
+    def _case_listed(self, word: str) -> str:
+        """A word known to be part of a name, with the lists' own casing first."""
+        low = word.lower()
+        return self.known_surnames.get(low) or self.agenda_words.get(low) or _case_name(low)
 
-        # Sort multi-word by length (longest first) for greedy matching
-        self.multiword_patterns = sorted(
-            list(self.multiword_standard.keys()) + list(self.multiword_agenda.keys()),
-            key=len,
-            reverse=True
-        )
+    def _build_phrases(self, agenda_phrases: dict):
+        """Every known name of two or more words, indexed by its first word."""
+        self.phrases = {k: v for k, v in self.standard_lookup.items() if ' ' in v or '-' in v}
+        self.phrases.update(agenda_phrases)
+        for name in self.neighborhoods:
+            words = name.split()
+            if len(words) > 1:
+                self.phrases[name] = ' '.join(
+                    w if i and w in self._always_lower else self._case_listed(w) for i, w in enumerate(words))
+        self.phrases.update(self.roster)
+        self._phrases_by_first_word = {}
+        for key in sorted(self.phrases, key=len, reverse=True):
+            first = re.match(r"\w+", key)
+            if first:
+                pattern = re.compile(r'(?<![\w-])' + re.escape(key) + r"(?![\w-])", re.IGNORECASE)
+                self._phrases_by_first_word.setdefault(first.group(), []).append((key, pattern, self.phrases[key]))
 
+    def _build_street_patterns(self):
         # Street address pattern: optional house number, optional direction,
         # one to three name words, a street suffix. Whether a match is
         # capitalized is decided in _capitalize_street_match, which requires a
@@ -474,210 +362,105 @@ class TranscriptCapitalizer:
             re.IGNORECASE
         )
 
+    # ── One segment ───────────────────────────────────────────────────────
+
     def capitalize_text(self, text: str) -> str:
-        """
-        Capitalize text using entity databases, GLiNER, and heuristic rules.
-        
-        Args:
-            text: ALL CAPS or lowercase text
-            
-        Returns:
-            Properly capitalized text
-        """
-        
+        """Sentence case for one passage. The words never change."""
         if not text or not text.strip():
             return text
-        
-        # Step 1: Convert to lowercase for processing
-        text_lower = text.lower()
-        
-        # Step 1.5: Street/address capitalization
-        text_lower = self.street_pattern.sub(self._capitalize_street_match, text_lower)
-        text_lower = self.numbered_street_pattern.sub(
-            lambda m: re.sub(r'(?<!\S)[a-z]', lambda c: c.group().upper(), m.group()), text_lower)
-        
-        # Step 2: Replace multi-word entities first (greedy longest match)
-        for pattern in self.multiword_patterns:
-            if pattern in text_lower.lower():
-                # Get proper casing
-                if pattern in self.multiword_standard:
-                    proper = self.multiword_standard[pattern]
-                else:
-                    proper = self.multiword_agenda[pattern]
-                
-                # Replace all occurrences (case-insensitive)
-                # Use word boundaries to avoid partial matches
-                text_lower = re.sub(
-                    r'\b' + re.escape(pattern) + r'\b',
-                    proper,
-                    text_lower,
-                    flags=re.IGNORECASE
-                )
-        
-        # Step 2.5: Run GLiNER on the text to find additional entities
-        gliner_entities = {}
-        gliner_multiword = {}
-        if self.use_gliner and self.gliner_model:
-            try:
-                # Extract person and organization names from this text
-                # Process in chunks to avoid truncation (GLiNER has 384 token limit)
-                # Using 250 words per chunk to be conservative (tokens < words)
-                # Only "person" and "organization" — the broader "law"/"document"/
-                # "facility" labels caused generic phrases to be title-cased
-                # ("Laws in Place", "Required Documents", "Beautiful Park").
-                # Real acts/documents should live in the entity database instead.
-                labels = ["person", "organization"]
-                chunk_size = 250  # words (conservative to stay well under 384 token limit)
-                words = text_lower.split()
+        lowered = text.lower()
+        lowered = self.street_pattern.sub(self._capitalize_street_match, lowered)
+        lowered = self.numbered_street_pattern.sub(
+            lambda m: re.sub(r'(?<!\S)[a-z]', lambda c: c.group().upper(), m.group()), lowered)
+        lowered = self._capitalize_phrases(lowered)
 
-                for i in range(0, len(words), chunk_size):
-                    chunk = ' '.join(words[i:i+chunk_size])
-                    entities = self.gliner_model.predict_entities(chunk, labels, threshold=0.55)
-                    
-                    # Store GLiNER-detected entities with their proper casing
-                    for entity in entities:
-                        entity_text = entity['text']
-                        
-                        # Skip known acronyms — our explicit list takes priority
-                        if entity_text.lower() in self.acronyms:
-                            continue
-                        
-                        # Skip if it is a substring of any multi-word database entity
-                        if any(entity_text.lower() in db_pattern for db_pattern in self.multiword_patterns):
-                            continue
+        words = lowered.split()
+        starts = [i == 0 or _is_sentence_end(words[i - 1]) for i in range(len(words))]
+        # The lookups run first and the sentence-start rule only fills in, so a
+        # name keeps its own casing ("McCray, you have the floor").
+        cased = [self._capitalize_word(words, i, starts[i]) for i in range(len(words))]
+        if self.tagger:
+            cased = self._apply_tagger(words, cased, starts)
 
-                        # Skip generic descriptions GLiNER mislabels as people:
-                        # a multi-word phrase ending in a common demographic noun
-                        # ("young lady", "young man", "young people", "small
-                        # business owners"). A real personal name does not end in
-                        # one of these words, so genuine names are unaffected.
-                        ent_tokens = [re.sub(r"[^\w]", '', w).lower() for w in entity_text.split()]
-                        if len(ent_tokens) > 1 and ent_tokens[-1] in _GENERIC_PERSON_NOUNS:
-                            continue
-                        # An "entity" made only of ordinary words ("they",
-                        # "the mayor", "running") is a mislabel unless one of
-                        # its words is a name we already know.
-                        if (self._common_words
-                                and all(t in self._common_words for t in ent_tokens if t)
-                                and not any(t in self.known_surnames or t in self.agenda_entities
-                                            for t in ent_tokens)):
-                            continue
+        result = ' '.join(cased)
+        if not same_words(text, result):
+            raise WordsChangedError(f"capitalizing changed the words: {text[:80]!r} -> {result[:80]!r}")
+        return result
 
-                        # Title case the entity (capitalize each word)
-                        # Preserve hyphenated name casing, handle acronyms/possessives, and keep common lowercase words lowercase
-                        words_in_entity = entity_text.split()
-                        proper_parts = []
-                        for idx, w in enumerate(words_in_entity):
-                            # Separate punctuation/possessive for the word inside the entity
-                            match_w = re.match(r'^([^\w]*)(.+?)([^\w]*)$', w)
-                            if match_w:
-                                lead_w, core_w, trail_w = match_w.groups()
-                            else:
-                                lead_w = trail_w = ''
-                                core_w = w
-                            
-                            # Check for possessive
-                            suffix_w = ''
-                            base_w = core_w
-                            if len(core_w) > 2 and core_w.lower().endswith("'s"):
-                                suffix_w = core_w[-2:]
-                                base_w = core_w[:-2]
-                            elif len(core_w) > 1 and core_w.endswith("'"):
-                                suffix_w = "'"
-                                base_w = core_w[:-1]
-                            
-                            clean_w = re.sub(r'[^\w-]', '', base_w).lower()
-                            
-                            if clean_w in self.special_rules.get('always_lowercase', []):
-                                proper_parts.append(lead_w + clean_w + suffix_w + trail_w)
-                            elif clean_w in self.acronyms or clean_w in self.special_rules.get('always_uppercase', []):
-                                proper_parts.append(lead_w + base_w.upper() + suffix_w + trail_w)
-                            elif clean_w in self.known_surnames:
-                                # Defer to our authoritative casing so GLiNER does
-                                # not flatten intercaps names ("McCray" -> "Mccray").
-                                proper_parts.append(lead_w + self.known_surnames[clean_w] + suffix_w + trail_w)
-                            elif clean_w in self.context_surnames:
-                                proper_parts.append(lead_w + self.context_surnames[clean_w] + suffix_w + trail_w)
-                            elif '-' in clean_w:
-                                proper_parts.append(lead_w + '-'.join(p.capitalize() for p in clean_w.split('-')) + suffix_w + trail_w)
-                            else:
-                                proper_parts.append(lead_w + base_w.capitalize() + suffix_w + trail_w)
-                        proper_case = ' '.join(proper_parts)
-                        
-                        # Store both single and multi-word entities
-                        if ' ' in entity_text:
-                            gliner_multiword[entity_text.lower()] = proper_case
-                        else:
-                            gliner_entities[entity_text.lower()] = proper_case
-                    
-            except Exception as e:  # noqa: BLE001 — NER is best-effort, but say so
-                logger.warning("GLiNER failed on a segment (%s: %s); continuing without it",
-                               type(e).__name__, e)
-        
-        # Step 2.6: Replace GLiNER multi-word entities
-        for pattern, proper in sorted(gliner_multiword.items(), key=lambda x: len(x[0]), reverse=True):
-            if pattern in text_lower.lower():
-                text_lower = re.sub(
-                    r'\b' + re.escape(pattern) + r'\b',
-                    proper,
-                    text_lower,
-                    flags=re.IGNORECASE
-                )
-        
-        # Step 3: Tokenize and decide each word. The lookups run first and the
-        # sentence-start rule only fills in when nothing knows the word, so a
-        # name at the start of a sentence keeps its own casing ("McCray, you
-        # have the floor").
-        words = text_lower.split()
-        capitalized_words = []
+    def capitalize_speaker(self, label: str) -> str:
+        """A speaker label. Every word of a name takes a capital, so someone
+        speaking for the first time is not left as "Jane doe"."""
+        proper = self.roster.get(label.strip().lower())
+        if proper:
+            return proper
+        glue = self._always_lower | {'>>', '-'}
+        return ' '.join(w if w.lower() in glue or not w[:1].islower() else _case_name(w)
+                        for w in self.capitalize_text(label).split())
 
-        def _tok(j):
-            """Bare lowercase token at position j ('' when out of range)."""
+    def _capitalize_phrases(self, text: str) -> str:
+        candidates = []
+        for first in set(re.findall(r"\w+", text.lower())):
+            candidates += self._phrases_by_first_word.get(first, ())
+        lower = text.lower()
+        for key, pattern, proper in sorted(candidates, key=lambda c: -len(c[0])):
+            if key in lower:
+                text = pattern.sub(proper, text)
+        return text
+
+    def _capitalize_word(self, words: list, i: int, sentence_start: bool) -> str:
+        word = words[i]
+        match = _WORD.match(word)
+        lead, core, trail = match.groups() if match else ('', word, '')
+        if core[:1].isupper():                   # cased with its phrase or street
+            return word
+        dotted = (core + trail).rstrip(',;:!?"\')')
+        if _DOTTED.match(dotted) and '.' in dotted[:-1]:
+            if dotted.rstrip('.') not in _DOTTED_LOWERCASE:
+                return word.upper()
+            return lead + core + trail if not sentence_start else lead + _case_name(core) + trail
+        if core.endswith("'s") and _DOTTED.match(core[:-2]):
+            return lead + core[:-2].upper() + "'s" + trail
+
+        base, suffix = core, ''
+        if len(core) > 2 and core.endswith("'s"):
+            base, suffix = core[:-2], core[-2:]
+        elif len(core) > 1 and core.endswith("'"):
+            base, suffix = core[:-1], "'"
+        clean = re.sub(r'[^\w-]', '', base)
+        if not clean:
+            return word
+
+        def near(j):
             if 0 <= j < len(words):
                 m = re.match(r"^[^\w]*([\w']+)[^\w]*$", words[j])
                 return m.group(1).lower() if m else ''
             return ''
 
-        for i, word in enumerate(words):
-            match = re.match(r'^([^\w]*)(.+?)([^\w]*)$', word)
-            if match:
-                leading_punct, word_core, trailing_punct = match.groups()
-            else:
-                leading_punct = trailing_punct = ''
-                word_core = word
+        # A role word in front of a name cased with its phrase: "Councilwoman Robin Lockett"
+        if (clean in _TITLES_BEFORE_NAMES and not trail and not suffix and i + 1 < len(words)
+                and words[i + 1][:1].isupper() and self._is_name(words[i + 1].split("'")[0])):
+            return lead + core.capitalize()
 
-            # Already cased by a multi-word replacement above
-            if word_core and word_core[0].isupper():
-                capitalized_words.append(word)
-                continue
+        proper = self._proper_form(base, clean, near(i - 1), near(i + 1), near(i + 2), near(i - 2),
+                                   abbreviated=trail.startswith('.'))
+        if proper is None:
+            proper = _case_name(base) if sentence_start else base
+        return lead + _match_case(base, proper) + suffix + trail
 
-            # Possessive suffix ('s or ')
-            suffix = ''
-            base_core = word_core
-            if len(word_core) > 2 and word_core.lower().endswith("'s"):
-                suffix = word_core[-2:]
-                base_core = word_core[:-2]
-            elif len(word_core) > 1 and word_core.endswith("'"):
-                suffix = "'"
-                base_core = word_core[:-1]
-
-            base_clean = re.sub(r'[^\w-]', '', base_core).lower()
-            if not base_clean:
-                capitalized_words.append(word)
-                continue
-
-            sentence_start = i == 0 or _is_sentence_end(words[i - 1])
-            proper = self._proper_form(base_core, base_clean, _tok(i - 1), _tok(i + 1),
-                                       _tok(i + 2), gliner_entities, prev2_tok=_tok(i - 2))
-            if proper is None:
-                proper = _case_name(base_core) if sentence_start else base_core
-            capitalized_words.append(leading_punct + _match_case(base_core, proper)
-                                     + suffix + trailing_punct)
-
-        result = ' '.join(capitalized_words)
-        if not same_words(text, result):
-            raise WordsChangedError(f"capitalizing changed the words: {text[:80]!r} -> {result[:80]!r}")
-        return result
+    def _is_common_word_context_tokens(self, word: str, prev_word: str, next_word: str) -> bool:
+        """Return True when a context-sensitive word (it/us) is a pronoun, not an acronym."""
+        if word == 'it':
+            # Only treat as IT acronym when followed by a tech/department noun.
+            # Default to pronoun — matches preference for lowercase bias.
+            if next_word not in _IT_ACRONYM_NEXT:
+                return True
+        elif word == 'us':
+            # Treat as the pronoun unless preceded by a determiner like "the".
+            # In council transcripts, bare "us" is almost always the pronoun;
+            # the country abbreviation almost always appears as "the US".
+            if prev_word not in _US_COUNTRY_PREV:
+                return True
+        return False
 
     def _capitalize_street_match(self, m) -> str:
         """Case one street-pattern match in place, or return it untouched.
@@ -718,7 +501,7 @@ class TranscriptCapitalizer:
             chars[offset:offset + len(cased)] = cased
 
         for w in words[start:]:
-            put(base + w.start(), self.known_surnames.get(w.group().lower(), _case_name(w.group())))
+            put(base + w.start(), self._case_listed(w.group()))
         if inner_direction and start == name_from:
             put(base + words[first].start(), words[first].group().capitalize())
         if m.group(2) and start == 0:
@@ -728,12 +511,12 @@ class TranscriptCapitalizer:
 
     def _name_like(self, tok: str) -> bool:
         """A token that reads as a personal name: a known name, or a word
-        the dictionary does not list in lowercase (no dictionary → known only)."""
+        that is not ordinary English."""
         if not tok or not tok.isalpha():
             return False
-        if tok in self.known_surnames or tok in self.context_surnames or tok in self.agenda_entities:
+        if tok in self.known_surnames or tok in self.context_surnames or tok in self.agenda_words:
             return True
-        return bool(self._common_words) and tok not in self._common_words
+        return dictionary_available() and not is_ordinary(tok)
 
     def _date_like(self, prev_tok: str, next_tok: str, next2_tok: str) -> bool:
         """Is an ambiguous month word ("may") being used as a date here?"""
@@ -746,7 +529,7 @@ class TranscriptCapitalizer:
         return prev_tok in _MONTH_CONTEXT_PREV and next_tok not in _MONTH_NOT_NEXT
 
     def _proper_form(self, base_core: str, base_clean: str, prev_tok: str,
-                     next_tok: str, next2_tok: str, gliner_entities: dict, prev2_tok: str = ''):
+                     next_tok: str, next2_tok: str, prev2_tok: str, abbreviated: bool = False):
         """The cased form of one word, or None when nothing knows it (the
         caller then applies the sentence-start rule or leaves it lowercase).
 
@@ -773,8 +556,15 @@ class TranscriptCapitalizer:
         if (len(base_clean) > 2 and base_clean.endswith('s')
                 and base_clean[:-1] in self.acronyms
                 and base_clean[:-1] not in _CONTEXT_SENSITIVE
-                and base_clean not in self._common_words):
+                and not is_ordinary(base_clean)):
             return base_core[:-1].upper() + 's'
+
+        # "st. pete", "ft. myers", and the name after them
+        if abbreviated and (base_clean == 'st' or base_clean == 'ft' and next_tok in _FT_PLACES):
+            return base_core.capitalize()
+        if ((prev_tok == 'st' and base_clean not in _NOT_FROM_TAGGER or prev_tok == 'ft' and base_clean in _FT_PLACES)
+                and base_clean.isalpha() and base_clean not in self._always_lower):
+            return self._case_listed(base_core)
 
         if base_clean in _TITLE_ABBREVS:
             # "miss" is also a verb: only a title when a name follows
@@ -787,20 +577,19 @@ class TranscriptCapitalizer:
         # "Councilwoman Hurtak", "Chairman Reddick", "Pastor Jones".
         if (base_clean in _ROLE_TITLES and next_tok
                 and (next_tok in self.known_surnames or next_tok in self.context_surnames
-                     or next_tok in self.agenda_entities)):
+                     or next_tok in self.agenda_words)):
             return base_core[0].upper() + base_core[1:]
         # …and the word after that when it is not an ordinary word either
         # ("Ms. Carroll Ann Bennett"; "Mr. Chairman, we" stops at "we").
         if (prev2_tok in _TITLE_ABBREVS and base_clean.isalpha()
-                and self._common_words and base_clean not in self._common_words):
+                and dictionary_available() and not is_ordinary(base_clean)):
             return self.known_surnames.get(base_clean, _case_name(base_core))
 
         # Hyphenated names: each part cased, known surnames kept intact
         if '-' in base_clean and len(base_clean) > 2:
             parts = base_clean.split('-')
             is_name_like = any(
-                p in self.standard_lookup or p in self.agenda_entities
-                or p in self.known_surnames or p in gliner_entities
+                p in self.standard_lookup or p in self.agenda_words or p in self.known_surnames
                 for p in parts if len(p) > 1
             )
             if is_name_like:
@@ -814,115 +603,128 @@ class TranscriptCapitalizer:
 
         if base_clean in self.standard_lookup:
             return self.standard_lookup[base_clean]
-        if base_clean in self.agenda_entities:
-            return self.agenda_entities[base_clean]
         if base_clean in self.known_surnames:
             return self.known_surnames[base_clean]
+        if base_clean in self.agenda_words:
+            return self.agenda_words[base_clean]
         # Common-word surnames only after a title/role: "councilwoman young"
         if base_clean in self.context_surnames and prev_tok in _NAME_TITLE_PREV:
             return self.context_surnames[base_clean]
-        if base_clean in gliner_entities:
-            return gliner_entities[base_clean]
-        return None
-    
+        return dictionary_names().get(base_clean)
+
+    # ── The tagger, on a short leash ──────────────────────────────────────
+
+    def _is_name(self, token: str) -> bool:
+        """An already capitalized word that reads as a name, not a sentence start."""
+        core = re.sub(r"'s$", '', _WORD.match(token).group(2)) if _WORD.match(token) else ''
+        low = core.lower()
+        return core[:1].isupper() and len(core) > 1 and low not in _NOT_FROM_TAGGER and not is_ordinary(low)
+
+    def _may_capitalize(self, low: str) -> bool:
+        """May the tagger be followed on this lowercase word at all?"""
+        return (len(low) > 2 and re.fullmatch(r"[a-z][a-z'-]+", low) is not None
+                and not re.search(r"'(ll|re|ve|d|t|m)$", low)
+                and low not in _NOT_FROM_TAGGER and low not in self._agendas_lowercase)
+
+    def _worth_tagging(self, cased: list) -> bool:
+        """False when nothing in the passage could change, which skips the
+        model for most short remarks."""
+        for i, token in enumerate(cased):
+            match = _WORD.match(token)
+            low = re.sub(r"'s$", '', match.group(2)) if match else ''
+            if low[:1].islower() and self._may_capitalize(low):
+                if (not is_ordinary(low) or i + 1 < len(cased) and cased[i + 1].rstrip('.,;?!') in _STREET_WORDS or i and self._is_name(cased[i - 1])
+                        or i + 1 < len(cased) and self._is_name(cased[i + 1])):
+                    return True
+        return False
+
+    def _apply_tagger(self, words: list, cased: list, starts: list) -> list:
+        """Capitals the lists missed. The tagger only gets its way on
+          * a word that is not ordinary English ("Poynor", "Gaza"), or
+          * an ordinary word right beside a name ("Joe Collier", "Straz Center"),
+        and never on a word the agendas usually write in lowercase."""
+        out, added = list(cased), set()
+        if not self._worth_tagging(cased):
+            return out
+        suggestions = self.tagger.suggest(words)
+        beside = []
+        for i, token in enumerate(cased):
+            suggestion, sentence_guess = suggestions[i]
+            match = _WORD.match(token)
+            if not suggestion or not suggestion[0].isupper() or not match or sentence_guess:
+                continue
+            lead, core, trail = match.groups()
+            base = re.sub(r"'s$", '', core)
+            low = base.lower()
+            if not base[:1].islower() or not self._may_capitalize(low):
+                continue
+            letters = suggestion if suggestion.lower() == core.lower() else ''
+            if '-' in low:
+                proper = '-'.join(p if not p or p in self._always_lower else self._case_listed(p)
+                                  for p in base.split('-'))
+            elif letters and not (base.isalpha() and letters[:len(base)].isupper() and len(base) > 5):
+                proper = letters[:len(base)]
+            else:
+                proper = _case_name(base)
+            candidate = lead + _match_case(base, proper) + core[len(base):] + trail
+            if not is_ordinary(low):
+                out[i] = candidate
+                added.add(i)
+            else:
+                beside.append((i, candidate))
+        # "Oak Avenue", "Yale Street": the tagger capitals both words
+        for i, candidate in beside:
+            suffix_word = _WORD.match(cased[i + 1]).group(2) if i + 1 < len(cased) and _WORD.match(cased[i + 1]) else ''
+            if (suffix_word.lower() in _STREET_WORDS and suffix_word[:1].islower() and cased[i].isalpha()
+                    and cased[i] not in _STREET_STOP and (suggestions[i + 1][0] or '')[:1].isupper()):
+                out[i], out[i + 1] = candidate, _match_case(cased[i + 1], suffix_word.capitalize() + cased[i + 1][len(suffix_word):])
+                added.update((i, i + 1))
+        # Twice, so "Straz performing arts center" can carry one word further
+        for _ in range(2):
+            for i, candidate in beside:
+                if i in added:
+                    continue
+                before = i > 0 and not re.search(r'[,.;:!?-]$', out[i - 1]) and self._is_name(out[i - 1])
+                after = (i + 1 < len(out) and not re.search(r'[,.;:!?-]$', out[i])
+                         and self._is_name(out[i + 1]))
+                if before or after:
+                    out[i] = candidate
+                    added.add(i)
+        # "mayor Buckhorn" once Buckhorn is known to be a name
+        for i in range(len(out) - 1):
+            if out[i] in _TITLES_BEFORE_NAMES and i + 1 in added:
+                out[i] = out[i].capitalize()
+        return out
+
+    # ── A whole transcript ────────────────────────────────────────────────
+
     def process_transcript(self, transcript_data: Dict) -> Dict:
-        """
-        Process entire transcript JSON structure.
-        
-        Args:
-            transcript_data: Transcript with structure like:
-                {
-                    "segments": [
-                        {
-                            "speaker": "SPEAKER NAME",
-                            "timestamp": "9:03 AM",
-                            "text": "ALL CAPS TEXT HERE"
-                        }
-                    ]
-                }
-        
-        Returns:
-            Capitalized transcript with same structure
-        """
-        
-        result = transcript_data.copy()
-        
-        # Process segments
-        if 'segments' in result:
-            print(f"Processing {len(result['segments'])} segments...")
-            
-            for i, segment in enumerate(result['segments']):
-                # Capitalize speaker name
-                if 'speaker' in segment and segment['speaker']:
-                    segment['speaker'] = self.capitalize_text(segment['speaker'])
-                
-                # Capitalize text
-                if 'text' in segment and segment['text']:
-                    segment['text'] = self.capitalize_text(segment['text'])
-                
-                # Progress indicator
-                if (i + 1) % 100 == 0:
-                    print(f"  Processed {i + 1} segments...")
-        
+        """The same transcript with every speaker and passage in sentence case."""
+        result = dict(transcript_data)
+        result['segments'] = []
+        for segment in transcript_data.get('segments', []):
+            segment = dict(segment)
+            if segment.get('speaker'):
+                segment['speaker'] = self.capitalize_speaker(segment['speaker'])
+            if segment.get('text'):
+                segment['text'] = self.capitalize_text(segment['text'])
+            result['segments'].append(segment)
         return result
 
 
 def main():
     import argparse
-    
-    parser = argparse.ArgumentParser(
-        description='Capitalize transcript using entity databases'
-    )
-    parser.add_argument('input', help='Input transcript JSON (ALL CAPS)')
-    parser.add_argument('output', help='Output transcript JSON (capitalized)')
-    parser.add_argument(
-        '--standard-entities',
-        default=str(_DATA_DIR / 'standard_entities.json'),
-        help='Path to standard entities database'
-    )
-    parser.add_argument(
-        '--hybrid-entities',
-        default=str(_DATA_DIR / 'hybrid_entity_database.json'),
-        help='Path to hybrid agenda entities database'
-    )
-    
+    parser = argparse.ArgumentParser(description='ALL-CAPS transcript to sentence case')
+    parser.add_argument('input', type=Path, help='raw transcript JSON (ALL CAPS)')
+    parser.add_argument('output', type=Path, help='where to write the capitalized JSON')
+    parser.add_argument('--no-tagger', action='store_true', help='lists only, without the case tagger')
     args = parser.parse_args()
-    
-    # Load input
-    print(f"Loading input: {args.input}")
-    with open(args.input, 'r', encoding='utf-8') as f:
-        transcript = json.load(f)
-    
-    # Initialize capitalizer
-    capitalizer = TranscriptCapitalizer(
-        args.standard_entities,
-        args.hybrid_entities
-    )
-    
-    # Process
-    print("\nCapitalizing transcript...")
-    result = capitalizer.process_transcript(transcript)
-    
-    # Save output
-    output_path = Path(args.output)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    
-    with open(output_path, 'w', encoding='utf-8') as f:
-        json.dump(result, f, indent=2, ensure_ascii=False)
-    
-    print(f"\n✓ Saved capitalized transcript to: {args.output}")
-    
-    # Show sample
-    if 'segments' in result and result['segments']:
-        print("\nSample output (first segment):")
-        print("=" * 60)
-        sample = result['segments'][0]
-        if 'speaker' in sample:
-            print(f"Speaker: {sample['speaker']}")
-        if 'timestamp' in sample:
-            print(f"Time: {sample['timestamp']}")
-        if 'text' in sample:
-            print(f"Text: {sample['text']}")
+
+    transcript = json.loads(args.input.read_text(encoding='utf-8'))
+    result = TranscriptCapitalizer(use_tagger=not args.no_tagger).process_transcript(transcript)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding='utf-8')
+    print(f"✓ {len(result['segments'])} segments -> {args.output}")
 
 
 if __name__ == "__main__":

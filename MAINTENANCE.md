@@ -78,7 +78,7 @@ Source of truth: `transcript-cleaner/processor/requirements.txt` and `opengov/re
 
 | Package                    | Purpose                      | Check                                  |
 | -------------------------- | ---------------------------- | -------------------------------------- |
-| `gliner`                   | NER entity recognition       | `pip list --outdated` (activate first) |
+| `onnxruntime`              | Runs the case tagger         | `pip list --outdated` (activate first) |
 | `beautifulsoup4`           | HTML parsing                 | same                                   |
 | `requests`                 | HTTP in Python scripts       | same                                   |
 | `lxml`                     | XML/HTML parser backend      | same                                   |

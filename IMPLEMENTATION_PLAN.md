@@ -14,7 +14,7 @@ Capabilities: file numbers, titles, backgrounds, documents (with R2 mirroring), 
 
 ### Transcript Processor (`transcript-cleaner/processor/`)
 
-Converts ALL CAPS realtime captioning transcripts from tampagov.net to sentence-case JSON using GLiNER zero-shot NER. Matches YouTube videos via Data API, calculates playback offsets with Whisper. Generates standalone HTML pages with video-synced timestamps.
+Converts ALL CAPS realtime captioning transcripts from tampagov.net to sentence-case JSON using word lists counted from the agendas and a small local case tagger. Matches YouTube videos via Data API, calculates playback offsets with Whisper. Generates standalone HTML pages with video-synced timestamps.
 
 27 processed transcripts, 27 video mappings, 27 meetings with HTML output.
 

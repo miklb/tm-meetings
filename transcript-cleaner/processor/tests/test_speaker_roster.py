@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests for the speaker-label roster (data/roster_entities.json).
 
-Verifies that members missing from the agenda-derived database are now
+Verifies that members missing from the agendas are now
 capitalized from the roster, and that common-word surnames stay safe.
 
 Run from the processor/ directory:
@@ -10,10 +10,10 @@ Run from the processor/ directory:
 
 from src.capitalize_transcript import TranscriptCapitalizer
 
-cap = TranscriptCapitalizer(use_gliner=False)
+cap = TranscriptCapitalizer(use_tagger=False)
 
 tests = {
-    # Members absent from the agenda DB, now covered by the roster.
+    # Members absent from the agendas, covered by the roster.
     # (This was the "Former Council Member gudes" bug.)
     "A REQUEST FROM FORMER COUNCIL MEMBER GUDES": "A request from former council member Gudes",
     "BOARD MEMBER VIERA ASKED A QUESTION": "Board member Viera asked a question",
