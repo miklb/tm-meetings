@@ -285,6 +285,18 @@ test('an empty transcript never claims a meeting', (t) => {
   db.close();
 });
 
+test('a leftover transcript copy without its date does not add the lines twice', (t) => {
+  const f = makeFixture(); t.after(() => f.cleanup());
+  f.meeting({ id: 710, date: '2026-04-16', items: [f.item(1, 'CM26-1')] });
+  f.transcript({ id: 7100, date: '2026-04-16', segments: 3 });
+  f.transcript({ id: 7100, date: 'unknown_date', segments: 3 });
+
+  f.build();
+  const db = f.open();
+  assert.equal(one(db, 'SELECT COUNT(*) AS n FROM transcript_segments WHERE meeting_id = 710').n, 3);
+  db.close();
+});
+
 // ---------------------------------------------------------------------------
 // Videos and offset verification
 // ---------------------------------------------------------------------------

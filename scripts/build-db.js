@@ -448,7 +448,9 @@ function importTranscriptSegments(db, opts) {
   const doInsert = db.transaction(() => {
     for (const f of transcriptFiles) {
       const filename = path.basename(f);
-      const m = filename.match(/processed_transcript_(\d+)_/);
+      // Dated files only, as in the matching above: a leftover copy without its
+      // date would add every line of the meeting a second time.
+      const m = filename.match(/processed_transcript_(\d+)_\d{4}-\d{2}-\d{2}\.json/);
       if (!m) continue;
       const transcriptId = m[1];
 
