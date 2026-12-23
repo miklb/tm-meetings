@@ -2,7 +2,7 @@
   COMPONENT: topbar — utility bar: next-meeting civic hook + utility nav links.
 
   The next-meeting slot sources from a meetings JSON/calendar feed at build time.
-  Utility links default to Newsletter / Donate (CTA) / Tip line.
+  Utility links default to Newsletter / Support (CTA) / Tip line.
 
   Params:
    • nextMeetingDate      (string, optional) — ISO 8601 date
@@ -13,7 +13,7 @@
 {% macro topbar(nextMeetingDate="", nextMeetingFormatted="", nextMeetingHref="/tampa-city-council/agendas/", links=[]) %}
 {%- set defaultLinks = [
   { label: "Newsletter", href: "#newsletter", cta: false },
-  { label: "Donate",     href: "/donate/",    cta: true  },
+  { label: "Support",    href: "/donate/",    cta: true  },
   { label: "Tip line",   href: "/tips/",      cta: false }
 ] -%}
 {%- set navLinks = links if links.length else defaultLinks -%}
