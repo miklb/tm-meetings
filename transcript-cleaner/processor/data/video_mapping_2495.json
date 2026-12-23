@@ -11,7 +11,19 @@
       "duration": "PT1H51M53S",
       "stream_started_at": "2023-08-24T12:56:54Z",
       "stream_ended_at": "2023-08-24T14:48:54Z",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 492,
+      "offset_source": "stream_start",
+      "drift_check": {
+        "checked_at": "2026-12-23T18:26:05Z",
+        "samples": [
+          {
+            "at": "10:42:54AM",
+            "off_by": 2.2,
+            "lines": 6
+          }
+        ]
+      }
     },
     {
       "video_id": "mfwVgym46m0",

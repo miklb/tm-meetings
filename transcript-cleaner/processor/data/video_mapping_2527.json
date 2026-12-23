@@ -62,7 +62,19 @@
           "timestamp": "02:39:38",
           "seconds": 9578
         }
-      ]
+      ],
+      "offset_seconds": 304,
+      "offset_source": "stream_start",
+      "drift_check": {
+        "checked_at": "2026-12-23T18:48:18Z",
+        "samples": [
+          {
+            "at": "11:42:09AM",
+            "off_by": 2.2,
+            "lines": 7
+          }
+        ]
+      }
     }
   ]
 }
