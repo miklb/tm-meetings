@@ -5,10 +5,10 @@ Re-case every raw transcript: data/transcripts/*.json -> data/processed/*.json.
 Nothing is downloaded and the City's text is untouched; only capitals change.
 Each file is replaced in one step, so stopping partway leaves every transcript
 whole, and --resume picks up where it stopped. It uses two cores (--threads).
-To keep it out of the way of other work on a laptop, run it on the efficiency
-cores in the background:
+To keep it out of the way of other work on a laptop, run it at low priority
+(about an hour; `taskpolicy -b` is cooler still, and four times as slow):
 
-    taskpolicy -b venv/bin/python reprocess_all_transcripts.py
+    taskpolicy -c utility nice venv/bin/python reprocess_all_transcripts.py
 
 Usage:
     venv/bin/python reprocess_all_transcripts.py              # all transcripts
