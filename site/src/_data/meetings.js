@@ -65,9 +65,10 @@ module.exports = function () {
   // ------------------------------------------------------------------
   // Archive = everything except the latest date (featured on the homepage),
   // grouped by year for the homepage year nav.
-  // Pre-2025 transcript-only imports are hidden until re-processed.
+  // The archive starts with the current council term; the few older
+  // transcripts keep their pages but aren't listed.
   // ------------------------------------------------------------------
-  const ARCHIVE_CUTOFF = '2025-01-01';
+  const ARCHIVE_CUTOFF = '2023-05-01';
   for (const m of all) m.listed = m.date >= ARCHIVE_CUTOFF;
   const archiveYears = [];
   const archiveByYear = {};

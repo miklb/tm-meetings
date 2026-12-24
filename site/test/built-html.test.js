@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import Database from 'better-sqlite3';
 
 const SITE = path.resolve(new URL('..', import.meta.url).pathname);
 const OUT = path.join(SITE, '_site');
@@ -148,6 +149,16 @@ if (!fs.existsSync(DB)) {
     const listed = new Set(locs.filter((l) => l.startsWith('/meetings/')));
     assert.deepEqual([...listed].sort(), [...linked].sort());
     for (const p of pages.filter((x) => x.url.startsWith('/boards/'))) assert.ok(locs.includes(p.url), p.url);
+  });
+
+  test('the homepage lists every meeting since the council term began, and none before', () => {
+    const home = pages.find((p) => p.url === '/').html;
+    const linked = new Set([...home.matchAll(/href="\/meetings\/(\d+)\/"/g)].map((m) => Number(m[1])));
+    const db = new Database(DB, { readonly: true });
+    const rows = db.prepare('SELECT id, date FROM meetings WHERE item_count > 0 OR transcript_source_id IS NOT NULL').all();
+    db.close();
+    const wrong = rows.filter((m) => linked.has(m.id) !== (m.date >= '2023-05-01')).map((m) => `${m.id} ${m.date}`);
+    assert.deepEqual(wrong, []);
   });
 
   test('sitemap dates are valid, not in the future, and not all the build date', () => {
