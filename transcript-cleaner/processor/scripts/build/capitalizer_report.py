@@ -15,14 +15,12 @@ and compares the result with the baseline processed transcripts:
 Usage (from transcript-cleaner/processor/):
     venv/bin/python scripts/build/capitalizer_report.py                 # all transcripts, temp dir
     venv/bin/python scripts/build/capitalizer_report.py --year 2026 --limit 5
-    venv/bin/python scripts/build/capitalizer_report.py --out /tmp/preview --gliner
+    venv/bin/python scripts/build/capitalizer_report.py --out /tmp/preview --no-tagger
 """
 
 import argparse
 import collections
-import contextlib
 import glob
-import io
 import json
 import re
 import sys
@@ -34,6 +32,7 @@ PROCESSOR_DIR = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROCESSOR_DIR))
 
 from src.capitalize_transcript import TranscriptCapitalizer  # noqa: E402
+from src.word_list import is_ordinary  # noqa: E402
 
 RAW_DIR = PROCESSOR_DIR / 'data' / 'transcripts'
 BASELINE_DIR = PROCESSOR_DIR / 'data' / 'processed'
@@ -50,17 +49,9 @@ FAILURE_CLASSES = {
 }
 
 
-def load_common_words():
-    try:
-        with open('/usr/share/dict/words', encoding='utf-8', errors='ignore') as f:
-            return {w.strip() for w in f if w.strip().isalpha() and w.strip().islower()}
-    except OSError:
-        return set()
-
-
 def known_entity_words(cap):
     words = set()
-    for src in (cap.standard_lookup, cap.agenda_entities, cap.known_surnames, cap.context_surnames):
+    for src in (cap.standard_lookup, cap.phrases, cap.agenda_words, cap.known_surnames, cap.context_surnames):
         for k in src:
             for w in re.split(r"[^a-z']+", k.lower()):
                 if w:
@@ -73,7 +64,7 @@ def known_entity_words(cap):
     return words
 
 
-def metrics(files, common, known):
+def metrics(files, known):
     counts = collections.Counter()
     examples = collections.defaultdict(list)
     overcap = collections.Counter()
@@ -97,7 +88,7 @@ def metrics(files, common, known):
                 if before and before[-1] in '.!?"':
                     continue
                 w = m.group(1)
-                if w.lower() in common and w.lower() not in known:
+                if is_ordinary(w.lower()) and w.lower() not in known:
                     overcap[w] += 1
                     overcap_ex.setdefault(w, t[max(0, m.start() - 30):m.end() + 30].replace('\n', ' '))
     return segments, counts, examples, overcap, overcap_ex
@@ -109,7 +100,7 @@ def main():
     ap.add_argument('--baseline', type=Path, default=BASELINE_DIR, help='directory to compare against')
     ap.add_argument('--year', default=None, help='only transcripts from this year')
     ap.add_argument('--limit', type=int, default=None, help='only the first N transcripts')
-    ap.add_argument('--gliner', action='store_true', help='run with GLiNER on (slow)')
+    ap.add_argument('--no-tagger', action='store_true', help='lists only, without the case tagger')
     ap.add_argument('--sample', type=int, default=200, help='changed segments to write to diff-sample.txt')
     args = ap.parse_args()
 
@@ -125,19 +116,13 @@ def main():
     out_dir = args.out or Path(tempfile.mkdtemp(prefix='capitalizer-preview-'))
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    with contextlib.redirect_stdout(io.StringIO()):
-        cap = TranscriptCapitalizer(use_gliner=args.gliner)
-    print(f"Capitalizer: {len(cap.agenda_entities)} agenda/roster entities, "
-          f"{len(cap.known_surnames)} standalone surnames, {len(cap.standard_lookup)} standard, "
-          f"{len(cap.streets)} streets, {len(cap.neighborhoods)} neighborhoods, GLiNER={'on' if args.gliner else 'off'}")
-
+    cap = TranscriptCapitalizer(use_tagger=not args.no_tagger)
     started = time.time()
     pairs = []
     for raw in raw_files:
         with open(raw) as f:
             data = json.load(f)
-        with contextlib.redirect_stdout(io.StringIO()):
-            result = cap.process_transcript(data)
+        result = cap.process_transcript(data)
         stem = raw.name.replace('transcript_', 'processed_transcript_')
         out_file = out_dir / stem
         with open(out_file, 'w') as f:
@@ -148,12 +133,11 @@ def main():
     print(f"Processed {len(raw_files)} transcripts in {time.time() - started:.0f}s -> {out_dir}")
     print(f"Baseline pairs: {len(pairs)}\n")
 
-    common = load_common_words()
     known = known_entity_words(cap)
     base_files = [b for b, _ in pairs]
     new_files = [n for _, n in pairs]
-    b_segments, b_counts, b_ex, b_over, b_over_ex = metrics(base_files, common, known)
-    n_segments, n_counts, n_ex, n_over, n_over_ex = metrics(new_files, common, known)
+    b_segments, b_counts, b_ex, b_over, b_over_ex = metrics(base_files, known)
+    n_segments, n_counts, n_ex, n_over, n_over_ex = metrics(new_files, known)
 
     print(f"{'failure class':45} {'baseline':>9} {'preview':>9}")
     for name in FAILURE_CLASSES:

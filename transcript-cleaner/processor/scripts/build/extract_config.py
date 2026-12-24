@@ -15,8 +15,13 @@ Usage:
 import json
 import re
 import argparse
+import sys
 from pathlib import Path
 from collections import Counter
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from src.word_list import dictionary_names, is_ordinary  # noqa: E402
 
 # Common English words that happen to be 2-5 chars uppercase in ALL CAPS text.
 # These are NOT acronyms — exclude them from auto-detection.
@@ -66,15 +71,6 @@ MEETING_FALSE_POSITIVES = {
     'red', 'cat', 'sat', 'tag', 'rise', 'pipes', 'epic',
     'algo', 'rez', 'mx',
 }
-
-
-def _load_lowercase_words() -> set:
-    """Ordinary English words (lowercase dictionary entries only)."""
-    try:
-        with open('/usr/share/dict/words', encoding='utf-8', errors='ignore') as f:
-            return {w.strip() for w in f if w.strip().isalpha() and w.strip().islower()}
-    except OSError:
-        return set()
 
 
 def extract_acronyms_from_agendas(agenda_dir: Path, min_meetings: int = 2):
@@ -127,16 +123,14 @@ def extract_acronyms_from_agendas(agenda_dir: Path, min_meetings: int = 2):
                 acronym_meetings.setdefault(lower, set()).add(meeting_id)
 
     # Case evidence for every candidate: capitals vs. any other casing
+    written = Counter(word for _, texts in texts_by_meeting for text in texts
+                      for word in re.findall(r'\w+', text))
+    totals = Counter()
+    for word, n in written.items():
+        totals[word.lower()] += n
     for lower in acronym_meetings:
-        upper_rx = re.compile(r'\b' + re.escape(lower.upper()) + r'\b')
-        any_rx = re.compile(r'\b' + re.escape(lower) + r'\b', re.IGNORECASE)
-        upper = other = 0
-        for _, texts in texts_by_meeting:
-            for text in texts:
-                u = len(upper_rx.findall(text))
-                upper += u
-                other += len(any_rx.findall(text)) - u
-        case_counts[lower] = [upper, other]
+        upper = written[lower.upper()]
+        case_counts[lower] = [upper, totals[lower] - upper]
 
     # Keep only acronyms appearing in enough meetings
     discovered = set()
@@ -200,12 +194,6 @@ def extract_neighborhoods_from_geojson(path: Path, field: str | None) -> set:
         data = json.load(f)
     features = data.get('features', data if isinstance(data, list) else [])
     candidates = [field] if field else ['AssocLabel', 'name', 'NAME', 'Neighborhood']
-    common = set()
-    try:
-        with open('/usr/share/dict/words', encoding='utf-8', errors='ignore') as f:
-            common = {w.strip() for w in f if w.strip().isalpha() and w.strip().islower()}
-    except OSError:
-        pass
     # Boundary datasets label some polygons with an association name, a
     # status, or several names at once — keep only what reads as a place.
     junk = ('association', 'crimewatch', 'not organized', 'inc', 'partnership',
@@ -222,7 +210,7 @@ def extract_neighborhoods_from_geojson(path: Path, field: str | None) -> set:
             name = re.sub(r'\s+\d+$', '', name)          # "east tampa 1"
             if not name or any(j in name for j in junk):
                 continue
-            if ' ' not in name and (name in common or len(name) < 4):
+            if ' ' not in name and (is_ordinary(name) or len(name) < 4):
                 continue
             names.add(name)
     return names
@@ -253,16 +241,17 @@ def merge_config(config_file: Path, discovered_acronyms: set,
         print("  No new acronyms discovered")
 
     merged = existing | discovered_acronyms
-    words = _load_lowercase_words()
     allow = set(w.lower() for w in config.get('acronym_allowlist', []))
     dropped = set()
     for a in sorted(merged):
         if a in allow:
             continue
         upper, other = (case_counts or {}).get(a, [0, 0])
-        if a in words:
-            # An ordinary word needs positive evidence
-            keep = upper >= 3 and upper >= 3 * max(other, 1)
+        if is_ordinary(a) or a in dictionary_names():
+            # Agendas write FAR, CUP and SHIP; people say "how far", "a cup of
+            # coffee" and "the pirate ship". Only acronym_allowlist can admit
+            # an ordinary word.
+            keep = False
         else:
             # Anything else is out only on counter-evidence: the agendas
             # write it in mixed case more than a third of the time ("Ybor",

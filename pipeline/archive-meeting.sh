@@ -298,7 +298,7 @@ if [[ -f "$PROCESSED_FILE" ]]; then
     echo "Already exists: $PROCESSED_FILE — skipping capitalize."
 else
     STEP_START=$(date +%s)
-    echo "This typically takes 2-5 minutes (GLiNER model loading)..."
+    echo "This typically takes about 10 seconds..."
     (
         cd "$PROCESSOR_DIR"
         run "$VENV_PYTHON" src/capitalize_transcript.py "$RAW_FILE" "$PROCESSED_FILE"

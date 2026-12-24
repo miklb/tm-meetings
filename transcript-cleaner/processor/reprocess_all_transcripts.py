@@ -1,145 +1,84 @@
 #!/usr/bin/env python3
 """
-Re-process all raw transcripts with the capitalizer (entity lists + rules;
-GLiNER only with --gliner).
-Input: data/transcripts/*.json (ALL CAPS)
-Output: data/processed/*.json (properly capitalized)
+Re-case every raw transcript: data/transcripts/*.json -> data/processed/*.json.
+
+Nothing is downloaded and the City's text is untouched; only capitals change.
+Each file is replaced in one step, so stopping partway leaves every transcript
+whole, and --resume picks up where it stopped. It uses two cores (--threads).
+To keep it out of the way of other work on a laptop, run it at low priority
+(about an hour; `taskpolicy -b` is cooler still, and four times as slow):
+
+    taskpolicy -c utility nice venv/bin/python reprocess_all_transcripts.py
 
 Usage:
-    python3 reprocess_all_transcripts.py              # all transcripts
-    python3 reprocess_all_transcripts.py --year 2026  # 2026 only
+    venv/bin/python reprocess_all_transcripts.py              # all transcripts
+    venv/bin/python reprocess_all_transcripts.py --year 2026  # one year
+    venv/bin/python reprocess_all_transcripts.py --resume     # skip those done since the lists changed
 """
 
 import argparse
 import json
-import logging
 import os
-from datetime import date
+import re
+import sys
+import time
 from pathlib import Path
-from src.capitalize_transcript import TranscriptCapitalizer
 
-# data/ lives beside this script, whatever the working directory
+from src.capitalize_transcript import TranscriptCapitalizer, WordsChangedError
+
 PROCESSOR_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROCESSOR_DIR / 'data'
+# Anything newer than these is up to date
+_INPUTS = [PROCESSOR_DIR / 'src' / 'capitalize_transcript.py', DATA_DIR / 'agenda_vocabulary.json',
+           DATA_DIR / 'capitalization_config.json', DATA_DIR / 'roster_entities.json']
 
-logger = logging.getLogger(__name__)
+
+def output_for(raw: Path) -> Path:
+    """The processed file for a raw one. A raw file saved without its date
+    goes to the dated processed file for the same transcript, if there is one."""
+    target = DATA_DIR / 'processed' / f'processed_{raw.name}'
+    if 'unknown_date' in raw.name:
+        number = re.match(r'transcript_(\d+)_', raw.name).group(1)
+        dated = sorted((DATA_DIR / 'processed').glob(f'processed_transcript_{number}_20*.json'))
+        if dated:
+            return dated[0]
+    return target
+
 
 def main():
-    parser = argparse.ArgumentParser(description='Re-capitalise transcripts')
-    parser.add_argument('--year', help='Only process transcripts for this year (e.g. 2026)')
-    parser.add_argument('--gliner', action='store_true',
-                        help='Also run GLiNER NER (slow; off by default since 2026-09-09)')
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--year', help='only transcripts from this year')
+    parser.add_argument('--threads', type=int, default=2, help='cores the case tagger may use (default 2)')
+    parser.add_argument('--no-tagger', action='store_true', help='lists only, without the case tagger')
+    parser.add_argument('--resume', action='store_true', help='skip transcripts already re-cased')
     args = parser.parse_args()
 
-    # Set up logging to a reprocess-specific log file (not per-meeting)
-    import logging
-    from pathlib import Path
-    log_dir = DATA_DIR / 'logs'
-    log_dir.mkdir(parents=True, exist_ok=True)
-    timestamp = date.today().isoformat()
-    log_path = log_dir / f"reprocess_{args.year or 'all'}_{timestamp}.log"
+    files = [f for f in sorted((DATA_DIR / 'transcripts').glob('transcript_*.json'))
+             if re.match(r'transcript_\d+_', f.name) and (not args.year or f'_{args.year}-' in f.name)]
+    if args.resume:
+        newest = max(f.stat().st_mtime for f in _INPUTS)
+        files = [f for f in files if not (output_for(f).exists() and output_for(f).stat().st_mtime > newest)]
+    print(f"{len(files)} transcripts to re-case", flush=True)
+    capitalizer = TranscriptCapitalizer(use_tagger=not args.no_tagger, threads=args.threads)
 
-    root = logging.getLogger()
-    root.handlers.clear()
-    root.setLevel(logging.DEBUG)
-    fh = logging.FileHandler(log_path, mode='a', encoding='utf-8')
-    fh.setLevel(logging.DEBUG)
-    fh.setFormatter(logging.Formatter(
-        '%(asctime)s [%(levelname)-8s] %(name)s: %(message)s',
-        datefmt='%Y-%m-%d %H:%M:%S',
-    ))
-    root.addHandler(fh)
-    ch = logging.StreamHandler()
-    ch.setLevel(logging.INFO)
-    ch.setFormatter(logging.Formatter('%(message)s'))
-    root.addHandler(ch)
-
-    logger.info("Log file: %s", log_path)
-
-    # Initialize capitalizer
-    logger.info("Loading capitalizer%s...", " (with GLiNER)" if args.gliner else "")
-    capitalizer = TranscriptCapitalizer(use_gliner=args.gliner)
-    logger.info("✓ Capitalizer ready")
-    logger.info("")
-
-    # Find all transcript files
-    transcript_dir = DATA_DIR / 'transcripts'
-    output_dir = DATA_DIR / 'processed'
-    output_dir.mkdir(exist_ok=True)
-
-    all_files = sorted(transcript_dir.glob('transcript_*.json'))
-    if args.year:
-        transcript_files = [f for f in all_files if f'_{args.year}-' in f.name]
-        logger.info("Filtering for year %s: %d of %d files", args.year, len(transcript_files), len(all_files))
-    else:
-        transcript_files = all_files
-
-    if not transcript_files:
-        logger.info("No transcript files found in data/transcripts/")
-        return
-
-    logger.info("Found %d transcript files to process", len(transcript_files))
-    logger.info("")
-
-    # Process each file
-    processed_count = 0
-    skipped_count = 0
-
-    for idx, transcript_file in enumerate(transcript_files, 1):
-        # Skip the test file we created
-        if '--transcript-id' in transcript_file.name:
-            skipped_count += 1
-            continue
-
-        output_file = output_dir / f"processed_{transcript_file.name}"
-
-        logger.info("[%d/%d] Processing %s...", idx, len(transcript_files), transcript_file.name)
-
+    failed, started = [], time.time()
+    for n, raw in enumerate(files, 1):
         try:
-            # Load transcript
-            with open(transcript_file, 'r', encoding='utf-8') as f:
-                transcript = json.load(f)
-
-            # Check if it has the expected structure
-            if 'segments' not in transcript:
-                logger.warning("  ⚠️  Skipping - no 'segments' field")
-                skipped_count += 1
-                continue
-
-            # Process each segment
-            for segment in transcript['segments']:
-                if 'text' in segment:
-                    # Capitalize the text
-                    segment['text'] = capitalizer.capitalize_text(segment['text'])
-
-                if 'speaker' in segment:
-                    # Capitalize the speaker name through the same entity-aware
-                    # path as the text (and as archive-meeting.sh), so intercaps
-                    # roster names like "Cedric McCray" / "LaChone Dock" are
-                    # preserved rather than flattened to "Mccray" / "Lachone".
-                    speaker = segment['speaker'].strip()
-                    if speaker:
-                        segment['speaker'] = capitalizer.capitalize_text(speaker)
-
-            # Save processed transcript
-            with open(output_file, 'w', encoding='utf-8') as f:
-                json.dump(transcript, f, indent=2, ensure_ascii=False)
-
-            logger.info("  ✓ Wrote %d segments to %s", len(transcript['segments']), output_file.name)
-            processed_count += 1
-
-        except Exception as e:
-            logger.error("  ✗ Error: %s", e)
-            skipped_count += 1
+            transcript = json.loads(raw.read_text(encoding='utf-8'))
+            result = capitalizer.process_transcript(transcript)
+        except (WordsChangedError, OSError, json.JSONDecodeError) as error:
+            failed.append(raw.name)
+            print(f"[{n}/{len(files)}] ✗ {raw.name}: {error}", flush=True)
             continue
+        target = output_for(raw)
+        partial = target.with_suffix('.partial')
+        partial.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding='utf-8')
+        os.replace(partial, target)
+        print(f"[{n}/{len(files)}] {target.name} ({len(result['segments'])} segments, "
+              f"{time.time() - started:.0f}s so far)", flush=True)
+    print(f"Done: {len(files) - len(failed)} re-cased, {len(failed)} failed {failed or ''}")
+    return 1 if failed else 0
 
-    logger.info("")
-    logger.info("=" * 50)
-    logger.info("Processing complete!")
-    logger.info("  Processed: %d files", processed_count)
-    logger.info("  Skipped: %d files", skipped_count)
-    logger.info("  Output: data/processed/")
-    logger.info("=" * 50)
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

@@ -45,39 +45,32 @@ echo "  Agenda dir:  $AGENDA_DIR ($AGENDA_COUNT JSON files)"
 echo "  Output dir:  $DATA_DIR"
 echo ""
 
-# Step 1: Extract entities from agendas (people + organizations)
-echo "1/4  Extracting entities from agendas..."
-"$VENV_PYTHON" "$SCRIPT_DIR/extract_agenda_entities.py" \
-    --agenda-dir "$AGENDA_DIR" \
-    --output "$DATA_DIR/hybrid_entity_database.json"
-echo ""
-
-# Step 2: Clean the entity database
-echo "2/4  Cleaning entity database..."
-"$VENV_PYTHON" "$SCRIPT_DIR/clean_entity_database.py" \
-    --input "$DATA_DIR/hybrid_entity_database.json" \
-    --output "$DATA_DIR/hybrid_entity_database.json"
-echo ""
-
-# Step 3: Auto-extract acronyms from agendas into config
-echo "3/5  Extracting acronyms from agendas..."
+# Step 1: acronyms and street names from agendas into config
+echo "1/4  Extracting acronyms from agendas..."
 "$VENV_PYTHON" "$SCRIPT_DIR/extract_config.py" \
     --agenda-dir "$AGENDA_DIR" \
     --config "$DATA_DIR/capitalization_config.json"
 echo ""
 
-# Step 4: Build authoritative name roster from transcript speaker labels
-echo "4/5  Building speaker roster..."
+# Step 2: how the agendas write each word
+echo "2/4  Counting how the agendas write each word..."
+"$VENV_PYTHON" "$SCRIPT_DIR/build_agenda_vocabulary.py" \
+    --agenda-dir "$AGENDA_DIR" \
+    --output "$DATA_DIR/agenda_vocabulary.json"
+echo ""
+
+# Step 3: Build authoritative name roster from transcript speaker labels
+echo "3/4  Building speaker roster..."
 "$VENV_PYTHON" "$SCRIPT_DIR/build_speaker_roster.py" \
     --transcripts "$DATA_DIR/transcripts/*.json" \
     --config "$DATA_DIR/capitalization_config.json" \
     --output "$DATA_DIR/roster_entities.json"
 echo ""
 
-# Step 5: Verify all data files exist
-echo "5/5  Verifying data files..."
+# Step 4: Verify all data files exist
+echo "4/4  Verifying data files..."
 MISSING=0
-for f in standard_entities.json hybrid_entity_database.json capitalization_config.json roster_entities.json; do
+for f in standard_entities.json agenda_vocabulary.json capitalization_config.json roster_entities.json; do
     if [[ -f "$DATA_DIR/$f" ]]; then
         SIZE=$(wc -c < "$DATA_DIR/$f" | tr -d ' ')
         echo "  ✓ $f ($SIZE bytes)"

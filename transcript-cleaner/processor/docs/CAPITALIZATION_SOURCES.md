@@ -216,25 +216,39 @@ Each source should include:
 2. Which sources do you want to prioritize?
 3. Should I create download scripts for the government data sources?
 
-## How the lists are built now (2026-09-09)
+## How it works now (2026-12-23)
 
-The capitalizer is deterministic: it lowercases the clerk's ALL-CAPS text and
-re-capitalizes only what one of these lists knows, plus a small rule chain
-(sentence starts, "I", acronyms, courtesy titles, ambiguous months, street
-addresses). GLiNER NER is off by default — measured on a real meeting it
-title-cased ordinary words ("They", "Business", "Running") and only added
-one-off public commenters.
+The text is lowercased and capitals are put back from lists. Whatever no list
+knows goes to a small local model, the case tagger. Everything runs on this
+machine, the same text always gives the same result, and only the case of
+letters can change: `capitalize_text` raises an error rather than return
+different words.
+
+Before 2026-12-23 a named-entity model (GLiNER) read the agendas and kept only
+what it took for people and organizations. That threw away most places and
+streets and let in junk: "At 10" was a person. Now nothing guesses. The agendas
+are already in mixed case, so the build counts how they write each word.
 
 | List | File | Built by | Rule that keeps it honest |
 |---|---|---|---|
-| Speaker roster | `data/roster_entities.json` | `build_speaker_roster.py` from transcript speaker labels | a first/last name that is an ordinary lowercase dictionary word ("Young") only capitalizes after a title |
-| Agenda people/orgs | `data/hybrid_entity_database.json` | `extract_agenda_entities.py` + `clean_entity_database.py` from `agenda-scraper/data/meeting_*.json` | leading "The" is dropped from org names at load |
-| Acronyms | `capitalization_config.json` → `acronyms` | `extract_config.py` | a candidate must be written in capitals in the agendas ≥ 3× as often as any other way; `acronym_allowlist` overrides |
-| Streets | `capitalization_config.json` → `streets` | `extract_config.py` from house-numbered addresses in agenda items | "<name> Street" is cased only with a house number, a direction, or a listed name |
-| Neighborhoods | `capitalization_config.json` → `neighborhoods` | curated + `extract_config.py --neighborhoods-geojson <boundaries.geojson>` | single ordinary words ("downtown") are skipped |
-| Standard entities | `data/standard_entities.json` | `combine_entity_sources.py` | single entries that are ordinary words ("Mass", "Black", "Chad") are dropped at load; months and US states exempt |
+| Speaker roster | `roster_entities.json` | `build_speaker_roster.py`, from transcript speaker labels | a name that is also an ordinary word ("Young") needs a title in front |
+| Agenda vocabulary | `agenda_vocabulary.json` | `build_agenda_vocabulary.py`, from every scraped agenda | a word must not be ordinary English and must be capitalized 95% of the time |
+| Words kept lowercase | same file, `lowercase` | same script | words the agendas often write in lowercase; the tagger is never followed on them |
+| Acronyms | `capitalization_config.json`, `acronyms` | `extract_config.py` | an ordinary word (FAR, SHIP, ROW) is never one unless it is in `acronym_allowlist` |
+| Civic names | same, `civic_names` | by hand | written exactly as they should appear |
+| Modern words | same, `modern_words` | by hand | ordinary words the 1934 dictionary lacks ("condo"), so they are not taken for names |
+| Streets | same, `streets` | `extract_config.py`, from house-numbered addresses | only a listed name, or one with a number or direction beside it |
+| Neighborhoods | same, `neighborhoods` | by hand and `--neighborhoods-geojson` | single ordinary words ("downtown") are skipped |
+| Standard names | `standard_entities.json` | `combine_entity_sources.py` | single ordinary words ("Mass", "Black") are dropped unless in `name_allowlist` |
 
-`scripts/build/rebuild_all.sh` regenerates the generated files.
-`scripts/build/capitalizer_report.py` shows what any change does to the
-published transcripts before you re-process them; `tests/test_capitalizer.py`
-pins the rules.
+The case tagger (`src/case_tagger.py`) capitalizes far too much on its own, so
+it only gets its way on a word that is not ordinary English, or on an ordinary
+word right beside a name ("Straz Center").
+
+Measured against Whisper's mixed-case text for 106 recordings (52,000 words):
+names capitalized mid-sentence went from 78% to 94%.
+
+To fix a name that keeps coming out wrong, edit `capitalization_config.json`.
+`scripts/build/rebuild_all.sh` regenerates the rest, `reprocess_all_transcripts.py`
+applies it to the archive, and `scripts/build/capitalizer_report.py` shows what a
+change would do first. `tests/test_capitalizer.py` pins the rules.

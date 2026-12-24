@@ -1,5 +1,7 @@
-# Core NLP
-gliner>=0.2.22,<1.0
+# Case tagger
+onnxruntime>=1.20,<2.0
+sentencepiece>=0.2,<1.0
+numpy>=2.0,<3.0
 
 # Web scraping
 beautifulsoup4>=4.12,<5.0

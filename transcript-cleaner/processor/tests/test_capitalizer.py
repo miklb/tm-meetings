@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Capitalizer rules, pinned with the cases that have gone wrong in real
-transcripts. GLiNER is off so the run is fast and deterministic; every
-expectation below comes from the entity lists that ship in data/ (speaker
-roster, agenda entities, config) plus the rule chain in
-src/capitalize_transcript.py.
+transcripts. Every expectation comes from the lists that ship in data/ plus the
+rules in src/capitalize_transcript.py. The case tagger is off except in the
+last tests, which are skipped when its model has not been downloaded.
 
 Run: venv/bin/python -m pytest tests/test_capitalizer.py -q
      (or venv/bin/python tests/test_capitalizer.py)
@@ -25,7 +24,7 @@ def cap():
     global _cap
     if _cap is None:
         with contextlib.redirect_stdout(io.StringIO()):
-            _cap = TranscriptCapitalizer(use_gliner=False)
+            _cap = TranscriptCapitalizer(use_tagger=False)
     return _cap
 
 
@@ -223,6 +222,87 @@ def test_street_rule_cases_only_the_listed_name():
         "A $1 MILLION PLACE HOLDER": "A $1 million place holder",
         "NOT ONLY BAYSHORE BOULEVARD BUT HILLSBOROUGH": "Not only Bayshore Boulevard but Hillsborough",
     })
+
+
+# ──────────────────────────────────────────────
+# The words themselves never change (12/23/26: the street rule had moved
+# numbers and directions in 784 published segments)
+# ──────────────────────────────────────────────
+
+def test_street_rule_never_moves_a_word():
+    check({
+        "COME BACK ON JULY 17 FOR THE ANNUAL STREET NAMING": "Come back on July 17 for the annual street naming",
+        "IT RUNS WEST OF ARMENIA AVENUE": "It runs west of Armenia Avenue",
+        "THE CODE 27-160 IS A SPECIAL STREET SETBACK": "The code 27-160 is a special street setback",
+        "ONE BLOCK WEST OF NORTH ARMENIA AVENUE": "One block west of North Armenia Avenue",
+        "NOW THAT'S PART OF FLORIDA AVENUE": "Now that's part of Florida Avenue",
+        "SOUTH SIDE OF EAST 26TH AVENUE": "South side of East 26th Avenue",
+    })
+
+
+def test_every_word_comes_back_unchanged():
+    from src.capitalize_transcript import same_words
+    for raw in ("GETTING MY PH.D. IN HISTORY", "PRESERVE TAMPA, FLORIDA,'S NATIONAL LANDMARK",
+                "NORTH-SOUTH. IF TAMPA STREET IS ALREADY", "2907 WEST BAY TO BAY BOULEVARD",
+                "RS-50 ON BEACH STREET. AND ON", "ALSO LOCATED WEST OF YALE STREET",
+                "THE ALLEY LYING NORTH OF EMMA STREET", "WITH OFFICES AT 180 FOUNTAIN PARK WAY",
+                "IT'S A REALLY IMPORTANT PLACE. WE"):
+        assert same_words(raw, cap().capitalize_text(raw)), raw
+
+
+# ──────────────────────────────────────────────
+# Names the agendas teach, and junk they no longer do (12/23/26)
+# ──────────────────────────────────────────────
+
+def test_agenda_vocabulary():
+    check({
+        "THE TRAFFIC ON GANDY AND DALE MABRY": "The traffic on Gandy and Dale Mabry",
+        "SHE WORKS AT MACDILL AIR FORCE BASE": "She works at MacDill Air Force Base",
+        "HOW FAR IS THE SHIP FROM THAT ROW": "How far is the ship from that row",
+        "THE ADUS AND SHIP FUNDS": "The ADUs and SHIP funds",
+        "THE PLANNING COMMISSION AND CITY COUNCIL AGREED": "The Planning Commission and City Council agreed",
+        "THE CONDO COMP PLAN": "The condo comp plan",
+    })
+
+
+def test_a_clock_time_is_not_a_person():
+    check({
+        "WE MEET AT 10 A.M.": "We meet at 10 a.m.",
+        "I TOLD THE MAYOR THIS DIRECTLY": "I told the mayor this directly",
+        "OUR ATTORNEY WILL READ THE RULES": "Our attorney will read the rules",
+        "MR. SHELBY HAS ALWAYS BEEN HERE": "Mr. Shelby has always been here",
+        "MS. BURTON ASKED ABOUT IT": "Ms. Burton asked about it",
+    })
+
+
+def test_dotted_acronyms_and_saints():
+    check({
+        "THE U.S. AND D.O.T. RULES": "The U.S. and D.O.T. rules",
+        "ACROSS ST. PETE AND FT. MYERS": "Across St. Pete and Ft. Myers",
+        "IT IS 10 FT. WIDE": "It is 10 ft. wide",
+        "AT 9 A.M. AND I.E. NOW": "At 9 a.m. and i.e. now",
+    })
+
+
+def test_speaker_labels_are_always_names():
+    speaker = cap().capitalize_speaker
+    assert speaker("LACHONE DOCK") == "LaChone Dock"
+    assert speaker("ZELDA QUARTZWORTHY") == "Zelda Quartzworthy"
+
+
+def test_tagger_adds_names_and_nothing_else():
+    import pytest
+    from src import case_tagger
+    if not case_tagger.available():
+        pytest.skip("case tagger model not downloaded")
+    tagged = TranscriptCapitalizer()
+    for raw, expected in {
+        "GOOD MORNING. MY NAME IS STEPHANIE POYNOR": "Good morning. My name is Stephanie Poynor",
+        "ALL IN FAVOR SAY AYE. ITEM NUMBER 9 PLEASE": "All in favor say aye. Item number 9 please",
+        "WALK ACROSS THE STREET TO THE STORE": "Walk across the street to the store",
+        "THE STORMWATER FEE AND THE REZONING": "The stormwater fee and the rezoning",
+    }.items():
+        assert tagged.capitalize_text(raw) == expected
 
 
 # ──────────────────────────────────────────────
