@@ -183,6 +183,7 @@ class TranscriptScraper:
                     current_text.append(line)
 
         close_turn()
+        segments = self._drop_repeat(segments, meeting_id)
 
         return {
             'meeting_id': meeting_id,
@@ -194,6 +195,22 @@ class TranscriptScraper:
             'segment_count': len(segments)
         }
     
+    @staticmethod
+    def _drop_repeat(segments: list, meeting_id: str) -> list:
+        """
+        Keep one copy when the page carries the whole meeting twice, as the
+        City's page for Oct. 23, 2025 (2639) does. Every turn has to come round
+        again exactly, except for the words of the last: the page's footer runs
+        on from the second copy.
+        """
+        half, odd = divmod(len(segments), 2)
+        first, second = segments[:half], segments[half:]
+        if odd or half < 10 or first[:-1] != second[:-1] or any(
+                first[-1][k] != second[-1][k] for k in ('timestamp', 'speaker')):
+            return segments
+        logger.warning(f"Transcript {meeting_id} is on its page twice; kept one copy ({half} turns)")
+        return first
+
     def save_transcript(self, transcript_data: Dict[str, Any], 
                        meeting_date: Optional[str] = None) -> Path:
         """

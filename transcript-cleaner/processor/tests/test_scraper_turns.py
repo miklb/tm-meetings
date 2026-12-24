@@ -99,3 +99,19 @@ def test_header_shapes():
         'TAMPA CITY COUNCIL WORKSHOPS', 'THURSDAY, MAY 25, 2023, 9:00 A.M.')
     assert header('TAMPA CITY COUNCIL', 'AUGUST 8, 2024, 5:01 P.M.') == (
         'TAMPA CITY COUNCIL', 'AUGUST 8, 2024, 5:01 P.M.')
+
+
+def test_a_page_that_carries_the_meeting_twice_keeps_one_copy():
+    copy = [f'9:{m:02d}:00AM >>SPEAKER {m % 3}: LINE {m}.' for m in range(12)]
+    once = parse(*copy)
+    assert len(once) == 12
+    # The page's footer runs on from the last turn of the second copy
+    assert parse(*copy, *copy, 'CITY OF TAMPA (813) 555-0100') == once
+
+
+def test_turns_that_only_look_repetitive_are_all_kept():
+    votes = ['9:00:00AM >> AYE.'] * 8
+    assert len(parse(*votes)) == 8
+    copy = [f'9:{m:02d}:00AM >>SPEAKER {m % 3}: LINE {m}.' for m in range(12)]
+    later = [line.replace('9:', '10:', 1) for line in copy]
+    assert len(parse(*copy, *later)) == 24
