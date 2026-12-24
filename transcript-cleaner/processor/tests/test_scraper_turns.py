@@ -86,6 +86,44 @@ def test_name_and_words_split_over_two_lines_of_the_same_second():
     assert parse('5:42:47PM  >>JANE DOE:', '5:42:49PM  >> SECOND.') == [('5:42:49PM', '', 'SECOND.')]
 
 
+def test_turns_without_am_or_pm_are_turns_of_their_own():
+    assert parse(
+        '11:58:40AM >>THE CHAIR:',
+        'ANY OPPOSED?',
+        '11:59:58   >>JANE DOE:',
+        'NAY.',
+        '12:00:03   >> THE MOTION CARRIES.',
+        '12:59:59>> THANK YOU.',
+        '01:00:04   >>THE CHAIR:',
+        'WE ARE IN RECESS.',
+        '01:00:01   >>> ONE MORE THING.',
+        '01:30:00PM >>THE CHAIR:',
+        'WE ARE BACK.',
+    ) == [
+        ('11:58:40AM', 'THE CHAIR', 'ANY OPPOSED?'),
+        ('11:59:58AM', 'JANE DOE', 'NAY.'),
+        ('12:00:03PM', '', 'THE MOTION CARRIES.'),
+        ('12:59:59PM', '', 'THANK YOU.'),
+        ('01:00:04PM', 'THE CHAIR', 'WE ARE IN RECESS.'),
+        ('01:00:01PM', '', 'ONE MORE THING.'),
+        ('01:30:00PM', 'THE CHAIR', 'WE ARE BACK.'),
+    ]
+
+
+def test_first_turn_without_am_or_pm_goes_by_the_header():
+    assert parse('09:02:10   >>THE CHAIR:', 'GOOD MORNING.') == [('09:02:10AM', 'THE CHAIR', 'GOOD MORNING.')]
+
+
+def test_turns_without_am_or_pm_past_midnight():
+    assert [t for t, _, _ in parse('11:59:50PM >> ONE.', '12:00:10   >> TWO.', '01:05:00   >> THREE.')] == [
+        '11:59:50PM', '12:00:10AM', '01:05:00AM']
+
+
+def test_a_clock_time_in_the_words_does_not_open_a_turn():
+    assert parse('09:05:00AM >> IT WAS CLEARED AT', '20:34:20, FOUR MINUTES LATER.', '10:37:40AM TO WRITE DOWN') == [
+        ('09:05:00AM', '', 'IT WAS CLEARED AT 20:34:20, FOUR MINUTES LATER. 10:37:40AM TO WRITE DOWN')]
+
+
 def test_header_shapes():
     def header(*lines):
         page = ['Tampa City Council - Meeting Transcription Detail', '\u2190 All Transcripts', *lines, 'DISCLAIMER:']

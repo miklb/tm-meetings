@@ -23,8 +23,9 @@ class TranscriptScraper:
     BASE_URL = "https://apps.tampagov.net/cttv_cc_webapp"
 
     # "9:04:21AM   >>ALAN CLENDENIN:" opens a named turn; "9:04:30AM >> SECOND."
-    # opens an unnamed one.
-    TURN_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2}[AP]M)\s+>>+(.*)$')
+    # opens an unnamed one. Some pages stop writing AM and PM partway through
+    # ("03:32:43   >>GUIDO MANISCALCO:"); see _full_time.
+    TURN_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})([AP]M)?\s*>>+(.*)$')
     # A label is all its line holds and ends in a colon. A digit before the colon
     # is a clock time the page broke in two ("STAYING HERE TILL 1:" / "00").
     SPEAKER_LABEL_RE = re.compile(r'^([^:>]*[^:>\d]):$')
@@ -143,6 +144,11 @@ class TranscriptScraper:
         current_speaker = ''
         current_text = []
 
+        # The time a turn without AM or PM is read against: the last turn's, or
+        # the header's for the first
+        header_time = re.search(r'(\d{1,2}):(\d{2})\s*([AP])', meeting_date_time or '')
+        last_time = '{}:{}:00{}M'.format(*header_time.groups()) if header_time else '9:00:00AM'
+
         def close_turn():
             if current_text:
                 segments.append({
@@ -165,14 +171,15 @@ class TranscriptScraper:
 
             elif turn:
                 close_turn()
-                rest = turn.group(2).strip()
+                last_time = self._full_time(turn.group(1), turn.group(2), last_time)
+                rest = turn.group(3).strip()
                 label = self.SPEAKER_LABEL_RE.match(rest)
                 # "5:42:47PM >>JANE DOE:" with no words, then "5:42:47PM >> MAY I
                 # SPEAK?": one turn split over two lines, so the name carries over
                 split_turn = (in_turn and not label and current_speaker and not current_text
-                              and turn.group(1) == current_timestamp)
+                              and last_time == current_timestamp)
                 in_turn = True
-                current_timestamp = turn.group(1)
+                current_timestamp = last_time
                 if not split_turn:
                     current_speaker = label.group(1).strip() if label else ''
                 current_text = [rest] if rest and not label else []
@@ -195,6 +202,27 @@ class TranscriptScraper:
             'segment_count': len(segments)
         }
     
+    @staticmethod
+    def _full_time(clock: str, meridiem: Optional[str], before: str) -> str:
+        """
+        A turn's time with its AM or PM. Where the page left it off, take the
+        one closer to the time before it, on either side: captions can step back
+        a few seconds. Until 2026-12-23 such turns were folded into the last one
+        that had it, two hours of 6/6/24 in a single segment.
+        """
+        if meridiem:
+            return clock + meridiem
+
+        def seconds(value):
+            t = datetime.strptime(value, '%I:%M:%S%p')
+            return t.hour * 3600 + t.minute * 60 + t.second
+
+        def apart(value):
+            gap = abs(seconds(value) - seconds(before))
+            return min(gap, 86400 - gap)
+
+        return min((clock + 'AM', clock + 'PM'), key=apart)
+
     @staticmethod
     def _drop_repeat(segments: list, meeting_id: str) -> list:
         """
