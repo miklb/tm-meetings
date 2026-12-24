@@ -11,7 +11,19 @@
       "duration": "PT3H43M47S",
       "stream_started_at": "2023-05-04T12:58:55Z",
       "stream_ended_at": "2023-05-04T16:42:55Z",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 392,
+      "offset_source": "stream_start",
+      "drift_check": {
+        "checked_at": "2026-12-23T17:01:41Z",
+        "samples": [
+          {
+            "at": "12:39:15PM",
+            "off_by": -0.0,
+            "lines": 9
+          }
+        ]
+      }
     }
   ]
 }

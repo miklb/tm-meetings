@@ -42,7 +42,19 @@
           "timestamp": "2:32:00",
           "seconds": 9120
         }
-      ]
+      ],
+      "offset_seconds": 394,
+      "offset_source": "stream_start",
+      "drift_check": {
+        "checked_at": "2026-12-23T19:01:36Z",
+        "samples": [
+          {
+            "at": "12:29:54PM",
+            "off_by": 1.4,
+            "lines": 12
+          }
+        ]
+      }
     },
     {
       "video_id": "BfBnkrr9s4o",

@@ -32,7 +32,19 @@
           "timestamp": "0:47:00",
           "seconds": 2820
         }
-      ]
+      ],
+      "offset_seconds": 800,
+      "offset_source": "stream_start",
+      "drift_check": {
+        "checked_at": "2026-12-23T19:04:15Z",
+        "samples": [
+          {
+            "at": "9:47:59AM",
+            "off_by": 1.4,
+            "lines": 6
+          }
+        ]
+      }
     },
     {
       "video_id": "H550Iid1u8I",

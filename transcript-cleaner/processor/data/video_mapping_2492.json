@@ -11,7 +11,50 @@
       "duration": "PT4H47M15S",
       "stream_started_at": "2023-08-14T20:57:17Z",
       "stream_ended_at": "2023-08-15T01:44:40Z",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 448,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "8:33:11PM",
+          "offset_seconds": 443
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T18:23:21Z",
+        "samples": [
+          {
+            "at": "5:05:33PM",
+            "off_by": -1.2,
+            "lines": 2
+          },
+          {
+            "at": "7:20:58PM",
+            "off_by": 0.4,
+            "lines": 7
+          },
+          {
+            "at": "8:07:09PM",
+            "off_by": -0.2,
+            "lines": 5
+          },
+          {
+            "at": "8:13:21PM",
+            "off_by": -4.0,
+            "lines": 6
+          },
+          {
+            "at": "8:33:11PM",
+            "off_by": -5.1,
+            "lines": 5
+          },
+          {
+            "at": "9:41:51PM",
+            "off_by": -5.4,
+            "lines": 4
+          }
+        ]
+      }
     }
   ]
 }

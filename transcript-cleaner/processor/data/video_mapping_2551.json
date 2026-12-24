@@ -111,7 +111,40 @@
       "stream_started_at": "2024-06-06T17:27:33Z",
       "stream_ended_at": "2024-06-06T22:56:30Z",
       "transcript_start_time": "01:32:24PM",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 300,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "05:35:27PM",
+          "offset_seconds": 171
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T19:31:00Z",
+        "samples": [
+          {
+            "at": "01:36:14PM",
+            "off_by": -2.8,
+            "lines": 4
+          },
+          {
+            "at": "03:24:12PM",
+            "off_by": -3.5,
+            "lines": 5
+          },
+          {
+            "at": "05:35:27PM",
+            "off_by": -129.1,
+            "lines": 8
+          },
+          {
+            "at": "06:40:12PM",
+            "off_by": -129.8,
+            "lines": 21
+          }
+        ]
+      }
     }
   ]
 }

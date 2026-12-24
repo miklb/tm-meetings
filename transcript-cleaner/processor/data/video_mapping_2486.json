@@ -11,7 +11,49 @@
       "duration": "PT4H10M38S",
       "stream_started_at": "2023-06-15T13:01:43Z",
       "stream_ended_at": "2023-06-15T17:12:28Z",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 284,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "09:58:09AM",
+          "offset_seconds": 279
+        },
+        {
+          "from": "12:58:00PM",
+          "offset_seconds": 285
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T17:40:42Z",
+        "samples": [
+          {
+            "at": "09:06:53AM",
+            "off_by": -3.1,
+            "lines": 5
+          },
+          {
+            "at": "09:58:09AM",
+            "off_by": -4.6,
+            "lines": 4
+          },
+          {
+            "at": "11:33:58AM",
+            "off_by": -4.8,
+            "lines": 4
+          },
+          {
+            "at": "12:25:08PM",
+            "off_by": -1.4,
+            "lines": 7
+          },
+          {
+            "at": "12:58:00PM",
+            "off_by": 1.1,
+            "lines": 4
+          }
+        ]
+      }
     },
     {
       "video_id": "siEt3IL81bk",
@@ -23,7 +65,45 @@
       "stream_started_at": "2023-06-15T17:53:48Z",
       "stream_ended_at": "2023-06-16T00:46:33Z",
       "transcript_start_time": "1:56:59PM",
-      "chapters": []
+      "chapters": [],
+      "offset_seconds": 200,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "02:29:44PM",
+          "offset_seconds": 195
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-23T18:01:50Z",
+        "samples": [
+          {
+            "at": "1:57:03PM",
+            "off_by": -0.0,
+            "lines": 2
+          },
+          {
+            "at": "2:25:21PM",
+            "off_by": 0.1,
+            "lines": 2
+          },
+          {
+            "at": "02:29:44PM",
+            "off_by": -4.4,
+            "lines": 5
+          },
+          {
+            "at": "07:28:22PM",
+            "off_by": -7.7,
+            "lines": 5
+          },
+          {
+            "at": "8:43:11PM",
+            "off_by": -4.8,
+            "lines": 8
+          }
+        ]
+      }
     }
   ]
 }
