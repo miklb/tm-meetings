@@ -45,13 +45,32 @@ is in issue #137._
   975 on 2026-12-23 and the rest that night, checked with
   `scripts/verify-mirrors.js`. `mirror-documents.js <id> ...` skips what is
   already stored, so it can be stopped and restarted.
-- **Video: 127 meetings done, 10 left.** Most were placed from their stream's
+- **Video: 132 meetings done, 5 left.** Most were placed from their stream's
   start time (`choose_backfill_videos.py`, `stream_start.py`), without audio.
-  Recordings shorter than their stream need `scripts/check-video-drift.py`, which
-  listens to samples. YouTube refused those downloads on 2026-12-23 and again on
-  2026-12-29, after four. Do one video at a time and stop at the first refusal:
-  the weekly archive run needs the same downloads. A meeting's videos stay off
-  the site until every part is synced.
+  2025-01-09, 2025-03-27 and 2025-04-24 evening use complete versions the City
+  reposted; the first video's description links to the second. A meeting's videos
+  stay off the site until every part is synced.
+- **The 5 left are paused until the 2027-01-12 archive run:** 2583 (part 2),
+  2592, 2593, 2600 and 2605. Their recordings are shorter than their streams, so
+  they need `scripts/check-video-drift.py`, which listens to samples. So does a
+  repair to 2551 (part 2). YouTube refused those downloads on 2026-12-23, after
+  about 65, and on 2026-12-29, after four. The scripts now ask for less, stop at
+  the first refusal and hold off for five days (`youtube_audio.py`); leave the
+  hold alone. Do a few at a time: the weekly archive run needs the same downloads.
+- **Can't be synced:** 2606 (2025-05-08 special discussion). Its transcript has no
+  clock times.
+- **Missed transcripts from after this range: added 2026-12-29.** Comparing the
+  City's index (`transcript_lookup.py --pages 8 --json`) with the archive turned up
+  five: 2641 (2025-10-30 evening), 2644 (2025-11-13 evening), 2671 (2026-04-14 CRA
+  special call), 2673 (2026-04-23 workshop) and 2674 (2026-04-23 evening). All have
+  video but 2673: part 1 is about a minute shorter than its stream, so it waits
+  with the 5 above.
+- **No City transcript, after this range:** 2025-11-10 special meeting, 2026-01-13,
+  and the CRA meetings of 2026-01-15, 2026-03-06 and 2026-04-09 (the City's page
+  for the last one is blank).
+- **Council and CRA together:** on 2026-05-21 and 2026-08-27 the two met at once,
+  and the transcript and video for one agenda are partly or wholly under the other.
+  `site/src/_data/companions.json` links each page to its companion.
 - **After a pull,** compare item numbers and file numbers with the minutes, and
   pull again under the transcript's type if a transcript is left at a temporary id.
 - **Pull past meetings with `json-scraper.js <id> --type <type>`,** not
