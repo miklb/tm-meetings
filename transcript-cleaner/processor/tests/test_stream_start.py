@@ -9,8 +9,10 @@ from pathlib import Path
 from scripts.build import process_video
 from scripts.build.choose_backfill_videos import choose_range, describe, sync_range
 from scripts.build.match_whisper_to_transcript import calculate_smart_duration
+from src.sync_points import clock_seconds
 from src.youtube_fetcher import YouTubeFetcher
 from src.stream_start import (
+    estimate_offsets,
     choose_videos, disagreement, duration_seconds, expected_offset, is_council_title,
     lost_seconds, seconds_into_stream,
 )
@@ -319,6 +321,35 @@ def test_audit_accepts_an_offset_the_late_listen_has_settled(monkeypatch, tmp_pa
     video["drift_check"] = {"samples": []}
     path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
     assert _audit(monkeypatch, data) == 0
+
+
+def test_audit_accepts_a_recess_cut_out_of_the_video(monkeypatch, tmp_path, capsys):
+    """1/9/25: the City reposted the meeting without its recess, so the video is
+    shorter than the meeting. A sync point where it resumes accounts for that."""
+    data = _data_dir(tmp_path)
+    stamps = [s["timestamp"] for s in json.loads(
+        next((data / "processed").glob("processed_transcript_2477_*.json")).read_text())["segments"]]
+    first, last = clock_seconds(stamps[0]), clock_seconds(stamps[-1])
+    length = last - first - 1200 + 60
+    video = {"video_id": "repost", "title": "TCC 5/18/23", "part": 1, "offset_seconds": 5,
+             "duration": f"PT{length // 3600}H{length % 3600 // 60}M{length % 60}S"}
+    path = data / "video_mapping_2477.json"
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
+    assert _audit(monkeypatch, data) == 1
+    assert "OVERSHOOT" in capsys.readouterr().out
+    video["sync_points"] = [{"from": stamps[-1], "offset_seconds": 5 - 1200}]
+    path.write_text(json.dumps({"meeting_id": 2477, "meeting_date": "2023-05-18", "videos": [video]}))
+    assert _audit(monkeypatch, data) == 0
+
+
+def test_a_recording_a_few_seconds_short_is_still_estimated():
+    """1/30/25 is 21 seconds short: a link into it is out by that at most."""
+    def left(seconds_short):
+        video = {**upload("a", "TCC 5/18/23", "2023-05-18T13:00:00Z", f"PT1H0M{11 + 30 - seconds_short}S"),
+                 "stream_ended_at": "2023-05-18T14:00:30Z", "part": 1}
+        return estimate_offsets({"meeting_date": "2023-05-18", "videos": [video]}, "9:05:00AM")
+    assert left(21) == []
+    assert left(26) == ["part 1, TCC 5/18/23: recording is 26s short"]
 
 
 def _fetcher(live):

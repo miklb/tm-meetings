@@ -34,6 +34,7 @@ DB_PATH = os.path.join(REPO_ROOT, 'data', 'meetings.db')
 
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
 from src.stream_start import MAX_DISAGREEMENT_SECONDS, disagreement  # noqa: E402
+from src.sync_points import offset_at  # noqa: E402
 
 OVERSHOOT_SLACK = 300      # seconds — how far past video end the span may run
 LARGE_OFFSET_THRESHOLD = 1800  # seconds
@@ -177,9 +178,10 @@ def audit(tid=None, check_db=True):
             if part_segments:
                 span = part_segments[-1][1] - part_segments[0][1]
 
-            # (i) overshoot
+            # (i) overshoot, by the offset in force at the last line: a video with
+            # its recess cut out is shorter than the meeting, and a sync point says so
             if offset is not None and span is not None and duration_secs is not None:
-                total = offset + span
+                total = offset_at(v, baseline_secs, part_segments[-1][1]) + span
                 if total > duration_secs + OVERSHOOT_SLACK:
                     over_by = total - duration_secs
                     flags.append(f'OVERSHOOT: offset+span={total}s > duration={duration_secs}s by {over_by}s')

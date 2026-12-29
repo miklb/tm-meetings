@@ -39,9 +39,10 @@ MAX_DISAGREEMENT_SECONDS = 30
 
 # Recordings usually run this much longer than the stream was live (median of 445
 # council streams, 2026-12-22). One further from that than the limit lost time,
-# or its end was cut off.
+# or its end was cut off. A link into it can be out by as much as it lost, so the
+# limit is inside MAX_DISAGREEMENT_SECONDS.
 TYPICAL_EXTRA_SECONDS = 11
-MAX_LOST_SECONDS = 15
+MAX_LOST_SECONDS = 25
 ESTIMATE = "stream_start"
 
 # A line may be stamped a little outside the stream it was said in.
