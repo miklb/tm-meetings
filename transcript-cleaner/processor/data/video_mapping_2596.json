@@ -3,29 +3,21 @@
   "meeting_date": "2025-03-27",
   "videos": [
     {
-      "video_id": "n4RMks8QHQU",
+      "video_id": "YzaRT-ZIVhw",
       "title": "Tampa City Council - 03/27/25",
       "part": 1,
       "session": null,
-      "published_at": "2025-03-28T04:17:00Z",
-      "duration": "PT2H54M55S",
-      "stream_started_at": "2025-03-27T12:57:07Z",
-      "stream_ended_at": "2025-03-27T15:51:46Z",
-      "chapters": [],
-      "offset_seconds": 237,
-      "offset_source": "stream_start"
-    },
-    {
-      "video_id": "P6d3Llb3CF4",
-      "title": "Tampa City Council - Part 2 - 03/27/25",
-      "part": 2,
-      "session": null,
-      "published_at": "2025-03-28T07:55:51Z",
-      "duration": "PT2H12M31S",
-      "stream_started_at": "2025-03-27T17:30:02Z",
-      "stream_ended_at": "2025-03-27T20:04:37Z",
-      "transcript_start_time": "01:36:19PM",
-      "chapters": []
+      "published_at": "2025-03-28T14:48:49Z",
+      "duration": "PT5H18M49S",
+      "replaces": "P6d3Llb3CF4",
+      "offset_seconds": 3,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "01:36:19PM",
+          "offset_seconds": -6286
+        }
+      ]
     }
   ]
 }

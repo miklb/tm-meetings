@@ -87,7 +87,9 @@
           "timestamp": "02:52:07",
           "seconds": 10327
         }
-      ]
+      ],
+      "offset_seconds": 506,
+      "offset_source": "stream_start"
     },
     {
       "video_id": "TcU4G6B9FSM",

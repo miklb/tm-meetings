@@ -3,14 +3,13 @@
   "meeting_date": "2025-04-24",
   "videos": [
     {
-      "video_id": "zkbpAvOyec4",
+      "video_id": "eWcehA3k_cc",
       "title": "Tampa City Council PM - 04/24/25",
       "part": 1,
       "session": "evening",
-      "published_at": "2025-04-25T13:18:59Z",
-      "duration": "PT11H55M1S",
-      "stream_started_at": "2025-04-24T20:56:41Z",
-      "stream_ended_at": "2025-04-25T12:40:39Z",
+      "published_at": "2025-04-25T12:46:02Z",
+      "duration": "PT1H28M1S",
+      "replaces": "zkbpAvOyec4",
       "chapters": [
         {
           "title": "Start of meeting",
@@ -47,7 +46,9 @@
           "timestamp": "01:06:56",
           "seconds": 4016
         }
-      ]
+      ],
+      "offset_seconds": 395,
+      "offset_source": "stream_start"
     }
   ]
 }

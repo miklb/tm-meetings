@@ -52,7 +52,9 @@
           "timestamp": "1:55:40",
           "seconds": 6940
         }
-      ]
+      ],
+      "offset_seconds": 244,
+      "offset_source": "stream_start"
     }
   ]
 }
