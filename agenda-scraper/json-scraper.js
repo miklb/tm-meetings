@@ -309,28 +309,61 @@ async function scrapeWithHTTP(meetingId, meetingType = 'regular', session = null
     }
 }
 
+const MEETING_TYPES = ['regular', 'evening', 'cra', 'workshop', 'special'];
+
+const USAGE = `Usage:
+  node json-scraper.js                       every meeting on the current list
+  node json-scraper.js --date YYYY-MM-DD     only that date's meetings
+  node json-scraper.js <meetingId>           one meeting
+  node json-scraper.js <meetingId> --type T  one past meeting; T is ${MEETING_TYPES.join(', ')}
+
+This only scrapes. To process an agenda, run ./process-agenda.sh instead.`;
+
+/**
+ * Read the command line. Throws on anything it doesn't know, so a stray word
+ * is never scraped as a meeting ID and a bare --date never scrapes them all.
+ */
+function parseArgs(argv) {
+    const opts = { help: false, date: null, type: null, meetingId: null };
+    for (let i = 0; i < argv.length; i++) {
+        const arg = argv[i];
+        if (arg === '--help' || arg === '-h') {
+            opts.help = true;
+        } else if (arg === '--date') {
+            opts.date = argv[++i];
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(opts.date || '')) throw new Error('--date needs a date, YYYY-MM-DD');
+        } else if (arg === '--type') {
+            opts.type = argv[++i];
+            if (!MEETING_TYPES.includes(opts.type)) throw new Error(`--type needs one of ${MEETING_TYPES.join(', ')}`);
+        } else if (!/^\d+$/.test(arg)) {
+            throw new Error(`"${arg}" is not a meeting ID or an option`);
+        } else if (opts.meetingId) {
+            throw new Error('one meeting ID at a time');
+        } else {
+            opts.meetingId = arg;
+        }
+    }
+    return opts;
+}
+
 /**
  * Main function
  */
 async function main() {
-    // Check if a specific meeting ID was provided as command line argument
-    const args = process.argv.slice(2);
-
-    // Check for --date <YYYY-MM-DD> flag
-    const dateArgIndex = args.indexOf('--date');
-    const targetDate = dateArgIndex !== -1 ? args[dateArgIndex + 1] : null;
-
-    // Check for --type <regular|evening|cra|workshop|special> flag — needed for
-    // historical meetings, whose type can't be looked up from the current list
-    const typeArgIndex = args.indexOf('--type');
-    const typeOverride = typeArgIndex !== -1 ? args[typeArgIndex + 1] : null;
-
-    const filteredArgs = args.filter((arg, i) => {
-        if (arg === '--date' || arg === '--type') return false;
-        if (i > 0 && (args[i - 1] === '--date' || args[i - 1] === '--type')) return false;
-        return true;
-    });
-    const specificMeetingId = filteredArgs[0];
+    let opts;
+    try {
+        opts = parseArgs(process.argv.slice(2));
+    } catch (error) {
+        console.error(`Error: ${error.message}\n\n${USAGE}`);
+        process.exitCode = 1;
+        return;
+    }
+    if (opts.help) {
+        console.log(USAGE);
+        return;
+    }
+    // --type is for historical meetings, whose type can't be looked up from the current list
+    const { date: targetDate, type: typeOverride, meetingId: specificMeetingId } = opts;
 
     console.log(`\n🚀 Tampa Agenda Scraper`);
     console.log(`Engine: HTTP\n`);
@@ -412,6 +445,7 @@ if (require.main === module) {
 
 // Export functions for testing
 module.exports = {
+    parseArgs,
     scrapeWithHTTP,
     extractFileNumber,
     formatBackgroundText

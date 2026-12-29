@@ -16,6 +16,14 @@
 # --type T   Meeting type for --id scrapes (regular|evening|cra|workshop|special);
 #            historical IDs can't be type-looked-up and default to regular
 
+# Before anything runs: without this, --help would process today and push it.
+for arg in "$@"; do
+    if [ "$arg" = "--help" ] || [ "$arg" = "-h" ]; then
+        sed -n '/^# Usage:/,/^$/s/^# \{0,1\}//p' "$0"
+        exit 0
+    fi
+done
+
 SKIP_MIRROR=false
 # --no-sync sets this; archive-meeting.sh also passes SYNC=false through the
 # environment when it runs us via agenda-final-check.sh, so the agenda files
