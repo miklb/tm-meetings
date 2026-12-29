@@ -248,3 +248,16 @@ def test_a_video_without_an_offset_never_passes(monkeypatch, tmp_path):
         monkeypatch.setattr(sys, "argv", ["record", "--tid", "9", "--status", "skipped", "--note", "n"])
         record.main()
         assert json.loads(path.read_text())["verification"]["status"] == status
+
+
+def test_verify_offset_drops_an_address_it_could_not_cut_from(monkeypatch, tmp_path):
+    spec = importlib.util.spec_from_file_location("verify_offset", REPO_ROOT / "scripts" / "verify-offset.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    dropped = []
+    monkeypatch.setattr(module, "forget", dropped.append)
+    monkeypatch.setattr(module, "extract_clip", lambda *a: False)
+    seg = {"ts": "9:10:00AM", "secs": 33000, "text": "words"}
+    video = {"video_id": "vid", "offset_seconds": 100, "duration": "PT3H"}
+    result = module.run_candidate(video, 32400, seg, str(tmp_path), False, "https://example.invalid/a")
+    assert (result["ok"], dropped) == (False, ["vid"])

@@ -33,7 +33,7 @@ PROCESSED_DIR = os.path.join(MAPPING_DIR, 'processed')
 
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
 from src.sync_points import offset_at  # noqa: E402
-from src.youtube_audio import REFUSED_EXIT, YouTubeRefused, stream_url  # noqa: E402
+from src.youtube_audio import REFUSED_EXIT, YouTubeRefused, forget, stream_url  # noqa: E402
 
 NON_WORD_RE = re.compile(r'[^A-Z0-9 ]')
 BRACKET_RE = re.compile(r'\[[^\]]*\]')
@@ -316,6 +316,8 @@ def run_candidate(mapping_video, baseline, seg, clip_dir, keep_wav, url):
 
     wav_path = os.path.join(clip_dir, f"clip_{mapping_video['video_id']}_{seg['ts'].replace(':', '')}.wav")
     if not extract_clip(url, clip_start_abs, clip_end_abs, wav_path):
+        # The saved address may have stopped working: let the next run ask for another
+        forget(mapping_video['video_id'])
         return {'ok': False, 'reason': 'ffmpeg extraction failed', 'predicted': predicted}
 
     try:
