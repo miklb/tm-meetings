@@ -1,22 +1,21 @@
 # OnBase date search and gap backfill: notes and prompts
 
 _Written 2026-10-29 from a research session in `~/tampa-monitor`. Everything
-under "Verified" was tested by hand that day with curl. Updated 2026-12-19:
-transcripts are done; agendas are done through 2023. What's left is in issue
-#137._
+under "Verified" was tested by hand that day with curl. Updated 2026-12-29:
+transcripts, agendas and documents are done, and most of the video. What's left
+is in issue #137._
 
-## Status, 2026-12-22
+## Status, 2026-12-29
 
 - **Transcripts: done.** 138 council and CRA transcripts, 2023-05-01 to
-  2025-06-26 (pkeys 2474 to 2613), are in the archive, without video.
+  2025-06-26 (pkeys 2474 to 2613), are in the archive.
   Meeting types come from the page title, with three corrected by hand in
   `scripts/build-db.js`.
 - **Not covered:** 2023-01-20 to 2023-04-30.
 - **No City transcript:** 2023-12-21, 2024-02-01, 2024-07-25, 2024-09-17,
   2024-12-05, 2024-12-12, 2024-12-19.
 - **Agendas, 2023-05-01 to 2023-12-31: done.** 60 OnBase entries. The 975
-  documents, all from 2023-11-16 on, are not mirrored yet; items link the City's
-  copies.
+  documents are all from 2023-11-16 on.
 - **The switch, 2023-11-16.** From that meeting on, OnBase links each item to its
   own page and documents. Earlier agendas are one static page: item numbers,
   file numbers and descriptions, no documents and no agenda packet. They parse
@@ -35,17 +34,24 @@ transcripts are done; agendas are done through 2023. What's left is in issue
   June 8 CRA retreat (2373) posts a schedule with no numbered items. Neither the
   retreat nor the Dec. 7 special discussion (2381) has a City transcript here.
 - **Agendas, 2024: done.** 81 OnBase entries, 15 of them addenda, on
-  2026-12-22. The 8,670 documents are not mirrored yet. 2416 (Feb. 21 workshop
-  addendum) and 138 (Apr. 25 evening) have no agenda.
+  2026-12-22. 2416 (Feb. 21 workshop addendum) and 138 (Apr. 25 evening) have
+  no agenda.
 - **Cancelled:** 2449 and 2451 (2024-09-26), 2446 and 2452 (2024-10-10). Their
   JSON says `cancelled: true`, and `meetings.agenda_type` is `CANCELLED`.
 - **Agendas, 2025-01-01 to 2025-07-16: done.** 43 OnBase entries, 8 of them
   addenda, on 2026-12-22. Every council and CRA transcript since 2023-05-01 that
   has an agenda in OnBase now sits on it.
-- **Documents: not mirrored** for 2023-11-16 to 2025-07-16, 13,811 in all,
-  about 26 GB going by a sample. Run
-  `mirror-documents.js <id> ...` where `agenda-scraper/.env` is. It skips what is
+- **Documents: done.** All 13,811 from 2023-11-16 to 2025-07-16 are mirrored,
+  975 on 2026-12-23 and the rest that night, checked with
+  `scripts/verify-mirrors.js`. `mirror-documents.js <id> ...` skips what is
   already stored, so it can be stopped and restarted.
+- **Video: 127 meetings done, 10 left.** Most were placed from their stream's
+  start time (`choose_backfill_videos.py`, `stream_start.py`), without audio.
+  Recordings shorter than their stream need `scripts/check-video-drift.py`, which
+  listens to samples. YouTube refused those downloads on 2026-12-23 and again on
+  2026-12-29, after four. Do one video at a time and stop at the first refusal:
+  the weekly archive run needs the same downloads. A meeting's videos stay off
+  the site until every part is synced.
 - **After a pull,** compare item numbers and file numbers with the minutes, and
   pull again under the transcript's type if a transcript is left at a temporary id.
 - **Pull past meetings with `json-scraper.js <id> --type <type>`,** not
@@ -201,7 +207,8 @@ both directions. Speaker turns look like
 3. **Transcript ↔ agenda matching** when a date has several pkeys and several
    OnBase meetings (see 2023-08-31, 2023-09-14).
 4. **Video.** YouTube ids and Whisper offset sync for 2023-2024. `--skip-video`
-   first, video as a second pass?
+   first, video as a second pass? _Answered 2026-12-22: a second pass; see
+   Status._
 5. **Volume and cost.** About 2½ years ≈ 200 OnBase meetings and 150+
    transcripts. IMPLEMENTATION_PLAN.md estimates 25-37 GB of documents in R2.
 6. **Politeness.** Batch by month with pauses. No retry storms against OnBase
@@ -237,7 +244,7 @@ both directions. Speaker turns look like
 > strictly date-ordered (2502 = 2023-09-14), so walk a margin past each end.
 
 **3. Prove one historical meeting end to end** _(for the older agenda format;
-done 2026-12-19; start with prompt 4)_
+done 2026-12-19)_
 
 > Using the two tools, archive the 2023-09-07 regular meeting (OnBase 1820,
 > addendum 2021, transcript pkey 2499) with `--skip-video` and no site deploy.
@@ -245,7 +252,8 @@ done 2026-12-19; start with prompt 4)_
 > matching. Don't generate a tm-static agenda post for it. Fix only what's
 > needed for the older format, then stop and summarize before any batch run.
 
-**4. Generate the gap checklist and run batches**
+**4. Generate the gap checklist and run batches** _(no longer needed: the
+agendas and documents through 2025-07-16 are in)_
 
 > Generate `docs/plans/backfill-2023-2025-checklist.md` in the same format as
 > `backfill-2025-checklist.md` for 2024-01-01 to 2025-07-16 (OnBase search;
