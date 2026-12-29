@@ -10,12 +10,15 @@ import logging
 from faster_whisper import WhisperModel
 import sys
 import json
-import shutil
 import subprocess
 import tempfile
 import time
 import os
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
+from src.youtube_audio import (  # noqa: E402
+    REFUSED_EXIT, SetupProblem, YouTubeRefused, find_ytdlp, forget, is_refusal, lookup, record_refusal)
 
 logger = logging.getLogger(__name__)
 
@@ -36,21 +39,6 @@ PINNED_REVISIONS = {
 def model_revision(model_name):
     """Pinned Hugging Face commit for a model size; None (hub `main`) when unpinned."""
     return PINNED_REVISIONS.get(model_name)
-
-
-def _find_ytdlp() -> str:
-    """Resolve yt-dlp, checking the venv bin directory as a fallback."""
-    found = shutil.which("yt-dlp")
-    if found:
-        return found
-    # Check next to the running Python executable (venv bin)
-    venv_candidate = Path(sys.executable).parent / "yt-dlp"
-    if venv_candidate.exists():
-        return str(venv_candidate)
-    raise FileNotFoundError(
-        "yt-dlp not found on PATH or in the venv bin directory. "
-        "Install with: venv/bin/pip install yt-dlp"
-    )
 
 
 # A section download can come back short without yt-dlp failing. On
@@ -96,15 +84,15 @@ def download_audio_sample(video_id, duration=300, start=0):
 
     Uses yt-dlp's --download-sections to only fetch the relevant portion
     of the video, avoiding a full 3-hour download for a 5-minute clip.
-    A download that comes back short is retried like a failed one.
+    A download that comes back short is retried like a failed one. The video
+    is looked up once however many samples are taken (src/youtube_audio.py);
+    raises YouTubeRefused, without a retry, when YouTube turns us away.
     """
     audio_path = tempfile.mktemp(suffix='.mp3')
-    url = f"https://www.youtube.com/watch?v={video_id}"
 
     end = start + duration
-    ytdlp = _find_ytdlp()
     cmd = [
-        ytdlp,
+        find_ytdlp(),
         '--extract-audio',
         '--audio-format', 'mp3',
         '--audio-quality', '5',
@@ -118,20 +106,25 @@ def download_audio_sample(video_id, duration=300, start=0):
     # The full video length, printed once the file is in place (a later stage
     # than the default, so it doesn't turn the run into a simulation): a short
     # video legitimately ends before the window does.
-    cmd += ['--print', 'after_move:duration', '-o', audio_path, url]
+    cmd += ['--print', 'after_move:duration', '-o', audio_path]
 
     # YouTube 403s the client yt-dlp falls back to on an intermittent,
-    # per-URL basis; a fresh attempt re-resolves the download URL and
-    # usually lands (observed 2026-08-17: same command failing and
-    # succeeding minutes apart). A short download gets the same treatment.
+    # per-URL basis; a fresh address usually lands (observed 2026-08-17: same
+    # command failing and succeeding minutes apart). That costs a lookup, so
+    # it is done once. A short download is tried again from the same address.
     attempts = 3
+    looked_up_again = False
     for attempt in range(1, attempts + 1):
         try:
-            done = subprocess.run(cmd, check=True, capture_output=True)
+            done = subprocess.run([*cmd, '--load-info-json', lookup(video_id)], check=True, capture_output=True)
         except subprocess.CalledProcessError as e:
-            stderr_tail = '\n'.join(
-                e.stderr.decode(errors='replace').strip().splitlines()[-4:]
-            )
+            stderr = e.stderr.decode(errors='replace')
+            if is_refusal(stderr):
+                raise record_refusal(video_id) from e
+            if not looked_up_again:
+                forget(video_id)
+                looked_up_again = True
+            stderr_tail = '\n'.join(stderr.strip().splitlines()[-4:])
             if attempt == attempts:
                 print(f"yt-dlp failed after {attempts} attempts; last stderr:\n{stderr_tail}")
                 raise
@@ -237,7 +230,6 @@ NO_SPEECH_EXIT = 4  # the audio came through and nobody spoke in it: listen else
 def main():
     import argparse
     # Import here to avoid circular imports when used as a library
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
     from src.logging_config import setup_logging
 
     parser = argparse.ArgumentParser(
@@ -265,7 +257,14 @@ def main():
     output_file = args.output or f"whisper_{video_id}.json"
 
     # Transcribe
-    segments = transcribe_video(video_id, duration, model_name, start)
+    try:
+        segments = transcribe_video(video_id, duration, model_name, start)
+    except YouTubeRefused as e:
+        logger.error("%s", e)
+        sys.exit(REFUSED_EXIT)
+    except SetupProblem as e:
+        logger.error("%s", e)
+        sys.exit(1)
 
     # The output is process_video.py's cache: an empty one would be reused on
     # every re-run instead of transcribing again.

@@ -48,6 +48,13 @@ npm run archive -- YYYY-MM-DD --dry-run             # show what would run
 npm run archive -- YYYY-MM-DD --no-sync             # no git fast-forward first / commit + push after
 ```
 
+**"YouTube refused the audio":** nothing to fix. The transcript is published
+anyway, and the video links are placed by when each stream started, usually within
+30 seconds. A video that can't be placed that way stays off the site. The run ends by listing
+the dates still waiting; archive each again a few days later, then deploy, and the
+links are measured and checked. Until then nothing here asks YouTube for audio
+("yt-dlp maintenance" below).
+
 Same git sync as the agenda run: fast-forwards first, then commits the transcripts, video mappings and Step 0 agenda files as `data(archive): M/D/YY meeting` and pushes. A failed run leaves its output uncommitted.
 
 **"No meetings found" for a date the meeting definitely happened:** the City
@@ -220,7 +227,9 @@ The one rule that matters: emails must be stored lowercased and trimmed.
 YouTube requires PO tokens now; the setup (2026-08-17) is: yt-dlp **nightly**
 + the bgutil plugin in the processor venv + a token-generator script at
 `~/bgutil-ytdlp-pot-provider` + `~/.config/yt-dlp/config` (node JS runtime).
-Monthly-ish, or whenever downloads start 403ing again:
+The scripts use the venv's copy whether or not it is activated, and stop with an
+error if any of those pieces is missing. They never use Homebrew's yt-dlp, which
+has no token plugin. Monthly-ish, or whenever downloads start 403ing again:
 
 ```
 transcript-cleaner/processor/venv/bin/pip install -U --pre yt-dlp
@@ -232,6 +241,12 @@ cd ~/bgutil-ytdlp-pot-provider && git pull && cd server && npm ci && npx tsc
 check: `venv/bin/yt-dlp -v --simulate <any council video> 2>&1 | grep "PO Token
 Providers"` should list `bgutil:script-node-… (external)`. The download step
 also retries 3× on its own before giving up.
+
+**When YouTube asks us to "confirm you're not a bot"** (12/23/26 and 12/29/26), the
+scripts stop at once and none of them asks again for 5 days. The date is in
+`~/.cache/tampa-meetings/youtube/refused.json`. Let it run out: deleting the file
+early will probably get another refusal. Don't answer it with your Google account's
+cookies; yt-dlp warns that can get the account banned.
 
 ## Rerun transcript sync
 
@@ -258,6 +273,9 @@ python3 scripts/verify-offset.py --tid 2680 --at 3:51:00PM  # measure at a speci
 python3 scripts/audit-video-offsets.py                       # structural audit of ALL mapping files
 python3 scripts/run-offset-verification.py                   # empirical sweep of everything (~1.5h)
 ```
+
+The sweep asks YouTube about every video, so save it for when you need it. It stops
+if YouTube refuses.
 
 Fix = re-run the matcher for that video (see "Rerun transcript sync"); for a
 part ≥2, set its `transcript_start_time` in the mapping first. Results are

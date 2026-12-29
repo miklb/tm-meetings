@@ -22,7 +22,6 @@ import glob
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -34,6 +33,7 @@ PROCESSED_DIR = os.path.join(MAPPING_DIR, 'processed')
 
 sys.path.insert(0, os.path.join(REPO_ROOT, 'transcript-cleaner', 'processor'))
 from src.sync_points import offset_at  # noqa: E402
+from src.youtube_audio import REFUSED_EXIT, YouTubeRefused, stream_url  # noqa: E402
 
 NON_WORD_RE = re.compile(r'[^A-Z0-9 ]')
 BRACKET_RE = re.compile(r'\[[^\]]*\]')
@@ -48,13 +48,6 @@ CLIP_HALF_WINDOW = 90      # seconds either side of predicted position
 # for older videos that only ever had one audio track.
 FORMATS = ['234[language^=en]/234', '233[language^=en]/233',
            'bestaudio[language^=en]/140']
-# The pipeline venv's yt-dlp has lagged the current release and hung on some
-# videos, so a newer system copy is preferred: YT_DLP env var, then the
-# Homebrew binary, then whatever 'yt-dlp' resolves to on PATH.
-YT_DLP_BIN = (os.environ.get('YT_DLP')
-              or ('/opt/homebrew/bin/yt-dlp' if os.path.exists('/opt/homebrew/bin/yt-dlp') else None)
-              or shutil.which('yt-dlp')
-              or 'yt-dlp')
 
 
 def parse_iso_duration(duration_str):
@@ -247,20 +240,6 @@ def pick_at(part_segs, at_secs, segments=None):
     return None
 
 
-def get_direct_url(video_id):
-    for fmt in FORMATS:
-        try:
-            r = subprocess.run(
-                [YT_DLP_BIN, '-q', '--no-warnings', '-g', '-f', fmt,
-                 f'https://www.youtube.com/watch?v={video_id}'],
-                capture_output=True, text=True, timeout=45)
-        except subprocess.TimeoutExpired:
-            continue
-        if r.returncode == 0 and r.stdout.strip():
-            return r.stdout.strip().splitlines()[-1].strip(), fmt
-    return None, None
-
-
 def extract_clip(url, start, end, wav_path):
     start = max(0, start)
     end = max(start + 1, end)
@@ -382,7 +361,12 @@ def verify_part(mapping, segments, video, keep_wav=False, at=None):
     if video.get('offset_seconds') is None:
         return fail('no offset_seconds set on this part (offset never computed)')
 
-    url, fmt = get_direct_url(video['video_id'])
+    try:
+        url, _ = stream_url(video['video_id'], FORMATS)
+    except YouTubeRefused as e:
+        return fail(str(e), refused=True)
+    except RuntimeError as e:
+        return fail(str(e))
     if not url:
         return fail('yt-dlp: no playable stream (video unavailable)')
 
@@ -421,7 +405,8 @@ def main():
                     help='transcript timestamp (e.g. 11:05:19AM) to measure at, instead of auto-picking')
     ap.add_argument('--keep-wav', action='store_true')
     ap.add_argument('--strict', action='store_true',
-                    help='exit 1 if any part is WRONG/NO-MATCH, exit 2 if any is SUSPECT/UNCHECKED')
+                    help='exit 1 if any part is WRONG/NO-MATCH, exit 2 if any is SUSPECT/UNCHECKED, '
+                         'exit 3 if the only trouble is that YouTube refused the audio')
     args = ap.parse_args()
 
     mapping = load_mapping(args.tid)
@@ -436,13 +421,15 @@ def main():
 
     segments = load_segments(args.tid)
     at_secs = parse_ts_to_seconds(args.at) if args.at else None
-    worst = 0
+    worst, refused = 0, False
     for video in videos:
         result = verify_part(mapping, segments, video, keep_wav=args.keep_wav, at=at_secs)
         print(json.dumps(result), flush=True)
         v = result.get('verdict')
         if v in ('WRONG', 'NO-MATCH'):
             worst = max(worst, 2)
+        elif result.get('refused'):
+            refused = True
         elif v in ('SUSPECT', 'UNCHECKED'):
             worst = max(worst, 1)
         drift = result.get('drift')
@@ -451,7 +438,7 @@ def main():
                       else f" ({result.get('reason', '')})"))
         print(summary, file=sys.stderr)
     if args.strict:
-        sys.exit({0: 0, 1: 2, 2: 1}[worst])
+        sys.exit(REFUSED_EXIT if refused and not worst else {0: 0, 1: 2, 2: 1}[worst])
 
 
 if __name__ == '__main__':

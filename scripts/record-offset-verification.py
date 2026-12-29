@@ -6,7 +6,9 @@ in transcript-cleaner/processor/data/video_mapping_<TID>.json.
 build-db.js reads the recorded verdict: a mapping whose verification.status is
 "fail" contributes no videos to the database, so a known-wrong offset never
 reaches the site. "pass" and "skipped" (--skip-verify) import normally; the
-status is there so the operator can see which meetings were never checked.
+status is there so the operator can see which meetings were never checked. A
+meeting with a video that has no offset is recorded as "fail" whatever was asked:
+its links would all start at 0:00.
 
 Usage:
     python3 scripts/record-offset-verification.py --tid 2699 --status pass --audit-rc 0 --verify-rc 0
@@ -45,8 +47,13 @@ def main() -> int:
         print(f"record-offset-verification: {path.name} is not valid JSON: {e}", file=sys.stderr)
         return 1
 
+    status = args.status
+    unplaced = [str(v.get("part", 1)) for v in mapping.get("videos", []) if v.get("offset_seconds") is None]
+    if unplaced:
+        status = "fail"
+
     record = {
-        "status": args.status,
+        "status": status,
         "checked_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
     }
     if args.audit_rc is not None:
@@ -58,7 +65,9 @@ def main() -> int:
     mapping["verification"] = record
 
     path.write_text(json.dumps(mapping, indent=2) + "\n")
-    print(f"record-offset-verification: {path.name} verification={args.status}")
+    why = f" (no offset for part {', '.join(unplaced)})" if unplaced else ""
+    print(f"record-offset-verification: {path.name} verification={status}{why}"
+          + ("; its videos stay off the site" if status == "fail" else ""))
     return 0
 
 

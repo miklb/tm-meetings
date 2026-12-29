@@ -94,6 +94,10 @@ def main():
             except Exception as e:
                 result = {'ok': False, 'reason': f'exception: {e}'}
 
+            if result.get('refused'):
+                log(f"stopping, nothing recorded for it: {result.get('reason')}")
+                return
+
             result.setdefault('tid', tid)
             result.setdefault('video_id', video_id)
             result.setdefault('part', part)

@@ -63,6 +63,7 @@ DRY_RUN=false
 SYNC=true
 MEETING_TYPE=""
 LOOKUP_PAGES=1
+REFUSED_NOTE="YouTube refused the audio"
 
 # shellcheck source=git-sync.sh
 . "$SCRIPT_DIR/git-sync.sh"
@@ -135,6 +136,18 @@ run() {
     else
         "$@"
     fi
+}
+
+# Meetings whose links still wait for audio, this run's or an earlier one's.
+list_unmeasured() {
+    local waiting mapping
+    waiting=$(grep -l "\"note\": \"$REFUSED_NOTE\"" "$PROCESSOR_DIR"/data/video_mapping_*.json 2>/dev/null) || return 0
+    echo "Video links not checked, because YouTube refused the audio. To check them,"
+    echo "a few days on:"
+    while IFS= read -r mapping; do
+        sed -n 's/^  "meeting_date": "\(.*\)",*$/  npm run archive -- \1/p' "$mapping"
+    done <<< "$waiting" | sort -u
+    echo ""
 }
 
 elapsed() {
@@ -249,6 +262,7 @@ if [[ -z "$PKEY" ]]; then
             exit 1
         fi
         echo ""
+        list_unmeasured
         git_sync_finish_archive "$DATE" "${ALL_PKEYS[@]}"
         exit 0
     fi
@@ -312,6 +326,8 @@ if ! $DRY_RUN && [[ ! -f "$PROCESSED_FILE" ]]; then
     exit 1
 fi
 
+AUDIO_REFUSED=false
+
 # ── Step 3: Video pipeline (YouTube + Whisper + gap detection) ─────────────────
 if $SKIP_VIDEO; then
     step 3 "Video pipeline — SKIPPED (--skip-video)"
@@ -330,10 +346,17 @@ else
     fi
 
     STEP_START=$(date +%s)
+    VIDEO_RC=0
     (
-        cd "$PROCESSOR_DIR"
+        cd "$PROCESSOR_DIR" &&
         run "$VENV_PYTHON" scripts/build/process_video.py "${VIDEO_ARGS[@]}"
-    )
+    ) || VIDEO_RC=$?
+    # 3: YouTube refused the audio. The transcript goes out anyway (Step 3b).
+    if [[ $VIDEO_RC -eq 3 ]]; then
+        AUDIO_REFUSED=true
+    elif [[ $VIDEO_RC -ne 0 ]]; then
+        exit "$VIDEO_RC"
+    fi
     echo "Done ($(elapsed "$STEP_START"))"
 fi
 
@@ -347,6 +370,11 @@ fi
 # The verdict is recorded in the mapping file (verification.status) so that
 # build-db.js skips a failed meeting's videos even if the DB is rebuilt later
 # by some other run; the matcher clears the record when it saves a new offset.
+#
+# When YouTube refuses the audio (exit 3 from any of these) that is no reason to
+# hold back the transcript. If the audit passes, the videos go out too, recorded as
+# skipped with a note; if it doesn't, they stay off and the transcript goes alone.
+# Archiving the same date again later measures them.
 if $SKIP_VIDEO; then
     step 3b "Verify offsets — SKIPPED"
 elif $SKIP_VERIFY; then
@@ -361,12 +389,21 @@ else
     # there it finds where it stopped and saves a sync point, which the checks
     # below then measure against. Not being able to listen is only reported: the
     # start-time comparison and the mid-meeting listen are the gate.
-    run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/check-video-drift.py" --tid "$PKEY" --late-first --write ||
+    $AUDIO_REFUSED ||
+        run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/check-video-drift.py" --tid "$PKEY" --late-first --write ||
         echo "WARNING: could not check the end of every video of $PKEY"
     run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/audit-video-offsets.py" --tid "$PKEY" --strict || AUDIT_RC=$?
-    run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/verify-offset.py" --tid "$PKEY" --strict || VERIFY_RC=$?
+    $AUDIO_REFUSED ||
+        run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/verify-offset.py" --tid "$PKEY" --strict || VERIFY_RC=$?
+    [[ $VERIFY_RC -eq 3 ]] && AUDIO_REFUSED=true
     echo "Done ($(elapsed "$STEP_START"))"
-    if [[ $AUDIT_RC -ne 0 || $VERIFY_RC -ne 0 ]]; then
+    if $AUDIO_REFUSED; then
+        echo "WARNING: YouTube refused the audio for transcript $PKEY; its video links were not checked."
+        STATUS=skipped
+        [[ $AUDIT_RC -eq 0 ]] || STATUS=fail
+        run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/record-offset-verification.py" \
+            --tid "$PKEY" --status "$STATUS" --audit-rc "$AUDIT_RC" --note "$REFUSED_NOTE"
+    elif [[ $AUDIT_RC -ne 0 || $VERIFY_RC -ne 0 ]]; then
         run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/record-offset-verification.py" \
             --tid "$PKEY" --status fail --audit-rc "$AUDIT_RC" --verify-rc "$VERIFY_RC"
         echo ""
@@ -380,7 +417,7 @@ else
         echo "  Bypass (not recommended): --skip-verify"
         exit 1
     fi
-    run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/record-offset-verification.py" \
+    $AUDIO_REFUSED || run "$VENV_PYTHON" "$PROJECT_ROOT/scripts/record-offset-verification.py" \
         --tid "$PKEY" --status pass --audit-rc "$AUDIT_RC" --verify-rc "$VERIFY_RC"
 fi
 
@@ -433,4 +470,5 @@ fi
 
 # ── Git sync: commit + push what this run wrote ───────────────────────────────
 echo ""
+$SKIP_SITE || list_unmeasured
 git_sync_finish_archive "$DATE" "$PKEY"

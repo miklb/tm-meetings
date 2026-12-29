@@ -178,11 +178,30 @@ python scripts/build/process_video.py 2645 2025-11-13 --skip-fetch
 **Rate limiting considerations:**
 
 - YouTube Data API: ~102 quota units per meeting (search + video details). Safe for ~90 meetings/day on free tier.
-- yt-dlp audio download: 7-second delay between consecutive video downloads to avoid throttling.
+- yt-dlp audio download: one lookup per video, then every sample is cut from the saved answer; 7 seconds between videos. See "Asking YouTube for audio" below.
 - Whisper: Local CPU only, no rate limits. `small` model balances speed/accuracy. The weights are pinned to a Hugging Face commit (`PINNED_REVISIONS` in `scripts/build/transcribe_with_whisper.py`), so a run never downloads new weights and, once cached, never calls the hub.
 - No `youtube-transcript-api` calls — avoids IP banning entirely.
 
 **Prerequisite:** Transcript must already be scraped and capitalized (WORKFLOW.md steps 1-2).
+
+### Asking YouTube for audio
+
+**File:** `src/youtube_audio.py`
+
+YouTube asked this address to "confirm you're not a bot" on 2026-12-23 and 2026-12-29. Every script that needs audio goes through this module, which:
+
+- uses the yt-dlp in the processor venv, with its PO token plugin, whether or not the venv is activated, and stops if either is missing;
+- looks a video up once and saves the answer in `~/.cache/tampa-meetings/youtube/` until its stream addresses expire (a few hours). The opening listen, the late listen and the check all cut their samples from it. They used to make a lookup each;
+- treats the bot check, a 429 or "content isn't available, try again later" as a refusal: no retry, exit code 3, and no script asks again for 5 days (`COOLDOWN_DAYS`). A 403 is an ordinary failure and gets a fresh lookup.
+
+Whether this keeps YouTube from asking isn't known yet, so a refusal no longer stops the archive. `process_video.py` places each video without an offset by when its stream started (`estimate_offsets`), marked `offset_source: "stream_start"`, and `archive-meeting.sh` carries on:
+
+| After a refusal | Recorded as | On the site |
+| --- | --- | --- |
+| Every video placed, audit passes | `skipped`, with a note | Transcript and videos |
+| A video that couldn't be placed, or the audit fails | `fail`, with a note | Transcript only |
+
+Archiving the date again after the hold measures the offsets and checks them. Each run lists the dates still waiting.
 
 ### Older meetings: choosing videos by stream start time
 
@@ -231,7 +250,7 @@ About half the transcripts stamp part of a meeting `07:58:51PM` and the rest `7:
 
 The chair's opening line is sometimes stamped well before it was said, by six minutes on 12/17/26 part 2. When the words Whisper heard at the start have it, that line gets a sync point of its own and the next line goes back to the video's offset.
 
-`scripts/check-video-drift.py` finds where a sync stops holding. Every place it listens is a request to YouTube, which has blocked this address before, so the pipeline runs it with `--late-first`: one listen near the end, one for each change of clocks, and more only when one of those is out. Without the flag it listens at least every 45 minutes along each video.
+`scripts/check-video-drift.py` finds where a sync stops holding. Every place it listens is another download from YouTube, which has refused this address before, so the pipeline runs it with `--late-first`: one listen near the end, one for each change of clocks, and more only when one of those is out. Without the flag it listens at least every 45 minutes along each video.
 
 ---
 

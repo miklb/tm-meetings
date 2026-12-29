@@ -9,7 +9,7 @@ Tampa City Council archive: agenda scraper, document mirror, transcripts, video 
 1. Agenda processing is `cd agenda-scraper && ./process-agenda.sh <date>`; never `json-scraper.js` alone (it skips the mirror and reconcile). Partial re-runs are listed in copilot-instructions.
 2. Two venvs, never mixed: `source pipeline/activate.sh` for pipeline, transcript and video work; `source .venv/bin/activate` then `python3 -m opengov.<module>` for OpenGov.
 3. No inline runtime code; write a script file. A one-liner grep, jq or awk is fine.
-4. Never `youtube-transcript-api` (IP bans). Offsets come from Whisper (`transcript-cleaner/processor/scripts/build/match_whisper_to_transcript.py`); a change there is replayed and verified against audio with `scripts/verify-offset.py` before it stays.
+4. Never `youtube-transcript-api` (IP bans). Anything that wants audio from YouTube goes through `transcript-cleaner/processor/src/youtube_audio.py`, never a yt-dlp command of its own, and stops when YouTube refuses: no other yt-dlp, no cookies, no clearing the hold. Offsets come from Whisper (`transcript-cleaner/processor/scripts/build/match_whisper_to_transcript.py`); a change there is replayed and verified against audio with `scripts/verify-offset.py` before it stays.
 5. Plans and scratch docs go in gitignored `docs/plans/`.
 6. WCAG 2.2 AA for `site/`: semantic HTML, keyboard, works without JS. Board pages and alerts show address and request, never owner, applicant or folio.
 7. Pipeline and data fixes get fixture tests (`npm test`, `scripts/test/`), not hard-coded override lists.

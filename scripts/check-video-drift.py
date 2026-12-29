@@ -9,8 +9,8 @@ If that changes partway, the stream dropped time or the transcript's clock was
 corrected; it listens again between the two samples until it has the spot, and
 records a sync point there (see transcript-cleaner/processor/src/sync_points.py).
 
-Every sample is a request to YouTube, and YouTube has blocked this address before.
-The archive pipeline runs this with --late-first: one listen near the end, one
+YouTube has turned this address away before. However many samples it takes, a video
+is looked up once, and a refusal ends the run (exit 3; src/youtube_audio.py). The archive pipeline runs this with --late-first: one listen near the end, one
 more for each time the captions change computers (sync_points.clock_changes), and
 the rest only when one of those is out. Without it, expect five or more per video.
 

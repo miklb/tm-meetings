@@ -265,7 +265,7 @@ def _run_with_stubbed_whisper(monkeypatch, data, offsets):
     """process_video end to end, with Whisper's answers supplied."""
     def fake(video, transcript_path, mapping_path, *args, **kwargs):
         process_video.save_offset_to_mapping(str(mapping_path), video["video_id"], offsets[video["video_id"]])
-        return {}
+        return {"status": "success"}
     monkeypatch.setattr(process_video, "process_single_video", fake)
     monkeypatch.setattr(process_video, "setup_logging", lambda *a, **k: None)
     monkeypatch.setattr(process_video.time, "sleep", lambda *a: None)

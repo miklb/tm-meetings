@@ -81,7 +81,8 @@ def fake(monkeypatch):
         ytdlp = FakeYtdlp(lengths, video_seconds)
         monkeypatch.setattr(tw.subprocess, 'run', ytdlp)
         monkeypatch.setattr(tw, 'audio_seconds', lambda p: float(open(p).read()))
-        monkeypatch.setattr(tw, '_find_ytdlp', lambda: 'yt-dlp')
+        monkeypatch.setattr(tw, 'find_ytdlp', lambda: 'yt-dlp')
+        monkeypatch.setattr(tw, 'lookup', lambda video_id: f'{video_id}.info.json')
         monkeypatch.setattr(tw.time, 'sleep', lambda s: None)
         return ytdlp
     return install

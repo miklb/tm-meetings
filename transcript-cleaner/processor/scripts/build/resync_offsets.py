@@ -34,6 +34,9 @@ import time
 from datetime import datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
+from src.youtube_audio import REFUSED_EXIT, YouTubeRefused, check_cooldown  # noqa: E402
+
 # Anchored to this file so the sweep can be launched from any directory
 PROCESSOR_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = PROCESSOR_DIR / "data"
@@ -145,6 +148,13 @@ def main():
                   f"  (current offset: {offset})")
         return
 
+    # Before the loop, which deletes each video's cached audio as it gets to it
+    try:
+        check_cooldown()
+    except YouTubeRefused as e:
+        print(e)
+        sys.exit(REFUSED_EXIT)
+
     done = failed = 0
     for i, (pkey, date, video_id, old_offset,
             mapping_file, transcript_file) in enumerate(queue, 1):
@@ -160,6 +170,9 @@ def main():
             "--no-cache",
         ])
         elapsed = int(time.time() - started)
+        if result.returncode == REFUSED_EXIT:
+            print("  Stopping: YouTube refused the audio. The rest stay pending.")
+            break
 
         new_offset = read_offsets(mapping_file).get(video_id)
         if result.returncode == 0 and new_offset is not None:

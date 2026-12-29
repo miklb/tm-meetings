@@ -119,10 +119,16 @@ yt-dlp **nightly** (`venv/bin/pip install -U --pre yt-dlp`), the
 `bgutil-ytdlp-pot-provider` pip plugin (same venv), its token-generator
 checkout at `~/bgutil-ytdlp-pot-provider`, and node ≥20 on PATH (configured in
 `~/.config/yt-dlp/config`). Without PO tokens YouTube 403s downloads
-intermittently. Health check:
+intermittently. `src/youtube_audio.py` finds that yt-dlp, activated or not, and
+stops if any of it is missing. Health check:
 `venv/bin/yt-dlp -v --simulate <url> 2>&1 | grep "PO Token Providers"` →
 must list `bgutil:script-node-… (external)`. Update commands are in
 [Michaels_Cheat_Sheet.md](../../Michaels_Cheat_Sheet.md) ("yt-dlp maintenance").
+
+**If YouTube refuses the audio**, `process_video.py` stops, places the videos by when
+their streams started where it can, and exits 3. Run it again a few days later to
+measure them. See [docs/VIDEO_PIPELINE.md](docs/VIDEO_PIPELINE.md) ("Asking YouTube
+for audio").
 
 ### 4. Rebuild Database and Site
 

@@ -43,6 +43,7 @@ TRANSCRIBE_SCRIPT = Path(__file__).resolve().with_name('transcribe_with_whisper.
 if str(PROCESSOR_DIR) not in sys.path:  # standalone runs
     sys.path.insert(0, str(PROCESSOR_DIR))
 from src.stream_start import expected_offset  # noqa: E402
+from src.youtube_audio import REFUSED_EXIT  # noqa: E402
 
 SECONDS_PER_DAY = 24 * 3600
 
@@ -1306,7 +1307,7 @@ def main():
             
             if result.returncode != 0:
                 print("\n❌ Transcription failed")
-                sys.exit(1)
+                sys.exit(REFUSED_EXIT if result.returncode == REFUSED_EXIT else 1)
             
             whisper_file = cache_file
     
@@ -1382,6 +1383,8 @@ def main():
                     '--output', retry_cache,
                     '--', video_id
                 ])
+                if result.returncode == REFUSED_EXIT:
+                    sys.exit(REFUSED_EXIT)
                 if result.returncode != 0:
                     print("    ⚠️ Retry transcription failed, trying next window")
                     continue

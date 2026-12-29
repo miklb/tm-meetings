@@ -40,10 +40,11 @@ DATA_DIR = PROJECT_ROOT / "data"
 
 from src.logging_config import setup_logging
 from src.meeting_type_detector import detect_meeting_type
-from src.stream_start import ESTIMATE
+from src.stream_start import ESTIMATE, estimate_offsets
 from src.transcript_gap_detector import (
     BOUNDARY_FLOOR_MINUTES, detect_gaps, save_gaps_to_mapping, select_part_boundaries,
 )
+from src.youtube_audio import REFUSED_EXIT
 from scripts.build.transcribe_with_whisper import NO_SPEECH_EXIT
 from scripts.build.match_whisper_to_transcript import (
     calculate_offset,
@@ -66,6 +67,10 @@ _SUBPROCESS_ENV = {
     "PYTHONPATH": str(PROJECT_ROOT),
     "PATH": f"{_VENV_BIN}:{os.environ.get('PATH', '')}",
 }
+
+
+class AudioRefused(Exception):
+    """YouTube refused the audio partway through a meeting."""
 
 
 def cached_whisper_has_segments(cache_file: Path) -> bool:
@@ -273,6 +278,9 @@ def process_single_video(
         if (transcribe_result.returncode == NO_SPEECH_EXIT
                 and video.get("stream_started_at") and use_stream_start):
             return listen_longer("nobody spoke")
+        if transcribe_result.returncode == REFUSED_EXIT:
+            result["status"] = "refused"
+            return result
         if transcribe_result.returncode != 0:
             logger.error("  ❌ Whisper transcription failed for Part %d", part)
             for line in transcribe_result.stderr.strip().splitlines():
@@ -298,6 +306,23 @@ def process_single_video(
         result["status"] = "match_failed"
 
     return result
+
+
+def place_without_audio(mapping_path: Path, transcript_path: Path) -> list[str]:
+    """
+    YouTube refused the audio: place each video that has no offset by when its
+    stream started, which YouTube's API gives out. Marked as an estimate, which the
+    next run replaces. Returns why any video could not be placed, one line each.
+    """
+    mapping = json.loads(mapping_path.read_text())
+    videos = sorted(mapping.get("videos", []), key=lambda v: v.get("part", 1))
+    left = [f"part {v.get('part', 1)}: where it begins in the transcript isn't known"
+            for v in videos[1:] if not v.get("transcript_start_time")]
+    if not left:
+        segments = json.loads(transcript_path.read_text()).get("segments", [])
+        left = estimate_offsets(mapping, segments[0].get("timestamp") if segments else "")
+        mapping_path.write_text(json.dumps(mapping, indent=2) + "\n")
+    return left
 
 
 def run_pipeline(
@@ -326,6 +351,8 @@ def run_pipeline(
 
     Returns:
         True if all offsets were calculated (or dry-run), False on failure.
+        Raises AudioRefused when YouTube would not give the audio, after placing
+        what it could from the stream start times.
     """
     mapping_path = data_dir / f"video_mapping_{meeting_id}.json"
     prefix = "[dry-run] " if dry_run else ""
@@ -446,6 +473,16 @@ def run_pipeline(
             r = process_single_video(video, transcript_path, mapping_path, model, meeting_date, dry_run,
                                      window=window)
             results.append(r)
+            if r["status"] == "refused":
+                break  # it would refuse the next part too
+
+        if results[-1]["status"] == "refused":
+            left = place_without_audio(mapping_path, transcript_path)
+            logger.warning("\n  ⚠️  YouTube refused the audio. Offsets not measured yet are estimated "
+                           "from the stream start times; run this again later to measure them.")
+            for why in left:
+                logger.warning("     No estimate for %s", why)
+            raise AudioRefused(f"meeting {meeting_id}")
 
     # ── Summary ──────────────────────────────────────────────────────────
     logger.info("\n%s", "=" * 70)
@@ -543,15 +580,18 @@ Prerequisite:
 
     args = parser.parse_args()
 
-    success = run_pipeline(
-        meeting_id=args.meeting_id,
-        meeting_date=args.meeting_date,
-        meeting_type=args.meeting_type,
-        model=args.model,
-        min_gap_minutes=args.min_gap,
-        dry_run=args.dry_run,
-        skip_fetch=args.skip_fetch,
-    )
+    try:
+        success = run_pipeline(
+            meeting_id=args.meeting_id,
+            meeting_date=args.meeting_date,
+            meeting_type=args.meeting_type,
+            model=args.model,
+            min_gap_minutes=args.min_gap,
+            dry_run=args.dry_run,
+            skip_fetch=args.skip_fetch,
+        )
+    except AudioRefused:
+        sys.exit(REFUSED_EXIT)
     if not success:
         sys.exit(1)
 
