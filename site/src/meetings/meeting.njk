@@ -28,6 +28,10 @@
   {% if meeting.agenda_note %}
     <p>{{ meeting.agenda_note }}</p>
   {% endif %}
+  {% set companion = companions[meeting.id] %}
+  {% if companion %}
+    <p>{{ companion.note }} <a href="/meetings/{{ companion.id }}/">{{ companion.link }}</a>.</p>
+  {% endif %}
 </div>
 
 {% set detail = meetings.details[meeting.id] %}
