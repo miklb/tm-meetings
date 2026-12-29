@@ -67,7 +67,64 @@
           "timestamp": "02:51:38",
           "seconds": 10298
         }
-      ]
+      ],
+      "offset_seconds": 668,
+      "offset_source": "stream_start",
+      "sync_points": [
+        {
+          "from": "11:20:40AM",
+          "offset_seconds": 636
+        },
+        {
+          "from": "11:41:59AM",
+          "offset_seconds": 616
+        }
+      ],
+      "drift_check": {
+        "checked_at": "2026-12-29T16:58:19Z",
+        "samples": [
+          {
+            "at": "9:12:59AM",
+            "off_by": -0.6,
+            "lines": 8
+          },
+          {
+            "at": "10:39:12AM",
+            "off_by": -1.6,
+            "lines": 3
+          },
+          {
+            "at": "10:58:40AM",
+            "off_by": -1.0,
+            "lines": 8
+          },
+          {
+            "at": "11:08:26AM",
+            "off_by": -1.1,
+            "lines": 11
+          },
+          {
+            "at": "11:20:40AM",
+            "off_by": -32.4,
+            "lines": 7
+          },
+          {
+            "at": "11:29:03AM",
+            "off_by": -32.0,
+            "lines": 4
+          },
+          {
+            "at": "11:41:59AM",
+            "off_by": -52.0,
+            "lines": 6
+          },
+          {
+            "at": "12:03:53PM",
+            "off_by": -51.8,
+            "lines": 3
+          }
+        ]
+      }
     },
     {
       "video_id": "T4-K9ov-kzE",
