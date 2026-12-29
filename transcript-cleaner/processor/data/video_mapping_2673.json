@@ -1,0 +1,80 @@
+{
+  "meeting_id": 2673,
+  "meeting_date": "2026-04-23",
+  "meeting_type": "Workshop",
+  "videos": [
+    {
+      "video_id": "u6p3TCKBX1A",
+      "title": "Tampa City Council - 04/23/26",
+      "part": 1,
+      "session": null,
+      "published_at": "2026-04-23T17:24:12Z",
+      "duration": "PT4H15M26S",
+      "stream_started_at": "2026-04-23T12:56:22Z",
+      "stream_ended_at": "2026-04-23T17:12:44Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: CM26-20528 - USF Tree Canopy Presentation",
+          "timestamp": "00:11:59",
+          "seconds": 719
+        },
+        {
+          "title": "Item 2: CM26-20535 - Tree Trust Fund Code Amendment",
+          "timestamp": "00:53:28",
+          "seconds": 3208
+        },
+        {
+          "title": "Item 3: CM25-15694/CM24-9966 - Tree Fund Data Reporting Review",
+          "timestamp": "01:14:07",
+          "seconds": 4447
+        },
+        {
+          "title": "Item 5: CM26-21491 - Natural Resources Committee Structure",
+          "timestamp": "03:18:58",
+          "seconds": 11938
+        }
+      ]
+    },
+    {
+      "video_id": "I-Lp4vafRyY",
+      "title": "Tampa City Council - 04/23/26 Part 2",
+      "part": 2,
+      "session": null,
+      "published_at": "2026-04-24T07:48:26Z",
+      "duration": "PT1H31M56S",
+      "stream_started_at": "2026-04-23T17:46:37Z",
+      "stream_ended_at": "2026-04-23T19:18:18Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 7: CM26-21547 - Noise Study Briefing",
+          "timestamp": "00:04:29",
+          "seconds": 269
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:27:00",
+          "seconds": 5220
+        }
+      ],
+      "transcript_start_time": "1:50:27PM",
+      "offset_seconds": 239,
+      "offset_source": "stream_start"
+    }
+  ],
+  "verification": {
+    "status": "fail",
+    "checked_at": "2026-12-29T18:57:13Z",
+    "audit_rc": 0,
+    "note": "YouTube refused the audio"
+  }
+}

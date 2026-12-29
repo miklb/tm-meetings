@@ -1,0 +1,26 @@
+{
+  "meeting_id": 2671,
+  "meeting_date": "2026-04-14",
+  "meeting_type": "CRA",
+  "videos": [
+    {
+      "video_id": "O2oHmxH4Nbo",
+      "title": "Community Redevelopment Agency - 04/14/26",
+      "part": 1,
+      "session": null,
+      "published_at": "2026-04-15T04:29:15Z",
+      "duration": "PT2H56M6S",
+      "stream_started_at": "2026-04-14T13:04:32Z",
+      "stream_ended_at": "2026-04-14T16:00:42Z",
+      "chapters": [],
+      "offset_seconds": -157,
+      "offset_source": "stream_start"
+    }
+  ],
+  "verification": {
+    "status": "skipped",
+    "checked_at": "2026-12-29T18:56:54Z",
+    "audit_rc": 0,
+    "note": "YouTube refused the audio"
+  }
+}

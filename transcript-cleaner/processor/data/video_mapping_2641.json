@@ -1,0 +1,67 @@
+{
+  "meeting_id": 2641,
+  "meeting_date": "2025-10-30",
+  "meeting_type": "Evening",
+  "videos": [
+    {
+      "video_id": "oH1MoWriHYE",
+      "title": "Tampa City Council PM - 10/30/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-10-31T12:22:07Z",
+      "duration": "PT2H47M36S",
+      "stream_started_at": "2025-10-30T20:57:56Z",
+      "stream_ended_at": "2025-10-30T23:45:18Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "File No. CIP-CIS FY26-30 Tampa Comprehensive Plan",
+          "timestamp": "00:10:32",
+          "seconds": 632
+        },
+        {
+          "title": "TA/CPA25-09 1703 North 24th Street",
+          "timestamp": "00:26:53",
+          "seconds": 1613
+        },
+        {
+          "title": "File No. TA/CPA25-06 Tampa Comprehensive Plan",
+          "timestamp": "00:57:22",
+          "seconds": 3442
+        },
+        {
+          "title": "File No. AB2-25-15 2905 North 50th Street",
+          "timestamp": "01:05:35",
+          "seconds": 3935
+        },
+        {
+          "title": "File No. AB2-25-20  340 E Davis Blvd.",
+          "timestamp": "01:11:17",
+          "seconds": 4277
+        },
+        {
+          "title": "File No. AB2-25-21 218 and 220 East Davis Boulevard",
+          "timestamp": "01:57:22",
+          "seconds": 7042
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "02:28:10",
+          "seconds": 8890
+        }
+      ],
+      "offset_seconds": 500,
+      "offset_source": "stream_start"
+    }
+  ],
+  "verification": {
+    "status": "skipped",
+    "checked_at": "2026-12-29T18:56:36Z",
+    "audit_rc": 0,
+    "note": "YouTube refused the audio"
+  }
+}

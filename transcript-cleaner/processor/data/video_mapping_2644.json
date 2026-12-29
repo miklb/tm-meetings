@@ -1,0 +1,82 @@
+{
+  "meeting_id": 2644,
+  "meeting_date": "2025-11-13",
+  "meeting_type": "Evening",
+  "videos": [
+    {
+      "video_id": "Y4gKHr6J5mU",
+      "title": "Tampa City Council PM - 11/13/25",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2025-11-14T12:59:18Z",
+      "duration": "PT2H39M36S",
+      "stream_started_at": "2025-11-13T21:56:16Z",
+      "stream_ended_at": "2025-11-14T00:35:37Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 3: VAC-25-0000008 - N of Swann Ave & S of Bay St",
+          "timestamp": "00:26:24",
+          "seconds": 1584
+        },
+        {
+          "title": "Item 2: TA/CPA 24-11 - 611 & 613 S Magnolia Ave, Others",
+          "timestamp": "00:32:52",
+          "seconds": 1972
+        },
+        {
+          "title": "Item 1: BF25-18179 - 1921 N 53rd St & 1810 N 57th St",
+          "timestamp": "01:07:15",
+          "seconds": 4035
+        },
+        {
+          "title": "Item 4: REZ-25-45 - 302 N Oregon Ave Suite A & B",
+          "timestamp": "01:09:45",
+          "seconds": 4185
+        },
+        {
+          "title": "Item 6: REZ-25-89 - 2012 Linsey St",
+          "timestamp": "01:19:35",
+          "seconds": 4775
+        },
+        {
+          "title": "Item 7: REZ-25-92 - 1541 W LaSalle St",
+          "timestamp": "01:34:36",
+          "seconds": 5676
+        },
+        {
+          "title": "Item 8: REZ-25-98 - 1302 N Oregon Ave",
+          "timestamp": "01:41:40",
+          "seconds": 6100
+        },
+        {
+          "title": "Item 9: REZ-25-108 - 5705 & 5707 N 22nd St, Others",
+          "timestamp": "01:47:23",
+          "seconds": 6443
+        },
+        {
+          "title": "Item 11: REZ-25-24 - 3075 N Rocky Point Dr",
+          "timestamp": "01:59:07",
+          "seconds": 7147
+        },
+        {
+          "title": "Information Reports & New Business",
+          "timestamp": "02:23:48",
+          "seconds": 8628
+        }
+      ],
+      "offset_seconds": 995,
+      "offset_source": "stream_start"
+    }
+  ],
+  "verification": {
+    "status": "skipped",
+    "checked_at": "2026-12-29T18:56:45Z",
+    "audit_rc": 0,
+    "note": "YouTube refused the audio"
+  }
+}

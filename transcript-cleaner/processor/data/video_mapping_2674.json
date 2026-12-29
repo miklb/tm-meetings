@@ -1,0 +1,72 @@
+{
+  "meeting_id": 2674,
+  "meeting_date": "2026-04-23",
+  "meeting_type": "Evening",
+  "videos": [
+    {
+      "video_id": "GAPdJLlomfo",
+      "title": "Tampa City Council PM - 04/23/26",
+      "part": 1,
+      "session": "evening",
+      "published_at": "2026-04-24T10:58:05Z",
+      "duration": "PT1H45M36S",
+      "stream_started_at": "2026-04-23T20:56:46Z",
+      "stream_ended_at": "2026-04-23T22:42:07Z",
+      "chapters": [
+        {
+          "title": "Start of Meeting",
+          "timestamp": "00:00:00",
+          "seconds": 0
+        },
+        {
+          "title": "Item 1: TA/CPA25-18 - 3602 West Euclid Avenue",
+          "timestamp": "00:06:59",
+          "seconds": 419
+        },
+        {
+          "title": "Item 2: TA/CPA25-19 - 4615 and 4801 East Fowler Avenue",
+          "timestamp": "00:14:35",
+          "seconds": 875
+        },
+        {
+          "title": "Item 3: TA/CPA25-20 - 11315 North 46th Street",
+          "timestamp": "00:24:57",
+          "seconds": 1497
+        },
+        {
+          "title": "Item 4: TA/CPA25-15 - 4304 North 26th Street; 4205 North 25th Street",
+          "timestamp": "00:39:13",
+          "seconds": 2353
+        },
+        {
+          "title": "Item 5: TA/CPA25-17 - 4216 North 26th Street",
+          "timestamp": "01:01:24",
+          "seconds": 3684
+        },
+        {
+          "title": "Item 6: AB2-25-14 - 1724 North Nebraska Avenue",
+          "timestamp": "01:09:00",
+          "seconds": 4140
+        },
+        {
+          "title": "Item 7: AB2-26-05 - 2507 South MacDill Avenue",
+          "timestamp": "01:24:55",
+          "seconds": 5095
+        },
+        {
+          "title": "Information Reports and New Business",
+          "timestamp": "01:31:57",
+          "seconds": 5517
+        }
+      ],
+      "offset_seconds": 373,
+      "offset_source": "stream_start"
+    }
+  ],
+  "verification": {
+    "status": "skipped",
+    "checked_at": "2026-12-29T18:57:22Z",
+    "audit_rc": 0,
+    "note": "YouTube refused the audio"
+  }
+}
