@@ -15,5 +15,8 @@
   "allowScripts": {
     "better-sqlite3": false,
     "fsevents": false
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
   }
 }
