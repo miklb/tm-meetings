@@ -91,6 +91,7 @@ test('before the meeting, a rename updates the published post in place and keeps
 test('a preview with the same meetingDate is not taken for the agenda post', () => {
   const { destDir, yearDir, recordDir, previewPath, previewSrc } = setup({ record: false, published: false, preview: true });
   writePost(post, destDir, { today: '2026-12-02', recordDir });
-  assert.deepEqual(fs.readdirSync(yearDir).sort(), ['12-3-26-preview.md', `${NEW_SLUG}.md`]);
+  assert.deepEqual(fs.readdirSync(yearDir).sort(), ['12-3-26-preview.md', 'agendas']);
+  assert.deepEqual(fs.readdirSync(path.join(yearDir, 'agendas')), [`${NEW_SLUG}.md`]);
   assert.equal(fs.readFileSync(previewPath, 'utf8'), previewSrc);
 });
