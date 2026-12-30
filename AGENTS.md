@@ -3,7 +3,7 @@
 Tampa City Council archive: agenda scraper, document mirror, transcripts, video sync, meetings.tampamonitor.com (11ty on Cloudflare Pages) and keyword notifications. **This repo is public.** Nothing personal, no credentials and no names of private repos (say "a separate private research toolkit") in code, docs, commits or issues. To-dos are GitHub issues here, written for a public reader.
 
 ## Read first
-`.github/copilot-instructions.md` (architecture, style, domain, pipeline rules; written for Copilot, applies to every agent) and `.github/instructions/*.md` (CLI, Python env, OpenGov). `IMPLEMENTATION_PLAN.md` is what's built plus the schema, not a roadmap. `Michaels_Cheat_Sheet.md` is the human runbook. `MAINTENANCE.md` holds inventory and recipes only.
+`.github/copilot-instructions.md` (architecture, style, domain, pipeline rules; written for Copilot, applies to every agent) and `.github/instructions/*.md` (CLI, Python env, OpenGov). `IMPLEMENTATION_PLAN.md` is what's built plus the schema, not a roadmap. The human runbook is kept outside this repo. `MAINTENANCE.md` holds inventory and recipes only.
 
 ## Critical rules
 1. Agenda processing is `cd agenda-scraper && ./process-agenda.sh <date>`; never `json-scraper.js` alone (it skips the mirror and reconcile). Partial re-runs are listed in copilot-instructions.

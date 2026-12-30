@@ -6,7 +6,7 @@ on 2026-12-29. YouTube doesn't say what sets that off. Three things we were doin
 may have helped, and this module is where they are kept from happening again:
 
   1. The wrong yt-dlp. The setup that works is the one in the processor venv, with
-     the PO token plugin (Michaels_Cheat_Sheet.md, "yt-dlp maintenance"). A script
+     the PO token plugin (WORKFLOW.md, "yt-dlp maintenance"). A script
      started without activating the venv found Homebrew's, which has no plugin.
      find_ytdlp() returns the venv's, or stops.
   2. A lookup per sample. Asking what a video's streams are is the request YouTube
@@ -72,7 +72,7 @@ def find_ytdlp() -> str:
     if missing:
         raise SetupProblem(
             "Not asking YouTube for audio without " + " or ".join(missing) + ". "
-            "See Michaels_Cheat_Sheet.md, 'yt-dlp maintenance'.")
+            "See transcript-cleaner/processor/WORKFLOW.md, 'yt-dlp maintenance'.")
     return str(ytdlp)
 
 

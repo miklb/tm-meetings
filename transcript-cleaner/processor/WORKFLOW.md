@@ -122,13 +122,40 @@ checkout at `~/bgutil-ytdlp-pot-provider`, and node ≥20 on PATH (configured in
 intermittently. `src/youtube_audio.py` finds that yt-dlp, activated or not, and
 stops if any of it is missing. Health check:
 `venv/bin/yt-dlp -v --simulate <url> 2>&1 | grep "PO Token Providers"` →
-must list `bgutil:script-node-… (external)`. Update commands are in
-[Michaels_Cheat_Sheet.md](../../Michaels_Cheat_Sheet.md) ("yt-dlp maintenance").
+must list `bgutil:script-node-… (external)`. Update commands are
+under "yt-dlp maintenance" below.
 
 **If YouTube refuses the audio**, `process_video.py` stops, places the videos by when
 their streams started where it can, and exits 3. Run it again a few days later to
 measure them. See [docs/VIDEO_PIPELINE.md](docs/VIDEO_PIPELINE.md) ("Asking YouTube
 for audio").
+
+#### yt-dlp maintenance
+
+YouTube requires PO tokens now; the setup (2026-08-17) is: yt-dlp **nightly**
++ the bgutil plugin in the processor venv + a token-generator script at
+`~/bgutil-ytdlp-pot-provider` + `~/.config/yt-dlp/config` (node JS runtime).
+The scripts use the venv's copy whether or not it is activated, and stop with an
+error if any of those pieces is missing. They never use Homebrew's yt-dlp, which
+has no token plugin. Monthly-ish, or whenever downloads start 403ing again:
+
+```bash
+# from transcript-cleaner/processor
+venv/bin/pip install -U --pre yt-dlp
+venv/bin/pip install -U bgutil-ytdlp-pot-provider
+cd ~/bgutil-ytdlp-pot-provider && git pull && cd server && npm ci && npx tsc
+```
+
+(`--pre` matters: the stable channel lags the YouTube arms race.) Health
+check: `venv/bin/yt-dlp -v --simulate <any council video> 2>&1 | grep "PO Token
+Providers"` should list `bgutil:script-node-… (external)`. The download step
+also retries 3× on its own before giving up.
+
+**When YouTube asks us to "confirm you're not a bot"** (12/23/26 and 12/29/26), the
+scripts stop at once and none of them asks again for 5 days. The date is in
+`~/.cache/tampa-meetings/youtube/refused.json`. Let it run out: deleting the file
+early will probably get another refusal. Don't answer it with your Google account's
+cookies; yt-dlp warns that can get the account banned.
 
 ### 4. Rebuild Database and Site
 
