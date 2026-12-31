@@ -1,0 +1,408 @@
+{
+  "board": "vrb",
+  "boardName": "Variance Review Board",
+  "hearingDate": "2026-01-12",
+  "hearingTime": "5:30 PM",
+  "location": "Old City Hall, 315 E. Kennedy Boulevard, City Council Chambers, 3rd Floor, Tampa, FL 33602",
+  "canonicalAgenda": "vrb-agenda-january-2027-200031",
+  "documents": [
+    {
+      "kind": "agenda",
+      "slug": "vrb-agenda-january-2027-200031",
+      "nodeId": 200031,
+      "title": "VRB Agenda - January 2027",
+      "documentUrl": "https://www.tampa.gov/document/vrb-agenda-january-2027-200031",
+      "postedDate": "2026-12-31",
+      "updatedTime": "2026-12-31T09:59:56-05:00",
+      "pdfUrl": "https://www.tampa.gov/sites/default/files/document/2026/january-12-2027-agenda.pdf",
+      "pdfSha256": "4b489ce5472ed216d6a175e997d10b9a5c7afb043e062c0a4d386c1b65528b73",
+      "pdfBytes": 229967,
+      "pages": 9,
+      "textFile": "text/vrb-agenda-january-2027-200031.txt",
+      "firstSeen": "2026-12-31",
+      "mirroredUrl": null,
+      "warnings": [
+        "PDF header says tuesday 2026-01-12, which is a monday; no better date found"
+      ],
+      "previousVersions": []
+    }
+  ],
+  "cases": [
+    {
+      "itemNumber": 1,
+      "caseNumber": "VRB-26-108",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "City of Tampa ROW/ Ricky Peterika",
+      "location": "910 South Himes Avenue",
+      "folio": "118190.0000",
+      "zoning": "Residential Single-Family (RS-100)",
+      "request": "Remove one nonhazardous grand tree to construct the Golfview Flooding Relief Project.",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review.",
+      "neighborhoodAssociationsRaw": "Golfview Neighborhood Association, Inc. Parkland Estates Civic Club, Inc.",
+      "locationWithheld": false,
+      "owner": "City of Tampa ROW",
+      "applicant": "Ricky Peterika",
+      "neighborhoodAssociations": [
+        "Golfview Neighborhood Association",
+        "Inc. Parkland Estates Civic Club, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 2,
+      "caseNumber": "VRB-26-109",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Hillsborough County ROW/ Ricky Peterika",
+      "location": "2307 West Barclay Road",
+      "folio": "97236.0000",
+      "zoning": "Residential Single-Family (RS-50)",
+      "request": "Remove one non-hazardous tree to construct a roundabout",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review.",
+      "neighborhoodAssociationsRaw": "N/A",
+      "locationWithheld": false,
+      "owner": "Hillsborough County ROW",
+      "applicant": "Ricky Peterika",
+      "neighborhoodAssociations": [
+        "N/A"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 3,
+      "caseNumber": "VRB-26-110",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Housing Authority of The City of Tampa/ Ricky Peterika",
+      "location": "6661 North 24th Street",
+      "folio": "150916.0000",
+      "zoning": "Commercial Intensive (CI)",
+      "request": "Remove 8 non-hazardous grand trees Reduce tree retention from 40% to 20% for multifamily housing",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review. Sec. 27-284.3.1 Landscape and tree planting standards; tree preservation (retention) standards Table 284.3.1 Tree Preservation (Retention) Requirements",
+      "neighborhoodAssociationsRaw": "Seminole Heights East Neighborhood Association",
+      "locationWithheld": false,
+      "owner": "Housing Authority of The City of Tampa",
+      "applicant": "Ricky Peterika",
+      "neighborhoodAssociations": [
+        "Seminole Heights East Neighborhood Association"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 4,
+      "caseNumber": "VRB-26-122",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "JMS LLC/ Ricky Peterika",
+      "location": "5102 South Lois Avenue",
+      "folio": "132451.0000",
+      "zoning": "Commercial Intensive (CI)",
+      "request": "Remove two (2) grand laurel oaks and reduce tree retention from 50% to 40%.",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review. Sec. 27-284.3.1 Landscape and tree planting standards; tree preservation (retention) standards Table 284.3.1 Tree Preservation (Retention) Requirements",
+      "neighborhoodAssociationsRaw": "Gandy Civic Association, Southtown Park HOA, Belmar Gardens Neighborhood, Bayside West Neighborhood Association, Inc.",
+      "locationWithheld": false,
+      "owner": "JMS LLC",
+      "applicant": "Ricky Peterika",
+      "neighborhoodAssociations": [
+        "Gandy Civic Association",
+        "Southtown Park HOA",
+        "Belmar Gardens Neighborhood",
+        "Bayside West Neighborhood Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 5,
+      "caseNumber": "VRB-26-129",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "WST 400 Channelside LLC/ Ricky Peterika",
+      "location": "422 Channelside Drive",
+      "folio": "193825.0000",
+      "zoning": "Central Business District (CBD-2)",
+      "request": "Remove three (3) grand trees to construct a mixed-use development.",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review.",
+      "neighborhoodAssociationsRaw": "Tampa Downtown Partnership, Inc., The Slade at Channelside Condo, Inc., The Residences of Franklin Street Condominium Association, Inc. , Residents of Franklin Street, One Laurel Place, Palmetto Beach Community Association, Inc., Hyde Park Spanishtown Creek Civic Association, Bowman Heights",
+      "locationWithheld": false,
+      "owner": "WST 400 Channelside LLC",
+      "applicant": "Ricky Peterika",
+      "neighborhoodAssociations": [
+        "Tampa Downtown Partnership, Inc.",
+        "The Slade at Channelside Condo, Inc.",
+        "The Residences of Franklin Street Condominium Association, Inc.",
+        "Residents of Franklin Street",
+        "One Laurel Place",
+        "Palmetto Beach Community Association, Inc.",
+        "Hyde Park Spanishtown Creek Civic Association",
+        "Bowman Heights"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 6,
+      "caseNumber": "VRB-26-120",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Price Ave Properties LLC/ Elise Batsel",
+      "location": "4908 West Price Avenue",
+      "folio": "131927.0000",
+      "zoning": "Commercial Intensive (CI)",
+      "request": "Remove one non-hazardous grand tree. Reduce tree retention from 50% to 0% to construct a multi-family development on a non-wooded lot.",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review. Sec. 27-284.3.1 Landscape and tree planting standards; tree preservation (retention) standards Table 284.3.1 Tree Preservation (Retention) Requirements",
+      "neighborhoodAssociationsRaw": "Gandy Civic Association, Southtown Park HOA, Belmar Gardens Neighborhood, Bayside West Neighborhood Association, Inc.",
+      "locationWithheld": false,
+      "owner": "Price Ave Properties LLC",
+      "applicant": "Elise Batsel",
+      "neighborhoodAssociations": [
+        "Gandy Civic Association",
+        "Southtown Park HOA",
+        "Belmar Gardens Neighborhood",
+        "Bayside West Neighborhood Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 7,
+      "caseNumber": "VRB-26-130",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Rachel Seckinger/ Steve Michelini",
+      "location": "4915 West Melrose Avenue North",
+      "folio": "121112.0000",
+      "zoning": "Residential Single-Family (RS-100)",
+      "request": "Remove two non-hazardous grand trees.",
+      "codeSection": "Sec. 27-284.2.5. - Permit for grand tree removal; application; required documentation; standards and criteria for decision; inspections; petition for review.",
+      "neighborhoodAssociationsRaw": "Sunset Park Area Homeowners Association, Inc., Virginia Park Neighborhood Association, Inc.",
+      "locationWithheld": false,
+      "owner": "Rachel Seckinger",
+      "applicant": "Steve Michelini",
+      "neighborhoodAssociations": [
+        "Sunset Park Area Homeowners Association, Inc.",
+        "Virginia Park Neighborhood Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 8,
+      "caseNumber": "VRB-26-123",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Montanos Hauling Inc. / RU Project Management Group LLC",
+      "location": "4201 East 12th Avenue",
+      "folio": "160784.0000",
+      "zoning": "Commercial Intensive (CI)",
+      "request": "Request for reduction in front yard setback from 10 feet to 3’4”.",
+      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "neighborhoodAssociationsRaw": "Jackson Heights Neighborhood Associated & Crime Watch",
+      "locationWithheld": false,
+      "owner": "Montanos Hauling Inc.",
+      "applicant": "RU Project Management Group LLC",
+      "neighborhoodAssociations": [
+        "Jackson Heights Neighborhood Associated & Crime Watch"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 9,
+      "caseNumber": "VRB-26-124",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Nhan Bui/ Luisa Alonso",
+      "location": "3812 Lakeshore Drive",
+      "folio": "148812.0000",
+      "zoning": "Residential Single-Family (RS-60)",
+      "request": "Reduce front setback from 25 feet to 18’.4”, East side setback from 7 feet to 5’.6” and west side from 7 feet to 0.6”.",
+      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "neighborhoodAssociationsRaw": "Temple Crest Civic Association, Inc.",
+      "locationWithheld": false,
+      "owner": "Nhan Bui",
+      "applicant": "Luisa Alonso",
+      "neighborhoodAssociations": [
+        "Temple Crest Civic Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 10,
+      "caseNumber": "VRB-26-125",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Candido Lira Melo/ Christopher J. Lozano",
+      "location": "8506 North 9th Street",
+      "folio": "146251.0000",
+      "zoning": "Residential Multi-Family (RM-24)",
+      "request": "Reduce front yard setback from 25 feet to 11 feet.",
+      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "neighborhoodAssociationsRaw": "Sulphur Springs Action League, Inc. Hyde Park Spanishtown Creek Civic Association",
+      "locationWithheld": false,
+      "owner": "Candido Lira Melo",
+      "applicant": "Christopher J. Lozano",
+      "neighborhoodAssociations": [
+        "Sulphur Springs Action League",
+        "Inc. Hyde Park Spanishtown Creek Civic Association"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 11,
+      "caseNumber": "VRB-26-127",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "WMG Acquisitions LLC/ Mark Brenchley",
+      "location": "6441 East County Line Road",
+      "folio": "32901.0906",
+      "zoning": "PD-A",
+      "request": "Allow a wall sign on three separate elevations not facing a public street.",
+      "codeSection": "Sec. 27-289.3 Allowable Signs (b)(6) Building Signs",
+      "neighborhoodAssociationsRaw": "N/A",
+      "locationWithheld": false,
+      "owner": "WMG Acquisitions LLC",
+      "applicant": "Mark Brenchley",
+      "neighborhoodAssociations": [
+        "N/A"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 12,
+      "caseNumber": "VRB-26-95",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Gary Brewer & Lizette Vargas Brewer",
+      "location": "2703 North Oakdale Avenue",
+      "folio": "181945.0000",
+      "zoning": "Residential Single-Family (RS-50)",
+      "request": "Reduce the front yard setback from 20 feet to 7 feet to build a front porch.",
+      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "neighborhoodAssociationsRaw": "Riverside Heights Civic Association, Bowman Heights, Old Seminole Heights Neighborhood Association, Inc.",
+      "locationWithheld": false,
+      "owner": "Gary Brewer & Lizette Vargas Brewer",
+      "applicant": null,
+      "neighborhoodAssociations": [
+        "Riverside Heights Civic Association",
+        "Bowman Heights",
+        "Old Seminole Heights Neighborhood Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 13,
+      "caseNumber": "VRB-26-128",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Eric & Karen Burke/ Mason Smith",
+      "location": "6909 North Highland Avenue",
+      "folio": "161912.0050",
+      "zoning": "Seminole Heights-Residential Single Family (SH-RS)",
+      "request": "Reduce required accessory structure rear setback from 3 feet to 2.9 feet and the required accessory structure side setback from 3 feet to 2.4 feet.",
+      "codeSection": "Sec. 27-211.2.1 (a), Table 27-211.2.1a. Building Placement",
+      "neighborhoodAssociationsRaw": "Old Seminole Heights Neighborhood Association, Inc, Neighborhood Watch, Richmond Place, Tampa Overlook Neighborhood Association, Seminole Heights east neighborhood Association, South Seminole Heights Civic Association, Inc.",
+      "locationWithheld": false,
+      "owner": "Eric & Karen Burke",
+      "applicant": "Mason Smith",
+      "neighborhoodAssociations": [
+        "Old Seminole Heights Neighborhood Association, Inc",
+        "Neighborhood Watch",
+        "Richmond Place",
+        "Tampa Overlook Neighborhood Association",
+        "Seminole Heights east neighborhood Association",
+        "South Seminole Heights Civic Association, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 14,
+      "caseNumber": "VRB-27-02",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Daniel Clark / Tyler Hudson",
+      "location": "3407 & 3401 W Kennedy Boulevard",
+      "folio": "117157.0000, 117159.0000",
+      "zoning": "Commercial General (CG)",
+      "request": "Reduce the east property line VUA buffer from 8 feet to 6 feet, reduce drive aisle from 24 to 22 feet, and reduce required off- street parking from 65 spaces to 28 spaces.",
+      "codeSection": "Sec. 27-283.7 Number of off-street parking spaces Pkg Table 1 Table of Required Parking Spaces Sec. 27-284.3.3 Landscaped area and Tree Planting Requirements Sec. 27-283.12 Off Street parking space standards",
+      "neighborhoodAssociationsRaw": "Oakford Park Neighborhood Association, Inc., Parkland Estates Civic Club, Inc., Westshore Alliance, Armory Gardens Civic Association, Inc., Gray Gables Neighborhood Association. Inc.",
+      "locationWithheld": false,
+      "owner": "Daniel Clark",
+      "applicant": "Tyler Hudson",
+      "neighborhoodAssociations": [
+        "Oakford Park Neighborhood Association, Inc.",
+        "Parkland Estates Civic Club, Inc.",
+        "Westshore Alliance",
+        "Armory Gardens Civic Association, Inc.",
+        "Gray Gables Neighborhood Association. Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 15,
+      "caseNumber": "VRB-27-03",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Yosvany Blanco Diaz & Eylen Garcia",
+      "location": "6916 South Fitzgerald Street",
+      "folio": "138542.0000",
+      "zoning": "Residential Single-Family (RS-50)",
+      "request": "Reduce rear screen enclosure setback from 5 feet to 2.7 feet.",
+      "codeSection": "Sec. 27-290.5 Screen Enclosures",
+      "neighborhoodAssociationsRaw": "Port Tampa City, Inc. Civic Association, Southtown Park HOA",
+      "locationWithheld": false,
+      "owner": "Yosvany Blanco Diaz & Eylen Garcia",
+      "applicant": null,
+      "neighborhoodAssociations": [
+        "Port Tampa City",
+        "Inc. Civic Association",
+        "Southtown Park HOA"
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 16,
+      "caseNumber": "VRB-27-05",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Trisha & Daniel Lawrence",
+      "location": "2812 West San Rafael Street",
+      "folio": "125739.0000",
+      "zoning": "Residential Single-Family (RS-50)",
+      "request": "Reduce front yard setback from 20 feet to 12 feet for addition to match existing.",
+      "codeSection": "Sec. 27-156 Table 4-2 – Schedule of Area, Height, Bulk and Placement Regulations.",
+      "neighborhoodAssociationsRaw": "Palma Ceia Neighborhood Association. Inc. Virginia Park Neighborhood Association, Inc. Bayshore Gardens Neighborhood Association Inc., Palma Ceia West Neighborhood Association, Inc., Parkland Estates Civic Club, Inc.",
+      "locationWithheld": false,
+      "owner": "Trisha & Daniel Lawrence",
+      "applicant": null,
+      "neighborhoodAssociations": [
+        "Palma Ceia Neighborhood Association. Inc. Virginia Park Neighborhood Association",
+        "Inc. Bayshore Gardens Neighborhood Association Inc.",
+        "Palma Ceia West Neighborhood Association, Inc.",
+        "Parkland Estates Civic Club, Inc."
+      ],
+      "geo": null
+    },
+    {
+      "itemNumber": 17,
+      "caseNumber": "VRB-27-06",
+      "note": null,
+      "section": null,
+      "ownerApplicant": "Thomas Laymon & Mary Joye",
+      "location": "10513 Martinique Isle Drive",
+      "folio": "059400.2902",
+      "zoning": "PD",
+      "request": "Reduce screen enclosure setback from 5 feet to 2.2 feet.",
+      "codeSection": "Sec. 27-290.5 Screen Enclosures",
+      "neighborhoodAssociationsRaw": "N/A",
+      "locationWithheld": false,
+      "owner": "Thomas Laymon & Mary Joye",
+      "applicant": null,
+      "neighborhoodAssociations": [
+        "N/A"
+      ],
+      "geo": null
+    }
+  ],
+  "warnings": [
+    "VRB-27-02: unexpected folio format \"117157.0000, 117159.0000\""
+  ],
+  "geoWarnings": []
+}
