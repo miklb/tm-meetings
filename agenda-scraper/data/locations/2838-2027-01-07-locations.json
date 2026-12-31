@@ -1,0 +1,87 @@
+{
+  "meetingId": "2838",
+  "date": "2027-01-07",
+  "records": {
+    "AB2-26-0000027": {
+      "lat": 27.9608,
+      "lng": -82.518192,
+      "address": "4410 W Boy Scout Blvd",
+      "neighborhood": "Carver City Lincoln Gardens",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02GXG&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000079": {
+      "lat": 27.970238,
+      "lng": -82.446878,
+      "address": "1206 Holmes Ave",
+      "neighborhood": "VM Ybor",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00OVC&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000084": {
+      "lat": 27.947801,
+      "lng": -82.484999,
+      "address": "405 N Armenia Ave",
+      "neighborhood": "North Hyde Park",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00S48&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000109": {
+      "lat": 27.94863,
+      "lng": -82.520296,
+      "address": "4507 W Gray St",
+      "neighborhood": "Westshore Palms",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01YW8&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000110": {
+      "lat": 27.958545,
+      "lng": -82.460989,
+      "address": "1710 N Tampa St",
+      "neighborhood": "Tampa Heights",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01YWQ&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000121": {
+      "lat": 27.94863,
+      "lng": -82.520336,
+      "address": "4509 W Gray St",
+      "neighborhood": "Westshore Palms",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02F9I&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "REZ-26-0000122": {
+      "lat": 27.979738,
+      "lng": -82.467765,
+      "address": "702 W Virginia Ave",
+      "neighborhood": "Riverside Heights",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02FF8&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "VAC-26-0000018": {
+      "lat": 27.965348,
+      "lng": -82.387961,
+      "address": "5912 E Broadway Ave",
+      "neighborhood": "East Side Commercial",
+      "councilDistrict": "5",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01VK6&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    },
+    "VAC-26-0000019": {
+      "lat": 27.982352,
+      "lng": -82.459627,
+      "address": "113 W Ida St",
+      "neighborhood": "South Seminole Heights",
+      "councilDistrict": "6",
+      "accelaUrl": "https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01WPX&agencyCode=TAMPA",
+      "locatedOn": "2026-12-31"
+    }
+  }
+}
