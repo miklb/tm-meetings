@@ -63,11 +63,15 @@ test('7/16/26: "$2,000.00 grant ... to item 80 $17,413,638.73 ... reallocating $
   assert.equal(s.range.largest.number, 80);
   assert.equal(Math.max(...s.reallocation.items.map((i) => i.amount)), 43306896.72);
   // Item 79's sheet lists account codes with no amounts. It's flagged and left out,
-  // which puts the total within 1% of the published $37,176,905.86, a post that
-  // doesn't mention it.
+  // and the published $37,176,905.86 doesn't mention it. That hand total is within
+  // 1% only with both parts of items 9/10 and 42/43 added in, the same grants on the
+  // same account codes, so it most likely has them twice. They count once here.
   assert.deepEqual(s.spending.flagged, [79]);
   assert.deepEqual(s.range.unsettled, []);
-  assert.ok(Math.abs(s.spending.total - 37176905.86) / 37176905.86 < 0.01, String(s.spending.total));
+  const matched = s.linked.filter((l) => l.blankReference);
+  assert.deepEqual(matched.map((l) => l.items), [[9, 10], [42, 43], [50, 51]]);
+  const countedOnce = 10175 + 435000; // 50 is revenue, so 50/51 never counted twice
+  assert.ok(Math.abs(s.spending.total + countedOnce - 37176905.86) / 37176905.86 < 0.01, String(s.spending.total));
 });
 
 test('9/3/26: the South Howard parts count once and the reimbursement stays out', () => {

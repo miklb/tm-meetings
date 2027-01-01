@@ -31,10 +31,13 @@
  *   annualBudget  Adoption of an annual budget.
  *   mentioned     A dollar figure in a title with nothing behind it on the sheet: a
  *                 horse "valued at $7,000", a hearing being set. Listed, not counted.
+ *                 A gift to the City can still be the low end of the range.
  *
  * Linked items ("(Part 1 of 2)(See Item 48)") usually carry the same dollars
  * twice, once to approve the agreement and once to appropriate it. A linked group
- * counts once, at its largest figure.
+ * counts once, at its largest figure. Draft agendas often leave the number out
+ * ("(See Item )"); those parts are matched on part numbers and equal amounts, and
+ * flagged when the amounts differ and a total would add both.
  */
 
 const { parseProjectedCostsRows } = require('./projected-costs-parser');
@@ -67,6 +70,15 @@ const AMOUNT_TBD_RE = /\b(?:amount\s+(?:to\s+be\s+determined|tbd)|to\s+be\s+dete
 const NON_CASH_RE = /\bwill not receive any funds\b|\bno (?:financial|fiscal) (?:impact|obligation)\b|\bimpact fee credit\b/i;
 const VENDOR_SERVICES_RE = /\b(?:consultant|professional|construction|engineering|design-build)\s+services\b/i;
 const GRANT_TITLE_RE = /\b(?:grant|donation|subrecipient)\b/i;
+const GIFT_RE = /\b(?:donat(?:ion|ed|ing)s?|gifts?)\b/i;
+// The City giving something away (a 2003 garbage truck to HART, 12/7/23 item 18).
+const GIVEN_BY_CITY_RE = /\bdonation by the City\b/i;
+
+// "(Part 1 of 2)", also typed "(Part1of2)". Staff sometimes put it at the end of
+// the background instead (1/7/27 item 36). Anywhere else in the background it
+// tends to cite the other part (8/22/24 item 55), so only the end counts.
+const PART_RE = /\(\s*Part\s*(\d+)\s*of\s*(\d+)\s*\)/i;
+const BACKGROUND_PART_RE = /\(\s*Part\s*(\d+)\s*of\s*(\d+)\s*\)\s*$/i;
 
 // "\)?" for "twenty ($20) million" (3/5/26 item 68).
 const STATED_MONEY_RE = /\$\s*(\d[\d,]*(?:\.\d+)?)\)?(\s*(?:million|billion)\b)?/gi;
@@ -274,7 +286,13 @@ function summarizeItem(item) {
   // No section at all, or nothing that reads as cash, with a figure in the title:
   // a donation "valued at $13,000", a hearing being set. Not spending, and not
   // an error, but sometimes the most interesting number on the agenda.
-  if (headline) return { ...done('none', 0, 'title', 'verified'), mentioned: headline };
+  // A gift's value is worded too many ways for TITLE_FIGURE_RE ("estimated value
+  // $12,500", "at an estimated amount of one thousand five hundred dollars
+  // ($1,500)", 1/7/27 item 4), so any figure in its title will do. The largest,
+  // since a list of equipment gives the total and each piece (4/18/24 item 18).
+  const gift = GIFT_RE.test(title);
+  const named = headline ?? (gift && titleAmounts.length ? Math.max(...titleAmounts) : null);
+  if (named) return { ...done('none', 0, 'title', 'verified'), mentioned: named, gift: gift && !GIVEN_BY_CITY_RE.test(title) };
   return done('none', 0, 'rows', base.amountTbd ? 'unchecked' : 'verified');
 }
 
@@ -304,8 +322,9 @@ function _checkedSpending(base, done, flagged, spending, stated, titleAmounts, f
 
 /**
  * Sets of item numbers joined by "(See Item 48)" / "(See Items 36, 37, & 39)".
- * Only references to items that exist on this agenda count; a typo'd cross
- * reference ("(See Item )", 7/31/25) links nothing.
+ * Only references to items that exist on this agenda count. A blank one
+ * ("(See Item )", 7/31/25) links nothing here, since it names no item; see
+ * unreferencedParts.
  */
 function linkedGroups(items) {
   const parent = new Map(items.map((i) => [String(i.number), String(i.number)]));
@@ -329,13 +348,75 @@ function linkedGroups(items) {
   return [...groups.values()].filter((g) => g.length > 1);
 }
 
+/**
+ * Complete sets of parts that no "See Item" reference joined: items next to each
+ * other on the agenda, numbered 1 to N of N in any order. Item numbers only;
+ * whether they carry the same dollars is for _matchUnreferenced to say.
+ */
+function unreferencedParts(items, groups = linkedGroups(items)) {
+  const joined = new Set(groups.flat());
+  const parts = items.map((item) => {
+    if (joined.has(String(item.number))) return null;
+    const m = PART_RE.exec(String(item.title || '')) || BACKGROUND_PART_RE.exec(String(item.background || ''));
+    return m && { part: Number(m[1]), of: Number(m[2]) };
+  });
+  const sets = [];
+  for (let i = 0; i < items.length; i++) {
+    const of = parts[i] ? parts[i].of : 0;
+    if (of < 2) continue;
+    const run = parts.slice(i, i + of);
+    if (run.length < of || run.some((p) => !p || p.of !== of) || new Set(run.map((p) => p.part)).size < of) continue;
+    sets.push(items.slice(i, i + of).map((item) => String(item.number)));
+    i += of - 1;
+  }
+  return sets;
+}
+
+// Debt and annual budgets keep their own bucket; the linked items are the ones
+// carrying the same appropriation.
+function _carryingDollars(numbers, byNumber) {
+  return numbers.map((n) => byNumber.get(n)).filter((s) => s.amount > 0 && ['spending', 'reallocation', 'revenue'].includes(s.kind));
+}
+
+/**
+ * Decide what unreferenced parts are. Equal amounts are the same dollars twice, so
+ * those sets are returned to be counted once. Part numbers alone don't prove it:
+ * 7/31/25 items 71 and 72 are a $4,955,424.50 contract and a move whose title says
+ * "$2,700,0000", and linking them would count $27 million. When the amounts differ
+ * and one bucket would add both, the smaller is flagged, so it reaches no total
+ * until someone looks. Parts in different buckets are left where they are.
+ */
+function _matchUnreferenced(summaries, sets) {
+  const byNumber = new Map(summaries.map((s) => [String(s.number), s]));
+  const matched = [];
+  for (const numbers of sets) {
+    const members = _carryingDollars(numbers, byNumber);
+    if (members.length < 2) continue;
+    const largest = Math.max(...members.map((m) => m.amount));
+    if (members.every((m) => agree(m.amount, largest))) {
+      matched.push(numbers);
+      continue;
+    }
+    for (const kind of ['spending', 'reallocation']) {
+      const [counted, ...rest] = members.filter((m) => m.kind === kind && m.check !== 'review').sort((a, b) => b.amount - a.amount);
+      for (const m of rest) {
+        m.check = 'review';
+        m.figures = [m.amount];
+        m.low = 0;
+        m.notes.push(
+          `items ${numbers.join(', ')} are parts of one request with the item reference left blank; this ${dollars(m.amount)} may already be in item ${counted.number}'s ${dollars(counted.amount)}`,
+        );
+      }
+    }
+  }
+  return matched;
+}
+
 function _dedupeLinked(summaries, groups) {
   const byNumber = new Map(summaries.map((s) => [String(s.number), s]));
   const collapsed = [];
   for (const numbers of groups) {
-    // Debt and annual budgets keep their own bucket; the linked items are the
-    // ones carrying the same appropriation.
-    const members = numbers.map((n) => byNumber.get(n)).filter((s) => s.amount > 0 && ['spending', 'reallocation', 'revenue'].includes(s.kind));
+    const members = _carryingDollars(numbers, byNumber);
     if (members.length < 2) continue;
     const rank = { spending: 2, reallocation: 1, revenue: 0 };
     // On a tie the part that reconciles speaks for the group, so a part with no
@@ -365,7 +446,12 @@ function _bucket(summaries, kind) {
 function computeAgendaStats(meeting) {
   const items = meeting.agendaItems || [];
   const summaries = items.map(summarizeItem);
-  const linked = _dedupeLinked(summaries, linkedGroups(items));
+  const groups = linkedGroups(items);
+  const matched = _matchUnreferenced(summaries, unreferencedParts(items, groups));
+  const linked = [
+    ..._dedupeLinked(summaries, groups),
+    ..._dedupeLinked(summaries, matched).map((l) => ({ ...l, blankReference: true })),
+  ];
 
   const votes = items.filter((i, n) => requiresVote(i, summaries[n]));
   const noVote = items.filter((i, n) => !requiresVote(i, summaries[n]));
@@ -385,8 +471,15 @@ function computeAgendaStats(meeting) {
   const ranged = [...spending.items, ...revenue.items.filter((i) => i.grant)]
     .filter((i) => i.amount > NOMINAL)
     .sort((a, b) => a.amount - b.amount);
-  const smallest = ranged[0] || null;
   const largest = ranged[ranged.length - 1] || null;
+  // So does a gift in kind, at the value its title gives: previews have opened with
+  // "a 6 year-old Clydesdale (valued at $13,000)" (4/17/25). Low end only, and only
+  // against real figures, so an agenda with no sheets still has no range.
+  const gifts = summaries
+    .filter((s) => s.gift && s.mentioned > NOMINAL)
+    .map((s) => ({ ...s, amount: s.mentioned }))
+    .sort((a, b) => a.amount - b.amount);
+  const smallest = ranged.length && gifts.length && gifts[0].amount < ranged[0].amount ? gifts[0] : ranged[0] || null;
   // A flagged figure past either end means that end may not be the real one.
   const pastAnEnd = (f) => f > NOMINAL && (!smallest || f < smallest.amount || f > largest.amount);
   const unsettled = review.filter((r) => ['spending', 'revenue'].includes(r.kind) && (r.figures || []).some(pastAnEnd));
@@ -414,4 +507,4 @@ function computeAgendaStats(meeting) {
   };
 }
 
-module.exports = { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts, statedTerms };
+module.exports = { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, unreferencedParts, statedAmounts, statedTerms };

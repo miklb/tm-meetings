@@ -245,6 +245,14 @@ spending (every fiscal year), reallocations, revenue, debt, annual budgets. Link
 parts ("(Part 1 of 2)(See Item 48)") count once. It re-parses stored
 `projectedCostsRaw` on every run, so no backfill is needed after a parser fix.
 
+Draft agendas often leave the reference blank ("(See Item )"). Neighboring items
+whose part numbers complete a set are then counted once if their amounts are equal,
+and COUNTED ONCE says they were matched that way. If the amounts differ and the
+total would add both, the smaller is flagged instead.
+
+A gift in kind has an empty sheet, so its value comes from the title. It can be the
+low end of the range, is listed under NAMED IN A TITLE, and is in no total.
+
 Each figure is checked against the title and FISCAL IMPACT STATEMENT. Anything that
 doesn't reconcile lands under FLAGGED with what each source says, and nothing picks
 a winner: the item stays out of every total and the range. While a flag could change

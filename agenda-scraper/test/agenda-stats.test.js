@@ -5,7 +5,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, statedAmounts, statedTerms } = require('../lib/agenda-stats');
+const { computeAgendaStats, summarizeItem, requiresVote, linkedGroups, unreferencedParts, statedAmounts, statedTerms } = require('../lib/agenda-stats');
 
 const item = (number, title, raw = '', { fis = '', section = 'Finance Committee' } = {}) => ({
   number,
@@ -301,6 +301,35 @@ test('a donation in kind is mentioned, not counted and not flagged', () => {
   assert.notEqual(s.check, 'review');
 });
 
+test('a gift is mentioned however its value is worded', () => {
+  const mentioned = (title) => summarizeItem(item(4, title)).mentioned;
+  // 1/7/27 item 4 PS27-29590: the word "donation" comes last
+  assert.equal(mentioned('Resolution of the City of Tampa, Florida accepting wheel simulators for the public education fire truck from RealWheels Corporation, at an estimated amount of one thousand five hundred dollars ($1,500) to be used at the discretion of Tampa Fire Rescue; authorizing the Mayor to execute the acceptance of said donation.'), 1500);
+  // 8/27/26 item 9, 12/3/26 item 4
+  assert.equal(mentioned('Resolution accepting the Instrument of Donation of one Labrador Retriever canine estimated value $12,500 to the City of Tampa'), 12500);
+  assert.equal(mentioned('Resolution accepting a gift of one (1) 4x4 roll-off container at an estimated amount of sixteen thousand four hundred and eighty-five dollars ($16,485)'), 16485);
+  // 4/18/24 item 18: the total, not a piece of it
+  assert.equal(mentioned('Resolution accepting multiple donations of equipment valued in total at eleven thousand dollars ($11,873.32) including a printer ($290.03) and laptops ($6,960)'), 11873.32);
+  // Only gifts: a report that names a figure isn't accepting anything
+  assert.equal(mentioned('Staff to report on trees to be planted from the $1 million federal grant'), undefined);
+});
+
+test('a gift in kind can be the low end of the range, never the high end or the total', () => {
+  const gift = (number, value) => item(number, `Resolution accepting the donation of a horse estimated value $${value} to the City of Tampa`);
+  const s = stats([gift(4, '1,500'), contract(20, 5000), contract(34, 2000000), gift(40, '9,000,000')]);
+  assert.equal(s.range.smallest.number, 4);
+  assert.equal(s.range.smallest.amount, 1500);
+  assert.equal(s.range.largest.number, 34);
+  assert.equal(s.spending.total, 2005000);
+  assert.equal(s.revenue.total, 0);
+  assert.deepEqual(s.mentioned.map((m) => m.number), [4, 40]);
+  // 12/7/23 item 18: the City is the donor
+  const given = item(18, 'Resolution approving a donation by the City of Tampa Parks and Recreation Department of a 2003 Rear Loader Garbage Truck with an estimated value of Eight Thousand Dollars ($8,000)');
+  assert.equal(stats([given, contract(20, 50000)]).range.smallest.number, 20);
+  // With nothing on any sheet there is no range to be the low end of
+  assert.equal(stats([gift(4, '1,500')]).range.smallest, null);
+});
+
 test('linkedGroups joins See Item references and ignores dangling ones', () => {
   const items = [
     { number: 36, title: '(Part 1 of 3)(See Items 37, & 38)' },
@@ -310,6 +339,80 @@ test('linkedGroups joins See Item references and ignores dangling ones', () => {
     { number: 80, title: '(Part 1 of 2)(See Item 999)' },
   ];
   assert.deepEqual(linkedGroups(items), [['36', '37', '38']]);
+});
+
+// 1/7/27 items 35 and 36: the reference is blank, and part 2 says so only at the
+// end of its background.
+const COOL_CORRIDOR = [
+  item(35, '(Part 1 of 2)(See Item )\nResolution of the City of Tampa approving a grant agreement between the City of Tampa and Resilient Cities Catalyst, Inc.; providing a grant to the City of Tampa for $29,780',
+    '30400.243000.337900 $29,780 (Revenue) \n30400.243000.563001.1003050 $29,780 (Expenditure)\n'),
+  {
+    ...item(36, 'Resolution making certain changes in the budget; approving the transfer, reallocation, and/or appropriation of $29,780 for use by Bird Street Quick Build project',
+      '30400.243000.337900 $29,780 (Revenue)\nFund.\n30400.243000.563001.1003050 $29,780 (Expenditure)\nFund.\n'),
+    background: 'This financial resolution appropriates funds in the amount of $29,780 for use by the Bird Street Quick Build project.\n\n(Part 2 of 2)',
+  },
+];
+
+test('parts with a blank reference and equal amounts count once, and say how they were matched', () => {
+  const s = stats([contract(34, 739500), ...COOL_CORRIDOR]);
+  assert.equal(s.spending.total, 769280);
+  assert.equal(s.spending.atLeast, 769280);
+  assert.deepEqual(s.linked, [{ items: [35, 36], countedAs: 35, amount: 29780, kind: 'spending', blankReference: true }]);
+  assert.deepEqual(s.review, []);
+});
+
+test('a blank reference between a revenue part and its appropriation leaves one figure, as spending', () => {
+  // 1/7/27 items 6 and 7
+  const s = stats([
+    item(6, '(Part 1 of 2)(See Item ) Resolution approving the acceptance of subgrant funding in an amount up to $200,000', '12500.228990.331200.1003052 $200,000 (Revenue Increase)\nFund.\n'),
+    item(7, '(Part 2 of 2)(See Item ) Resolution making certain changes in the budget; transfer, reallocation, and/or appropriation of $200,000',
+      '12500.228990.331200.1003052 $200,000 (Revenue Increase)\nFund.\n12500.228990.514000.1003052 $200,000 (Expenditure Increase)\nFund.\n'),
+  ]);
+  assert.equal(s.spending.total, 200000);
+  assert.equal(s.revenue.total, 0);
+});
+
+test('blank-reference parts with different amounts are not linked', () => {
+  // 7/31/25 items 71 and 72: linking them would count the title's "$2,700,0000"
+  const s = stats([
+    item(71, '(Part 1 of 2)(See Item )(Placed under Staff Reports) Resolution authorizing an Agreement with Kimmins Contracting Corp., in the amount of $4,955,424.50',
+      '61900.213800.563001.1002878 $4,955,424.50 (Expenditure)\nFund.\n'),
+    item(72, '(Part 2 of 2)(See Item )(Placed under Staff Reports) Resolution approving the transfer, reallocation, and/or appropriation of $2,700,0000 for Whiting Street',
+      '61900.213800.563001.0000491 ($2,700,000) (Expenditure decrease)\nFund.\n61900.213800.563001.1002878 $2,700,000 (Expenditure)\nFund.\n'),
+  ]);
+  assert.deepEqual(s.linked, []);
+  assert.equal(s.spending.total, 4955424.5);
+  assert.deepEqual(s.review, []); // different buckets, so no total adds both
+});
+
+test('blank-reference parts the total would add at different amounts flag the smaller', () => {
+  // 8/22/24 items 54 and 55: a $752,142 grant, then the budget for it plus $363,076
+  const s = stats([
+    item(54, '(Part 1 of 2)(See Item ) Resolution approving a Local Agency Program Agreement in the amount of $752,142', '30400.243000.563001 $752,142 (Expenditure)\nFund.\n'),
+    item(55, '(Part 2 of 2)(See Item ) Resolution making certain changes in the budget; transfer, reallocation, and/or appropriation of $752,142 and $363,076',
+      '30400.243000.563001 $752,142 (Expenditure Increase)\nFund.\n30500.243000.563001 $363,076 (Expenditure Increase)\nFund.\n'),
+  ]);
+  assert.equal(s.spending.total, 1115218);
+  assert.equal(s.spending.atLeast, 1115218);
+  assert.deepEqual(s.spending.flagged, [54]);
+  assert.match(s.review[0].notes.join(), /items 54, 55 .*\$752,142 may already be in item 55's \$1,115,218/);
+});
+
+test('unreferencedParts wants a complete, adjacent set no reference joined', () => {
+  const part = (number, title, background = '') => ({ number, title, background });
+  const sets = (...items) => unreferencedParts(items);
+  assert.deepEqual(sets(part(1, '(Part 1 of 2)(See Item )'), part(2, '(Part 2 of 2)(See Item )')), [['1', '2']]);
+  // 2/20/25 items 18 and 19 run backwards; 10/9/25 items 6 and 7 have no spaces
+  assert.deepEqual(sets(part(18, '(Part 2 of 2)(See Item )'), part(19, '(Part 1 of 2)(See Item )')), [['18', '19']]);
+  assert.deepEqual(sets(part(6, '(Part1of2)'), part(7, '(Part2of2)')), [['6', '7']]);
+  // 10/15/26 items 87 to 89
+  assert.deepEqual(sets(part(87, '(Part 1 of 3)(See Item )'), part(88, '(Part 2 of 3)(See Item )'), part(89, '(Part 3 of 3)(See Item )')), [['87', '88', '89']]);
+  // joined already, not adjacent, or not the other half
+  assert.deepEqual(sets(part(1, '(Part 1 of 2)(See Item 2)'), part(2, '(Part 2 of 2)(See Item 1)')), []);
+  assert.deepEqual(sets(part(1, '(Part 1 of 2)(See Item )'), part(2, 'Resolution'), part(3, '(Part 2 of 2)(See Item )')), []);
+  assert.deepEqual(sets(part(1, '(Part 1 of 2)(See Item )'), part(2, '(Part 1 of 2)(See Item )')), []);
+  // a background that cites the other part isn't naming itself
+  assert.deepEqual(sets(part(1, '(Part 1 of 2)(See Item )'), part(2, 'Resolution', 'Under the agreement (Part 2 of 2), in an amount not to exceed')), []);
 });
 
 test('linked parts count once, as spending when either part is a contract', () => {

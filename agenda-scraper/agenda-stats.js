@@ -69,7 +69,8 @@ function report(s, others) {
   printTotal(s.spending);
   if (s.range.smallest) {
     console.log('\nRANGE (spending plus grants and donations accepted)');
-    console.log(`  smallest  #${s.range.smallest.number} ${money(s.range.smallest.amount)}  ${shortTitle(s.range.smallest.title)}`);
+    const inKind = s.range.smallest.gift ? '  [gift in kind, value from its title; not in the total]' : '';
+    console.log(`  smallest  #${s.range.smallest.number} ${money(s.range.smallest.amount)}  ${shortTitle(s.range.smallest.title)}${inKind}`);
     console.log(`  largest   #${s.range.largest.number} ${money(s.range.largest.amount)}  ${shortTitle(s.range.largest.title)}`);
   }
   if (s.range.unsettled.length) {
@@ -93,11 +94,12 @@ function report(s, others) {
   if (s.linked.length) {
     console.log('\nCOUNTED ONCE (linked parts carrying the same dollars)');
     for (const l of s.linked) {
-      console.log(`  items ${l.items.join(', ')}: ${money(l.amount)} (${l.kind})`);
+      const how = l.blankReference ? '  [item reference left blank; matched on part numbers and equal amounts]' : '';
+      console.log(`  items ${l.items.join(', ')}: ${money(l.amount)} (${l.kind})${how}`);
     }
   }
   if (s.mentioned.length) {
-    console.log('\nNAMED IN A TITLE, NOTHING ON THE SHEET (donations in kind, hearings being set; not counted)');
+    console.log('\nNAMED IN A TITLE, NOTHING ON THE SHEET (gifts in kind, hearings being set; not in any total)');
     s.mentioned.forEach((i) => console.log(`  #${String(i.number).padEnd(4)}${money(i.mentioned).padStart(17)}  ${shortTitle(i.title)}`));
   }
   if (s.amountTbd.length) {
